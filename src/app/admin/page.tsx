@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import { useState } from "react";
-import { useSearchParams } from "next/navigation";
+//import { useSearchParams } from "@/src/app/admin";
 import { useEffect } from "react";
 import { HiEye, HiEyeOff } from "react-icons/hi";
 import { emailChecker, passwordChecker, requiredString } from "@/lib/zod/emailChecker";
@@ -12,8 +12,9 @@ import PhivolcsLogo from "@/components/shared/phivolcslogo";
 import Dropbox from "@/components/shared/dropbox";
 
 export default function SignUpForms() {
-  const searchParams = useSearchParams();
-  const invitedEmail = searchParams.get("email");
+  //const searchParams = useSearchParams();
+  const invitedEmail = "test@phivolcs.dost.gov.ph"; 
+  //searchParams.get("email") || ""; // Get the email from the query parameter
 
   useEffect(() => {
     if (invitedEmail) {
