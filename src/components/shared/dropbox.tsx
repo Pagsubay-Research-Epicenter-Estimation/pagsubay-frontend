@@ -96,7 +96,7 @@ export default function Dropbox({
       onDragOver={handleDragOver}
       onDragLeave={handleDragLeave}
       onDrop={handleDrop}
-      className={`flex flex-col shadow-xl items-center justify-center gap-3 rounded-xl bg-pagsubay-slate-100 px-8 py-6 cursor-pointer transition-colors ${
+      className={`flex flex-col shadow-xl items-center justify-center gap-3 rounded-xl bg-white border border-pagsubay-slate-200 px-8 py-6 cursor-pointer transition-colors ${
         isDragging ? "border-2 border-dashed border-pagsubay-sky-500" : ""
       }`}
     >

@@ -7,3 +7,6 @@ export const emailChecker = z
 export const passwordChecker = z
   .string()
   .min(8, "Password must be at least 8 characters long");
+
+export const requiredString = (fieldName: string) => 
+  z.string().min(1, `${fieldName} is required`);
