@@ -3,6 +3,7 @@ import { HiOutlineSearchCircle } from "react-icons/hi"
 import { HiFilter } from "react-icons/hi"
 import { HiOutlineFilter } from "react-icons/hi"
 import { useState } from "react"
+import Filter from "./filter"
 
 // SearchBar component with optional filter icon
 // Use the `type` prop to determine if the filter icon should be displayed
@@ -19,7 +20,7 @@ interface SearchBarProps {
   onChange?: (event: React.ChangeEvent<HTMLInputElement>) => void
 }
 
-export default function SearchBar({ type = "default", value, onChange }: SearchBarProps) {
+export default function SearchBar({ type = "filter", value, onChange }: SearchBarProps) {
     const [isFiltered, setIsFiltered] = useState(false);
   return (
     <div className="relative">
@@ -42,7 +43,14 @@ export default function SearchBar({ type = "default", value, onChange }: SearchB
           ) : (
             <HiOutlineFilter className="size-5" />
           )}
+
+          {isFiltered && 
+          <div className="absolute right-0 top-10 mt-2 z-10">
+            <Filter/>
+          </div>
+          }
         </div>
+        
       )}
     </div>
   )
