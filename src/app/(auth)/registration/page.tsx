@@ -19,6 +19,8 @@ import {
 } from "../../../lib/api/services/auth";
 import { toast } from "sonner";
 
+export const dynamic = "force-dynamic";
+
 export default function RegistrationPage() {
   const router = useRouter();
   const searchParams = useSearchParams();
