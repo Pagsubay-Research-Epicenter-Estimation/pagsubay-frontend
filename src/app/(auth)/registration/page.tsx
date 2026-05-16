@@ -1,5 +1,3 @@
-"use client";
-
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
@@ -18,8 +16,6 @@ import {
   validateSignUp,
 } from "../../../lib/api/services/auth";
 import { toast } from "sonner";
-
-export const dynamic = "force-dynamic";
 
 export default function RegistrationPage() {
   const router = useRouter();
