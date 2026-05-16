@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Roboto } from "next/font/google";
-
+import { ReactQueryClientProvider } from "@/lib/react-query/react-query";
+import SideBar from "@/components/layout/sidebar";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -22,16 +23,13 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
-    <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} ${pagsubay.variable} antialiased`}
-      >
-        {children}
-      </body>
-    </html>
+    <div className="flex min-h-screen">
+      <SideBar />
+      <main className="flex-1 overflow-y-auto">{children}</main>
+    </div>
   );
 }
