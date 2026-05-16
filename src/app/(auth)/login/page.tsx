@@ -1,10 +1,13 @@
 "use client";
 import Image from "next/image";
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 import { HiOutlineUser, HiOutlineLockClosed } from "react-icons/hi2";
 import { HiEye, HiEyeOff } from "react-icons/hi";
 import { emailChecker, passwordChecker } from "@/lib/zod/emailChecker";
 import PhivolcsLogo from "@/components/shared/phivolcslogo";
+import { login } from "../../../lib/api/services/auth";
+import { toast } from "sonner";
 
 export default function LoginPage() {
   const [showPassword, setShowPassword] = useState(true);
@@ -13,7 +16,9 @@ export default function LoginPage() {
   const [errors, setErrors] = useState<{ email?: string; password?: string }>(
     {},
   );
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const router = useRouter();
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const emailResult = emailChecker.safeParse(email);
     const passwordResult = passwordChecker.safeParse(password);
@@ -27,6 +32,32 @@ export default function LoginPage() {
     setErrors(nextErrors);
 
     if (Object.keys(nextErrors).length > 0) return;
+
+    setIsSubmitting(true);
+    try {
+      const result = await login({ email, password });
+      const role = result.data.user.role;
+      const welcomeMessage =
+        role === "SUPER_ADMIN"
+          ? "Welcome Super Admin"
+          : role === "ADMIN"
+            ? "Welcome Admin"
+            : "Welcome User";
+
+      toast.success(welcomeMessage);
+
+      if (role === "ADMIN" || role === "SUPER_ADMIN") {
+        router.replace("/admin");
+        return;
+      }
+
+      router.replace("/");
+    } catch (error) {
+      const message = error instanceof Error ? error.message : "Login failed.";
+      toast.error(message);
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -68,6 +99,7 @@ export default function LoginPage() {
               <div className="flex items-center gap-3 bg-white rounded-sm px-3 py-2 border-2 border-pagsubay-slate-200 shadow-lg">
                 <HiOutlineUser className="h-5 w-5 text-pagsubay-slate-600" />
                 <input
+                  type="email"
                   placeholder="Email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
@@ -121,9 +153,10 @@ export default function LoginPage() {
 
             <button
               type="submit"
-              className="w-full mt-8 cursor-pointer bg-pagsubay-sky-700 hover:bg-pagsubay-sky-600 text-white font-semibold py-2 rounded-md transition-colors"
+              disabled={isSubmitting}
+              className="w-full mt-8 cursor-pointer bg-pagsubay-sky-700 hover:bg-pagsubay-sky-600 text-white font-semibold py-2 rounded-md transition-colors disabled:cursor-not-allowed disabled:bg-pagsubay-slate-400"
             >
-              Login
+              {isSubmitting ? "Signing in..." : "Login"}
             </button>
           </form>
         </div>
