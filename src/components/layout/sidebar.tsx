@@ -69,7 +69,7 @@ export default function SideBar() {
             <span className={isOpen ? "inline" : "hidden"}>Dashboard</span>
           </Link>
           <Link
-            href="/admin/settings"
+            href="/user/usersettings"
             className={`flex items-center rounded-md px-3 py-2 text-sm text-slate-700 hover:bg-slate-200 ${
               isOpen ? "gap-2" : "justify-center"
             }`}
