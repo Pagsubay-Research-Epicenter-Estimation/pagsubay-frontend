@@ -114,9 +114,9 @@ export function YearDropdown({
       )}
 
       <Popover open={isOpen} onOpenChange={setIsOpen}>
-        <div className="flex w-full items-center gap-0 rounded-md border border-pagsubay-slate-300 bg-white shadow-xs h-7.5">
+          <div className="flex w-full items-center gap-0 rounded-md border border-pagsubay-slate-300 bg-white shadow-xs h-7.5">
           <div className="flex-1 px-3 py-2">
-            <span className={`text-sm ${displayValue ? "text-pagsubay-slate-900 font-medium" : "text-pagsubay-slate-400"}`}>
+            <span className={`text-sm font-medium ${displayValue ? "text-pagsubay-slate-900" : "text-pagsubay-slate-400"}`}>
               {displayValue || "Select year"}
             </span>
           </div>
