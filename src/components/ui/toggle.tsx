@@ -37,7 +37,7 @@ function Toggle({
   return (
     <TogglePrimitive.Root
       data-slot="toggle"
-      className={cn(toggleVariants({ variant, size, className }), "data-[state=on]:bg-accent data-[state=on]:justify-end")}
+      className={cn(toggleVariants({ variant, size, className }), "data-[state=on]:bg-sky-600 data-[state=on]:justify-end")}
       {...props}
     >
       <span className="block h-4 w-4 rounded-full bg-white shadow-md" />
