@@ -22,8 +22,8 @@ export default function IntensityDropdown({defaultValue, onChange, options = [1,
         setIsOpen(false);
     };
     return (
-        <div className="relative w-full max-w-xs font-sans">
-        <h1 className="text-md font-pagsubay font-medium text-pagsubay-slate-800">Intensity Level</h1>
+        <div className="relative flex w-full max-w-xs flex-col gap-1.25 font-sans">
+        <h1 className="text-sm font-pagsubay font-medium text-pagsubay-slate-800">Intensity Level</h1>
         {/* Trigger */}
         <button
             type="button"
