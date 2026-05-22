@@ -10,7 +10,7 @@ export default function UserLayout({
 }) {
     return (
         <div className="flex min-h-screen bg-slate-200">
-            {/* Left sidebar component goes here */}
+            {/* Left sidebar component */}
             <Sidebar />
 
             {/* Main dashboard content on the right */}
