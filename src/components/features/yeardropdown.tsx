@@ -32,7 +32,7 @@ export function YearDropdown({
   label = "Year Range",
 }: YearDropdownProps) {
   const [mode, setMode] = useState<"single" | "range">("range")
-  const [startYear, setStartYear] = useState<string>("")
+  const [startYear, setStartYear] = useState<string>(defaultValue)
   const [endYear, setEndYear] = useState<string>("")
   const [isOpen, setIsOpen] = useState(false)
 
@@ -57,14 +57,14 @@ export function YearDropdown({
     if (startYear && endYear && parseInt(endYear) < parseInt(startYear)) {
       setEndYear("")
     }
-  }, [startYear])
+  }, [startYear, endYear])
 
   // Reset start year if it becomes invalid when end year changes
   React.useEffect(() => {
     if (startYear && endYear && parseInt(startYear) > parseInt(endYear)) {
       setStartYear("")
     }
-  }, [endYear])
+  }, [startYear, endYear])
 
   // Format display value
   const displayValue =
@@ -106,22 +106,22 @@ export function YearDropdown({
   }
 
   return (
-    <div className="font-pagsubay">
+    <div className="font-pagsubay w-full flex flex-col items-stretch gap-1.25">
       {label && (
-        <label className="mb-2 block text-sm font-medium text-pagsubay-slate-700">
+        <label className="block text-sm font-medium text-pagsubay-slate-700">
           {label}
         </label>
       )}
 
       <Popover open={isOpen} onOpenChange={setIsOpen}>
-        <div className="flex items-center gap-0 rounded-md border border-pagsubay-slate-300 bg-white shadow-xs h-7.5">
+        <div className="flex w-full items-center gap-0 rounded-md border border-pagsubay-slate-300 bg-white shadow-xs h-7.5">
           <div className="flex-1 px-3 py-2">
             <span className={`text-sm ${displayValue ? "text-pagsubay-slate-900 font-medium" : "text-pagsubay-slate-400"}`}>
               {displayValue || "Select year"}
             </span>
           </div>
           <PopoverTrigger asChild>
-            <button className="flex items-center justify-center px-3 py-2 text-pagsubay-slate-500 hover:text-pagsubay-slate-700 hover:bg-pagsubay-slate-50 transition-colors rounded-r-md">
+            <button className="flex h-full items-center justify-center px-3 py-2 text-pagsubay-slate-500 hover:text-pagsubay-slate-700 hover:bg-pagsubay-slate-50 transition-colors rounded-r-md">
               <Calendar className="size-4" />
             </button>
           </PopoverTrigger>
@@ -167,7 +167,7 @@ export function YearDropdown({
                   <SelectTrigger className="border-pagsubay-slate-300 text-pagsubay-slate-700">
                     <SelectValue placeholder="Choose a year" />
                   </SelectTrigger>
-                  <SelectContent className="!max-h-64" position="popper">
+                  <SelectContent className="max-h-64!" position="popper">
                     {years.map((year) => (
                       <SelectItem key={year} value={year}>
                         {year}
@@ -189,7 +189,7 @@ export function YearDropdown({
                     <SelectTrigger className="border-pagsubay-slate-300 text-pagsubay-slate-700">
                       <SelectValue placeholder="From" />
                     </SelectTrigger>
-                    <SelectContent className="!max-h-64" position="popper">
+                    <SelectContent className="max-h-64!" position="popper">
                       {startYears.map((year) => (
                         <SelectItem key={year} value={year}>
                           {year}
@@ -207,7 +207,7 @@ export function YearDropdown({
                     <SelectTrigger className="border-pagsubay-slate-300 text-pagsubay-slate-700">
                       <SelectValue placeholder="To" />
                     </SelectTrigger>
-                    <SelectContent className="!max-h-64" position="popper">
+                    <SelectContent className="max-h-64!" position="popper">
                       {endYears.map((year) => (
                         <SelectItem key={year} value={year}>
                           {year}
