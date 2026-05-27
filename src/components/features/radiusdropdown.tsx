@@ -114,15 +114,15 @@ export function RadiusDropdown({
   const isValid = getParsedValue(inputValue) !== null
 
   return (
-    <div className="font-roboto flex flex-col gap-1.25">
+    <div className="font-roboto">
       {label && (
-        <label className="block text-sm font-medium text-pagsubay-slate-700">
+        <label className="mb-2 block text-sm font-medium text-pagsubay-slate-700">
           {label}
         </label>
       )}
 
       <div
-        className={`flex items-center h-7.5 rounded-md border bg-white shadow-xs transition-colors ${
+        className={`flex items-center rounded-md border bg-white shadow-xs transition-colors ${
           isValid
             ? "border-pagsubay-slate-300"
             : "border-red-400"
@@ -136,7 +136,7 @@ export function RadiusDropdown({
           value={inputValue}
           onChange={handleInputChange}
           onBlur={handleInputBlur}
-          className="min-w-0 flex-1 h-7.5 bg-transparent px-3 text-sm font-medium text-pagsubay-slate-900 placeholder:text-pagsubay-slate-400 outline-none"
+          className="min-w-0 flex-1 bg-transparent px-3 py-2 text-sm font-medium text-pagsubay-slate-900 placeholder:text-pagsubay-slate-400 outline-none"
           placeholder="Enter radius"
           aria-label="Radius value"
         />
@@ -147,9 +147,9 @@ export function RadiusDropdown({
         {/* Unit Select */}
         <Select value={unit} onValueChange={(v) => handleUnitChange(v as RadiusUnit)}>
           <SelectTrigger
-              className="h-7.5 w-auto min-w-[64px] border-0 shadow-none bg-transparent px-2 text-sm text-pagsubay-slate-700 font-medium focus:ring-0 focus:ring-offset-0"
-              aria-label="Select unit"
-            >
+            className="h-full w-auto min-w-[64px] border-0 shadow-none bg-transparent px-2 py-2 text-sm text-pagsubay-slate-700 font-medium focus:ring-0 focus:ring-offset-0"
+            aria-label="Select unit"
+          >
             <SelectValue />
           </SelectTrigger>
           <SelectContent align="end" sideOffset={4}>

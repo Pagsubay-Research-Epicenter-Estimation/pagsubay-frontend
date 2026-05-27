@@ -22,13 +22,13 @@ export default function IntensityDropdown({defaultValue, onChange, options = [1,
         setIsOpen(false);
     };
     return (
-        <div className="relative flex w-full max-w-xs flex-col gap-1.25 font-sans">
-        <h1 className="text-sm font-pagsubay font-medium text-pagsubay-slate-800">Intensity Level</h1>
+        <div className="relative w-full max-w-xs font-sans">
+        <h1 className="text-md font-pagsubay font-medium text-pagsubay-slate-800">Intensity Level</h1>
         {/* Trigger */}
         <button
             type="button"
             onClick={() => setIsOpen((prev) => !prev)}
-            className="flex w-full items-center justify-between rounded-md border border-pagsubay-slate-300 bg-white px-3 py-1 text-sm text-pagsubay-slate-800 font-pagsubay font-medium shadow-xs"
+            className="flex w-full items-center justify-between rounded-sm border border-slate-400 px-3 py-1 text-sm text-pagsubay-slate-800 font-pagsubay font-medium shadow-[4px_4px_9px_0px_rgba(0,0,0,0.15)]"
         >
             <span className={`${selectedValue ? "" : "text-gray-400"}`}>
             {selectedValue ?? placeholder}
@@ -39,7 +39,7 @@ export default function IntensityDropdown({defaultValue, onChange, options = [1,
         </button>
         {/* Dropdown */}
         {isOpen && (
-            <div className="absolute z-10 mt-1 w-full max-h-48 overflow-y-auto font-pagsubay rounded-md border border-pagsubay-slate-300 text-pagsubay-slate-800 bg-slate-50 shadow-md">
+            <div className="absolute z-10 mt-1 w-full max-h-48 overflow-y-auto font-pagsubay rounded-lg border text-pagsubay-slate-800 bg-white shadow-md">
             {options.map((opt) => (
                 <button
                 key={opt}
