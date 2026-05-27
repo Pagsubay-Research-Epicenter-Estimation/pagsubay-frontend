@@ -1,7 +1,6 @@
 import { usePathname } from "next/navigation";
 import { IconType } from "react-icons";
 import { HiOutlineUserAdd, HiOutlineUserGroup } from "react-icons/hi";
-import { HiHome, HiCog } from "react-icons/hi2";
 
 interface HeaderInfo {
     title: string;
@@ -12,7 +11,6 @@ interface HeaderInfo {
 export const useHeader = () => {
 
     const pathname = usePathname();
-    const path = pathname ? pathname.replace(/\/$/, "") : "";
 
     const headerData: Record<string, HeaderInfo> = {
         /* temporary routes names*/
@@ -26,20 +24,10 @@ export const useHeader = () => {
             description: "Manage KYC submissions",
             icon: HiOutlineUserAdd,
         },
-        "/user": {
-            title: "User Dashboard",
-            description: "Welcome to your dashboard!",
-            icon: HiHome,
-        },
-        "/user/usersettings": {
-            title: "User Settings",
-            description: "Manage your account settings and preferences",
-            icon: HiCog,
-        }
     };
 
 //fallback header
-    return headerData[path] || {
+    return headerData[pathname] || {
         title: "Overview",
         description: "Welcome to LindoLAB!",
         icon: HiOutlineUserGroup,
