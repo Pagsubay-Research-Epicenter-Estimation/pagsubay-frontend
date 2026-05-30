@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useUser } from "@/lib/hooks/useUser";
 import { getSidebarForRole } from "@/lib/config/sidebarConfig";
+import PhivolcsLogo from "@/components/shared/phivolcslogo";
 
 export default function SideBar({ role = "user" }: { role?: "user" | "admin" | "superadmin" }) {
   const { data: user } = useUser();
@@ -70,6 +71,12 @@ export default function SideBar({ role = "user" }: { role?: "user" | "admin" | "
           })}
         </div>
       </nav>
+
+      <div className="mt-auto w-full flex items-center justify-center py-4">
+        <div className="w-[90%] flex justify-center">
+          <PhivolcsLogo variant="with-text" size="h-[43px]" className="w-45.75 transform -translate-x-2" />
+        </div>
+      </div>
     </aside>
   );
 }

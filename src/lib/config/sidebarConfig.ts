@@ -57,7 +57,7 @@ export const superadminSidebar: SidebarConfig = {
     sidebarMenu: [
         { icon: HiMap, name: "Historical Catalog", link: "/superadmin/superadminhistoricalcatalog" },
         { icon: IoIosCheckmarkCircle, name: "Submission Approval", link: "/superadmin/superadminsubmissionapproval" },
-        { icon: HiOutlineUserGroup, name: "UserManagement", link: "/superadmin/UserManagement" },
+        { icon: HiOutlineUserGroup, name: "UserManagement", link: "/superadmin/superadminusermanagement" },
         { icon: HiOutlineUserAdd, name: "KYC Approval", link: "/superadmin/superadminkycmanagement" },
     ],
     sidebarSettings: [
