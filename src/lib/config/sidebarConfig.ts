@@ -3,38 +3,75 @@
 // in the array for each user, it contains each of their sidebar items
 
 import type { IconType } from "react-icons";
-import { HiHome, HiCog, HiUserGroup, HiShieldCheck } from "react-icons/hi2";
+import { CiSettings } from "react-icons/ci";
+import { HiLogout, HiMap } from "react-icons/hi";
+import { HiOutlineUserAdd, HiOutlineUserGroup } from "react-icons/hi";
+import { HiShieldCheck } from "react-icons/hi2";
+import { IoIosCheckmarkCircle } from "react-icons/io";
 
-interface sidebarProps {
+export type SidebarRole = "user" | "admin" | "superadmin";
+
+export interface SidebarUser {
+    icon: IconType;
+    name: string;
+    role: string;
+}
+
+export interface SidebarMenuItem {
     icon: IconType;
     name: string;
     link: string;
-} // used for each array, each user can pass these props into their sidebar
+}
 
-export const userSidebar: sidebarProps[] = [
-    { icon: HiHome, name: "Dashboard", link: "/user" },
-    { icon: HiCog, name: "User Settings", link: "/user/usersettings" },
-    { icon: HiUserGroup, name: "User Management", link: "/admin/users" },
-    { icon: HiShieldCheck, name: "KYC Management", link: "/admin/kyc" },
-];
+export interface SidebarSettingsItem {
+    icon: IconType;
+    name: string;
+    link?: string;
+}
 
-export const adminSidebar: sidebarProps[] = [
-    { icon: HiHome, name: "Dashboard", link: "/admin" },
-    { icon: HiCog, name: "Settings", link: "/admin/settings" },
-    { icon: HiUserGroup, name: "User Management", link: "/admin/users" },
-    { icon: HiShieldCheck, name: "KYC Management", link: "/admin/kyc" },
-];
+export interface SidebarConfig {
+    sidebarMenu: SidebarMenuItem[];
+    sidebarSettings: SidebarSettingsItem[];
+}
 
-export const superadminSidebar: sidebarProps[] = [
-    ...adminSidebar,
-];
+export const userSidebar: SidebarConfig = {
+    sidebarMenu: [{ icon: HiMap, name: "Historical Catalog", link: "/user/userhistoricalcatalog" }],
+    sidebarSettings: [
+        { icon: CiSettings, name: "User Settings", link: "/user/usersettings" },
+        { icon: HiLogout, name: "Logout", link: "#" },
+    ],
+};
 
-const sidebars: Record<string, sidebarProps[]> = {
+export const adminSidebar: SidebarConfig = {
+    sidebarMenu: [
+        { icon: HiMap, name: "Historical Catalog", link: "/admin/adminhistoricalcatalog" },
+        { icon: HiShieldCheck, name: "Submission Approval", link: "/admin/adminsubmissionapproval" },
+    ],
+    sidebarSettings: [
+        { icon: CiSettings, name: "Settings", link: "/admin/adminsettings" },
+        { icon: HiLogout, name: "Logout", link: "#" },
+    ],
+};
+
+export const superadminSidebar: SidebarConfig = {
+    sidebarMenu: [
+        { icon: HiMap, name: "Historical Catalog", link: "/superadmin/superadminhistoricalcatalog" },
+        { icon: IoIosCheckmarkCircle, name: "Submission Approval", link: "/superadmin/superadminsubmissionapproval" },
+        { icon: HiOutlineUserGroup, name: "UserManagement", link: "/superadmin/UserManagement" },
+        { icon: HiOutlineUserAdd, name: "KYC Approval", link: "/superadmin/superadminkycmanagement" },
+    ],
+    sidebarSettings: [
+        { icon: CiSettings, name: "Settings", link: "/superadmin/superadminsettings" },
+        { icon: HiLogout, name: "Logout", link: "#" },
+    ],
+};
+
+const sidebars: Record<SidebarRole, SidebarConfig> = {
     user: userSidebar,
     admin: adminSidebar,
     superadmin: superadminSidebar,
 };
 
-export function getSidebarForRole(role: "user" | "admin" | "superadmin") {
+export function getSidebarForRole(role: SidebarRole) {
     return sidebars[role] || userSidebar;
 }
