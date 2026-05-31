@@ -1,114 +1,82 @@
 "use client";
 
 import Link from "next/link";
-import {
-  HiChevronLeft,
-  HiChevronRight,
-  HiHome,
-  HiCog,
-  HiUserGroup,
-  HiShieldCheck,
-} from "react-icons/hi2";
-import { useSideBarStore } from "@/stores/useSideBarStore";
+import { useUser } from "@/lib/hooks/useUser";
+import { getSidebarForRole } from "@/lib/config/sidebarConfig";
+import PhivolcsLogo from "@/components/shared/phivolcslogo";
 
-export default function SideBar() {
-  const isOpen = useSideBarStore((state) => state.isOpen);
-  const toggle = useSideBarStore((state) => state.toggle);
+export default function SideBar({ role = "user" }: { role?: "user" | "admin" | "superadmin" }) {
+  const { data: user } = useUser();
+  const { sidebarMenu, sidebarSettings } = getSidebarForRole(role);
+
+  const displayName = user ? `${user.firstName} ${user.lastName}` : "Juan Dela Cruz";
+  const displayRole = user?.role ?? role;
+  const readableRole = displayRole.replaceAll("_", " ").toLowerCase();
 
   return (
-    <>
-      <button
-        type="button"
-        onClick={toggle}
-        aria-label={isOpen ? "Collapse sidebar" : "Expand sidebar"}
-        className={`fixed top-6 z-50 flex h-8 w-8 items-center cursor-pointer justify-center rounded-full border border-slate-200 bg-white text-slate-600 shadow-sm transition-all duration-200 hover:bg-slate-50 ${
-          isOpen ? "left-60" : "left-20"
-        }`}
-      >
-        {isOpen ? (
-          <HiChevronLeft className="h-4 w-4" />
-        ) : (
-          <HiChevronRight className="h-4 w-4" />
-        )}
-      </button>
-      <aside
-        className={`shrink-0 border-r border-slate-200 bg-slate-100 h-screen overflow-hidden transition-[width] duration-200 ${
-          isOpen ? "w-64" : "w-24"
-        }`}
-        aria-hidden={!isOpen}
-      >
-        <div className="p-4 border-b border-slate-200">
-          <div
-            className={`flex items-center gap-3 ${
-              isOpen ? "" : "justify-center"
-            }`}
-          >
-            <div className="h-10 w-10 rounded-full bg-slate-300" />
-            <div className={isOpen ? "block" : "hidden"}>
-              <p className="text-sm font-semibold text-slate-800">
-                Juan Dela Cruz
-              </p>
-              <Link
-                href="#"
-                className="text-xs text-slate-500 hover:text-slate-700"
-              >
-                View Profile
-              </Link>
-            </div>
+    <aside className="flex h-256 w-56 shrink-0 flex-col items-start gap-2.5 overflow-hidden rounded-r-[10px] border-r-2 border-slate-400 bg-slate-200 px-0 py-2.5 pl-2.5">
+      <div className="flex w-full pt-6 pb-2.5 pr-1 pl-2.5 items-center self-stretch">
+        <div className="flex items-center justify-center gap-2.5">
+          {/* Placeholder for user avatar, using initials as a fallback */}
+          <div className="h-9 w-9 flex items-center justify-center rounded-full bg-slate-800 text-white">
+            <span className="text-base leading-none inline-block align-middle -translate-y-px">JD</span>
+          </div>
+          <div className="flex flex-col gap-0.5">
+            <p className="text-base text-black leading-tight">{displayName}</p>
+            <p className="text-base font-bold text-slate-800 capitalize leading-tight">{readableRole}</p>
           </div>
         </div>
+      </div>
 
-        <nav className="p-3 space-y-1">
-          <Link
-            href="/admin"
-            className={`flex items-center rounded-md px-3 py-2 text-sm text-slate-700 hover:bg-slate-200 ${
-              isOpen ? "gap-2" : "justify-center"
-            }`}
-          >
-            <HiHome className="h-4 w-4" />
-            <span className={isOpen ? "inline" : "hidden"}>Dashboard</span>
-          </Link>
-          <Link
-            href="/admin/settings"
-            className={`flex items-center rounded-md px-3 py-2 text-sm text-slate-700 hover:bg-slate-200 ${
-              isOpen ? "gap-2" : "justify-center"
-            }`}
-          >
-            <HiCog className="h-4 w-4" />
-            <span className={isOpen ? "inline" : "hidden"}>User Settings</span>
-          </Link>
-        </nav>
+      {/* Divider */}
+        <div className="my-2 ml-2 w-45.75 border-t border-slate-500" />
 
-        <div
-          className={`px-3 mt-6 text-[11px] uppercase tracking-wide text-slate-500 ${
-            isOpen ? "block" : "hidden"
-          }`}
-        >
-          Superadmin
+      <nav className="flex w-full flex-col gap-4">
+        <div className="flex flex-col gap-2">
+          {sidebarMenu.map((item) => {
+            const Icon = item.icon;
+            return (
+              <Link
+                key={item.link}
+                href={item.link}
+                className="flex w-[90%] items-center gap-2 rounded-md px-3 py-2 text-sm text-slate-700 font-medium hover:bg-slate-300"
+              >
+                <Icon className="h-6 w-6" />
+                <span>{item.name}</span>
+              </Link>
+            );
+          })}
         </div>
-        <nav className="p-3 space-y-1">
-          <Link
-            href="/admin/users"
-            className={`flex items-center rounded-md px-3 py-2 text-sm text-slate-700 hover:bg-slate-200 ${
-              isOpen ? "gap-2" : "justify-center"
-            }`}
-          >
-            <HiUserGroup className="h-4 w-4" />
-            <span className={isOpen ? "inline" : "hidden"}>
-              User Management
-            </span>
-          </Link>
-          <Link
-            href="/admin/kyc"
-            className={`flex items-center rounded-md px-3 py-2 text-sm text-slate-700 hover:bg-slate-200 ${
-              isOpen ? "gap-2" : "justify-center"
-            }`}
-          >
-            <HiShieldCheck className="h-4 w-4" />
-            <span className={isOpen ? "inline" : "hidden"}>KYC Management</span>
-          </Link>
-        </nav>
-      </aside>
-    </>
+
+        {/* Divider */}
+          <div className="my-2 ml-2 w-45.75 border-t border-slate-500" />
+
+        <div className="flex flex-col gap-2">
+          {sidebarSettings.map((item) => {
+            const Icon = item.icon;
+            if (!item.link) {
+              return null;
+            }
+
+            return (
+              <Link
+                key={item.link}
+                  href={item.link}
+                  className="flex w-[90%] items-center gap-2 rounded-md px-3 py-2 text-sm text-slate-700 font-medium hover:bg-slate-300"
+              >
+                <Icon className="h-6 w-6" />
+                <span>{item.name}</span>
+              </Link>
+            );
+          })}
+        </div>
+      </nav>
+
+      <div className="mt-auto w-full flex items-center justify-center py-4">
+        <div className="w-[90%] flex justify-center">
+          <PhivolcsLogo variant="with-text" size="h-[43px]" className="w-45.75 transform -translate-x-2" />
+        </div>
+      </div>
+    </aside>
   );
 }
