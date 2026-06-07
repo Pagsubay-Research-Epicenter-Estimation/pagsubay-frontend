@@ -1,9 +1,11 @@
 "use client";
 
-import { useQuery } from "@tanstack/react-query";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { API_BASE_URL } from "../config/api";
 
 export type UserStatus = "Active" | "Pending" | "Suspended";
+export type ManagedUserRole = "User" | "Admin";
+export type AccountStatus = "Active" | "Suspended";
 
 export type KYCDocument = {
   name: string;
@@ -26,10 +28,16 @@ export type ManagedUser = {
   id: string;
   firstName: string;
   lastName: string;
-  role: "User" | "Admin";
+  role: ManagedUserRole;
   jobTitle: string;
   organization: string;
   status: UserStatus;
+};
+
+export type UpdateManagedUserPayload = {
+  userId: string;
+  role: ManagedUserRole;
+  status: AccountStatus;
 };
 
 const MOCK_USER_SEED: ManagedUser[] = [
@@ -73,7 +81,7 @@ const MOCK_LAST_NAMES = [
 const MOCK_ORGANIZATIONS = ["PHIVOLCS", "Lorem Ipsum Dolor Inc.", "Research Institute"];
 const MOCK_JOB_TITLES = ["Researcher", "Assistant Researcher", "Data Analyst"];
 const MOCK_STATUSES: UserStatus[] = ["Active", "Pending", "Suspended"];
-const MOCK_ROLES: ManagedUser["role"][] = ["User", "Admin"];
+const MOCK_ROLES: ManagedUserRole[] = ["User", "Admin"];
 const TOTAL_MOCK_USERS = 3500;
 
 function generateMockUsers(): ManagedUser[] {
@@ -95,6 +103,7 @@ function generateMockUsers(): ManagedUser[] {
 }
 
 const MOCK_USERS = generateMockUsers();
+const mockUserOverrides = new Map<string, Partial<ManagedUser>>();
 
 const MOCK_KYC_DOCUMENTS: Record<string, KYCDocument[]> = {
   "user-1": [
@@ -129,6 +138,21 @@ const MOCK_KYC_DOCUMENTS: Record<string, KYCDocument[]> = {
   ],
 };
 
+function getMockUser(userId: string): ManagedUser | undefined {
+  const baseUser = MOCK_USERS.find((user) => user.id === userId);
+  if (!baseUser) return undefined;
+
+  const overrides = mockUserOverrides.get(userId);
+  return overrides ? { ...baseUser, ...overrides } : baseUser;
+}
+
+function getMockUsers(): ManagedUser[] {
+  return MOCK_USERS.map((user) => {
+    const overrides = mockUserOverrides.get(user.id);
+    return overrides ? { ...user, ...overrides } : user;
+  });
+}
+
 async function fetchUser(): Promise<CurrentUser> {
   const response = await fetch(`${API_BASE_URL}/auth/me`, {
     method: "GET",
@@ -158,7 +182,30 @@ async function fetchUsers(): Promise<ManagedUser[]> {
     // Fall back to mock data when API is unavailable
   }
 
-  return MOCK_USERS;
+  return getMockUsers();
+}
+
+async function fetchManagedUser(userId: string): Promise<ManagedUser> {
+  try {
+    const response = await fetch(`${API_BASE_URL}/users/${userId}`, {
+      method: "GET",
+      credentials: "include",
+    });
+
+    if (response.ok) {
+      const result = await response.json();
+      return result.data.user;
+    }
+  } catch {
+    // Fall back to mock data when API is unavailable
+  }
+
+  const user = getMockUser(userId);
+  if (!user) {
+    throw new Error("User not found");
+  }
+
+  return user;
 }
 
 async function fetchUserDocuments(userId: string): Promise<KYCDocument[]> {
@@ -179,6 +226,49 @@ async function fetchUserDocuments(userId: string): Promise<KYCDocument[]> {
   return MOCK_KYC_DOCUMENTS[userId] ?? [];
 }
 
+async function updateManagedUser(
+  payload: UpdateManagedUserPayload
+): Promise<ManagedUser> {
+  try {
+    const response = await fetch(`${API_BASE_URL}/users/${payload.userId}`, {
+      method: "PATCH",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      credentials: "include",
+      body: JSON.stringify({
+        role: payload.role,
+        status: payload.status,
+      }),
+    });
+
+    if (response.ok) {
+      const result = await response.json();
+      return result.data.user;
+    }
+  } catch {
+    // Fall back to mock data when API is unavailable
+  }
+
+  const existingUser = getMockUser(payload.userId);
+  if (!existingUser) {
+    throw new Error("User not found");
+  }
+
+  const updatedUser: ManagedUser = {
+    ...existingUser,
+    role: payload.role,
+    status: payload.status,
+  };
+
+  mockUserOverrides.set(payload.userId, {
+    role: payload.role,
+    status: payload.status,
+  });
+
+  return updatedUser;
+}
+
 export const useUser = () => {
   return useQuery({
     queryKey: ["user"],
@@ -194,10 +284,30 @@ export const useUsers = () => {
   });
 };
 
+export const useManagedUser = (userId: string | null) => {
+  return useQuery({
+    queryKey: ["managed-user", userId],
+    queryFn: () => fetchManagedUser(userId!),
+    enabled: !!userId,
+  });
+};
+
 export const useUserDocuments = (userId: string | null) => {
   return useQuery({
     queryKey: ["user-documents", userId],
     queryFn: () => fetchUserDocuments(userId!),
     enabled: !!userId,
+  });
+};
+
+export const useUpdateManagedUser = () => {
+  const queryClient = useQueryClient();
+
+  return useMutation({
+    mutationFn: updateManagedUser,
+    onSuccess: (updatedUser) => {
+      queryClient.invalidateQueries({ queryKey: ["users"] });
+      queryClient.setQueryData(["managed-user", updatedUser.id], updatedUser);
+    },
   });
 };

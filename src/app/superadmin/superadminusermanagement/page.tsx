@@ -90,7 +90,7 @@ export default function UserManagementPage() {
   const [page, setPage] = useState(1);
   const [rowsPerPage, setRowsPerPage] = useState(25);
   const [viewDocumentsUser, setViewDocumentsUser] = useState<ManagedUser | null>(null);
-  const [manageUser, setManageUser] = useState<ManagedUser | null>(null);
+  const [manageUserId, setManageUserId] = useState<string | null>(null);
 
   const { data: users = [], isLoading } = useUsers();
   const { lastNameSort, firstNameSort, roles, statuses } = useUserFilterStore();
@@ -125,8 +125,7 @@ export default function UserManagementPage() {
   };
 
   const handleManageUser = (userId: string) => {
-    const user = users.find((u) => u.id === userId);
-    if (user) setManageUser(user);
+    setManageUserId(userId);
   };
 
   return (
@@ -310,10 +309,10 @@ export default function UserManagementPage() {
         />
       )}
 
-      {manageUser && (
+      {manageUserId && (
         <ManageUserModal
-          user={manageUser}
-          onClose={() => setManageUser(null)}
+          userId={manageUserId}
+          onClose={() => setManageUserId(null)}
         />
       )}
     </div>
