@@ -36,8 +36,8 @@ export default function Filter() {
                         <SelectValue placeholder="Select an option" />
                     </SelectTrigger>
                     <SelectContent>
-                        <SelectItem value="asc">Ascending A-Z</SelectItem>
-                        <SelectItem value="desc">Descending Z-A</SelectItem>
+                        <SelectItem value="Ascending">Ascending A-Z</SelectItem>
+                        <SelectItem value="Descending">Descending Z-A</SelectItem>
                     </SelectContent>
                 </Select>
             </div>
@@ -54,8 +54,8 @@ export default function Filter() {
                         <SelectValue placeholder="Select an option" />
                     </SelectTrigger>
                     <SelectContent>
-                        <SelectItem value="asc">Ascending A-Z</SelectItem>
-                        <SelectItem value="desc">Descending Z-A</SelectItem>
+                        <SelectItem value="Ascending">Ascending A-Z</SelectItem>
+                        <SelectItem value="Descending">Descending Z-A</SelectItem>
                     </SelectContent>
                 </Select>
             </div>
