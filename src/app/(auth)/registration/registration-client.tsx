@@ -19,6 +19,47 @@ import {
 } from "../../../lib/api/services/auth";
 import { toast } from "sonner";
 
+type RegistrationErrors = {
+  email?: string;
+  password?: string;
+  firstName?: string;
+  lastName?: string;
+  jobTitle?: string;
+  organization?: string;
+  confirmPassword?: string;
+  files?: string;
+};
+
+type RegistrationFieldProps = React.InputHTMLAttributes<HTMLInputElement> & {
+  label: string;
+  error?: string;
+  action?: React.ReactNode;
+};
+
+function RegistrationField({
+  label,
+  error,
+  action,
+  className = "",
+  ...inputProps
+}: RegistrationFieldProps) {
+  return (
+    <div className="min-w-0">
+      <label className="text-xs font-medium text-pagsubay-slate-800">
+        {label}
+      </label>
+      <div className="mt-1 flex h-8 items-center gap-3 rounded-sm border-2 border-pagsubay-slate-200 bg-white px-3 shadow-md">
+        <input
+          {...inputProps}
+          className={`w-full min-w-0 bg-transparent text-xs text-pagsubay-slate-700 outline-none placeholder:text-pagsubay-slate-400 ${className}`}
+        />
+        {action}
+      </div>
+      {error && <p className="mt-1 text-xs text-red-600">{error}</p>}
+    </div>
+  );
+}
+
 export default function RegistrationClient() {
   const router = useRouter();
   const searchParams = useSearchParams();
@@ -34,16 +75,7 @@ export default function RegistrationClient() {
   const [showConfirmPassword, setShowConfirmPassword] = useState(true);
   const [email, setEmail] = useState("");
   const [files, setFiles] = useState<File[]>([]);
-  const [errors, setErrors] = useState<{
-    email?: string;
-    password?: string;
-    firstName?: string;
-    lastName?: string;
-    jobTitle?: string;
-    organization?: string;
-    confirmPassword?: string;
-    files?: string;
-  }>({});
+  const [errors, setErrors] = useState<RegistrationErrors>({});
   const [isInvitationLoading, setIsInvitationLoading] = useState(true);
   const [invitationError, setInvitationError] = useState<string | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -85,16 +117,7 @@ export default function RegistrationClient() {
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
-    const nextErrors: {
-      email?: string;
-      password?: string;
-      firstName?: string;
-      lastName?: string;
-      jobTitle?: string;
-      organization?: string;
-      confirmPassword?: string;
-      files?: string;
-    } = {};
+    const nextErrors: RegistrationErrors = {};
 
     const requiredFields = [
       { key: "firstName", label: "First Name", value: firstName },
@@ -155,6 +178,8 @@ export default function RegistrationClient() {
         token: invitationToken,
         firstName,
         lastName,
+        jobTitle,
+        organization,
         password,
         documents: uploadedDocuments,
       });
@@ -171,9 +196,9 @@ export default function RegistrationClient() {
   };
 
   return (
-    <div className="flex h-screen items-center justify-center bg-linear-to-r from-pagsubay-sky-400 via-pagsubay-sky-500 to-pagsubay-sky-700">
-      <div className="flex h-[85vh] w-[70vw] bg-white rounded-4xl shadow-xl overflow-hidden">
-        <div className="relative w-1/2 h-full">
+    <div className="flex h-screen items-center justify-center bg-linear-to-r from-pagsubay-sky-400 via-pagsubay-sky-500 to-pagsubay-sky-700 p-6">
+      <div className="flex h-[min(92vh,780px)] w-[min(92vw,1280px)] overflow-hidden rounded-4xl bg-white shadow-xl">
+        <div className="relative hidden h-full w-1/2 lg:block">
           <Image
             src="/loginPage_background.png"
             alt="Login Image"
@@ -191,200 +216,143 @@ export default function RegistrationClient() {
           </div>
         </div>
 
-        <div className="w-1/2 h-full py-6 flex flex-col items-center bg-pagsubay-slate-100 relative px-12 overflow-hidden">
-          <h1 className="text-2xl font-bold text-pagsubay-slate-800 leading-tight">
-            Create an Account
-          </h1>
-          <p className="text-pagsubay-slate-600 text-[12px] mt-1 mb-2">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendis
-            se semper. Lorem ipsum dolor sit amet,
-          </p>
+        <div className="flex h-full w-full flex-col bg-pagsubay-slate-100 px-6 py-5 lg:w-1/2 lg:px-10">
+          <div className="mx-auto flex min-h-0 w-full max-w-[560px] flex-1 flex-col">
+            <div className="shrink-0 text-center">
+              <h1 className="text-2xl font-bold leading-tight text-pagsubay-slate-800">
+                Create an Account
+              </h1>
+              <p className="mx-auto mt-1 max-w-[460px] text-xs text-pagsubay-slate-600">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Suspendis se semper. Lorem ipsum dolor sit amet,
+              </p>
+            </div>
 
-          <form className="w-full flex flex-col gap-2" onSubmit={handleSubmit}>
-            <div>
-              <label className="text-xs font-medium text-pagsubay-slate-800">
-                First Name *
-              </label>
-
-              <div className="flex items-center gap-3 bg-white rounded-sm px-3 py-1 border-2 border-pagsubay-slate-200 shadow-lg">
-                <input
+            <form
+              className="mt-3 flex min-h-0 flex-1 flex-col gap-2 overflow-y-auto pr-1"
+              onSubmit={handleSubmit}
+            >
+              <div className="grid gap-2 sm:grid-cols-2">
+                <RegistrationField
+                  label="First Name *"
                   placeholder="Juan Carlos"
                   value={firstName}
                   onChange={(e) => setFirstName(e.target.value)}
-                  className="w-full bg-transparent outline-none text-xs text-pagsubay-slate-700 placeholder-pagsubay-slate-400"
+                  error={errors.firstName}
                 />
-              </div>
-
-              {errors.firstName && (
-                <p className="mt-1 text-xs text-red-600">{errors.firstName}</p>
-              )}
-            </div>
-            <div>
-              <label className="text-xs  font-medium text-pagsubay-slate-800">
-                Last Name *
-              </label>
-
-              <div className="flex items-center gap-3 bg-white rounded-sm px-3 py-1 border-2 border-pagsubay-slate-200 shadow-lg">
-                <input
+                <RegistrationField
+                  label="Last Name *"
                   placeholder="Santos"
                   value={lastName}
                   onChange={(e) => setLastName(e.target.value)}
-                  className="w-full bg-transparent outline-none text-xs text-pagsubay-slate-700 placeholder-pagsubay-slate-400"
+                  error={errors.lastName}
                 />
               </div>
 
-              {errors.lastName && (
-                <p className="mt-1 text-xs text-red-600">{errors.lastName}</p>
-              )}
-            </div>
-            <div>
-              <label className="text-xs font-medium text-pagsubay-slate-800">
-                Email
-              </label>
+              <RegistrationField
+                label="Email"
+                placeholder="@phivolcs.dost.gov.ph"
+                value={email}
+                readOnly
+                disabled={isInvitationLoading}
+                error={errors.email || invitationError || undefined}
+              />
 
-              <div className="flex items-center gap-3 bg-white rounded-sm px-3 py-1 border-2 border-pagsubay-slate-200 shadow-lg">
-                <input
-                  placeholder="@phivolcs.dost.gov.ph"
-                  value={email}
-                  readOnly
-                  disabled={isInvitationLoading}
-                  className="w-full bg-transparent outline-none text-xs text-pagsubay-slate-700 placeholder-pagsubay-slate-400"
-                />
-              </div>
-
-              {errors.email && (
-                <p className="mt-1 text-xs text-red-600">{errors.email}</p>
-              )}
-              {invitationError && !errors.email && (
-                <p className="mt-1 text-xs text-red-600">{invitationError}</p>
-              )}
-            </div>
-            <div>
-              <label className="text-xs font-medium text-pagsubay-slate-800">
-                Job Title *
-              </label>
-
-              <div className="flex items-center gap-3 bg-white rounded-sm px-3 py-1 border-2 border-pagsubay-slate-200 shadow-lg">
-                <input
+              <div className="grid gap-2 sm:grid-cols-2">
+                <RegistrationField
+                  label="Job Title *"
                   placeholder="Researcher"
                   value={jobTitle}
                   onChange={(e) => setJobTitle(e.target.value)}
-                  className="w-full bg-transparent outline-none text-xs text-pagsubay-slate-700 placeholder-pagsubay-slate-400"
+                  error={errors.jobTitle}
                 />
-              </div>
-
-              {errors.jobTitle && (
-                <p className="mt-1 text-xs text-red-600">{errors.jobTitle}</p>
-              )}
-            </div>
-            <div>
-              <label className="text-xs font-medium text-pagsubay-slate-800">
-                Organization *
-              </label>
-
-              <div className="flex items-center gap-3 bg-white rounded-sm px-3 py-1 border-2 border-pagsubay-slate-200 shadow-lg">
-                <input
+                <RegistrationField
+                  label="Organization *"
                   value={organization}
                   onChange={(e) => setOrganization(e.target.value)}
-                  className="w-full bg-transparent outline-none text-xs text-pagsubay-slate-700 placeholder-pagsubay-slate-400"
+                  error={errors.organization}
                 />
               </div>
 
-              {errors.organization && (
-                <p className="mt-1 text-xs text-red-600">
-                  {errors.organization}
-                </p>
-              )}
-            </div>
-            <div>
-              <label className="text-xs font-medium text-pagsubay-slate-800">
-                Password *
-              </label>
-              <div className="flex items-center gap-3 bg-white rounded-sm px-3 py-1 border-2 border-pagsubay-slate-200 shadow-lg">
-                <input
+              <div className="grid gap-2 sm:grid-cols-2">
+                <RegistrationField
+                  label="Password *"
                   type={showPassword ? "text" : "password"}
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  className="w-full bg-transparent outline-none text-xs text-pagsubay-slate-700 placeholder-pagsubay-slate-600"
+                  error={errors.password}
+                  action={
+                    <button
+                      type="button"
+                      onClick={() => setShowPassword(!showPassword)}
+                      className="shrink-0 cursor-pointer text-pagsubay-slate-600"
+                      aria-label="Toggle password visibility"
+                    >
+                      {showPassword ? (
+                        <HiEyeOff className="h-5 w-5" />
+                      ) : (
+                        <HiEye className="h-5 w-5" />
+                      )}
+                    </button>
+                  }
                 />
-                <button
-                  type="button"
-                  onClick={() => setShowPassword(!showPassword)}
-                  className="text-pagsubay-slate-600 cursor-pointer "
-                >
-                  {showPassword ? (
-                    <HiEyeOff className="h-5 w-5" />
-                  ) : (
-                    <HiEye className="h-5 w-5" />
-                  )}
-                </button>
-              </div>
-              {errors.password && (
-                <p className="mt-1 text-xs text-red-600">{errors.password}</p>
-              )}
-            </div>
-            <div>
-              <label className="text-xs font-medium text-pagsubay-slate-800">
-                Confirm Password *
-              </label>
-              <div className="flex items-center gap-3 bg-white rounded-sm px-3 py-1 border-2 border-pagsubay-slate-200 shadow-lg">
-                <input
+                <RegistrationField
+                  label="Confirm Password *"
                   type={showConfirmPassword ? "text" : "password"}
                   value={confirmPassword}
                   onChange={(e) => setConfirmPassword(e.target.value)}
-                  className="w-full bg-transparent outline-none text-xs text-pagsubay-slate-700 placeholder-pagsubay-slate-600"
+                  error={errors.confirmPassword}
+                  action={
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setShowConfirmPassword(!showConfirmPassword)
+                      }
+                      className="shrink-0 cursor-pointer text-pagsubay-slate-600"
+                      aria-label="Toggle confirm password visibility"
+                    >
+                      {showConfirmPassword ? (
+                        <HiEyeOff className="h-5 w-5" />
+                      ) : (
+                        <HiEye className="h-5 w-5" />
+                      )}
+                    </button>
+                  }
                 />
-                <button
-                  type="button"
-                  onClick={() => setShowConfirmPassword(!showConfirmPassword)}
-                  className="text-pagsubay-slate-600 cursor-pointer "
-                >
-                  {showConfirmPassword ? (
-                    <HiEyeOff className="h-5 w-5" />
-                  ) : (
-                    <HiEye className="h-5 w-5" />
-                  )}
-                </button>
               </div>
-              {errors.confirmPassword && (
-                <p className="mt-1 text-xs text-red-600">
-                  {errors.confirmPassword}
-                </p>
-              )}
-            </div>
-            <div>
-              <label className="text-xs font-medium text-pagsubay-slate-800">
-                Supporting File/s
-              </label>
 
-              <div className="mt-1">
+              <div>
+                <label className="text-xs font-medium text-pagsubay-slate-800">
+                  Supporting File/s
+                </label>
                 <Dropbox
                   onFilesSelected={(selectedFiles) => setFiles(selectedFiles)}
                   accept=".pdf,.doc,.docx,.xls,.xlsx"
                   multiple={true}
                   maxSizeMB={5}
+                  className="mt-1 gap-2 px-5 py-3 shadow-md"
                 />
+                {files.length > 0 && (
+                  <p className="mt-1 text-xs font-medium text-pagsubay-sky-700">
+                    {files.length} file(s) ready for upload
+                  </p>
+                )}
+                {errors.files && (
+                  <p className="mt-1 text-xs text-red-600">{errors.files}</p>
+                )}
               </div>
-              {files.length > 0 && (
-                <p className="mt-2 text-xs text-pagsubay-sky-700 font-medium">
-                  {files.length} file(s) ready for upload
-                </p>
-              )}
-              {errors.files && (
-                <p className="mt-1 text-xs text-red-600">{errors.files}</p>
-              )}
-            </div>
 
-            <button
-              type="submit"
-              disabled={
-                isInvitationLoading || !!invitationError || isSubmitting
-              }
-              className="w-full mt-2 cursor-pointer bg-pagsubay-sky-700 hover:bg-pagsubay-sky-600 text-white font-semibold py-1.5 rounded-md transition-colors disabled:cursor-not-allowed disabled:bg-pagsubay-slate-400"
-            >
-              {isSubmitting ? "Registering..." : "Register"}
-            </button>
-          </form>
+              <button
+                type="submit"
+                disabled={
+                  isInvitationLoading || !!invitationError || isSubmitting
+                }
+                className="mt-1 w-full cursor-pointer rounded-md bg-pagsubay-sky-700 py-2 text-sm font-semibold text-white transition-colors hover:bg-pagsubay-sky-600 disabled:cursor-not-allowed disabled:bg-pagsubay-slate-400"
+              >
+                {isSubmitting ? "Registering..." : "Register"}
+              </button>
+            </form>
+          </div>
         </div>
       </div>
     </div>

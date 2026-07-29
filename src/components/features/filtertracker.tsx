@@ -44,11 +44,11 @@ export default function FilterTracker() {
   });
 
   return (
-    <div className="flex min-w-64 shrink-0 items-center gap-2 rounded-2xl border border-white/30 bg-white px-4 py-3">
+    <div className="flex w-full items-center gap-2 rounded-2xl border border-white/30 bg-white px-4 py-3">
       <span className="shrink-0 text-sm font-semibold text-slate-700">
         Applied Filters:
       </span>
-      <div className="flex flex-wrap items-center gap-2">
+      <div className="flex flex-wrap items-center gap-2 overflow-x-auto">
         {appliedFilters.length === 0 ? (
           <span className="text-sm text-slate-400">None</span>
         ) : (

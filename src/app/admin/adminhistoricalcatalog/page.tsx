@@ -3,6 +3,7 @@
 import React from "react";
 import PageHeader from "@/components/shared/pageHeader";
 import { HiMap } from "react-icons/hi";
+import HistoricalCatalogMap from "@/components/features/historicalCatalogMap";
 
 export default function AdminHistoricalCatalogPage() {
   return (
@@ -12,6 +13,7 @@ export default function AdminHistoricalCatalogPage() {
         description="View intensity reports"
         icon={HiMap}
       />
+      <HistoricalCatalogMap />
     </div>
   );
 }

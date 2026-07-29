@@ -1,6 +1,7 @@
 "use client";
 import { IoMdCloudUpload } from "react-icons/io";
 import { useCallback, useRef, useState, DragEvent, ChangeEvent } from "react";
+import { cn } from "@/lib/utils";
 
 interface DropboxProps {
   onFilesSelected: (files: File[]) => void;
@@ -8,6 +9,7 @@ interface DropboxProps {
   multiple?: boolean;
   maxSizeMB?: number;
   label?: string;
+  className?: string;
 }
 
 export default function Dropbox({
@@ -16,6 +18,7 @@ export default function Dropbox({
   multiple = false,
   maxSizeMB = 10,
   label = "Select files from local drive or drag it here",
+  className,
 }: DropboxProps) {
   const [isDragging, setIsDragging] = useState(false);
   const [fileNames, setFileNames] = useState<string[]>([]);
@@ -96,9 +99,11 @@ export default function Dropbox({
       onDragOver={handleDragOver}
       onDragLeave={handleDragLeave}
       onDrop={handleDrop}
-      className={`flex flex-col shadow-xl items-center justify-center gap-3 rounded-xl bg-white border border-pagsubay-slate-200 px-8 py-6 cursor-pointer transition-colors ${
-        isDragging ? "border-2 border-dashed border-pagsubay-sky-500" : ""
-      }`}
+      className={cn(
+        "flex cursor-pointer flex-col items-center justify-center gap-3 rounded-xl border border-pagsubay-slate-200 bg-white px-8 py-6 shadow-xl transition-colors",
+        isDragging ? "border-2 border-dashed border-pagsubay-sky-500" : "",
+        className,
+      )}
     >
       <IoMdCloudUpload className="text-3xl text-pagsubay-sky-700" />
       <p className="text-sm text-pagsubay-slate-400 text-center">{label}</p>
