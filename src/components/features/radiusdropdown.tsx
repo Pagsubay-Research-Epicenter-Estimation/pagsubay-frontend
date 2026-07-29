@@ -9,18 +9,8 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select"
-
-type RadiusUnit =
-  | "km"
-  | "mi"
-  | "m"
-  | "ft"
-  | "yd"
-  | "nmi"
-  | "cm"
-  | "mm"
-  | "in"
-  | "league"
+import { cn } from "@/lib/utils"
+import type { RadiusUnit } from "@/lib/config/historicalCatalog"
 
 interface UnitOption {
   value: RadiusUnit
@@ -48,6 +38,9 @@ interface RadiusDropdownProps {
   min?: number
   max?: number
   step?: number
+  className?: string
+  controlClassName?: string
+  inputClassName?: string
 }
 
 export function RadiusDropdown({
@@ -58,6 +51,9 @@ export function RadiusDropdown({
   min = 0,
   max = 999999,
   step = 1,
+  className,
+  controlClassName,
+  inputClassName,
 }: RadiusDropdownProps) {
   const [inputValue, setInputValue] = useState<string>(String(defaultValue))
   const [unit, setUnit] = useState<RadiusUnit>(defaultUnit)
@@ -114,7 +110,7 @@ export function RadiusDropdown({
   const isValid = getParsedValue(inputValue) !== null
 
   return (
-    <div className="font-roboto flex flex-col gap-1.25">
+    <div className={cn("font-roboto flex flex-col gap-1.25", className)}>
       {label && (
         <label className="block text-sm font-medium text-pagsubay-slate-700">
           {label}
@@ -122,11 +118,13 @@ export function RadiusDropdown({
       )}
 
       <div
-        className={`flex items-center h-7.5 rounded-md border bg-white shadow-xs transition-colors ${
+        className={cn(
+          "flex h-7.5 items-center rounded-md border bg-white shadow-xs transition-colors",
           isValid
             ? "border-pagsubay-slate-300"
-            : "border-red-400"
-        }`}
+            : "border-red-400",
+          controlClassName,
+        )}
       >
         {/* Number Input */}
         <input
@@ -136,7 +134,10 @@ export function RadiusDropdown({
           value={inputValue}
           onChange={handleInputChange}
           onBlur={handleInputBlur}
-          className="min-w-0 flex-1 h-7.5 bg-transparent px-3 text-sm font-medium text-pagsubay-slate-900 placeholder:text-pagsubay-slate-400 outline-none"
+          className={cn(
+            "h-full min-w-0 flex-1 bg-transparent px-3 text-sm font-medium text-pagsubay-slate-900 placeholder:text-pagsubay-slate-400 outline-none",
+            inputClassName,
+          )}
           placeholder="Enter radius"
           aria-label="Radius value"
         />
@@ -147,7 +148,7 @@ export function RadiusDropdown({
         {/* Unit Select */}
         <Select value={unit} onValueChange={(v) => handleUnitChange(v as RadiusUnit)}>
           <SelectTrigger
-              className="h-7.5 w-auto min-w-[64px] border-0 shadow-none bg-transparent px-2 text-sm text-pagsubay-slate-700 font-medium focus:ring-0 focus:ring-offset-0"
+              className="h-full w-auto min-w-[64px] border-0 shadow-none bg-transparent px-2 text-sm text-pagsubay-slate-700 font-medium focus:ring-0 focus:ring-offset-0"
               aria-label="Select unit"
             >
             <SelectValue />

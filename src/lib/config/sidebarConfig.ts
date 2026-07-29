@@ -1,5 +1,5 @@
 // dynamic sidebar implementation
-// create array per user, admin, superadmin 
+// create array per user, admin, superadmin
 // in the array for each user, it contains each of their sidebar items
 
 import type { IconType } from "react-icons";
@@ -12,66 +12,100 @@ import { IoIosCheckmarkCircle } from "react-icons/io";
 export type SidebarRole = "user" | "admin" | "superadmin";
 
 export interface SidebarUser {
-    icon: IconType;
-    name: string;
-    role: string;
+  icon: IconType;
+  name: string;
+  role: string;
 }
 
 export interface SidebarMenuItem {
-    icon: IconType;
-    name: string;
-    link: string;
+  icon: IconType;
+  name: string;
+  link: string;
 }
 
 export interface SidebarSettingsItem {
-    icon: IconType;
-    name: string;
-    link?: string;
+  icon: IconType;
+  name: string;
+  link?: string;
 }
 
 export interface SidebarConfig {
-    sidebarMenu: SidebarMenuItem[];
-    sidebarSettings: SidebarSettingsItem[];
+  sidebarMenu: SidebarMenuItem[];
+  sidebarSettings: SidebarSettingsItem[];
 }
 
 export const userSidebar: SidebarConfig = {
-    sidebarMenu: [{ icon: HiMap, name: "Historical Catalog", link: "/user/userhistoricalcatalog" }],
-    sidebarSettings: [
-        { icon: CiSettings, name: "User Settings", link: "/user/usersettings" },
-        { icon: HiLogout, name: "Logout", link: "#" },
-    ],
+  sidebarMenu: [
+    {
+      icon: HiMap,
+      name: "Historical Catalog",
+      link: "/user/userhistoricalcatalog",
+    },
+  ],
+  sidebarSettings: [
+    { icon: CiSettings, name: "User Settings", link: "/user/usersettings" },
+    { icon: HiLogout, name: "Logout", link: "#" },
+  ],
 };
 
 export const adminSidebar: SidebarConfig = {
-    sidebarMenu: [
-        { icon: HiMap, name: "Historical Catalog", link: "/admin/adminhistoricalcatalog" },
-        { icon: HiShieldCheck, name: "Submission Approval", link: "/admin/adminsubmissionapproval" },
-    ],
-    sidebarSettings: [
-        { icon: CiSettings, name: "Settings", link: "/admin/adminsettings" },
-        { icon: HiLogout, name: "Logout", link: "#" },
-    ],
+  sidebarMenu: [
+    {
+      icon: HiMap,
+      name: "Historical Catalog",
+      link: "/admin/adminhistoricalcatalog",
+    },
+    {
+      icon: HiShieldCheck,
+      name: "Submission Approval",
+      link: "/admin/adminsubmissionapproval",
+    },
+  ],
+  sidebarSettings: [
+    { icon: CiSettings, name: "User Settings", link: "/admin/adminsettings" },
+    { icon: HiLogout, name: "Logout", link: "#" },
+  ],
 };
 
 export const superadminSidebar: SidebarConfig = {
-    sidebarMenu: [
-        { icon: HiMap, name: "Historical Catalog", link: "/superadmin/superadminhistoricalcatalog" },
-        { icon: IoIosCheckmarkCircle, name: "Submission Approval", link: "/superadmin/superadminsubmissionapproval" },
-        { icon: HiOutlineUserGroup, name: "UserManagement", link: "/superadmin/superadminusermanagement" },
-        { icon: HiOutlineUserAdd, name: "KYC Approval", link: "/superadmin/superadminkycmanagement" },
-    ],
-    sidebarSettings: [
-        { icon: CiSettings, name: "Settings", link: "/superadmin/superadminsettings" },
-        { icon: HiLogout, name: "Logout", link: "#" },
-    ],
+  sidebarMenu: [
+    {
+      icon: HiMap,
+      name: "Historical Catalog",
+      link: "/superadmin/superadminhistoricalcatalog",
+    },
+    {
+      icon: IoIosCheckmarkCircle,
+      name: "Submission Approval",
+      link: "/superadmin/superadminsubmissionapproval",
+    },
+    {
+      icon: HiOutlineUserGroup,
+      name: "User Management",
+      link: "/superadmin",
+    },
+    {
+      icon: HiOutlineUserAdd,
+      name: "KYC Management",
+      link: "/superadmin/superadminkycmanagement",
+    },
+  ],
+  sidebarSettings: [
+    {
+      icon: CiSettings,
+      name: "User Settings",
+      link: "/superadmin/superadminsettings",
+    },
+    { icon: HiLogout, name: "Logout", link: "#" },
+  ],
 };
 
 const sidebars: Record<SidebarRole, SidebarConfig> = {
-    user: userSidebar,
-    admin: adminSidebar,
-    superadmin: superadminSidebar,
+  user: userSidebar,
+  admin: adminSidebar,
+  superadmin: superadminSidebar,
 };
 
 export function getSidebarForRole(role: SidebarRole) {
-    return sidebars[role] || userSidebar;
+  return sidebars[role] || userSidebar;
 }

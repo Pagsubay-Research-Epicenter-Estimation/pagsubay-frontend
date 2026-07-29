@@ -6,17 +6,13 @@ import Sidebar from "@/components/layout/sidebar";
 export default function UserLayout({
   children,
 }: {
-    children: React.ReactNode;
+  children: React.ReactNode;
 }) {
-    return (
-        <div className="flex min-h-screen bg-slate-200">
-            {/* Left sidebar component */}
-            <Sidebar />
+  return (
+    <div className="flex h-screen overflow-hidden bg-slate-200">
+      <Sidebar />
 
-            {/* Main dashboard content on the right */}
-                <main className="flex-1 overflow-y-auto p-8 space-y-6">
-                    {children}
-                </main>
-        </div>
-    );
+      <main className="flex-1 min-h-0 overflow-y-auto p-8">{children}</main>
+    </div>
+  );
 }

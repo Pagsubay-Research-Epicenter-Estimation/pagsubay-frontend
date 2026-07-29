@@ -1,23 +1,33 @@
-// src/components/features/InviteUserModal.tsx
 "use client";
 
 import { useState } from "react";
-
-// SAMPLE USAGE:
-// <InviteUserModal onClose={() => setShowInvite(false)} />
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
+import { toast } from "sonner";
+import { requestSignUp } from "@/lib/api/services/auth";
+import InviteUserConfirmationModal from "./InviteUserConfirmationModal";
 
 type InviteUserModalProps = {
   onClose: () => void;
 };
 
-type Role = "Researcher" | "Data Analyst" | "Admin";
+type Role = "USER" | "ADMIN";
 
-const ROLES: Role[] = ["Researcher", "Data Analyst", "Admin"];
+const ROLES: { label: string; value: Role }[] = [
+  { label: "User", value: "USER" },
+  { label: "Admin", value: "ADMIN" },
+];
 
 export default function InviteUserModal({ onClose }: InviteUserModalProps) {
   const [email, setEmail] = useState("");
   const [role, setRole] = useState<Role | "">("");
   const [isLoading, setIsLoading] = useState(false);
+  const [showConfirmation, setShowConfirmation] = useState(false);
 
   const isValid = email.trim() !== "" && role !== "";
 
@@ -25,24 +35,35 @@ export default function InviteUserModal({ onClose }: InviteUserModalProps) {
     if (!isValid) return;
     setIsLoading(true);
     try {
-      // TODO: wire to actual invite API endpoint
-      await new Promise((res) => setTimeout(res, 800));
-      onClose();
+      await requestSignUp({ email: email.trim(), role });
+      setShowConfirmation(true); // show success modal
+    } catch (error) {
+      const message =
+        error instanceof Error ? error.message : "Failed to send invite.";
+      toast.error(message);
     } finally {
       setIsLoading(false);
     }
   };
 
+  // Show confirmation modal after success
+  if (showConfirmation) {
+    return (
+      <InviteUserConfirmationModal
+        invitedEmail={email} // pass the invited email
+        onContinue={onClose}
+      />
+    );
+  }
+
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40">
       <div className="w-full max-w-md rounded-xl border border-pagsubay-slate-200 bg-white p-8 shadow-lg font-pagsubay">
-        {/* Title */}
         <h2 className="mb-6 text-lg font-bold text-pagsubay-slate-800">
           Invite New User
         </h2>
 
         <div className="space-y-4">
-          {/* Email */}
           <div className="flex flex-col gap-1.5">
             <label
               htmlFor="invite-email"
@@ -60,32 +81,33 @@ export default function InviteUserModal({ onClose }: InviteUserModalProps) {
             />
           </div>
 
-          {/* Role */}
           <div className="flex flex-col gap-1.5">
             <label
               htmlFor="invite-role"
               className="text-sm text-pagsubay-slate-500"
             >
-              Role
+              Access Rights
             </label>
-            <select
-              id="invite-role"
+            <Select
               value={role}
-              onChange={(e) => setRole(e.target.value as Role)}
-              className="w-full rounded-md border border-pagsubay-slate-200 bg-white px-3 py-2 text-sm text-pagsubay-slate-700 focus:outline-none focus:ring-2 focus:ring-pagsubay-sky-500"
+              onValueChange={(value) => setRole(value as Role)}
             >
-              <option value="" disabled>
-                Select a role
-              </option>
-              {ROLES.map((r) => (
-                <option key={r} value={r}>
-                  {r}
-                </option>
-              ))}
-            </select>
+              <SelectTrigger
+                id="invite-role"
+                className="w-full rounded-md border border-pagsubay-slate-200 bg-white px-3 py-2 text-sm text-pagsubay-slate-700 focus:ring-2 focus:ring-pagsubay-sky-500"
+              >
+                <SelectValue placeholder="Select a role" />
+              </SelectTrigger>
+              <SelectContent>
+                {ROLES.map((r) => (
+                  <SelectItem key={r.value} value={r.value}>
+                    {r.label}
+                  </SelectItem>
+                ))}
+              </SelectContent>
+            </Select>
           </div>
 
-          {/* Disclaimer */}
           <p className="text-xs leading-relaxed text-pagsubay-slate-400">
             This action cannot be undone. This will send an auto-generated email
             to this address inviting them to use the system, along with a magic
@@ -94,7 +116,6 @@ export default function InviteUserModal({ onClose }: InviteUserModalProps) {
           </p>
         </div>
 
-        {/* Actions */}
         <div className="mt-8 flex justify-end gap-3">
           <button
             type="button"

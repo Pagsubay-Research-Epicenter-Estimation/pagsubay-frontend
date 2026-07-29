@@ -25,6 +25,8 @@ export type CompleteSignupPayload = {
   firstName: string;
   lastName: string;
   password: string;
+  jobTitle: string;
+  organization: string;
   documents: VerificationDocument[];
 };
 
@@ -132,6 +134,35 @@ export const uploadVerificationDocument = async (
 
 export const completeSignUp = async (payload: CompleteSignupPayload) => {
   const response = await fetch(`${API_BASE_URL}/auth/signup/complete`, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    credentials: "include",
+    body: JSON.stringify(payload),
+  });
+
+  if (!response.ok) {
+    let errorBody: ApiError | null = null;
+    try {
+      errorBody = (await response.json()) as ApiError;
+    } catch {
+      errorBody = null;
+    }
+    throw new Error(parseErrorMessage(errorBody));
+  }
+
+  return response.json();
+};
+export type RequestSignUpPayload = {
+  email: string;
+  role: "USER" | "ADMIN";
+};
+
+export const requestSignUp = async (
+  payload: RequestSignUpPayload,
+): Promise<{ message: string }> => {
+  const response = await fetch(`${API_BASE_URL}/auth/signup/request`, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
