@@ -2,12 +2,6 @@
 
 This repository houses the frontend composition of the Epicenter Estimation Project created by the Pagsubay Research Team
 
-## File structure:
-
--Create main folder in your device (pagsubay-frontend)
-<br>
--Create host folder for every ticket (e.g. pagsubay-26-repoSetup)
-
 ## Cloning process:
 
 -> Copy repo link <br> -> VS Code <br> -> Open Ticket host folder <br> -> Terminal <br> -> run command "git clone https://github.com/pagsubayresearch25/pagsubay-frontend.git" <br> -> cd pagsubay-frontend <br> -> npm i
