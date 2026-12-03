@@ -1,8 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
 import { HiEye, HiEyeOff } from "react-icons/hi";
 import {
   emailChecker,
@@ -13,6 +13,7 @@ import PhivolcsLogo from "@/components/shared/phivolcslogo";
 import Dropbox from "@/components/shared/dropbox";
 import { useSignupInvitation } from "@/lib/queries/auth-queries";
 import { useRegistration } from "@/lib/mutations/auth-mutations";
+import { InvalidInvitationError } from "@/lib/auth/invitation-error";
 import { toast } from "sonner";
 
 type RegistrationErrors = {
@@ -56,10 +57,12 @@ function RegistrationField({
   );
 }
 
-export default function RegistrationClient() {
+export default function RegistrationClient({
+  invitationToken,
+}: {
+  invitationToken: string;
+}) {
   const router = useRouter();
-  const searchParams = useSearchParams();
-  const invitationToken = searchParams.get("token") ?? "";
 
   const [firstName, setFirstName] = useState("");
   const [lastName, setLastName] = useState("");
@@ -72,15 +75,20 @@ export default function RegistrationClient() {
   const [files, setFiles] = useState<File[]>([]);
   const [errors, setErrors] = useState<RegistrationErrors>({});
   const invitation = useSignupInvitation(invitationToken);
-  const email = invitation.data?.data.email ?? "";
-  const isInvitationLoading = !!invitationToken && invitation.isPending;
-  const invitationError = !invitationToken
-    ? "Missing invitation token."
-    : invitation.error?.message ?? null;
+  const email = invitation.data?.data?.email ?? "";
+  const invalidInvitation =
+    !invitationToken.trim() ||
+    invitation.error instanceof InvalidInvitationError ||
+    (invitation.isSuccess && invitation.data?.data?.valid !== true);
   const { mutateAsync: register, isPending: isSubmitting } = useRegistration();
+
+  useEffect(() => {
+    if (invalidInvitation) router.replace("/login");
+  }, [invalidInvitation, router]);
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    if (invalidInvitation || !invitation.isSuccess || invitation.isError) return;
 
     const nextErrors: RegistrationErrors = {};
 
@@ -147,6 +155,21 @@ export default function RegistrationClient() {
     }
   };
 
+  if (invalidInvitation || invitation.isPending) {
+    return <p role="status" className="p-8 text-sm text-slate-500">Checking invitation...</p>;
+  }
+
+  if (invitation.isError) {
+    return (
+      <div role="alert" className="p-8 text-sm text-slate-500">
+        <p>Unable to verify your invitation. Please try again.</p>
+        <button type="button" onClick={() => void invitation.refetch()} className="mt-2 underline">
+          Try again
+        </button>
+      </div>
+    );
+  }
+
   return (
     <div className="flex h-screen items-center justify-center bg-linear-to-r from-pagsubay-sky-400 via-pagsubay-sky-500 to-pagsubay-sky-700 p-6">
       <div className="flex h-[min(92vh,780px)] w-[min(92vw,1280px)] overflow-hidden rounded-4xl bg-white shadow-xl">
@@ -206,8 +229,7 @@ export default function RegistrationClient() {
                 placeholder="@phivolcs.dost.gov.ph"
                 value={email}
                 readOnly
-                disabled={isInvitationLoading}
-                error={errors.email || invitationError || undefined}
+                error={errors.email}
               />
 
               <div className="grid gap-2 sm:grid-cols-2">
@@ -296,9 +318,7 @@ export default function RegistrationClient() {
 
               <button
                 type="submit"
-                disabled={
-                  isInvitationLoading || !!invitationError || isSubmitting
-                }
+                disabled={isSubmitting}
                 className="mt-1 w-full cursor-pointer rounded-md bg-pagsubay-sky-700 py-2 text-sm font-semibold text-white transition-colors hover:bg-pagsubay-sky-600 disabled:cursor-not-allowed disabled:bg-pagsubay-slate-400"
               >
                 {isSubmitting ? "Registering..." : "Register"}

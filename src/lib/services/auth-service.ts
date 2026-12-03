@@ -1,3 +1,4 @@
+import { InvalidInvitationError } from "@/lib/auth/invitation-error";
 import { API_BASE_URL } from "@/lib/config/api";
 import type {
   CurrentUser,
@@ -59,7 +60,10 @@ export const validateSignUp = async (
     } catch {
       errorBody = null;
     }
-    throw new Error(parseErrorMessage(errorBody));
+    if (response.status === 400 || response.status === 401 || response.status === 403) {
+      throw new InvalidInvitationError(errorBody?.message ? parseErrorMessage(errorBody) : undefined);
+    }
+    throw new Error("Unable to verify your invitation. Please try again.");
   }
 
   return (await response.json()) as ValidateSignupResponse;

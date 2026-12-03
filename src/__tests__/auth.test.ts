@@ -1,6 +1,7 @@
+import { InvalidInvitationError } from "@/lib/auth/invitation-error";
 import { canAccess, getHomeRoute } from "../lib/auth/access";
 import type { Role } from "../lib/types/auth";
-import { fetchCurrentUser, login, logout } from "../lib/services/auth-service";
+import { fetchCurrentUser, login, logout, validateSignUp } from "../lib/services/auth-service";
 
 const roles: Role[] = ["USER", "ADMIN", "SUPER_ADMIN"];
 
@@ -70,5 +71,20 @@ describe("cookie session API", () => {
   it("reports failed logout instead of pretending the cookie was cleared", async () => {
     fetchMock.mockResolvedValue(new Response(null, { status: 500 }));
     await expect(logout()).rejects.toThrow("Logout failed");
+  });
+});
+
+describe("invitation validation failures", () => {
+  const originalFetch = global.fetch;
+  afterEach(() => { global.fetch = originalFetch; });
+
+  it.each([400, 401, 403])("classifies a rejected invitation (%s)", async (status) => {
+    global.fetch = jest.fn().mockResolvedValue(new Response(null, { status }));
+    await expect(validateSignUp("invalid")).rejects.toBeInstanceOf(InvalidInvitationError);
+  });
+
+  it.each([429, 500, 503])("keeps temporary validation failures retryable (%s)", async (status) => {
+    global.fetch = jest.fn().mockResolvedValue(new Response(null, { status }));
+    await expect(validateSignUp("invitation")).rejects.not.toBeInstanceOf(InvalidInvitationError);
   });
 });
