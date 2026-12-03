@@ -94,13 +94,14 @@ sign-in again. Network/server failures show an error rather than clearing the
 session. Login, refresh, and logout require an `Origin` matching `FRONTEND_URL`.
 Non-browser clients must send that header too.
 
-Access is hierarchical:
+Frontend route access requires an exact role match. Visiting another role’s area
+redirects the signed-in account to its own root page:
 
 | Account role | Allowed frontend areas | Login destination |
 | --- | --- | --- |
 | USER | `/user` | `/user` |
-| ADMIN | `/user`, `/admin` | `/admin` |
-| SUPER_ADMIN | `/user`, `/admin`, `/super-admin` | `/super-admin` |
+| ADMIN | `/admin` | `/admin` |
+| SUPER_ADMIN | `/super-admin` | `/super-admin` |
 
 `components/layout/auth-boundary.tsx` waits for the session check before rendering
 protected content. React Query owns session data through `lib/queries/auth-queries.ts`;

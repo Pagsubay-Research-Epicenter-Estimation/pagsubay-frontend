@@ -10,7 +10,7 @@ export default function AdminLayout({
   children: React.ReactNode;
 }) {
   return (
-    <AuthBoundary minimumRole="ADMIN">
+    <AuthBoundary requiredRole="ADMIN">
       <div className="flex h-screen overflow-hidden bg-slate-200">
         <Sidebar role="admin" />
 

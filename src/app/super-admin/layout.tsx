@@ -10,7 +10,7 @@ export default function SuperadminLayout({
   children: React.ReactNode;
 }) {
   return (
-    <AuthBoundary minimumRole="SUPER_ADMIN">
+    <AuthBoundary requiredRole="SUPER_ADMIN">
       <div className="flex h-screen overflow-hidden bg-slate-200">
         <Sidebar role="superadmin" />
 

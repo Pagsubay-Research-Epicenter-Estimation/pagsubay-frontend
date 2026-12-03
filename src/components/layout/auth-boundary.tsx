@@ -8,18 +8,18 @@ import type { Role } from "@/lib/types/auth";
 
 export default function AuthBoundary({
   children,
-  minimumRole,
+  requiredRole,
 }: {
   children: React.ReactNode;
-  minimumRole?: Role;
+  requiredRole?: Role;
 }) {
   const { data: user, isPending, isError, refetch } = useUser();
   const router = useRouter();
   const destination = user
-    ? !minimumRole || !canAccess(user.role, minimumRole)
+    ? !requiredRole || !canAccess(user.role, requiredRole)
       ? getHomeRoute(user.role)
       : null
-    : minimumRole
+    : requiredRole
       ? "/login"
       : null;
 

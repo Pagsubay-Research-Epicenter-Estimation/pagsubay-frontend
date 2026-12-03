@@ -5,10 +5,10 @@ import { fetchCurrentUser, login, logout } from "../lib/services/auth-service";
 const roles: Role[] = ["USER", "ADMIN", "SUPER_ADMIN"];
 
 describe("role access", () => {
-  it.each(roles.flatMap((role, rank) => roles.map((minimumRole, minimumRank) => ({
-    role, minimumRole, allowed: rank >= minimumRank,
-  }))))("$role access to $minimumRole is $allowed", ({ role, minimumRole, allowed }) => {
-    expect(canAccess(role, minimumRole)).toBe(allowed);
+  it.each(roles.flatMap((role) => roles.map((requiredRole) => ({
+    role, requiredRole, allowed: role === requiredRole,
+  }))))("$role access to $requiredRole is $allowed", ({ role, requiredRole, allowed }) => {
+    expect(canAccess(role, requiredRole)).toBe(allowed);
   });
 
   it("does not authorize unknown roles", () => {

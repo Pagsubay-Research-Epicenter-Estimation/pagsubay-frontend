@@ -10,7 +10,7 @@ export default function UserLayout({
   children: React.ReactNode;
 }) {
   return (
-    <AuthBoundary minimumRole="USER">
+    <AuthBoundary requiredRole="USER">
       <div className="flex h-screen overflow-hidden bg-slate-200">
         <Sidebar />
 
