@@ -39,11 +39,11 @@ export const userSidebar: SidebarConfig = {
     {
       icon: HiMap,
       name: "Historical Catalog",
-      link: "/user/userhistoricalcatalog",
+      link: "/user/historical-catalog",
     },
   ],
   sidebarSettings: [
-    { icon: CiSettings, name: "User Settings", link: "/user/usersettings" },
+    { icon: CiSettings, name: "User Settings", link: "/user/settings" },
     { icon: HiLogout, name: "Logout", link: "#" },
   ],
 };
@@ -53,16 +53,16 @@ export const adminSidebar: SidebarConfig = {
     {
       icon: HiMap,
       name: "Historical Catalog",
-      link: "/admin/adminhistoricalcatalog",
+      link: "/admin/historical-catalog",
     },
     {
       icon: HiShieldCheck,
       name: "Submission Approval",
-      link: "/admin/adminsubmissionapproval",
+      link: "/admin/submission-approval",
     },
   ],
   sidebarSettings: [
-    { icon: CiSettings, name: "User Settings", link: "/admin/adminsettings" },
+    { icon: CiSettings, name: "User Settings", link: "/admin/settings" },
     { icon: HiLogout, name: "Logout", link: "#" },
   ],
 };
@@ -72,29 +72,29 @@ export const superadminSidebar: SidebarConfig = {
     {
       icon: HiMap,
       name: "Historical Catalog",
-      link: "/superadmin/superadminhistoricalcatalog",
+      link: "/super-admin/historical-catalog",
     },
     {
       icon: IoIosCheckmarkCircle,
       name: "Submission Approval",
-      link: "/superadmin/superadminsubmissionapproval",
+      link: "/super-admin/submission-approval",
     },
     {
       icon: HiOutlineUserGroup,
       name: "User Management",
-      link: "/superadmin",
+      link: "/super-admin",
     },
     {
       icon: HiOutlineUserAdd,
       name: "KYC Management",
-      link: "/superadmin/superadminkycmanagement",
+      link: "/super-admin/kyc-management",
     },
   ],
   sidebarSettings: [
     {
       icon: CiSettings,
       name: "User Settings",
-      link: "/superadmin/superadminsettings",
+      link: "/super-admin/settings",
     },
     { icon: HiLogout, name: "Logout", link: "#" },
   ],
