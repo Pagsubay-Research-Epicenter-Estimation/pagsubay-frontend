@@ -1,0 +1,73 @@
+import { canAccess, getHomeRoute, type Role } from "../lib/auth/access";
+import { fetchCurrentUser, login, logout } from "../lib/api/services/auth";
+
+const roles: Role[] = ["USER", "ADMIN", "SUPER_ADMIN"];
+
+describe("role access", () => {
+  it.each(roles.flatMap((role, rank) => roles.map((minimumRole, minimumRank) => ({
+    role, minimumRole, allowed: rank >= minimumRank,
+  }))))("$role access to $minimumRole is $allowed", ({ role, minimumRole, allowed }) => {
+    expect(canAccess(role, minimumRole)).toBe(allowed);
+  });
+
+  it("does not authorize unknown roles", () => {
+    expect(canAccess("UNKNOWN" as Role, "USER")).toBe(false);
+  });
+
+  it.each([["USER", "/user"], ["ADMIN", "/admin"], ["SUPER_ADMIN", "/superadmin"]])(
+    "sends %s to %s", (role, route) => expect(getHomeRoute(role as Role)).toBe(route),
+  );
+});
+
+describe("cookie session API", () => {
+  const originalFetch = global.fetch;
+  const fetchMock = jest.fn();
+  beforeEach(() => { global.fetch = fetchMock; fetchMock.mockReset(); });
+  afterAll(() => { global.fetch = originalFetch; });
+
+  it("restores a session using cookies without caching the response", async () => {
+    const user = { id: "u1", role: "USER", firstName: "A", lastName: "B", email: "a@test.com" };
+    fetchMock.mockResolvedValue(new Response(JSON.stringify({ message: "Current user retrieved successfully", data: user })));
+    const signal = new AbortController().signal;
+    expect(await fetchCurrentUser(signal)).toEqual(user);
+    expect(fetchMock).toHaveBeenCalledWith(expect.stringContaining("/auth/me"), expect.objectContaining({
+      credentials: "include", cache: "no-store", signal,
+    }));
+  });
+
+  it.each([{}, { data: null }, { data: { user: { id: "u1", role: "USER" } } }])(
+    "rejects malformed current-user responses instead of returning undefined",
+    async (body) => {
+      fetchMock.mockResolvedValue(new Response(JSON.stringify(body)));
+      await expect(fetchCurrentUser()).rejects.toThrow("Invalid current-user response.");
+    },
+  );
+
+  it("treats an expired or suspended session as signed out", async () => {
+    fetchMock.mockResolvedValue(new Response(null, { status: 401 }));
+    expect(await fetchCurrentUser()).toBeNull();
+  });
+
+  it("does not mistake a server outage for an unauthenticated session", async () => {
+    fetchMock.mockResolvedValue(new Response(null, { status: 503 }));
+    await expect(fetchCurrentUser()).rejects.toThrow("Unable to verify your session");
+  });
+
+  it("reports invalid login credentials", async () => {
+    fetchMock.mockResolvedValue(new Response(JSON.stringify({ message: "Invalid credentials" }), { status: 401 }));
+    await expect(login({ email: "a@test.com", password: "password" })).rejects.toThrow("Invalid credentials");
+  });
+
+  it("logs out through NestJS with the cookie", async () => {
+    fetchMock.mockResolvedValue(new Response(JSON.stringify({ message: "Logged out" })));
+    await logout();
+    expect(fetchMock).toHaveBeenCalledWith(expect.stringContaining("/auth/logout"), expect.objectContaining({
+      method: "POST", credentials: "include",
+    }));
+  });
+
+  it("reports failed logout instead of pretending the cookie was cleared", async () => {
+    fetchMock.mockResolvedValue(new Response(null, { status: 500 }));
+    await expect(logout()).rejects.toThrow("Logout failed");
+  });
+});

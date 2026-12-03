@@ -1,6 +1,8 @@
 "use client";
 
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { fetchCurrentUser } from "@/lib/api/services/auth";
+import { apiFetch } from "@/lib/api/request";
 import { API_BASE_URL } from "../config/api";
 
 export type UserStatus = "Active" | "Pending" | "Suspended";
@@ -12,16 +14,6 @@ export type KYCDocument = {
   size: string;
   type: "image" | "pdf";
   url: string;
-};
-
-type CurrentUser = {
-  id: string;
-  email: string;
-  role: "USER" | "ADMIN" | "SUPER_ADMIN" | string;
-  jobtitle: string;
-  firstName: string;
-  lastName: string;
-  organization: string;
 };
 
 export type ManagedUser = {
@@ -40,22 +32,8 @@ export type UpdateManagedUserPayload = {
   status: AccountStatus;
 };
 
-async function fetchUser(): Promise<CurrentUser> {
-  const response = await fetch(`${API_BASE_URL}/auth/me`, {
-    method: "GET",
-    credentials: "include",
-  });
-
-  if (!response.ok) {
-    throw new Error("Not authenticated");
-  }
-
-  const result = await response.json();
-  return result.data.user;
-}
-
 async function fetchUsers(): Promise<ManagedUser[]> {
-  const response = await fetch(`${API_BASE_URL}/users`, {
+  const response = await apiFetch(`${API_BASE_URL}/users`, {
     method: "GET",
     credentials: "include",
   });
@@ -69,7 +47,7 @@ async function fetchUsers(): Promise<ManagedUser[]> {
 }
 
 async function fetchManagedUser(userId: string): Promise<ManagedUser> {
-  const response = await fetch(`${API_BASE_URL}/users/${userId}`, {
+  const response = await apiFetch(`${API_BASE_URL}/users/${userId}`, {
     method: "GET",
     credentials: "include",
   });
@@ -83,7 +61,7 @@ async function fetchManagedUser(userId: string): Promise<ManagedUser> {
 }
 
 async function fetchUserDocuments(userId: string): Promise<KYCDocument[]> {
-  const response = await fetch(`${API_BASE_URL}/users/${userId}/kyc-documents`, {
+  const response = await apiFetch(`${API_BASE_URL}/users/${userId}/kyc-documents`, {
     method: "GET",
     credentials: "include",
   });
@@ -99,7 +77,7 @@ async function fetchUserDocuments(userId: string): Promise<KYCDocument[]> {
 async function updateManagedUser(
   payload: UpdateManagedUserPayload
 ): Promise<ManagedUser> {
-  const response = await fetch(`${API_BASE_URL}/users/${payload.userId}`, {
+  const response = await apiFetch(`${API_BASE_URL}/users/${payload.userId}`, {
     method: "PATCH",
     headers: {
       "Content-Type": "application/json",
@@ -122,8 +100,12 @@ async function updateManagedUser(
 export const useUser = () => {
   return useQuery({
     queryKey: ["user"],
-    queryFn: fetchUser,
+    queryFn: ({ signal }) => fetchCurrentUser(signal),
     retry: false,
+    staleTime: 0,
+    refetchOnWindowFocus: "always",
+    refetchOnReconnect: "always",
+    refetchInterval: 30_000,
   });
 };
 

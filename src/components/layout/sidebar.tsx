@@ -1,6 +1,12 @@
 "use client";
 
 import Link from "next/link";
+import { useState } from "react";
+import { useRouter } from "next/navigation";
+import { useQueryClient } from "@tanstack/react-query";
+import { logout } from "@/lib/api/services/auth";
+import { toast } from "sonner";
+import { useUserManagementStore } from "@/stores/useUserManagementStore";
 import { useUser } from "@/lib/hooks/useUser";
 import { getSidebarForRole } from "@/lib/config/sidebarConfig";
 import PhivolcsLogo from "@/components/shared/phivolcslogo";
@@ -11,11 +17,29 @@ export default function SideBar({
   role?: "user" | "admin" | "superadmin";
 }) {
   const { data: user } = useUser();
+  const [isLoggingOut, setIsLoggingOut] = useState(false);
+  const queryClient = useQueryClient();
+  const router = useRouter();
+
+  async function handleLogout() {
+    setIsLoggingOut(true);
+    try {
+      await logout();
+      await queryClient.cancelQueries();
+      queryClient.clear();
+      useUserManagementStore.getState().reset();
+      queryClient.setQueryData(["user"], null);
+      router.replace("/login");
+    } catch (error) {
+      toast.error(error instanceof Error ? error.message : "Logout failed.");
+      setIsLoggingOut(false);
+    }
+  }
   const { sidebarMenu, sidebarSettings } = getSidebarForRole(role);
 
   const displayName = user
     ? `${user.firstName} ${user.lastName}`
-    : "Juan Dela Cruz";
+    : "";
   const displayRole = user?.role ?? role;
   const readableRole = displayRole.replaceAll("_", " ").toLowerCase();
 
@@ -26,7 +50,7 @@ export default function SideBar({
           {/* Placeholder for user avatar, using initials as a fallback */}
           <div className="h-9 w-9 flex items-center justify-center rounded-full bg-slate-800 text-white">
             <span className="text-base leading-none inline-block align-middle -translate-y-px">
-              JD
+              {user ? `${user.firstName[0] ?? ""}${user.lastName[0] ?? ""}` : ""}
             </span>
           </div>
           <div className="flex flex-col gap-0.5">
@@ -64,6 +88,13 @@ export default function SideBar({
         <div className="flex flex-col gap-2">
           {sidebarSettings.map((item) => {
             const Icon = item.icon;
+            if (item.action === "logout") return (
+              <button key="logout" type="button" onClick={handleLogout} disabled={isLoggingOut}
+                className="flex w-[90%] items-center gap-2 rounded-md px-3 py-2 text-sm text-slate-700 font-medium hover:bg-slate-300 disabled:opacity-50">
+                <Icon className="h-6 w-6" />
+                <span>{isLoggingOut ? "Logging out..." : "Logout"}</span>
+              </button>
+            );
             if (!item.link) {
               return null;
             }

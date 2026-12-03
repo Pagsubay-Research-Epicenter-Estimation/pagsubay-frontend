@@ -30,15 +30,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <ReactQueryClientProvider>
-      <html lang="en">
+    <html lang="en">
         <body
           className={`${geistSans.variable} ${geistMono.variable} ${pagsubay.variable} antialiased`}
         >
-          {children}
-          <Toaster />
+          <ReactQueryClientProvider>
+            {children}
+            <Toaster />
+          </ReactQueryClientProvider>
         </body>
-      </html>
-    </ReactQueryClientProvider>
+    </html>
   );
 }

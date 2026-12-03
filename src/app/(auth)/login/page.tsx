@@ -8,10 +8,23 @@ import { emailChecker, passwordChecker } from "@/lib/zod/emailChecker";
 import PhivolcsLogo from "@/components/shared/phivolcslogo";
 import { login } from "../../../lib/api/services/auth";
 import { toast } from "sonner";
+import { useQueryClient } from "@tanstack/react-query";
+import { getHomeRoute } from "@/lib/auth/access";
+import AuthBoundary from "@/components/layout/AuthBoundary";
 
 export default function LoginPage() {
-  const [showPassword, setShowPassword] = useState(true);
+  return (
+    <AuthBoundary>
+      <LoginForm />
+    </AuthBoundary>
+  );
+}
+
+function LoginForm() {
+  const queryClient = useQueryClient();
+  const [showPassword, setShowPassword] = useState(false);
   const [email, setEmail] = useState("");
+  const [rememberMe, setRememberMe] = useState(false);
   const [password, setPassword] = useState("");
   const [errors, setErrors] = useState<{ email?: string; password?: string }>(
     {},
@@ -20,7 +33,7 @@ export default function LoginPage() {
   const router = useRouter();
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    const emailResult = emailChecker.safeParse(email);
+    const emailResult = emailChecker.safeParse(email.trim());
     const passwordResult = passwordChecker.safeParse(password);
     const nextErrors: { email?: string; password?: string } = {};
     if (!emailResult.success) {
@@ -35,7 +48,7 @@ export default function LoginPage() {
 
     setIsSubmitting(true);
     try {
-      const result = await login({ email, password });
+      const result = await login({ email: email.trim(), password, rememberMe });
       const role = result.data.user.role;
       const welcomeMessage =
         role === "SUPER_ADMIN"
@@ -46,12 +59,10 @@ export default function LoginPage() {
 
       toast.success(welcomeMessage);
 
-      if (role === "ADMIN" || role === "SUPER_ADMIN") {
-        router.replace("/admin");
-        return;
-      }
-
-      router.replace("/");
+      await queryClient.cancelQueries();
+      queryClient.clear();
+      queryClient.setQueryData(["user"], result.data.user);
+      router.replace(getHomeRoute(role));
     } catch (error) {
       const message = error instanceof Error ? error.message : "Login failed.";
       toast.error(message);
@@ -68,6 +79,8 @@ export default function LoginPage() {
             src="/loginPage_background.png"
             alt="Login Image"
             fill
+            sizes="50vw"
+            loading="eager"
             className="object-cover"
           />
 
@@ -138,18 +151,15 @@ export default function LoginPage() {
               )}
             </div>
 
-            <div className="flex items-center justify-between text-sm">
-              <label className="flex items-center gap-2 text-black">
-                <input
-                  type="checkbox"
-                  className="rounded border-pagsubay-slate-600"
-                />
-                Remember me
-              </label>
-              <a href="#" className="text-black hover:text-pagsubay-sky-600">
-                Forgot Password?
-              </a>
-            </div>
+            <label className="flex items-center gap-2 text-sm text-pagsubay-slate-700">
+              <input
+                type="checkbox"
+                checked={rememberMe}
+                onChange={(event) => setRememberMe(event.target.checked)}
+                disabled={isSubmitting}
+              />
+              Remember me for 30 days
+            </label>
 
             <button
               type="submit"

@@ -24,6 +24,7 @@ export interface SidebarMenuItem {
 }
 
 export interface SidebarSettingsItem {
+  action?: "logout";
   icon: IconType;
   name: string;
   link?: string;
@@ -44,7 +45,7 @@ export const userSidebar: SidebarConfig = {
   ],
   sidebarSettings: [
     { icon: CiSettings, name: "User Settings", link: "/user/usersettings" },
-    { icon: HiLogout, name: "Logout", link: "#" },
+    { icon: HiLogout, name: "Logout", action: "logout" },
   ],
 };
 
@@ -63,7 +64,7 @@ export const adminSidebar: SidebarConfig = {
   ],
   sidebarSettings: [
     { icon: CiSettings, name: "User Settings", link: "/admin/adminsettings" },
-    { icon: HiLogout, name: "Logout", link: "#" },
+    { icon: HiLogout, name: "Logout", action: "logout" },
   ],
 };
 
@@ -96,7 +97,7 @@ export const superadminSidebar: SidebarConfig = {
       name: "User Settings",
       link: "/superadmin/superadminsettings",
     },
-    { icon: HiLogout, name: "Logout", link: "#" },
+    { icon: HiLogout, name: "Logout", action: "logout" },
   ],
 };
 
