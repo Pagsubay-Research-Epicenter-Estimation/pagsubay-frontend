@@ -1,16 +1,13 @@
-import { Suspense } from "react";
+import { redirect } from "next/navigation";
 import RegistrationClient from "./registration-client";
 
-export default function RegistrationPage() {
-  return (
-    <Suspense
-      fallback={
-        <div className="p-8 text-sm text-slate-500">
-          Loading registration form...
-        </div>
-      }
-    >
-      <RegistrationClient />
-    </Suspense>
-  );
+export default async function RegistrationPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ token?: string | string[] }>;
+}) {
+  const { token } = await searchParams;
+  if (typeof token !== "string" || !token.trim()) redirect("/login");
+
+  return <RegistrationClient invitationToken={token} />;
 }

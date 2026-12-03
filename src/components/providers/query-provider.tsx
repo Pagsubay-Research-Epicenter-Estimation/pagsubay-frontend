@@ -1,6 +1,7 @@
 "use client";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { useUserManagementStore } from "@/stores/useUserManagementStore";
 
 export const ReactQueryClientProvider: React.FC<{
   children: React.ReactNode;
@@ -21,6 +22,19 @@ export const ReactQueryClientProvider: React.FC<{
         },
       }),
   );
+  useEffect(() => {
+    const clearSession = () => {
+      // Cancel private requests before removing data from the previous account.
+      void queryClient.cancelQueries({ predicate: (query) => query.queryKey[0] !== "user" });
+      queryClient.removeQueries({ predicate: (query) => query.queryKey[0] !== "user" });
+      queryClient.getMutationCache().clear();
+      queryClient.setQueryData(["user"], null);
+      useUserManagementStore.getState().reset();
+    };
+    window.addEventListener("auth:unauthorized", clearSession);
+    return () => window.removeEventListener("auth:unauthorized", clearSession);
+  }, [queryClient]);
+
   return (
     <QueryClientProvider client={queryClient}>
       {children}

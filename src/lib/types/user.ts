@@ -9,16 +9,6 @@ export type KYCDocument = {
   url: string;
 };
 
-export type CurrentUser = {
-  id: string;
-  email: string;
-  role: "USER" | "ADMIN" | "SUPER_ADMIN" | string;
-  jobtitle: string;
-  firstName: string;
-  lastName: string;
-  organization: string;
-};
-
 export type ManagedUser = {
   id: string;
   firstName: string;

@@ -6,6 +6,9 @@ const createJestConfig = nextJest({
 
 const customJestConfig = {
   testEnvironment: "node",
+  moduleNameMapper: {
+    "^@/(.*)$": "<rootDir>/src/$1",
+  },
   testMatch: ["<rootDir>/src/**/__tests__/**/*.test.[tj]s?(x)"],
 };
 

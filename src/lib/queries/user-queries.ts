@@ -2,19 +2,10 @@
 
 import { useQuery } from "@tanstack/react-query";
 import {
-  fetchUser,
   fetchUsers,
   fetchManagedUser,
   fetchUserDocuments,
 } from "@/lib/services/user-service";
-
-export const useUser = () => {
-  return useQuery({
-    queryKey: ["user"],
-    queryFn: fetchUser,
-    retry: false,
-  });
-};
 
 export const useUsers = () => {
   return useQuery({

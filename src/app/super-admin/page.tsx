@@ -257,6 +257,7 @@ export default function UserManagementPage() {
 
       {manageUserId && (
         <ManageUserModal
+          key={manageUserId}
           userId={manageUserId}
           onClose={() => setManageUserId(null)}
         />

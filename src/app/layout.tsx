@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono, Roboto } from "next/font/google";
 import { ReactQueryClientProvider } from "@/components/providers/query-provider";
 import { Toaster } from "@/components/ui/sonner";
-// @ts-ignore: allow side-effect global CSS import when no type declarations are present
 import "./globals.css";
 
 const geistSans = Geist({
@@ -30,15 +29,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <ReactQueryClientProvider>
-      <html lang="en">
+    <html lang="en">
         <body
           className={`${geistSans.variable} ${geistMono.variable} ${pagsubay.variable} antialiased`}
         >
-          {children}
-          <Toaster />
+          <ReactQueryClientProvider>
+            {children}
+            <Toaster />
+          </ReactQueryClientProvider>
         </body>
-      </html>
-    </ReactQueryClientProvider>
+    </html>
   );
 }
