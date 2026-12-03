@@ -1,10 +1,6 @@
 // src/stores/useUserManagementStore.ts
 import { create } from "zustand";
-import type {
-  ManagedUser,
-  AccountStatus,
-  ManagedUserRole,
-} from "@/lib/hooks/useUser";
+import type { ManagedUser, AccountStatus, ManagedUserRole } from "@/lib/types/user";
 
 type PendingChanges = {
   role: ManagedUserRole;

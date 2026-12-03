@@ -1,44 +1,14 @@
-import { API_BASE_URL } from "../../config/api";
-import type { CurrentUser } from "@/lib/auth/access";
-import { apiFetch } from "../request";
-
-export type LoginPayload = {
-  email: string;
-  password: string;
-  rememberMe?: boolean;
-};
-
-export type ValidateSignupResponse = {
-  message: string;
-  data: {
-    valid: boolean;
-    email: string;
-  };
-};
-
-export type VerificationDocument = {
-  bucket: string;
-  objectKey: string;
-  originalName: string;
-  mimeType: string;
-};
-
-export type CompleteSignupPayload = {
-  token: string;
-  firstName: string;
-  lastName: string;
-  password: string;
-  jobTitle: string;
-  organization: string;
-  documents: VerificationDocument[];
-};
-
-type LoginResponse = {
-  message: string;
-  data: {
-    user: CurrentUser;
-  };
-};
+import { API_BASE_URL } from "@/lib/config/api";
+import type {
+  CurrentUser,
+  LoginPayload,
+  LoginResponse,
+  ValidateSignupResponse,
+  VerificationDocument,
+  CompleteSignupPayload,
+  RequestSignUpPayload,
+} from "@/lib/types/auth";
+import { apiFetch } from "@/lib/request";
 
 type ApiError = {
   message?: string | string[];
@@ -75,9 +45,11 @@ export const login = async (payload: LoginPayload): Promise<LoginResponse> => {
 
 export const validateSignUp = async (
   token: string,
+  signal?: AbortSignal,
 ): Promise<ValidateSignupResponse> => {
   const response = await apiFetch(
     `${API_BASE_URL}/auth/signup/validate?token=${encodeURIComponent(token)}`,
+    { signal },
   );
 
   if (!response.ok) {
@@ -149,10 +121,6 @@ export const completeSignUp = async (payload: CompleteSignupPayload) => {
 
   return response.json();
 };
-export type RequestSignUpPayload = {
-  email: string;
-  role: "USER" | "ADMIN";
-};
 
 export const requestSignUp = async (
   payload: RequestSignUpPayload,
@@ -187,7 +155,7 @@ export async function fetchCurrentUser(
   if (!response.ok)
     throw new Error("Unable to verify your session. Please try again.");
   const result = await response.json();
-  if (!result?.data?.id || !result.data.role) {
+  if (!result?.data?.id || !["USER", "ADMIN", "SUPER_ADMIN"].includes(result.data.role)) {
     throw new Error("Invalid current-user response.");
   }
   return result.data;

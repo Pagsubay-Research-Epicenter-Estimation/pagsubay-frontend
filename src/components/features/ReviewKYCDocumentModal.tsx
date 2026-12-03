@@ -3,7 +3,7 @@
 
 import { useState } from "react";
 import { X, Check, Search, Download, FileText, Image } from "lucide-react";
-import { useUser } from "@/lib/hooks/useUser";
+import { useUser } from "@/lib/queries/auth-queries";
 
 // SAMPLE USAGE:
 // <ReviewKYCDocumentModal

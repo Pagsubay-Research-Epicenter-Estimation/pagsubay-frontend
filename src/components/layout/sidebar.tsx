@@ -1,14 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { useQueryClient } from "@tanstack/react-query";
-import { logout } from "@/lib/api/services/auth";
+import { useLogout } from "@/lib/mutations/auth-mutations";
 import { toast } from "sonner";
-import { useUserManagementStore } from "@/stores/useUserManagementStore";
-import { useUser } from "@/lib/hooks/useUser";
-import { getSidebarForRole } from "@/lib/config/sidebarConfig";
+import { useUser } from "@/lib/queries/auth-queries";
+import { getSidebarForRole } from "@/lib/config/sidebar";
 import PhivolcsLogo from "@/components/shared/phivolcslogo";
 
 export default function SideBar({
@@ -17,22 +14,15 @@ export default function SideBar({
   role?: "user" | "admin" | "superadmin";
 }) {
   const { data: user } = useUser();
-  const [isLoggingOut, setIsLoggingOut] = useState(false);
-  const queryClient = useQueryClient();
+  const { mutateAsync: logout, isPending: isLoggingOut } = useLogout();
   const router = useRouter();
 
   async function handleLogout() {
-    setIsLoggingOut(true);
     try {
       await logout();
-      await queryClient.cancelQueries();
-      queryClient.clear();
-      useUserManagementStore.getState().reset();
-      queryClient.setQueryData(["user"], null);
       router.replace("/login");
     } catch (error) {
       toast.error(error instanceof Error ? error.message : "Logout failed.");
-      setIsLoggingOut(false);
     }
   }
   const { sidebarMenu, sidebarSettings } = getSidebarForRole(role);

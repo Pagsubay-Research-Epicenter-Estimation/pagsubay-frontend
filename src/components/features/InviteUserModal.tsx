@@ -9,7 +9,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { toast } from "sonner";
-import { requestSignUp } from "@/lib/api/services/auth";
+import { useRequestSignUp } from "@/lib/mutations/auth-mutations";
 import InviteUserConfirmationModal from "./InviteUserConfirmationModal";
 
 type InviteUserModalProps = {
@@ -26,14 +26,13 @@ const ROLES: { label: string; value: Role }[] = [
 export default function InviteUserModal({ onClose }: InviteUserModalProps) {
   const [email, setEmail] = useState("");
   const [role, setRole] = useState<Role | "">("");
-  const [isLoading, setIsLoading] = useState(false);
+  const { mutateAsync: requestSignUp, isPending: isLoading } = useRequestSignUp();
   const [showConfirmation, setShowConfirmation] = useState(false);
 
   const isValid = email.trim() !== "" && role !== "";
 
   const handleSend = async () => {
     if (!isValid) return;
-    setIsLoading(true);
     try {
       await requestSignUp({ email: email.trim(), role });
       setShowConfirmation(true); // show success modal
@@ -41,8 +40,6 @@ export default function InviteUserModal({ onClose }: InviteUserModalProps) {
       const message =
         error instanceof Error ? error.message : "Failed to send invite.";
       toast.error(message);
-    } finally {
-      setIsLoading(false);
     }
   };
 

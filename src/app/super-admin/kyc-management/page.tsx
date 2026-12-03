@@ -8,7 +8,7 @@ import ManagementTableShell, {
 } from "@/components/features/ManagementTableShell";
 import ReviewKYCDocumentBtn from "@/components/features/ReviewKYCDocumentBtn";
 import InviteUserButton from "@/components/features/inviteuserbutton";
-import { useUser } from "@/lib/hooks/useUser";
+import { useUser } from "@/lib/queries/auth-queries";
 import { TableCell, TableRow } from "@/components/ui/table";
 
 type ResearcherRecord = {

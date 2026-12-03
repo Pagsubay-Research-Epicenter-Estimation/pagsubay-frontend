@@ -20,11 +20,11 @@ import {
   DEFAULT_HISTORICAL_CATALOG_RADIUS,
   DEFAULT_HISTORICAL_CATALOG_REGION,
   HISTORICAL_CATALOG_FIT_OPTIONS,
-  HISTORICAL_CATALOG_REGIONS,
-  MOCK_EPICENTER_REPORTS,
-  metersFromRadius,
-} from "@/lib/config/historicalCatalog";
-import { historicalCatalogFeatureStyle } from "@/lib/config/historicalCatalogMapStyle";
+} from "@/lib/config/historical-catalog";
+import { HISTORICAL_CATALOG_REGIONS } from "@/data/regions";
+import { MOCK_EPICENTER_REPORTS } from "@/data/mock-epicenter-reports";
+import { metersFromRadius } from "@/lib/maps/radius";
+import { historicalCatalogFeatureStyle } from "@/lib/maps/historical-catalog-style";
 
 function animateCircleRadius(circle: CircleGeometry, from: number, to: number) {
   const duration = 520;

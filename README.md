@@ -2,12 +2,6 @@
 
 This repository houses the frontend composition of the Epicenter Estimation Project created by the Pagsubay Research Team
 
-## File structure:
-
--Create main folder in your device (pagsubay-frontend)
-<br>
--Create host folder for every ticket (e.g. pagsubay-26-repoSetup)
-
 ## Cloning process:
 
 -> Copy repo link <br> -> VS Code <br> -> Open Ticket host folder <br> -> Terminal <br> -> run command "git clone https://github.com/pagsubayresearch25/pagsubay-frontend.git" <br> -> cd pagsubay-frontend <br> -> npm i
@@ -106,10 +100,10 @@ Access is hierarchical:
 | --- | --- | --- |
 | USER | `/user` | `/user` |
 | ADMIN | `/user`, `/admin` | `/admin` |
-| SUPER_ADMIN | `/user`, `/admin`, `/superadmin` | `/superadmin` |
+| SUPER_ADMIN | `/user`, `/admin`, `/super-admin` | `/super-admin` |
 
-`components/layout/AuthBoundary.tsx` waits for the session check before rendering
-protected content. React Query owns session data through `lib/hooks/useUser.ts`;
+`components/layout/auth-boundary.tsx` waits for the session check before rendering
+protected content. React Query owns session data through `lib/queries/auth-queries.ts`;
 Zustand remains responsible for UI state. Failed session checks show a retry
 screen; a 401 after failed renewal signs the browser out and clears private query
 data. A 403 does not sign the user out. Sessions are rechecked on mount, window focus, reconnect, and

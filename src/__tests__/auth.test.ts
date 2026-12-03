@@ -1,5 +1,6 @@
-import { canAccess, getHomeRoute, type Role } from "../lib/auth/access";
-import { fetchCurrentUser, login, logout } from "../lib/api/services/auth";
+import { canAccess, getHomeRoute } from "../lib/auth/access";
+import type { Role } from "../lib/types/auth";
+import { fetchCurrentUser, login, logout } from "../lib/services/auth-service";
 
 const roles: Role[] = ["USER", "ADMIN", "SUPER_ADMIN"];
 
@@ -14,7 +15,7 @@ describe("role access", () => {
     expect(canAccess("UNKNOWN" as Role, "USER")).toBe(false);
   });
 
-  it.each([["USER", "/user"], ["ADMIN", "/admin"], ["SUPER_ADMIN", "/superadmin"]])(
+  it.each([["USER", "/user"], ["ADMIN", "/admin"], ["SUPER_ADMIN", "/super-admin"]])(
     "sends %s to %s", (role, route) => expect(getHomeRoute(role as Role)).toBe(route),
   );
 });
@@ -35,7 +36,7 @@ describe("cookie session API", () => {
     }));
   });
 
-  it.each([{}, { data: null }, { data: { user: { id: "u1", role: "USER" } } }])(
+  it.each([{}, { data: null }, { data: { id: "u1", role: "UNKNOWN" } }, { data: { user: { id: "u1", role: "USER" } } }])(
     "rejects malformed current-user responses instead of returning undefined",
     async (body) => {
       fetchMock.mockResolvedValue(new Response(JSON.stringify(body)));

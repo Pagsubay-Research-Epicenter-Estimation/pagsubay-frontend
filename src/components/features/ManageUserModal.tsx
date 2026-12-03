@@ -1,13 +1,10 @@
 // src/components/feature/manageusermodal.tsx
 "use client";
 
-import { useEffect, useState } from "react";
-import {
-  useManagedUser,
-  useUpdateManagedUser,
-  type AccountStatus,
-  type ManagedUserRole,
-} from "@/lib/hooks/useUser";
+import { useState } from "react";
+import { useManagedUser } from "@/lib/queries/user-queries";
+import { useUpdateManagedUser } from "@/lib/mutations/user-mutations";
+import type { AccountStatus, ManagedUserRole } from "@/lib/types/user";
 
 // SAMPLE USAGE:
 // <ManageUserModal userId="user-1" onClose={() => setManageUserId(null)} />
@@ -64,14 +61,10 @@ export default function ManageUserModal({
   const { data: user, isLoading, isError } = useManagedUser(userId);
   const { mutate: saveChanges, isPending } = useUpdateManagedUser();
 
-  const [role, setRole] = useState<ManagedUserRole>("User");
-  const [accountStatus, setAccountStatus] = useState<AccountStatus>("Active");
-
-  useEffect(() => {
-    if (!user) return;
-    setRole(user.role);
-    setAccountStatus(toAccountStatus(user.status));
-  }, [user]);
+  const [roleDraft, setRole] = useState<ManagedUserRole | null>(null);
+  const [statusDraft, setAccountStatus] = useState<AccountStatus | null>(null);
+  const role = roleDraft ?? user?.role ?? "User";
+  const accountStatus = statusDraft ?? toAccountStatus(user?.status ?? "Active");
 
   const handleSave = () => {
     saveChanges(

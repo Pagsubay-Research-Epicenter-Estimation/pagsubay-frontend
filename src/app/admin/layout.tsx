@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import AuthBoundary from "@/components/layout/AuthBoundary";
+import AuthBoundary from "@/components/layout/auth-boundary";
 import Sidebar from "@/components/layout/sidebar";
 
 export default function AdminLayout({

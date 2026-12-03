@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { HiEye, HiEyeOff } from "react-icons/hi";
 import {
@@ -11,12 +11,8 @@ import {
 } from "@/lib/zod/emailChecker";
 import PhivolcsLogo from "@/components/shared/phivolcslogo";
 import Dropbox from "@/components/shared/dropbox";
-import {
-  completeSignUp,
-  type VerificationDocument,
-  uploadVerificationDocument,
-  validateSignUp,
-} from "../../../lib/api/services/auth";
+import { useSignupInvitation } from "@/lib/queries/auth-queries";
+import { useRegistration } from "@/lib/mutations/auth-mutations";
 import { toast } from "sonner";
 
 type RegistrationErrors = {
@@ -73,46 +69,15 @@ export default function RegistrationClient() {
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
   const [showConfirmPassword, setShowConfirmPassword] = useState(true);
-  const [email, setEmail] = useState("");
   const [files, setFiles] = useState<File[]>([]);
   const [errors, setErrors] = useState<RegistrationErrors>({});
-  const [isInvitationLoading, setIsInvitationLoading] = useState(true);
-  const [invitationError, setInvitationError] = useState<string | null>(null);
-  const [isSubmitting, setIsSubmitting] = useState(false);
-
-  useEffect(() => {
-    let isActive = true;
-
-    const loadInvitation = async () => {
-      if (!invitationToken) {
-        setInvitationError("Missing invitation token.");
-        setIsInvitationLoading(false);
-        return;
-      }
-
-      try {
-        const result = await validateSignUp(invitationToken);
-        if (!isActive) return;
-
-        setEmail(result.data.email);
-      } catch (error) {
-        if (!isActive) return;
-        const message =
-          error instanceof Error ? error.message : "Invalid invitation link.";
-        setInvitationError(message);
-      } finally {
-        if (isActive) {
-          setIsInvitationLoading(false);
-        }
-      }
-    };
-
-    loadInvitation();
-
-    return () => {
-      isActive = false;
-    };
-  }, [invitationToken]);
+  const invitation = useSignupInvitation(invitationToken);
+  const email = invitation.data?.data.email ?? "";
+  const isInvitationLoading = !!invitationToken && invitation.isPending;
+  const invitationError = !invitationToken
+    ? "Missing invitation token."
+    : invitation.error?.message ?? null;
+  const { mutateAsync: register, isPending: isSubmitting } = useRegistration();
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -162,26 +127,15 @@ export default function RegistrationClient() {
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
 
-    setIsSubmitting(true);
     try {
-      const uploadedDocuments: VerificationDocument[] = [];
-
-      for (const file of files) {
-        const document = await uploadVerificationDocument(
-          invitationToken,
-          file,
-        );
-        uploadedDocuments.push(document);
-      }
-
-      await completeSignUp({
+      await register({
         token: invitationToken,
         firstName,
         lastName,
         jobTitle,
         organization,
         password,
-        documents: uploadedDocuments,
+        files,
       });
 
       toast.success("Registration completed. Please wait for verification.");
@@ -190,8 +144,6 @@ export default function RegistrationClient() {
       const message =
         error instanceof Error ? error.message : "Registration failed.";
       toast.error(message);
-    } finally {
-      setIsSubmitting(false);
     }
   };
 

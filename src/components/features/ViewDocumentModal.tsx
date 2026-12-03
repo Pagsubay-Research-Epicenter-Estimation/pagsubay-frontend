@@ -1,8 +1,8 @@
 "use client";
 
 import { X, FileText, Image, Search, Download } from "lucide-react";
-import { useUserDocuments } from "@/lib/hooks/useUser";
-import type { ManagedUser } from "@/lib/hooks/useUser";
+import { useUserDocuments } from "@/lib/queries/user-queries";
+import type { ManagedUser } from "@/lib/types/user";
 
 type ViewDocumentModalProps = {
   user: ManagedUser;

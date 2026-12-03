@@ -2,8 +2,9 @@
 
 import { useEffect } from "react";
 import { useRouter } from "next/navigation";
-import { useUser } from "@/lib/hooks/useUser";
-import { canAccess, getHomeRoute, type Role } from "@/lib/auth/access";
+import { useUser } from "@/lib/queries/auth-queries";
+import { canAccess, getHomeRoute } from "@/lib/auth/access";
+import type { Role } from "@/lib/types/auth";
 
 export default function AuthBoundary({
   children,

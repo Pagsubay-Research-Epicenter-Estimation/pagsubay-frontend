@@ -1,5 +1,5 @@
-import { apiFetch } from '../lib/api/request';
-import { login } from '../lib/api/services/auth';
+import { apiFetch } from '../lib/request';
+import { login } from '../lib/services/auth-service';
 
 describe('session refresh', () => {
   const originalFetch = global.fetch;

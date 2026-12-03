@@ -1,7 +1,7 @@
 "use client";
 
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import type { EpicenterReport } from "@/lib/config/historicalCatalog";
+import type { EpicenterReport } from "@/lib/types/historical-catalog";
 
 type IntensityReportPanelProps = {
   report: EpicenterReport;

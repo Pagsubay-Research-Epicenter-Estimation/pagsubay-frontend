@@ -38,7 +38,6 @@ export const ReactQueryClientProvider: React.FC<{
   return (
     <QueryClientProvider client={queryClient}>
       {children}
-      {/* <ReactQueryDevtools initialIsOpen={false} /> */}
     </QueryClientProvider>
   );
 };

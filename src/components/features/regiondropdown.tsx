@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import type { RegionOption } from "@/lib/config/historicalCatalog";
+import type { RegionOption } from "@/lib/types/historical-catalog";
 import { cn } from "@/lib/utils";
 
 type RegionDropdownProps = {

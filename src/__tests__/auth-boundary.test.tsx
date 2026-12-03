@@ -1,8 +1,8 @@
 import { renderToStaticMarkup } from "react-dom/server";
-import AuthBoundary from "../components/layout/AuthBoundary";
-import { useUser } from "../lib/hooks/useUser";
+import AuthBoundary from "../components/layout/auth-boundary";
+import { useUser } from "../lib/queries/auth-queries";
 
-jest.mock("../lib/hooks/useUser", () => ({ useUser: jest.fn() }));
+jest.mock("../lib/queries/auth-queries", () => ({ useUser: jest.fn() }));
 jest.mock("next/navigation", () => ({ useRouter: () => ({ replace: jest.fn() }) }));
 
 const mockedUseUser = useUser as jest.Mock;

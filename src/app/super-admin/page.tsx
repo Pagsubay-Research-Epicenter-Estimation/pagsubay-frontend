@@ -12,7 +12,8 @@ import ManagementTableShell, {
 import { TableCell, TableRow } from "@/components/ui/table";
 
 import { HiOutlineUserGroup } from "react-icons/hi";
-import { useUsers, type ManagedUser } from "@/lib/hooks/useUser";
+import { useUsers } from "@/lib/queries/user-queries";
+import type { ManagedUser } from "@/lib/types/user";
 import { useUserFilterStore } from "@/stores/useFilterStore";
 
 import { cn } from "@/lib/utils";
@@ -256,6 +257,7 @@ export default function UserManagementPage() {
 
       {manageUserId && (
         <ManageUserModal
+          key={manageUserId}
           userId={manageUserId}
           onClose={() => setManageUserId(null)}
         />

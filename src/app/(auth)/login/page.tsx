@@ -6,11 +6,10 @@ import { HiOutlineUser, HiOutlineLockClosed } from "react-icons/hi2";
 import { HiEye, HiEyeOff } from "react-icons/hi";
 import { emailChecker, passwordChecker } from "@/lib/zod/emailChecker";
 import PhivolcsLogo from "@/components/shared/phivolcslogo";
-import { login } from "../../../lib/api/services/auth";
+import { useLogin } from "@/lib/mutations/auth-mutations";
 import { toast } from "sonner";
-import { useQueryClient } from "@tanstack/react-query";
 import { getHomeRoute } from "@/lib/auth/access";
-import AuthBoundary from "@/components/layout/AuthBoundary";
+import AuthBoundary from "@/components/layout/auth-boundary";
 
 export default function LoginPage() {
   return (
@@ -21,7 +20,7 @@ export default function LoginPage() {
 }
 
 function LoginForm() {
-  const queryClient = useQueryClient();
+  const { mutateAsync: login, isPending: isSubmitting } = useLogin();
   const [showPassword, setShowPassword] = useState(false);
   const [email, setEmail] = useState("");
   const [rememberMe, setRememberMe] = useState(false);
@@ -29,7 +28,6 @@ function LoginForm() {
   const [errors, setErrors] = useState<{ email?: string; password?: string }>(
     {},
   );
-  const [isSubmitting, setIsSubmitting] = useState(false);
   const router = useRouter();
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -46,7 +44,6 @@ function LoginForm() {
 
     if (Object.keys(nextErrors).length > 0) return;
 
-    setIsSubmitting(true);
     try {
       const result = await login({ email: email.trim(), password, rememberMe });
       const role = result.data.user.role;
@@ -59,15 +56,10 @@ function LoginForm() {
 
       toast.success(welcomeMessage);
 
-      await queryClient.cancelQueries();
-      queryClient.clear();
-      queryClient.setQueryData(["user"], result.data.user);
       router.replace(getHomeRoute(role));
     } catch (error) {
       const message = error instanceof Error ? error.message : "Login failed.";
       toast.error(message);
-    } finally {
-      setIsSubmitting(false);
     }
   };
 

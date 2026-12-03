@@ -5,7 +5,7 @@ import { HiEye } from "react-icons/hi2";
 import { CiLock } from "react-icons/ci";
 import { FiEdit } from "react-icons/fi";
 import { useUserTabStore } from "@/stores/useUserTabStore";
-import { useUser } from "@/lib/hooks/useUser";
+import { useUser } from "@/lib/queries/auth-queries";
 import { YearDropdown } from "../features/yeardropdown";
 import IntensityDropdown from "../features/intensitydropdown";
 import { RadiusDropdown } from "../features/radiusdropdown";
