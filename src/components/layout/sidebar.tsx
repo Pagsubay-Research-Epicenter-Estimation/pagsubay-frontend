@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useUser } from "@/lib/hooks/useUser";
+import { useUser } from "@/lib/queries/user-queries";
 import { getSidebarForRole } from "@/lib/config/sidebarConfig";
 import PhivolcsLogo from "@/components/shared/phivolcslogo";
 

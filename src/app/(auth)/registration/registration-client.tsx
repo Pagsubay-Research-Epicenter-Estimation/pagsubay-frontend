@@ -16,7 +16,7 @@ import {
   type VerificationDocument,
   uploadVerificationDocument,
   validateSignUp,
-} from "../../../lib/api/services/auth";
+} from "@/lib/services/auth-service";
 import { toast } from "sonner";
 
 type RegistrationErrors = {

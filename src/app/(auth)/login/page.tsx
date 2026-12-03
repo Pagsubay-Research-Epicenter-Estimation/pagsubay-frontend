@@ -6,7 +6,7 @@ import { HiOutlineUser, HiOutlineLockClosed } from "react-icons/hi2";
 import { HiEye, HiEyeOff } from "react-icons/hi";
 import { emailChecker, passwordChecker } from "@/lib/zod/emailChecker";
 import PhivolcsLogo from "@/components/shared/phivolcslogo";
-import { login } from "../../../lib/api/services/auth";
+import { login } from "@/lib/services/auth-service";
 import { toast } from "sonner";
 
 export default function LoginPage() {

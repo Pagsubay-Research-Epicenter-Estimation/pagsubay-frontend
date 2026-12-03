@@ -9,7 +9,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { toast } from "sonner";
-import { requestSignUp } from "@/lib/api/services/auth";
+import { requestSignUp } from "@/lib/services/auth-service";
 import InviteUserConfirmationModal from "./InviteUserConfirmationModal";
 
 type InviteUserModalProps = {

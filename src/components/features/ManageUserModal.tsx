@@ -2,12 +2,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import {
-  useManagedUser,
-  useUpdateManagedUser,
-  type AccountStatus,
-  type ManagedUserRole,
-} from "@/lib/hooks/useUser";
+import { useManagedUser } from "@/lib/queries/user-queries";
+import { useUpdateManagedUser } from "@/lib/mutations/user-mutations";
+import type { AccountStatus, ManagedUserRole } from "@/lib/types/user";
 
 // SAMPLE USAGE:
 // <ManageUserModal userId="user-1" onClose={() => setManageUserId(null)} />
