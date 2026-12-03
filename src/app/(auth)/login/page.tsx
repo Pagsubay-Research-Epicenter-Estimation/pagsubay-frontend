@@ -46,12 +46,17 @@ export default function LoginPage() {
 
       toast.success(welcomeMessage);
 
-      if (role === "ADMIN" || role === "SUPER_ADMIN") {
+      if (role === "SUPER_ADMIN") {
+        router.replace("/super-admin");
+        return;
+      }
+
+      if (role === "ADMIN") {
         router.replace("/admin");
         return;
       }
 
-      router.replace("/");
+      router.replace("/user");
     } catch (error) {
       const message = error instanceof Error ? error.message : "Login failed.";
       toast.error(message);
