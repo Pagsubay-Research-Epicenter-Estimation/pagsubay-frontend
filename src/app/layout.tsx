@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Roboto } from "next/font/google";
-import { ReactQueryClientProvider } from "@/lib/react-query/react-query";
+import { ReactQueryClientProvider } from "@/components/providers/query-provider";
 import { Toaster } from "@/components/ui/sonner";
 // @ts-ignore: allow side-effect global CSS import when no type declarations are present
 import "./globals.css";
