@@ -1,7 +1,8 @@
 // src/components/features/ConfirmManagementModal.tsx
 "use client";
 
-import { useUpdateManagedUser, type AccountStatus, type ManagedUserRole } from "@/lib/hooks/useUser";
+import { useUpdateManagedUser } from "@/lib/mutations/user-mutations";
+import type { AccountStatus, ManagedUserRole } from "@/lib/types/user";
 import { useUserManagementStore } from "@/stores/useUserManagementStore";
 
 // SAMPLE USAGE (non-suspension changes):

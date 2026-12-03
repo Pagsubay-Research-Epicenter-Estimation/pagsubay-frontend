@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useUser } from "@/lib/hooks/useUser";
-import { getSidebarForRole } from "@/lib/config/sidebarConfig";
+import { useUser } from "@/lib/queries/user-queries";
+import { getSidebarForRole } from "@/lib/config/sidebar";
 import PhivolcsLogo from "@/components/shared/phivolcslogo";
 
 export default function SideBar({

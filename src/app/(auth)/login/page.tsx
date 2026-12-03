@@ -6,7 +6,7 @@ import { HiOutlineUser, HiOutlineLockClosed } from "react-icons/hi2";
 import { HiEye, HiEyeOff } from "react-icons/hi";
 import { emailChecker, passwordChecker } from "@/lib/zod/emailChecker";
 import PhivolcsLogo from "@/components/shared/phivolcslogo";
-import { login } from "../../../lib/api/services/auth";
+import { login } from "@/lib/services/auth-service";
 import { toast } from "sonner";
 
 export default function LoginPage() {
@@ -46,12 +46,17 @@ export default function LoginPage() {
 
       toast.success(welcomeMessage);
 
-      if (role === "ADMIN" || role === "SUPER_ADMIN") {
+      if (role === "SUPER_ADMIN") {
+        router.replace("/super-admin");
+        return;
+      }
+
+      if (role === "ADMIN") {
         router.replace("/admin");
         return;
       }
 
-      router.replace("/");
+      router.replace("/user");
     } catch (error) {
       const message = error instanceof Error ? error.message : "Login failed.";
       toast.error(message);

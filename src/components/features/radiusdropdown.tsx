@@ -10,7 +10,7 @@ import {
   SelectValue,
 } from "@/components/ui/select"
 import { cn } from "@/lib/utils"
-import type { RadiusUnit } from "@/lib/config/historicalCatalog"
+import type { RadiusUnit } from "@/lib/types/historical-catalog"
 
 interface UnitOption {
   value: RadiusUnit
