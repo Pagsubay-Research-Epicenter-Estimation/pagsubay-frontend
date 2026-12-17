@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Sevilla clay","series":"Sevilla","zone":"Uplands","group":"clay","percent":70.8},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":24.8},
+    {"description":"Panganiran clay","series":"Panganiran","zone":"Lowlands","group":"clay","percent":4.3}
+  ],
+  "groups": [
+    {"group":"clay","percent":75.1},
+    {"group":"mountain","percent":24.8}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":70.8},
+    {"zone":"Highlands","percent":24.8},
+    {"zone":"Lowlands","percent":4.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.2
+}

@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":53.8},
+    {"description":"Zaragosa clay","series":"Zaragosa","zone":"Lowlands","group":"clay","percent":43.4},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":2.7}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":53.8},
+    {"group":"clay","percent":43.4},
+    {"group":"loam","percent":2.7}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

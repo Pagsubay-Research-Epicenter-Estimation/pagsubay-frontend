@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":54.5},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":18.4},
+    {"description":"Tingib clay loam","series":"Tingib","zone":"Lowlands","group":"clay-loam","percent":12.6},
+    {"description":"Dolongan loamy sand","series":"Dolongan","zone":"Lowlands","group":"sand","percent":5.2},
+    {"description":"Catbalogan clay loam","series":"Catbalogan","zone":"Highlands","group":"clay-loam","percent":4.3},
+    {"description":"Tacloban clay loam","series":"Tacloban","zone":"Highlands","group":"clay-loam","percent":3.5},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":0.5}
+  ],
+  "groups": [
+    {"group":"mountain","percent":54.5},
+    {"group":"clay-loam","percent":20.5},
+    {"group":"clay","percent":18.4},
+    {"group":"sand","percent":5.2},
+    {"group":"wet","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":62.3},
+    {"zone":"Lowlands","percent":18.4},
+    {"zone":"Uplands","percent":18.4}
+  ],
+  "waterPercent": 0.1,
+  "unmappedPercent": 0.8
+}

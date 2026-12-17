@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":96.6},
+    {"description":"Catanauan clay loam","series":"Catanauan","zone":"Lowlands","group":"clay-loam","percent":3.3}
+  ],
+  "groups": [
+    {"group":"clay","percent":96.6},
+    {"group":"clay-loam","percent":3.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":96.6},
+    {"zone":"Lowlands","percent":3.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.1
+}

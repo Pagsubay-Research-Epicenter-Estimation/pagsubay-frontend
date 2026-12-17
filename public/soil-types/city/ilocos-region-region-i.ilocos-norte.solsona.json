@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Cervantes clay loam","series":"Cervantes","zone":"Highlands","group":"clay-loam","percent":42.3},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":18.2},
+    {"description":"Umingan loam","series":"Umingan","zone":"Lowlands","group":"loam","percent":13.7},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":13.6},
+    {"description":"Riverwash","series":"Riverwash","zone":"Lowlands","group":"sand","percent":9.8},
+    {"description":"Umingan clay loam","series":"Umingan","zone":"Lowlands","group":"clay-loam","percent":2.4}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"clay-loam","percent":44.7},
+    {"group":"loam","percent":27.3},
+    {"group":"mountain","percent":18.2},
+    {"group":"sand","percent":9.8}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":60.5},
+    {"zone":"Lowlands","percent":39.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

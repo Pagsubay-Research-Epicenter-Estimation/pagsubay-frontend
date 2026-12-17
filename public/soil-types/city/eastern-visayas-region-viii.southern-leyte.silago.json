@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":95.6}
+  ],
+  "groups": [
+    {"group":"mountain","percent":95.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":95.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 4.4
+}

@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":93.6},
+    {"description":"Mantalongon clay loam","series":"Mantalongon","zone":"Highlands","group":"clay-loam","percent":4.4},
+    {"description":"Bolinao clay (steep phase)","series":"Bolinao","zone":"Uplands","group":"clay","percent":2}
+  ],
+  "groups": [
+    {"group":"clay","percent":95.6},
+    {"group":"clay-loam","percent":4.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":95.6},
+    {"zone":"Highlands","percent":4.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

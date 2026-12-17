@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Guadalupe clay adobe","series":"Guadalupe","zone":"Uplands","group":"clay","percent":44.5},
+    {"description":"Marikina clay loam","series":"Marikina","zone":"Lowlands","group":"clay-loam","percent":17},
+    {"description":"Bay clay loam","series":"Bay","zone":"Lowlands","group":"clay-loam","percent":15.7},
+    {"description":"Guadalupe clay","series":"Guadalupe","zone":"Uplands","group":"clay","percent":14.4},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":7.5}
+  ],
+  "groups": [
+    {"group":"clay","percent":58.9},
+    {"group":"clay-loam","percent":32.7},
+    {"group":"loam","percent":7.5}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":58.9},
+    {"zone":"Lowlands","percent":40.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.9
+}

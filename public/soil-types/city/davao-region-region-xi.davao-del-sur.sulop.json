@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Cabangan clay loam","series":"Cabangan","zone":"Lowlands","group":"clay-loam","percent":45.7},
+    {"description":"Madunga clay loam","series":"Madunga","zone":"Uplands","group":"clay-loam","percent":38.5},
+    {"description":"Malalag loam","series":"Malalag","zone":"Uplands","group":"loam","percent":7.5},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":5.9},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":2.3}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":84.2},
+    {"group":"loam","percent":7.5},
+    {"group":"mountain","percent":5.9},
+    {"group":"wet","percent":2.3}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":48},
+    {"zone":"Uplands","percent":46},
+    {"zone":"Highlands","percent":5.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

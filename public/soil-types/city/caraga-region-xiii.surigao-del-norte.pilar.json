@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":72.4},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":18.1},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":2.1}
+  ],
+  "groups": [
+    {"group":"clay","percent":72.4},
+    {"group":"wet","percent":18.1},
+    {"group":"mountain","percent":2.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":72.4},
+    {"zone":"Lowlands","percent":18.1},
+    {"zone":"Highlands","percent":2.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 7.5
+}

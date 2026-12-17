@@ -1,0 +1,34 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":58.6},
+    {"description":"Maranlig sandy clay loam gravelly phase","series":"Maranlig","zone":"Highlands","group":"clay-loam","percent":4.9},
+    {"description":"Banto clay loam","series":"Banto","zone":"Uplands","group":"clay-loam","percent":4.2},
+    {"description":"Alaminos silty clay loam","series":"Alaminos","zone":"Uplands","group":"clay-loam","percent":3.6},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":2.4},
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":2.2},
+    {"description":"Magsaysay silty clay","series":"Magsaysay","zone":"Uplands","group":"clay","percent":2.1},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":1.6},
+    {"description":"San Manuel sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":1.5},
+    {"description":"Bolinao clay loam","series":"Bolinao","zone":"Uplands","group":"clay-loam","percent":1.5},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":1.4},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":1.4}
+  ],
+  "otherSoils": {"count":18,"percent":9.4},
+  "groups": [
+    {"group":"mountain","percent":58.6},
+    {"group":"clay-loam","percent":18.2},
+    {"group":"clay","percent":6.8},
+    {"group":"loam","percent":5.4},
+    {"group":"sand","percent":3},
+    {"group":"sandy-loam","percent":2},
+    {"group":"wet","percent":0.5},
+    {"group":"other","percent":0.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":65.9},
+    {"zone":"Lowlands","percent":15.9},
+    {"zone":"Uplands","percent":13}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 5.2
+}

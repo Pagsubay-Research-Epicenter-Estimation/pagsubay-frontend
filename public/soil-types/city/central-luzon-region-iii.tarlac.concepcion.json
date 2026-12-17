@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Luisita sand","series":"Luisita","zone":"Lowlands","group":"sand","percent":48.6},
+    {"description":"Angeles sand","series":"Angeles","zone":"Lowlands","group":"sand","percent":18.4},
+    {"description":"Luisita sandy loam","series":"Luisita","zone":"Lowlands","group":"sandy-loam","percent":17.1},
+    {"description":"Angeles sandy loam","series":"Angeles","zone":"Lowlands","group":"sandy-loam","percent":8.7},
+    {"description":"Luisita fine sandy loam","series":"Luisita","zone":"Lowlands","group":"sandy-loam","percent":4.9},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":1.2},
+    {"description":"Tarlac clay loam, gravelly phase","series":"Tarlac","zone":"Uplands","group":"clay-loam","percent":0.7}
+  ],
+  "otherSoils": {"count":2,"percent":0.5},
+  "groups": [
+    {"group":"sand","percent":66.9},
+    {"group":"sandy-loam","percent":30.7},
+    {"group":"clay-loam","percent":1.8},
+    {"group":"clay","percent":0.4},
+    {"group":"loam","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":99.3},
+    {"zone":"Uplands","percent":0.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

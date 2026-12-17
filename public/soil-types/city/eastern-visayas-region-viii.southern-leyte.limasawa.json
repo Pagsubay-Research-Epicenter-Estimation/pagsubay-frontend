@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Faraon–Bolinao complex","series":"Faraon","zone":"Uplands","group":"other","percent":21.2}
+  ],
+  "groups": [
+    {"group":"other","percent":21.2}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":21.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 78.8
+}

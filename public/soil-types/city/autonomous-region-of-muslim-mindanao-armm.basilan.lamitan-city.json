@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Bulacan clay loam","series":"Bulacan","zone":"Uplands","group":"clay-loam","percent":91.2},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":0.8}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":91.2},
+    {"group":"mountain","percent":0.8}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":91.2},
+    {"zone":"Highlands","percent":0.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 8
+}

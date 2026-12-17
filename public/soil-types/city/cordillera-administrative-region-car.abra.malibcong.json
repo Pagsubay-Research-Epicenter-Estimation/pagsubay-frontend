@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":97.7},
+    {"description":"Bituin clay","series":"Bituin","zone":"Highlands","group":"clay","percent":2.3}
+  ],
+  "groups": [
+    {"group":"mountain","percent":97.7},
+    {"group":"clay","percent":2.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

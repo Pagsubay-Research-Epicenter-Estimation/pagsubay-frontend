@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":59.9},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":23.9},
+    {"description":"Puguis loam gravelly phase","series":"Puguis","zone":"Highlands","group":"loam","percent":13.5},
+    {"description":"Balakbak gravelly clay loam","series":"Balakbak","zone":"Highlands","group":"clay-loam","percent":2.7}
+  ],
+  "groups": [
+    {"group":"mountain","percent":83.8},
+    {"group":"loam","percent":13.5},
+    {"group":"clay-loam","percent":2.7}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

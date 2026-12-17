@@ -1,0 +1,27 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":49.8},
+    {"description":"Daclan clay","series":"Daclan","zone":"Highlands","group":"clay","percent":18.1},
+    {"description":"Ambassador silt loam","series":"Ambassador","zone":"Highlands","group":"loam","percent":10.6},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":9.6},
+    {"description":"Guimbalaon–Annam complex","series":"Guimbalaon","zone":"Uplands","group":"other","percent":4.7},
+    {"description":"Burgos clay","series":"Burgos","zone":"Highlands","group":"clay","percent":3.7},
+    {"description":"Natubleng sandy loam","series":"Natubleng","zone":"Highlands","group":"sandy-loam","percent":2.6},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":0.9}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"mountain","percent":59.4},
+    {"group":"clay","percent":21.7},
+    {"group":"loam","percent":10.6},
+    {"group":"other","percent":4.7},
+    {"group":"sandy-loam","percent":2.6},
+    {"group":"clay-loam","percent":1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":94.4},
+    {"zone":"Uplands","percent":5.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

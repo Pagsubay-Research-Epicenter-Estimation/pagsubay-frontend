@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":44},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":28.8},
+    {"description":"Balongay clay","series":"Balongay","zone":"Lowlands","group":"clay","percent":10.8},
+    {"description":"Pili clay","series":"Pili","zone":"Lowlands","group":"clay","percent":8.3},
+    {"description":"Pili clay loam","series":"Pili","zone":"Lowlands","group":"clay-loam","percent":5.6}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":49.6},
+    {"group":"clay","percent":48}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":44},
+    {"zone":"Uplands","percent":28.8},
+    {"zone":"Lowlands","percent":24.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 2.4
+}

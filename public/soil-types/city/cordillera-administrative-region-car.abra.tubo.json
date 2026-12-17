@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":71},
+    {"description":"Cervantes sandy clay loam","series":"Cervantes","zone":"Highlands","group":"clay-loam","percent":25.7},
+    {"description":"Bituin clay","series":"Bituin","zone":"Highlands","group":"clay","percent":1.7},
+    {"description":"Cervantes loam","series":"Cervantes","zone":"Highlands","group":"loam","percent":1.5}
+  ],
+  "groups": [
+    {"group":"mountain","percent":71},
+    {"group":"clay-loam","percent":25.7},
+    {"group":"clay","percent":1.7},
+    {"group":"loam","percent":1.5}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

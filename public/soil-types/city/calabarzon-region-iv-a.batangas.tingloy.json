@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Sibul clay loam","series":"Sibul","zone":"Uplands","group":"clay-loam","percent":91.4}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":91.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":91.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 8.6
+}

@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Banto clay loam","series":"Banto","zone":"Uplands","group":"clay-loam","percent":40.5},
+    {"description":"Banhigan clay loam","series":"Banhigan","zone":"Highlands","group":"clay-loam","percent":27.7},
+    {"description":"Boac clay loam","series":"Boac","zone":"Uplands","group":"clay-loam","percent":11},
+    {"description":"San Manuel sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":9.4},
+    {"description":"Mogpog clay loam","series":"Mogpog","zone":"Lowlands","group":"clay-loam","percent":4.6},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":3.2},
+    {"description":"Laylay sandy loam","series":"Laylay","zone":"Lowlands","group":"sandy-loam","percent":0.8},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":0.6}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":83.7},
+    {"group":"sandy-loam","percent":10.2},
+    {"group":"wet","percent":3.2},
+    {"group":"sand","percent":0.6}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":51.4},
+    {"zone":"Highlands","percent":27.7},
+    {"zone":"Lowlands","percent":18.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 2.3
+}

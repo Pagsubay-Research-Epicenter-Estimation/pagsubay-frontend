@@ -2,16 +2,25 @@
 
 import { X } from "lucide-react";
 import { Spinner } from "@/components/ui/spinner";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { PlaceSoilTypes } from "@/components/features/placeSoilTypes";
 import { usePlaceInfo } from "@/lib/queries/population-queries";
 import { formatLocationLabel } from "@/lib/maps/location-search";
 import type { LocationOption } from "@/lib/types/historical-catalog";
 import type { PlaceInfo, PsgcPlace } from "@/lib/types/population";
 
+export type PlaceInfoTab = "population" | "soil-types";
+
 type PlaceInfoPanelProps = {
   /** The place searched for, then clicked on the map. */
   location: LocationOption;
   onClose: () => void;
+  /** The tab it opens on: the one matching the map layer shown, say. */
+  initialTab?: PlaceInfoTab;
 };
+
+const TAB_TRIGGER_CLASS =
+  "h-full flex-none rounded-none border-0 px-0 text-xs font-semibold text-pagsubay-slate-600 hover:text-pagsubay-slate-900 data-[state=active]:text-pagsubay-sky-700 group-data-[orientation=horizontal]/tabs:after:-bottom-px after:bg-pagsubay-sky-700";
 
 const LEVEL_NAMES: Record<string, string> = {
   Reg: "Region",
@@ -181,17 +190,60 @@ function PlaceDetails({ info }: { info: PlaceInfo }) {
 }
 
 /**
- * The PSA's data on the searched place: its census populations, details
- * such as its income class, and the places in it, down to barangays.
+ * The PSA's data on the place: its census populations, details such as its
+ * income class, and the places in it, down to barangays.
  */
-export default function PlaceInfoPanel({ location, onClose }: PlaceInfoPanelProps) {
+function PlacePopulation({ location }: { location: LocationOption }) {
   const { data: info, isPending, isError, refetch } = usePlaceInfo(location);
   const label = formatLocationLabel(location);
 
+  if (isPending) {
+    return (
+      <p className="flex flex-1 items-center justify-center gap-2 px-5 text-xs text-pagsubay-slate-600">
+        <Spinner />
+        Loading {label}…
+      </p>
+    );
+  }
+  if (isError) {
+    return (
+      <div className="flex flex-1 flex-col items-center justify-center gap-3 px-5 text-center text-xs text-pagsubay-slate-700">
+        <p>Couldn&apos;t load the PSA data for {label}.</p>
+        <button
+          type="button"
+          onClick={() => void refetch()}
+          className="h-8 rounded-md bg-pagsubay-sky-700 px-4 text-xs font-semibold text-white hover:bg-pagsubay-sky-800"
+        >
+          Try again
+        </button>
+      </div>
+    );
+  }
+  if (!info) {
+    return (
+      <p className="flex flex-1 items-center px-5 text-center text-xs leading-snug text-pagsubay-slate-700">
+        The PSA has no data for {label}. It lists regions, provinces, cities,
+        municipalities and barangays, and this area is none of them.
+      </p>
+    );
+  }
+  return <PlaceDetails info={info} />;
+}
+
+/**
+ * What is known about the searched place, one tab per source: the PSA's
+ * population data, and the soils under it. A tab's data loads when it is
+ * first opened.
+ */
+export default function PlaceInfoPanel({
+  location,
+  onClose,
+  initialTab = "population",
+}: PlaceInfoPanelProps) {
   return (
     <aside
       aria-label="Location details"
-      className="flex h-full min-h-0 w-full flex-col bg-pagsubay-slate-100 lg:w-[330px]"
+      className="flex h-full min-h-0 w-full flex-col bg-pagsubay-slate-100 lg:w-82.5"
     >
       <div className="flex h-15 shrink-0 items-center justify-between border-b border-pagsubay-slate-300 px-5">
         <h2 className="text-base font-bold text-pagsubay-slate-900">
@@ -207,30 +259,25 @@ export default function PlaceInfoPanel({ location, onClose }: PlaceInfoPanelProp
         </button>
       </div>
 
-      {isPending ? (
-        <p className="flex flex-1 items-center justify-center gap-2 px-5 text-xs text-pagsubay-slate-600">
-          <Spinner />
-          Loading {label}…
-        </p>
-      ) : isError ? (
-        <div className="flex flex-1 flex-col items-center justify-center gap-3 px-5 text-center text-xs text-pagsubay-slate-700">
-          <p>Couldn&apos;t load the PSA data for {label}.</p>
-          <button
-            type="button"
-            onClick={() => void refetch()}
-            className="h-8 rounded-md bg-pagsubay-sky-700 px-4 text-xs font-semibold text-white hover:bg-pagsubay-sky-800"
-          >
-            Try again
-          </button>
-        </div>
-      ) : info ? (
-        <PlaceDetails info={info} />
-      ) : (
-        <p className="flex flex-1 items-center px-5 text-center text-xs leading-snug text-pagsubay-slate-700">
-          The PSA has no data for {label}. It lists regions, provinces, cities,
-          municipalities and barangays, and this area is none of them.
-        </p>
-      )}
+      <Tabs defaultValue={initialTab} className="min-h-0 flex-1 gap-0">
+        <TabsList
+          variant="line"
+          className="w-full shrink-0 justify-start gap-5 rounded-none border-b border-pagsubay-slate-300 p-0 px-5 group-data-[orientation=horizontal]/tabs:h-10"
+        >
+          <TabsTrigger value="population" className={TAB_TRIGGER_CLASS}>
+            Population
+          </TabsTrigger>
+          <TabsTrigger value="soil-types" className={TAB_TRIGGER_CLASS}>
+            Soil types
+          </TabsTrigger>
+        </TabsList>
+        <TabsContent value="population" className="flex min-h-0 flex-col">
+          <PlacePopulation location={location} />
+        </TabsContent>
+        <TabsContent value="soil-types" className="flex min-h-0 flex-col">
+          <PlaceSoilTypes location={location} />
+        </TabsContent>
+      </Tabs>
     </aside>
   );
 }

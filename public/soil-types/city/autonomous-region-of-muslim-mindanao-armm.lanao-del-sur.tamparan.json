@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Rugnan clay loam","series":"Rugnan","zone":"Lowlands","group":"clay-loam","percent":53.2}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":53.2}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":53.2}
+  ],
+  "waterPercent": 46.8,
+  "unmappedPercent": 0
+}

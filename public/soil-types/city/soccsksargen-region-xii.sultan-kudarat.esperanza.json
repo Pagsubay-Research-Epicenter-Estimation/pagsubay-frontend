@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":58.5},
+    {"description":"Banga sandy loam","series":"Banga","zone":"Lowlands","group":"sandy-loam","percent":40.1},
+    {"description":"Kudarangan clay","series":"Kudarangan","zone":"Uplands","group":"clay","percent":1.4}
+  ],
+  "groups": [
+    {"group":"mountain","percent":58.5},
+    {"group":"sandy-loam","percent":40.1},
+    {"group":"clay","percent":1.4}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":58.5},
+    {"zone":"Lowlands","percent":40.1},
+    {"zone":"Uplands","percent":1.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

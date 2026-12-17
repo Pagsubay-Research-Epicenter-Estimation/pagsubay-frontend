@@ -1,0 +1,33 @@
+{
+  "soils": [
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":45.2},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":15.9},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":6.4},
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":6.1},
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":5.7},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":3.6},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":3.5},
+    {"description":"San Rafael loam","series":"San Rafael","zone":"Highlands","group":"loam","percent":3.3},
+    {"description":"Maligaya clay","series":"Maligaya","zone":"Lowlands","group":"clay","percent":3},
+    {"description":"Sapian clay","series":"Sapian","zone":"Highlands","group":"clay","percent":2.9},
+    {"description":"Sara clay loam","series":"Sara","zone":"Lowlands","group":"clay-loam","percent":1.9}
+  ],
+  "otherSoils": {"count":7,"percent":2},
+  "groups": [
+    {"group":"clay-loam","percent":56.8},
+    {"group":"mountain","percent":15.9},
+    {"group":"clay","percent":15.8},
+    {"group":"wet","percent":6.4},
+    {"group":"loam","percent":3.5},
+    {"group":"other","percent":0.7},
+    {"group":"sandy-loam","percent":0.3},
+    {"group":"sand","percent":0.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":73.8},
+    {"zone":"Lowlands","percent":22.2},
+    {"zone":"Uplands","percent":3.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.4
+}

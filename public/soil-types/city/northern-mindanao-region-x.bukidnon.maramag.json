@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Adtuyon clay","series":"Adtuyon","zone":"Uplands","group":"clay","percent":69.8},
+    {"description":"La Castellana clay loam","series":"La Castellana","zone":"Uplands","group":"clay-loam","percent":10.2},
+    {"description":"Adtuyon clay stony phase","series":"Adtuyon","zone":"Uplands","group":"clay","percent":7.7},
+    {"description":"Macolod clay","series":"Macolod","zone":"Highlands","group":"clay","percent":7.1},
+    {"description":"Maapag clay","series":"Maapag","zone":"Lowlands","group":"clay","percent":3.5},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":1.7}
+  ],
+  "groups": [
+    {"group":"clay","percent":88.1},
+    {"group":"clay-loam","percent":10.2},
+    {"group":"loam","percent":1.7}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":87.7},
+    {"zone":"Highlands","percent":7.1},
+    {"zone":"Lowlands","percent":5.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

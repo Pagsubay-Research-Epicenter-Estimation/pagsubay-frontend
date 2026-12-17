@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Macolod clay loam (steep phase)","series":"Macolod","zone":"Highlands","group":"clay-loam","percent":70}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":70}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":70}
+  ],
+  "waterPercent": 30,
+  "unmappedPercent": 0
+}

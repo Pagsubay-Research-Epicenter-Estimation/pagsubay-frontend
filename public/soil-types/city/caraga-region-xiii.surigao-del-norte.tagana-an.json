@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Sison clay loam","series":"Sison","zone":"Highlands","group":"clay-loam","percent":36.5},
+    {"description":"Malimono clay loam","series":"Malimono","zone":"Highlands","group":"clay-loam","percent":13.9},
+    {"description":"Surigao clay loam","series":"Surigao","zone":"Highlands","group":"clay-loam","percent":12.1},
+    {"description":"Anao-aon silty clay","series":"Anao-aon","zone":"Lowlands","group":"clay","percent":9.9},
+    {"description":"Kabatohan loam","series":"Kabatohan","zone":"Highlands","group":"loam","percent":2.1},
+    {"description":"Rock land","series":"Rock land","zone":"Uplands","group":"mountain","percent":1.6}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"clay-loam","percent":62.4},
+    {"group":"clay","percent":9.9},
+    {"group":"loam","percent":2.1},
+    {"group":"mountain","percent":1.6},
+    {"group":"sandy-loam","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":64.6},
+    {"zone":"Lowlands","percent":9.9},
+    {"zone":"Uplands","percent":1.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 23.9
+}

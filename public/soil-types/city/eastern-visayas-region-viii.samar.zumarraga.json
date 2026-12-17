@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Tacloban clay loam","series":"Tacloban","zone":"Highlands","group":"clay-loam","percent":78.7},
+    {"description":"Ubay clay loam","series":"Ubay","zone":"Uplands","group":"clay-loam","percent":3}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":81.7}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":78.7},
+    {"zone":"Uplands","percent":3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 18.3
+}

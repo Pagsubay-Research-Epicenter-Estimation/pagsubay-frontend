@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Guimbalaon clay","series":"Guimbalaon","zone":"Uplands","group":"clay","percent":41.3},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":29.3},
+    {"description":"Umingan clay loam","series":"Umingan","zone":"Lowlands","group":"clay-loam","percent":11.7},
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":11.1},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":5.4}
+  ],
+  "groups": [
+    {"group":"clay","percent":52.5},
+    {"group":"mountain","percent":29.3},
+    {"group":"clay-loam","percent":11.7},
+    {"group":"sand","percent":5.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":41.3},
+    {"zone":"Highlands","percent":40.4},
+    {"zone":"Lowlands","percent":17.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.1
+}

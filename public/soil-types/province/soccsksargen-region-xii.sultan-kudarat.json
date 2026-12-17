@@ -1,0 +1,31 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":71},
+    {"description":"Banga sandy loam","series":"Banga","zone":"Lowlands","group":"sandy-loam","percent":12},
+    {"description":"Umingan silt loam","series":"Umingan","zone":"Lowlands","group":"loam","percent":3.6},
+    {"description":"Lutayan sandy loam","series":"Lutayan","zone":"Lowlands","group":"sandy-loam","percent":3.6},
+    {"description":"Timaga clay loam","series":"Timaga","zone":"Uplands","group":"clay-loam","percent":3.1},
+    {"description":"Kudarangan clay","series":"Kudarangan","zone":"Uplands","group":"clay","percent":2.1},
+    {"description":"Tupi fine sandy loam","series":"Tupi","zone":"Uplands","group":"sandy-loam","percent":1.9},
+    {"description":"Dadiangas loamy sand","series":"Dadiangas","zone":"Lowlands","group":"sand","percent":0.7},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":0.6},
+    {"description":"San Manuel silty clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":0.6}
+  ],
+  "otherSoils": {"count":4,"percent":0.8},
+  "groups": [
+    {"group":"mountain","percent":71.2},
+    {"group":"sandy-loam","percent":17.4},
+    {"group":"clay-loam","percent":4.4},
+    {"group":"loam","percent":3.7},
+    {"group":"clay","percent":2.1},
+    {"group":"sand","percent":0.7},
+    {"group":"wet","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":71.2},
+    {"zone":"Lowlands","percent":21.6},
+    {"zone":"Uplands","percent":7.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

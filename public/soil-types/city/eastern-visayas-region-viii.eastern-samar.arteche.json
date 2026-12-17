@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Catbalogan clay loam","series":"Catbalogan","zone":"Highlands","group":"clay-loam","percent":87.3},
+    {"description":"Quingua clay","series":"Quingua","zone":"Lowlands","group":"clay","percent":11.5}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":87.3},
+    {"group":"clay","percent":11.5}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":87.3},
+    {"zone":"Lowlands","percent":11.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.1
+}

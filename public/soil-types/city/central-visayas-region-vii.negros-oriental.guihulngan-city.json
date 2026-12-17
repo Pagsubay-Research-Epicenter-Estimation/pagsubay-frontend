@@ -1,0 +1,26 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":58.3},
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":33},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":2.6},
+    {"description":"Lugo clay","series":"Lugo","zone":"Uplands","group":"clay","percent":2.3},
+    {"description":"Isabela clay","series":"Isabela","zone":"Lowlands","group":"clay","percent":2.1},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":0.7}
+  ],
+  "otherSoils": {"count":5,"percent":0.9},
+  "groups": [
+    {"group":"mountain","percent":58.3},
+    {"group":"clay","percent":41.1},
+    {"group":"loam","percent":0.3},
+    {"group":"clay-loam","percent":0.1},
+    {"group":"wet","percent":0.1},
+    {"group":"sand","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":58.5},
+    {"zone":"Uplands","percent":38.7},
+    {"zone":"Lowlands","percent":2.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

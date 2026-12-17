@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Bolinao clay loam","series":"Bolinao","zone":"Uplands","group":"clay-loam","percent":59.8},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":14.6},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":10.9},
+    {"description":"Kidapawan loam","series":"Kidapawan","zone":"Uplands","group":"loam","percent":7.7}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":59.8},
+    {"group":"wet","percent":14.6},
+    {"group":"mountain","percent":10.9},
+    {"group":"loam","percent":7.7}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":67.5},
+    {"zone":"Lowlands","percent":14.6},
+    {"zone":"Highlands","percent":10.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 7
+}

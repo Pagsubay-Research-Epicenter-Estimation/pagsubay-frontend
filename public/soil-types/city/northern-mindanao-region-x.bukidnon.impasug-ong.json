@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":77.8},
+    {"description":"Rough broken land","series":"Rough broken land","zone":"Highlands","group":"mountain","percent":12.6},
+    {"description":"Adtuyon clay","series":"Adtuyon","zone":"Uplands","group":"clay","percent":9.4}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"mountain","percent":90.4},
+    {"group":"clay","percent":9.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":90.6},
+    {"zone":"Uplands","percent":9.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

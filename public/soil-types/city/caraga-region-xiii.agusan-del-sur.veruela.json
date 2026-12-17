@@ -1,0 +1,24 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":38},
+    {"description":"Camasan sandy clay loam","series":"Camansa","zone":"Highlands","group":"clay-loam","percent":20.9},
+    {"description":"Butuan loam","series":"Butuan","zone":"Lowlands","group":"loam","percent":16.3},
+    {"description":"Camansa sandy loam","series":"Camansa","zone":"Highlands","group":"sandy-loam","percent":9.7},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":8.8},
+    {"description":"Cabangan clay","series":"Cabangan","zone":"Lowlands","group":"clay","percent":6.4}
+  ],
+  "groups": [
+    {"group":"mountain","percent":38},
+    {"group":"clay-loam","percent":20.9},
+    {"group":"loam","percent":16.3},
+    {"group":"sandy-loam","percent":9.7},
+    {"group":"wet","percent":8.8},
+    {"group":"clay","percent":6.4}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":68.5},
+    {"zone":"Lowlands","percent":31.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

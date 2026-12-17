@@ -1,0 +1,24 @@
+{
+  "soils": [
+    {"description":"Bantay loam","series":"Bantay","zone":"Uplands","group":"loam","percent":73.8},
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":10.7},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":6},
+    {"description":"Bantay clay loam","series":"Bantay","zone":"Uplands","group":"clay-loam","percent":5.2},
+    {"description":"San Manuel sandy clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":1.9},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":1.2}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"loam","percent":74.3},
+    {"group":"clay-loam","percent":13.1},
+    {"group":"clay","percent":10.7},
+    {"group":"mountain","percent":1.2}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":79},
+    {"zone":"Lowlands","percent":19},
+    {"zone":"Highlands","percent":1.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.8
+}

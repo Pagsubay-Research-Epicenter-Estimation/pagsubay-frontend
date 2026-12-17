@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Sta. Rita clay","series":"Sta. Rita","zone":"Lowlands","group":"clay","percent":70.4},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":12.4},
+    {"description":"Umingan clay","series":"Umingan","zone":"Lowlands","group":"clay","percent":7.2},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":6.1}
+  ],
+  "groups": [
+    {"group":"clay","percent":77.6},
+    {"group":"wet","percent":12.4},
+    {"group":"sand","percent":6.1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":96.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.9
+}

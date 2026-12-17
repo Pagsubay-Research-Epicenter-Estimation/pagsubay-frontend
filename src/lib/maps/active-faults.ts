@@ -16,6 +16,13 @@ export const ACTIVE_FAULTS_ATTRIBUTION =
 /** An invisible, wider copy of the fault lines, so that they are easy to click. */
 export const ACTIVE_FAULTS_CLICK_LAYER = "active-faults-click-area";
 
+/** Every MapLibre layer of the Active faults layer. */
+export const ACTIVE_FAULTS_LAYERS = [
+  "active-faults-casing",
+  "active-faults",
+  ACTIVE_FAULTS_CLICK_LAYER,
+];
+
 /** Draws the faults as red lines, as on PHIVOLCS's fault maps, beneath the layer given. */
 export function addActiveFaultLayers(map: MapLibreMap, beforeLayerId?: string) {
   map.addSource("active-faults", {
@@ -26,6 +33,22 @@ export function addActiveFaultLayers(map: MapLibreMap, beforeLayerId?: string) {
     attribution: ACTIVE_FAULTS_ATTRIBUTION,
   });
 
+  // A white edge 1 px wide on both sides of the line below: the red is about
+  // as dark as the population and soil colours, and would sink into them.
+  map.addLayer(
+    {
+      id: "active-faults-casing",
+      type: "line",
+      source: "active-faults",
+      layout: { "line-cap": "round", "line-join": "round" },
+      paint: {
+        "line-color": "#ffffff",
+        "line-opacity": 0.9,
+        "line-width": ["interpolate", ["linear"], ["zoom"], 5, 3.25, 9, 4, 13, 5.5],
+      },
+    },
+    beforeLayerId,
+  );
   map.addLayer(
     {
       id: "active-faults",

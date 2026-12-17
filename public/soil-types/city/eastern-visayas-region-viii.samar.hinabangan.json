@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":69.3},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":18.1},
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":7.5},
+    {"description":"Catbalogan clay loam","series":"Catbalogan","zone":"Highlands","group":"clay-loam","percent":3.9},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1.1}
+  ],
+  "groups": [
+    {"group":"mountain","percent":69.3},
+    {"group":"clay","percent":25.6},
+    {"group":"clay-loam","percent":3.9},
+    {"group":"wet","percent":1.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":80.7},
+    {"zone":"Uplands","percent":18.1},
+    {"zone":"Lowlands","percent":1.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.1
+}

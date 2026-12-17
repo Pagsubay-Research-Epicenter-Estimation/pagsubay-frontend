@@ -1,0 +1,30 @@
+{
+  "soils": [
+    {"description":"Toran silty clay","series":"Toran","zone":"Lowlands","group":"clay","percent":23.3},
+    {"description":"San Fernando clay","series":"San Fernando","zone":"Lowlands","group":"clay","percent":6.2},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":5.3},
+    {"description":"Bantay clay loam","series":"Bantay","zone":"Uplands","group":"clay-loam","percent":5.2},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":4.4},
+    {"description":"Alaminos loam","series":"Alaminos","zone":"Uplands","group":"loam","percent":3.7},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":2.8},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":2.7},
+    {"description":"San Manuel sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":2.1},
+    {"description":"Buguey loamy sand","series":"Buguey","zone":"Lowlands","group":"sand","percent":1.4},
+    {"description":"Zaragosa clay","series":"Zaragosa","zone":"Lowlands","group":"clay","percent":0.6}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"clay","percent":30.1},
+    {"group":"clay-loam","percent":10},
+    {"group":"loam","percent":6.5},
+    {"group":"wet","percent":5.3},
+    {"group":"sand","percent":4.1},
+    {"group":"sandy-loam","percent":2.1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":48.9},
+    {"zone":"Uplands","percent":9.3}
+  ],
+  "waterPercent": 1,
+  "unmappedPercent": 40.8
+}

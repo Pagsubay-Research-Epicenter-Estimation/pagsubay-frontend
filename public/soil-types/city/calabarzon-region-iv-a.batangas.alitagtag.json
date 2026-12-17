@@ -1,0 +1,14 @@
+{
+  "soils": [
+    {"description":"Ibaan loam","series":"Ibaan","zone":"Uplands","group":"loam","percent":96.3},
+    {"description":"Ibaan loam (gravelly phase)","series":"Ibaan","zone":"Uplands","group":"loam","percent":1.8}
+  ],
+  "groups": [
+    {"group":"loam","percent":98.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":98.1}
+  ],
+  "waterPercent": 1.9,
+  "unmappedPercent": 0
+}

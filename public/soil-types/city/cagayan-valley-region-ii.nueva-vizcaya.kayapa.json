@@ -1,0 +1,26 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":36.7},
+    {"description":"Guimbalaon–Annam complex","series":"Guimbalaon","zone":"Uplands","group":"other","percent":35.1},
+    {"description":"Sevilla clay loam","series":"Sevilla","zone":"Uplands","group":"clay-loam","percent":11.2},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":7.9},
+    {"description":"Guimbalaon clay loam","series":"Guimbalaon","zone":"Uplands","group":"clay-loam","percent":4.1},
+    {"description":"Sibul clay","series":"Sibul","zone":"Uplands","group":"clay","percent":3.4},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":1}
+  ],
+  "otherSoils": {"count":2,"percent":0.4},
+  "groups": [
+    {"group":"mountain","percent":36.7},
+    {"group":"other","percent":35.1},
+    {"group":"clay-loam","percent":23.7},
+    {"group":"clay","percent":3.4},
+    {"group":"loam","percent":1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":62.2},
+    {"zone":"Highlands","percent":36.7},
+    {"zone":"Lowlands","percent":1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

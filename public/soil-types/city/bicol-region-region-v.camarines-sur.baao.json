@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Tigaon clay","series":"Tigaon","zone":"Highlands","group":"clay","percent":49.9},
+    {"description":"Pili loam","series":"Pili","zone":"Lowlands","group":"loam","percent":30.7},
+    {"description":"Macolod sandy loam","series":"Macolod","zone":"Highlands","group":"sandy-loam","percent":11},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":4.5},
+    {"description":"Umingan silt loam","series":"Umingan","zone":"Lowlands","group":"loam","percent":3.8}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"clay","percent":54.5},
+    {"group":"loam","percent":34.5},
+    {"group":"sandy-loam","percent":11}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":60.9},
+    {"zone":"Lowlands","percent":34.6},
+    {"zone":"Uplands","percent":4.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

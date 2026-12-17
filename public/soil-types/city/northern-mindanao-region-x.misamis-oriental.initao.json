@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":49.4},
+    {"description":"Lourdes clay loam","series":"Lourdes","zone":"Highlands","group":"clay-loam","percent":30.4},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":12.5},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":4.5},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":3.2}
+  ],
+  "groups": [
+    {"group":"clay","percent":53.9},
+    {"group":"clay-loam","percent":30.4},
+    {"group":"mountain","percent":12.5},
+    {"group":"loam","percent":3.2}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":53.9},
+    {"zone":"Highlands","percent":42.9},
+    {"zone":"Lowlands","percent":3.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

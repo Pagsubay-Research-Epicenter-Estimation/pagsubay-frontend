@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":66},
+    {"description":"Ubay clay","series":"Ubay","zone":"Uplands","group":"clay","percent":22},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":12}
+  ],
+  "groups": [
+    {"group":"clay","percent":88},
+    {"group":"mountain","percent":12}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":88},
+    {"zone":"Highlands","percent":12}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

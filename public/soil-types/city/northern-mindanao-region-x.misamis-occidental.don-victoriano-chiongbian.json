@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":72.1},
+    {"description":"Adtuyon loam","series":"Adtuyon","zone":"Uplands","group":"loam","percent":17.8},
+    {"description":"Castilla clay loam","series":"Castilla","zone":"Uplands","group":"clay-loam","percent":9.6}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"mountain","percent":72.1},
+    {"group":"loam","percent":17.8},
+    {"group":"clay-loam","percent":9.6},
+    {"group":"clay","percent":0.4}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":72.1},
+    {"zone":"Uplands","percent":27.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

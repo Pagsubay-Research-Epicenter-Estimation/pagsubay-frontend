@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":90},
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":7.9},
+    {"description":"Bolinao clay loam","series":"Bolinao","zone":"Uplands","group":"clay-loam","percent":2.1}
+  ],
+  "groups": [
+    {"group":"mountain","percent":90},
+    {"group":"clay-loam","percent":10}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":97.9},
+    {"zone":"Uplands","percent":2.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

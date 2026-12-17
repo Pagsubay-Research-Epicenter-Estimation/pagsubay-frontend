@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":59.4},
+    {"description":"Jasaan clay","series":"Jasaan","zone":"Uplands","group":"clay","percent":36.6},
+    {"description":"Camiguin clay","series":"Camiguin","zone":"Highlands","group":"clay","percent":3.1}
+  ],
+  "otherSoils": {"count":2,"percent":0.9},
+  "groups": [
+    {"group":"mountain","percent":59.8},
+    {"group":"clay","percent":39.7},
+    {"group":"clay-loam","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":62.9},
+    {"zone":"Uplands","percent":37.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

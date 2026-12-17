@@ -1,0 +1,24 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":77.2},
+    {"description":"Bantay clay loam","series":"Bantay","zone":"Uplands","group":"clay-loam","percent":10.5},
+    {"description":"Carig clay loam","series":"Carig","zone":"Highlands","group":"clay-loam","percent":5.5},
+    {"description":"Isabela clay","series":"Isabela","zone":"Lowlands","group":"clay","percent":4.5},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":1.1},
+    {"description":"Sta. Rita clay loam","series":"Sta. Rita","zone":"Lowlands","group":"clay-loam","percent":0.8}
+  ],
+  "otherSoils": {"count":2,"percent":0.2},
+  "groups": [
+    {"group":"mountain","percent":77.2},
+    {"group":"clay-loam","percent":16.8},
+    {"group":"clay","percent":4.5},
+    {"group":"loam","percent":1.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":82.8},
+    {"zone":"Uplands","percent":10.5},
+    {"zone":"Lowlands","percent":6.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.2
+}

@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Macolod clay","series":"Macolod","zone":"Highlands","group":"clay","percent":68.1},
+    {"description":"Kidapawan clay loam","series":"Kidapawan","zone":"Uplands","group":"clay-loam","percent":18.7},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":6.7},
+    {"description":"La Castellana clay loam","series":"La Castellana","zone":"Uplands","group":"clay-loam","percent":4.1},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":2.3}
+  ],
+  "groups": [
+    {"group":"clay","percent":70.4},
+    {"group":"clay-loam","percent":22.8},
+    {"group":"mountain","percent":6.7}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":74.9},
+    {"zone":"Uplands","percent":25.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

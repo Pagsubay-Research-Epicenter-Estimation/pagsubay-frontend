@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Makato clay","series":"Makato","zone":"Lowlands","group":"clay","percent":58.8},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":27.5},
+    {"description":"Umingan sandy loam","series":"Umingan","zone":"Lowlands","group":"sandy-loam","percent":6.3},
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":4.4},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":2.9}
+  ],
+  "groups": [
+    {"group":"clay","percent":58.8},
+    {"group":"clay-loam","percent":32},
+    {"group":"sandy-loam","percent":6.3},
+    {"group":"sand","percent":2.9}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":95.6},
+    {"zone":"Highlands","percent":4.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

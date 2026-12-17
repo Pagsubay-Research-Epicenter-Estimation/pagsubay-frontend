@@ -1,0 +1,31 @@
+{
+  "soils": [
+    {"description":"Matho clay","series":"Matho","zone":"Uplands","group":"clay","percent":27.6},
+    {"description":"Bolinao clay loam","series":"Bolinao","zone":"Uplands","group":"clay-loam","percent":21.3},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":13.4},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":9.4},
+    {"description":"Kabatohan loam","series":"Kabatohan","zone":"Highlands","group":"loam","percent":8.2},
+    {"description":"Camansa clay","series":"Camansa","zone":"Highlands","group":"clay","percent":4.6},
+    {"description":"Malalag loam","series":"Malalag","zone":"Uplands","group":"loam","percent":4.2},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":3.9},
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":1.6},
+    {"description":"Butuan clay","series":"Butuan","zone":"Lowlands","group":"clay","percent":1},
+    {"description":"Guadalupe clay","series":"Guadalupe","zone":"Uplands","group":"clay","percent":0.6}
+  ],
+  "otherSoils": {"count":3,"percent":0.8},
+  "groups": [
+    {"group":"clay","percent":35.4},
+    {"group":"loam","percent":22},
+    {"group":"clay-loam","percent":21.4},
+    {"group":"mountain","percent":13.4},
+    {"group":"wet","percent":3.9},
+    {"group":"sand","percent":0.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":53.8},
+    {"zone":"Highlands","percent":26.4},
+    {"zone":"Lowlands","percent":16.4}
+  ],
+  "waterPercent": 0.2,
+  "unmappedPercent": 3.3
+}

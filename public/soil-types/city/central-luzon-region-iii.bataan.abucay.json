@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":47.5},
+    {"description":"Antipolo soils (undifferentiated)","series":"Antipolo","zone":"Highlands","group":"other","percent":35},
+    {"description":"Pilar silt loam","series":"Pilar","zone":"Lowlands","group":"loam","percent":8.7},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":5.6},
+    {"description":"La Paz fine sand","series":"La Paz","zone":"Lowlands","group":"sand","percent":2},
+    {"description":"San Manuel fine sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":1.2}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"clay","percent":47.5},
+    {"group":"other","percent":35},
+    {"group":"loam","percent":8.7},
+    {"group":"wet","percent":5.6},
+    {"group":"sand","percent":2},
+    {"group":"sandy-loam","percent":1.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":82.5},
+    {"zone":"Lowlands","percent":17.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

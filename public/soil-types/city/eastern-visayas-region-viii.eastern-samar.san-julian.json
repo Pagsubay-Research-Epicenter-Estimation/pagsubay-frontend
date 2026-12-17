@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Catbalogan clay loam","series":"Catbalogan","zone":"Highlands","group":"clay-loam","percent":55.6},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":22.7},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":7.7},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":5.3},
+    {"description":"Maydolong silt loam","series":"Maydolong","zone":"Lowlands","group":"loam","percent":3.5},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1.2}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"clay-loam","percent":60.9},
+    {"group":"mountain","percent":22.7},
+    {"group":"clay","percent":7.7},
+    {"group":"loam","percent":3.6},
+    {"group":"wet","percent":1.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":78.3},
+    {"zone":"Lowlands","percent":10.2},
+    {"zone":"Uplands","percent":7.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.9
+}

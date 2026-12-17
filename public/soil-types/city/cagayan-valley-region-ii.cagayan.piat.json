@@ -1,0 +1,26 @@
+{
+  "soils": [
+    {"description":"Bago sandy clay loam","series":"Bago","zone":"Lowlands","group":"clay-loam","percent":73.9},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":17.5},
+    {"description":"Ilagan sandy loam (eroded phase)","series":"Ilagan","zone":"Highlands","group":"sandy-loam","percent":3.2},
+    {"description":"San Juan sandy clay loam","series":"San Juan","zone":"Uplands","group":"clay-loam","percent":2.7},
+    {"description":"Isabela clay","series":"Isabela","zone":"Lowlands","group":"clay","percent":2},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":0.5}
+  ],
+  "otherSoils": {"count":2,"percent":0.2},
+  "groups": [
+    {"group":"clay-loam","percent":76.6},
+    {"group":"loam","percent":17.5},
+    {"group":"sandy-loam","percent":3.2},
+    {"group":"clay","percent":2},
+    {"group":"wet","percent":0.5},
+    {"group":"mountain","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":93.9},
+    {"zone":"Highlands","percent":3.3},
+    {"zone":"Uplands","percent":2.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Tamontaka clay","series":"Tamontaka","zone":"Lowlands","group":"clay","percent":25.7},
+    {"description":"Kudarangan clay","series":"Kudarangan","zone":"Uplands","group":"clay","percent":19.9},
+    {"description":"Balut clay loam","series":"Balut","zone":"Highlands","group":"clay-loam","percent":17.3},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":9.4},
+    {"description":"San Manuel silty clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":6.5},
+    {"description":"Parang clay loam","series":"Parang","zone":"Uplands","group":"clay-loam","percent":2.7}
+  ],
+  "groups": [
+    {"group":"clay","percent":45.5},
+    {"group":"clay-loam","percent":26.5},
+    {"group":"mountain","percent":9.4}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":32.2},
+    {"zone":"Highlands","percent":26.7},
+    {"zone":"Uplands","percent":22.6}
+  ],
+  "waterPercent": 18.5,
+  "unmappedPercent": 0
+}

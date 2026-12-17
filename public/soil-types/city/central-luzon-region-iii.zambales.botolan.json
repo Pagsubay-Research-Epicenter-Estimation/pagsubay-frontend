@@ -1,0 +1,29 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":52.4},
+    {"description":"Angeles sand","series":"Angeles","zone":"Lowlands","group":"sand","percent":18.6},
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":14},
+    {"description":"Villar sandy loam","series":"Villar","zone":"Uplands","group":"sandy-loam","percent":6.6},
+    {"description":"Tarlac soils","series":"Tarlac","zone":"Uplands","group":"other","percent":2.6},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":2},
+    {"description":"Bancal clay","series":"Bancal","zone":"Lowlands","group":"clay","percent":1.5},
+    {"description":"Cabangan clay loam","series":"Cabangan","zone":"Lowlands","group":"clay-loam","percent":0.8},
+    {"description":"Cabangan sandy loam","series":"Cabangan","zone":"Lowlands","group":"sandy-loam","percent":0.6}
+  ],
+  "otherSoils": {"count":2,"percent":0.4},
+  "groups": [
+    {"group":"mountain","percent":52.4},
+    {"group":"sand","percent":20.6},
+    {"group":"clay","percent":15.5},
+    {"group":"sandy-loam","percent":7.1},
+    {"group":"other","percent":3},
+    {"group":"clay-loam","percent":0.8}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":66.4},
+    {"zone":"Lowlands","percent":23.9},
+    {"zone":"Uplands","percent":9.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.5
+}

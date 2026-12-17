@@ -1,0 +1,29 @@
+{
+  "soils": [
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":25.6},
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":18.7},
+    {"description":"Guimbalaon clay","series":"Guimbalaon","zone":"Uplands","group":"clay","percent":15.8},
+    {"description":"Manapla loam","series":"Manapla","zone":"Uplands","group":"loam","percent":14.8},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":8.6},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":4.2},
+    {"description":"La Castellana clay loam","series":"La Castellana","zone":"Uplands","group":"clay-loam","percent":4.1},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":2.5},
+    {"description":"Faraon sandy loam","series":"Faraon","zone":"Uplands","group":"sandy-loam","percent":2.5},
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":1.5},
+    {"description":"Isabela clay","series":"Isabela","zone":"Lowlands","group":"clay","percent":0.8}
+  ],
+  "groups": [
+    {"group":"clay","percent":66.7},
+    {"group":"loam","percent":17.3},
+    {"group":"wet","percent":8.6},
+    {"group":"clay-loam","percent":4.1},
+    {"group":"sandy-loam","percent":2.5}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":85.7},
+    {"zone":"Lowlands","percent":11.9},
+    {"zone":"Highlands","percent":1.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.9
+}

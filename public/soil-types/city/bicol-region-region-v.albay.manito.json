@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":96.3}
+  ],
+  "otherSoils": {"count":1,"percent":0.5},
+  "groups": [
+    {"group":"clay-loam","percent":96.3},
+    {"group":"clay","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":96.3},
+    {"zone":"Highlands","percent":0.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.2
+}

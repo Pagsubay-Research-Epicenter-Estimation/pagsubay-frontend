@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":37.5},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":26.8},
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":18.1},
+    {"description":"Maligaya clay","series":"Maligaya","zone":"Lowlands","group":"clay","percent":6.5},
+    {"description":"Sara clay loam","series":"Sara","zone":"Lowlands","group":"clay-loam","percent":3.4},
+    {"description":"San Rafael loam","series":"San Rafael","zone":"Highlands","group":"loam","percent":3.1},
+    {"description":"Luisiana loam","series":"Luisiana","zone":"Highlands","group":"loam","percent":2.3},
+    {"description":"Alimodian–Barotac complex","series":"Alimodian","zone":"Highlands","group":"other","percent":2.2}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":59.1},
+    {"group":"clay","percent":33.3},
+    {"group":"loam","percent":5.4},
+    {"group":"other","percent":2.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":63.2},
+    {"zone":"Uplands","percent":26.8},
+    {"zone":"Lowlands","percent":9.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

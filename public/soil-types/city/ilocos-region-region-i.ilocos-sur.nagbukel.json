@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Bauang clay","series":"Bauang","zone":"Highlands","group":"clay","percent":87.9},
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":12.1}
+  ],
+  "groups": [
+    {"group":"clay","percent":100}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":87.9},
+    {"zone":"Lowlands","percent":12.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

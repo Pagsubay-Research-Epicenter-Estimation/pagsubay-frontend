@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Angeles sand","series":"Angeles","zone":"Lowlands","group":"sand","percent":47},
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":18.4},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":18.2},
+    {"description":"Angeles sandy loam","series":"Angeles","zone":"Lowlands","group":"sandy-loam","percent":13.1},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":3.4}
+  ],
+  "groups": [
+    {"group":"sand","percent":47},
+    {"group":"clay","percent":18.4},
+    {"group":"loam","percent":18.2},
+    {"group":"sandy-loam","percent":13.1},
+    {"group":"mountain","percent":3.4}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":78.3},
+    {"zone":"Highlands","percent":21.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

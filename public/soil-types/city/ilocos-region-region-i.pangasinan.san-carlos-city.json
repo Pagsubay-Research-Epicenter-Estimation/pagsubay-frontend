@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":81.4},
+    {"description":"San Manuel fine sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":16.7},
+    {"description":"San Manuel sand","series":"San Manuel","zone":"Lowlands","group":"sand","percent":1.9}
+  ],
+  "groups": [
+    {"group":"loam","percent":81.4},
+    {"group":"sandy-loam","percent":16.7},
+    {"group":"sand","percent":1.9}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

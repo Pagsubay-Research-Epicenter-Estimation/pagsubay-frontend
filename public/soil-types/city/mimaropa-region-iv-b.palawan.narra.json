@@ -1,0 +1,24 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":53.6},
+    {"description":"Brooke's clay","series":"Brookes","zone":"Lowlands","group":"clay","percent":31.7},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":9.1},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":2},
+    {"description":"Tapul clay loam","series":"Tapul","zone":"Uplands","group":"clay-loam","percent":1.4},
+    {"description":"Brooke's clay loam","series":"Brookes","zone":"Lowlands","group":"clay-loam","percent":1.3}
+  ],
+  "otherSoils": {"count":2,"percent":0.4},
+  "groups": [
+    {"group":"mountain","percent":53.6},
+    {"group":"clay","percent":32.1},
+    {"group":"clay-loam","percent":11.8},
+    {"group":"wet","percent":2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":53.6},
+    {"zone":"Lowlands","percent":44.4},
+    {"zone":"Uplands","percent":1.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.5
+}

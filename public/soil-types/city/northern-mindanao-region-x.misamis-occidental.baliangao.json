@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Guimbalaon clay loam","series":"Guimbalaon","zone":"Uplands","group":"clay-loam","percent":35.3},
+    {"description":"Baliangao clay loam","series":"Baliangao","zone":"Uplands","group":"clay-loam","percent":26.8},
+    {"description":"Mabini sandy clay loam","series":"Mabini","zone":"Lowlands","group":"clay-loam","percent":11.7},
+    {"description":"Castilla clay loam","series":"Castilla","zone":"Uplands","group":"clay-loam","percent":10.6},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":4}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":84.4},
+    {"group":"wet","percent":4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":72.7},
+    {"zone":"Lowlands","percent":15.7}
+  ],
+  "waterPercent": 1,
+  "unmappedPercent": 10.6
+}

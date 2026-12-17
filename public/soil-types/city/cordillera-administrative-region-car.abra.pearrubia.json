@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Rough stony land","series":"Rough stony land","zone":"Highlands","group":"mountain","percent":47.6},
+    {"description":"Sevilla sandy clay loam","series":"Sevilla","zone":"Uplands","group":"clay-loam","percent":18.8},
+    {"description":"Cervantes sandy clay loam","series":"Cervantes","zone":"Highlands","group":"clay-loam","percent":18.1},
+    {"description":"San Manuel sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":5.4},
+    {"description":"Bauang clay loam","series":"Bauang","zone":"Highlands","group":"clay-loam","percent":5.2},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":3.4},
+    {"description":"Bantay sandy loam","series":"Bantay","zone":"Uplands","group":"sandy-loam","percent":1.6}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"mountain","percent":51},
+    {"group":"clay-loam","percent":42},
+    {"group":"sandy-loam","percent":6.9},
+    {"group":"clay","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":74.2},
+    {"zone":"Uplands","percent":20.4},
+    {"zone":"Lowlands","percent":5.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

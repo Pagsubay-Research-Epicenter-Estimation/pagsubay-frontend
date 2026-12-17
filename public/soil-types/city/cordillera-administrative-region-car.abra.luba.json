@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Cervantes sandy clay loam","series":"Cervantes","zone":"Highlands","group":"clay-loam","percent":41},
+    {"description":"Sevilla clay","series":"Sevilla","zone":"Uplands","group":"clay","percent":28.1},
+    {"description":"Rough stony land","series":"Rough stony land","zone":"Highlands","group":"mountain","percent":14},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":13.5},
+    {"description":"Bituin clay","series":"Bituin","zone":"Highlands","group":"clay","percent":3.3}
+  ],
+  "otherSoils": {"count":1,"percent":0.2},
+  "groups": [
+    {"group":"clay","percent":44.9},
+    {"group":"clay-loam","percent":41.1},
+    {"group":"mountain","percent":14}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":58.3},
+    {"zone":"Uplands","percent":41.6},
+    {"zone":"Lowlands","percent":0.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

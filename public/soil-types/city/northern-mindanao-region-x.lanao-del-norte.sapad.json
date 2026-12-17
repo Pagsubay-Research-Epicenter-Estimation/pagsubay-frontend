@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Caromatan loam","series":"Caromatan","zone":"Uplands","group":"loam","percent":49.3},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":25.5},
+    {"description":"Kapatagan clay","series":"Kapatagan","zone":"Uplands","group":"clay","percent":15.5},
+    {"description":"Camansa clay","series":"Camansa","zone":"Highlands","group":"clay","percent":9.7}
+  ],
+  "groups": [
+    {"group":"loam","percent":74.8},
+    {"group":"clay","percent":25.2}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":64.8},
+    {"zone":"Lowlands","percent":25.5},
+    {"zone":"Highlands","percent":9.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

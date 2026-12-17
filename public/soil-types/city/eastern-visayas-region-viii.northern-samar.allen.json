@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"La Castellana clay loam","series":"La Castellana","zone":"Uplands","group":"clay-loam","percent":68.6},
+    {"description":"Libertad clay","series":"Libertad","zone":"Highlands","group":"clay","percent":18.8},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":6},
+    {"description":"Bigaa loam","series":"Bigaa","zone":"Lowlands","group":"loam","percent":3.3}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":68.6},
+    {"group":"clay","percent":18.8},
+    {"group":"sand","percent":6},
+    {"group":"loam","percent":3.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":68.6},
+    {"zone":"Highlands","percent":18.8},
+    {"zone":"Lowlands","percent":9.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.3
+}

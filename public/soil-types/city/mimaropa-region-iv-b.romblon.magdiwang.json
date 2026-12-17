@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Lonos sandy loam","series":"Lonos","zone":"Uplands","group":"sandy-loam","percent":32.7},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":27.4},
+    {"description":"Tupi loam","series":"Tupi","zone":"Uplands","group":"loam","percent":24.1},
+    {"description":"Laylay sandy clay loam","series":"Laylay","zone":"Lowlands","group":"clay-loam","percent":13.8},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":32.7},
+    {"group":"mountain","percent":27.4},
+    {"group":"loam","percent":24.1},
+    {"group":"clay-loam","percent":13.8},
+    {"group":"wet","percent":1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":56.8},
+    {"zone":"Highlands","percent":27.4},
+    {"zone":"Lowlands","percent":14.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1
+}

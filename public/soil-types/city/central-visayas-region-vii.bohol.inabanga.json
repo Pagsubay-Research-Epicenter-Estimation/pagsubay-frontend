@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":31.3},
+    {"description":"Inabanga clay","series":"Inabanga","zone":"Uplands","group":"clay","percent":27.8},
+    {"description":"Annam clay","series":"Annam","zone":"Uplands","group":"clay","percent":11.3},
+    {"description":"Calape clay loam","series":"Calape","zone":"Lowlands","group":"clay-loam","percent":8.5},
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":6.5},
+    {"description":"Ubay clay","series":"Ubay","zone":"Uplands","group":"clay","percent":3.3},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":3.1},
+    {"description":"Batuan–Faraon complex","series":"Batuan","zone":"Uplands","group":"other","percent":2.8}
+  ],
+  "otherSoils": {"count":1,"percent":0.2},
+  "groups": [
+    {"group":"clay","percent":80.2},
+    {"group":"clay-loam","percent":8.7},
+    {"group":"wet","percent":3.1},
+    {"group":"other","percent":2.8}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":76.7},
+    {"zone":"Lowlands","percent":18.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 5.2
+}

@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"San Manuel–Taal complex","series":"San Manuel","zone":"Lowlands","group":"other","percent":73.6},
+    {"description":"Taal sandy loam","series":"Taal","zone":"Highlands","group":"sandy-loam","percent":24.1},
+    {"description":"Tupi fine sandy loam","series":"Tupi","zone":"Uplands","group":"sandy-loam","percent":1.8}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"other","percent":73.6},
+    {"group":"sandy-loam","percent":25.9},
+    {"group":"clay","percent":0.4}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":74.1},
+    {"zone":"Highlands","percent":24.1},
+    {"zone":"Uplands","percent":1.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

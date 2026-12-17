@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Macolod–Pili complex","series":"Macolod","zone":"Highlands","group":"other","percent":64.3},
+    {"description":"Tigaon clay","series":"Tigaon","zone":"Highlands","group":"clay","percent":24.1},
+    {"description":"Libon silty clay","series":"Libon","zone":"Lowlands","group":"clay","percent":11.1}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"other","percent":64.3},
+    {"group":"clay","percent":35.2},
+    {"group":"mountain","percent":0.4}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":88.9},
+    {"zone":"Lowlands","percent":11.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

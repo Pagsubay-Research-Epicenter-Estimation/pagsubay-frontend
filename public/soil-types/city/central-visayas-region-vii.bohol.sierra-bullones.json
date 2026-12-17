@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Ubay clay","series":"Ubay","zone":"Uplands","group":"clay","percent":78.7},
+    {"description":"Annam clay","series":"Annam","zone":"Uplands","group":"clay","percent":17.3},
+    {"description":"Ubay clay loam","series":"Ubay","zone":"Uplands","group":"clay-loam","percent":2.5},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":1.5}
+  ],
+  "groups": [
+    {"group":"clay","percent":97.5},
+    {"group":"clay-loam","percent":2.5}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

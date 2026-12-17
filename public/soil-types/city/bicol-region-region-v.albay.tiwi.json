@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Tigaon clay","series":"Tigaon","zone":"Highlands","group":"clay","percent":71.8},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":14.6},
+    {"description":"Malinao sandy loam","series":"Malinao","zone":"Lowlands","group":"sandy-loam","percent":10.4},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":0.8},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":0.6}
+  ],
+  "groups": [
+    {"group":"clay","percent":71.8},
+    {"group":"mountain","percent":14.6},
+    {"group":"sandy-loam","percent":10.4},
+    {"group":"wet","percent":0.8},
+    {"group":"sand","percent":0.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":86.4},
+    {"zone":"Lowlands","percent":11.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.9
+}

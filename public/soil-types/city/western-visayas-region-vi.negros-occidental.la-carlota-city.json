@@ -1,0 +1,24 @@
+{
+  "soils": [
+    {"description":"Silay loam","series":"Silay","zone":"Lowlands","group":"loam","percent":33.2},
+    {"description":"Guimbalaon clay","series":"Guimbalaon","zone":"Uplands","group":"clay","percent":27.7},
+    {"description":"Guimbalaon loam","series":"Guimbalaon","zone":"Uplands","group":"loam","percent":15.1},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":9.9},
+    {"description":"Silay clay","series":"Silay","zone":"Lowlands","group":"clay","percent":7.7},
+    {"description":"Manapla loam","series":"Manapla","zone":"Uplands","group":"loam","percent":5.2},
+    {"description":"La Castellana clay loam","series":"La Castellana","zone":"Uplands","group":"clay-loam","percent":1.1}
+  ],
+  "groups": [
+    {"group":"loam","percent":53.6},
+    {"group":"clay","percent":35.4},
+    {"group":"mountain","percent":9.9},
+    {"group":"clay-loam","percent":1.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":49.1},
+    {"zone":"Lowlands","percent":40.9},
+    {"zone":"Highlands","percent":9.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

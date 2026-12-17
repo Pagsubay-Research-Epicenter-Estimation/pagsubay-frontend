@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Taal loam","series":"Taal","zone":"Highlands","group":"loam","percent":97.1},
+    {"description":"Taal sandy loam","series":"Taal","zone":"Highlands","group":"sandy-loam","percent":0.7}
+  ],
+  "groups": [
+    {"group":"loam","percent":97.1},
+    {"group":"sandy-loam","percent":0.7}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":97.9}
+  ],
+  "waterPercent": 2.1,
+  "unmappedPercent": 0
+}

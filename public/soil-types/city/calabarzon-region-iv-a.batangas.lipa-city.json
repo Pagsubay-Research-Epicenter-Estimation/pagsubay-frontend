@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Lipa loam","series":"Lipa","zone":"Uplands","group":"loam","percent":68.3},
+    {"description":"Lipa loam (deep phase)","series":"Lipa","zone":"Uplands","group":"loam","percent":15.2},
+    {"description":"Ibaan loam","series":"Ibaan","zone":"Uplands","group":"loam","percent":8.4},
+    {"description":"Ibaan clay loam","series":"Ibaan","zone":"Uplands","group":"clay-loam","percent":5.8},
+    {"description":"Ibaan loam (gravelly phase)","series":"Ibaan","zone":"Uplands","group":"loam","percent":1.4},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":0.7}
+  ],
+  "otherSoils": {"count":1,"percent":0.2},
+  "groups": [
+    {"group":"loam","percent":93.5},
+    {"group":"clay-loam","percent":5.8},
+    {"group":"mountain","percent":0.7}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":99.1},
+    {"zone":"Highlands","percent":0.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

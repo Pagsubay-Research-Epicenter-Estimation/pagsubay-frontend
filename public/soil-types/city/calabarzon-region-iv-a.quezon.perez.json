@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Bolinao clay loam","series":"Bolinao","zone":"Uplands","group":"clay-loam","percent":65.2},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":15.6},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":6.6},
+    {"description":"San Manuel sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":3.4}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":65.2},
+    {"group":"mountain","percent":15.6},
+    {"group":"sand","percent":6.6},
+    {"group":"sandy-loam","percent":3.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":65.2},
+    {"zone":"Highlands","percent":15.6},
+    {"zone":"Lowlands","percent":10}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 9.2
+}

@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":60.7},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":20.1},
+    {"description":"Kidapawan loam","series":"Kidapawan","zone":"Uplands","group":"loam","percent":12.1},
+    {"description":"Butuan loam","series":"Butuan","zone":"Lowlands","group":"loam","percent":5.9},
+    {"description":"Mambutay sandy loam","series":"Mambutay","zone":"Lowlands","group":"sandy-loam","percent":1.3}
+  ],
+  "groups": [
+    {"group":"mountain","percent":60.7},
+    {"group":"wet","percent":20.1},
+    {"group":"loam","percent":17.9},
+    {"group":"sandy-loam","percent":1.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":60.7},
+    {"zone":"Lowlands","percent":27.2},
+    {"zone":"Uplands","percent":12.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

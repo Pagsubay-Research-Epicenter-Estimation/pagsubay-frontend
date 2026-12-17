@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Lipa loam","series":"Lipa","zone":"Uplands","group":"loam","percent":48.5},
+    {"description":"Guadalupe loam","series":"Guadalupe","zone":"Uplands","group":"loam","percent":26.5},
+    {"description":"Ibaan clay loam","series":"Ibaan","zone":"Uplands","group":"clay-loam","percent":21.6},
+    {"description":"Lipa loam (deep phase)","series":"Lipa","zone":"Uplands","group":"loam","percent":2.9}
+  ],
+  "otherSoils": {"count":2,"percent":0.5},
+  "groups": [
+    {"group":"loam","percent":77.9},
+    {"group":"clay-loam","percent":21.7},
+    {"group":"mountain","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":99.5},
+    {"zone":"Highlands","percent":0.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

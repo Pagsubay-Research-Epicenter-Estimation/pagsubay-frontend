@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":86.7},
+    {"description":"La Paz silt loam","series":"La Paz","zone":"Lowlands","group":"loam","percent":0.9}
+  ],
+  "groups": [
+    {"group":"wet","percent":86.7},
+    {"group":"loam","percent":0.9}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":87.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 12.4
+}

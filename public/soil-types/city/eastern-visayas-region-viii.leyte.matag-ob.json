@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Palompon clay","series":"Palompon","zone":"Highlands","group":"clay","percent":73.1},
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":12.3},
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":9.8},
+    {"description":"San Manuel soil, undifferentiated","series":"San Manuel","zone":"Lowlands","group":"other","percent":4.9}
+  ],
+  "groups": [
+    {"group":"clay","percent":95.1},
+    {"group":"other","percent":4.9}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":82.9},
+    {"zone":"Uplands","percent":12.3},
+    {"zone":"Lowlands","percent":4.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

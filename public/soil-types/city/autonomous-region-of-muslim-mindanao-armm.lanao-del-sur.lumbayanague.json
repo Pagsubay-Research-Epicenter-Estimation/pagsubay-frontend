@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Binidayan silt loam","series":"Binidayan","zone":"Lowlands","group":"loam","percent":95.8},
+    {"description":"Langkong sandy loam","series":"Langkong","zone":"Uplands","group":"sandy-loam","percent":4.2}
+  ],
+  "groups": [
+    {"group":"loam","percent":95.8},
+    {"group":"sandy-loam","percent":4.2}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":95.8},
+    {"zone":"Uplands","percent":4.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

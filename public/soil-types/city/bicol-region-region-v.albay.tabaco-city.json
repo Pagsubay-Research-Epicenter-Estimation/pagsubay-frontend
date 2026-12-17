@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Mayon sandy loam gravelly phase","series":"Mayon","zone":"Highlands","group":"sandy-loam","percent":22.4},
+    {"description":"Legaspi sandy loam","series":"Legaspi","zone":"Lowlands","group":"sandy-loam","percent":17.9},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":17.2},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":16.7},
+    {"description":"Guinobatan sandy loam","series":"Guinobatan","zone":"Highlands","group":"sandy-loam","percent":14},
+    {"description":"Tigaon clay","series":"Tigaon","zone":"Highlands","group":"clay","percent":4.8},
+    {"description":"Lava flow","series":"Lava flow","group":"mountain","percent":2.3},
+    {"description":"Umingan clay","series":"Umingan","zone":"Lowlands","group":"clay","percent":1.4}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":54.3},
+    {"group":"mountain","percent":19},
+    {"group":"clay-loam","percent":17.2},
+    {"group":"clay","percent":6.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":57.8},
+    {"zone":"Lowlands","percent":19.3},
+    {"zone":"Uplands","percent":17.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.3
+}

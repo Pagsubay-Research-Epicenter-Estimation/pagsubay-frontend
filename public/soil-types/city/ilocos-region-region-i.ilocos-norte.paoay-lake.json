@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":55.1},
+    {"description":"Bantay clay loam","series":"Bantay","zone":"Uplands","group":"clay-loam","percent":44.9}
+  ],
+  "groups": [
+    {"group":"clay","percent":55.1},
+    {"group":"clay-loam","percent":44.9}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":55.1},
+    {"zone":"Uplands","percent":44.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

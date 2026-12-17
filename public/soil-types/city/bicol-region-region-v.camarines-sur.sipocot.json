@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":69.2},
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":29.7}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"clay-loam","percent":98.9},
+    {"group":"clay","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":98.9},
+    {"zone":"Uplands","percent":0.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.7
+}

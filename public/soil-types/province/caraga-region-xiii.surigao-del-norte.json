@@ -1,0 +1,33 @@
+{
+  "soils": [
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":18},
+    {"description":"Kabatohan loam","series":"Kabatohan","zone":"Highlands","group":"loam","percent":15},
+    {"description":"Sison clay loam","series":"Sison","zone":"Highlands","group":"clay-loam","percent":11.3},
+    {"description":"Malimono clay loam","series":"Malimono","zone":"Highlands","group":"clay-loam","percent":9.3},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":7.9},
+    {"description":"Sapa clay loam","series":"Sapa","zone":"Highlands","group":"clay-loam","percent":6.3},
+    {"description":"Bolinao clay (steep phase)","series":"Bolinao","zone":"Uplands","group":"clay","percent":4.5},
+    {"description":"Anao-aon silty clay","series":"Anao-aon","zone":"Lowlands","group":"clay","percent":4.1},
+    {"description":"Bad-as sandy loam","series":"Bad-as","zone":"Highlands","group":"sandy-loam","percent":2.9},
+    {"description":"Dinagat clay loam","series":"Dinagat","zone":"Highlands","group":"clay-loam","percent":1.7},
+    {"description":"Jamoyaon clay loam","series":"Jamoyaon","zone":"Highlands","group":"clay-loam","percent":1.5},
+    {"description":"Surigao clay loam","series":"Surigao","zone":"Highlands","group":"clay-loam","percent":1.5}
+  ],
+  "otherSoils": {"count":9,"percent":5.9},
+  "groups": [
+    {"group":"clay-loam","percent":33.9},
+    {"group":"clay","percent":26.5},
+    {"group":"loam","percent":16.8},
+    {"group":"mountain","percent":8},
+    {"group":"sandy-loam","percent":2.9},
+    {"group":"wet","percent":1.3},
+    {"group":"sand","percent":0.4}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":57.3},
+    {"zone":"Uplands","percent":25.6},
+    {"zone":"Lowlands","percent":6.8}
+  ],
+  "waterPercent": 4,
+  "unmappedPercent": 6.3
+}

@@ -1,0 +1,30 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":51.8},
+    {"description":"Guimbalaon clay","series":"Guimbalaon","zone":"Uplands","group":"clay","percent":18.5},
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":13.8},
+    {"description":"Cadiz gravelly loam","series":"Cadiz","zone":"Uplands","group":"loam","percent":3.9},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":3.7},
+    {"description":"Bago loam","series":"Bago","zone":"Lowlands","group":"loam","percent":3.1},
+    {"description":"Guimbalaon loam gravelly phase","series":"Guimbalaon","zone":"Uplands","group":"loam","percent":1.9},
+    {"description":"Manapla–Bago complex","series":"Manapla","zone":"Uplands","group":"other","percent":1.4},
+    {"description":"Manapla loam","series":"Manapla","zone":"Uplands","group":"loam","percent":0.6},
+    {"description":"Isabela clay","series":"Isabela","zone":"Lowlands","group":"clay","percent":0.6}
+  ],
+  "otherSoils": {"count":2,"percent":0.4},
+  "groups": [
+    {"group":"mountain","percent":51.8},
+    {"group":"clay","percent":32.9},
+    {"group":"loam","percent":9.7},
+    {"group":"wet","percent":3.7},
+    {"group":"other","percent":1.4},
+    {"group":"clay-loam","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":65.6},
+    {"zone":"Uplands","percent":26.6},
+    {"zone":"Lowlands","percent":7.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.2
+}

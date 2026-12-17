@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Lugo clay","series":"Lugo","zone":"Uplands","group":"clay","percent":34.6},
+    {"description":"Sevilla clay","series":"Sevilla","zone":"Uplands","group":"clay","percent":25.3},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":19.9},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":12.6},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":7.5}
+  ],
+  "groups": [
+    {"group":"clay","percent":87.3},
+    {"group":"wet","percent":12.6}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":87.3},
+    {"zone":"Lowlands","percent":12.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.1
+}

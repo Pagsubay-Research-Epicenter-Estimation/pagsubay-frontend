@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":61.9},
+    {"description":"Bakakeng sandy loam","series":"Bakakeng","zone":"Highlands","group":"sandy-loam","percent":22.1},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":10.2},
+    {"description":"Ambassador silt loam","series":"Ambassador","zone":"Highlands","group":"loam","percent":5.8}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"mountain","percent":62},
+    {"group":"sandy-loam","percent":22.1},
+    {"group":"clay-loam","percent":10.2},
+    {"group":"loam","percent":5.8}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":89.8},
+    {"zone":"Uplands","percent":10.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

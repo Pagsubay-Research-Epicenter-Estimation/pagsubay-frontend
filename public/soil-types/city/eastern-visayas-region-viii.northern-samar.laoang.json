@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Catubig loam","series":"Catubig","zone":"Lowlands","group":"loam","percent":24.2},
+    {"description":"Catbalogan clay loam","series":"Catbalogan","zone":"Highlands","group":"clay-loam","percent":22.8},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":21.7},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":16.6},
+    {"description":"Bugko loamy sand","series":"Bugko","zone":"Lowlands","group":"sand","percent":2}
+  ],
+  "groups": [
+    {"group":"loam","percent":24.2},
+    {"group":"clay-loam","percent":22.8},
+    {"group":"clay","percent":21.7},
+    {"group":"wet","percent":16.6},
+    {"group":"sand","percent":2}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":42.8},
+    {"zone":"Highlands","percent":22.8},
+    {"zone":"Uplands","percent":21.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 12.7
+}

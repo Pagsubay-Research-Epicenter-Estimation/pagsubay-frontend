@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Tarlac clay loam","series":"Tarlac","zone":"Uplands","group":"clay-loam","percent":71.4},
+    {"description":"Tarlac sandy clay loam","series":"Tarlac","zone":"Uplands","group":"clay-loam","percent":25.2},
+    {"description":"Tarlac clay loam, gravelly phase","series":"Tarlac","zone":"Uplands","group":"clay-loam","percent":3.4}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":100}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

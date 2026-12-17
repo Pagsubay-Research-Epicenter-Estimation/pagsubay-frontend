@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":42.4},
+    {"description":"Lugo clay","series":"Lugo","zone":"Uplands","group":"clay","percent":25.8},
+    {"description":"Bolinao clay (steep phase)","series":"Bolinao","zone":"Uplands","group":"clay","percent":22.4}
+  ],
+  "groups": [
+    {"group":"clay","percent":90.6}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":90.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 9.4
+}

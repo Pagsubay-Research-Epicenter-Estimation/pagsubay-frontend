@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":85.3},
+    {"description":"La Castellana clay loam, steep phase","series":"La Castellana","zone":"Uplands","group":"clay-loam","percent":7.7},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":3.3},
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":2.2},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":1.5}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"mountain","percent":85.3},
+    {"group":"clay-loam","percent":7.7},
+    {"group":"clay","percent":3.7},
+    {"group":"loam","percent":3.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":85.3},
+    {"zone":"Uplands","percent":11.4},
+    {"zone":"Lowlands","percent":3.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

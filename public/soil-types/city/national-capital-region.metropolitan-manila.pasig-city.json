@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Marikina silt loam","series":"Marikina","zone":"Lowlands","group":"loam","percent":57.9},
+    {"description":"Novaliches clay loam adobe phase","series":"Novaliches","zone":"Highlands","group":"clay-loam","percent":22.1},
+    {"description":"Marikina clay loam","series":"Marikina","zone":"Lowlands","group":"clay-loam","percent":11.4},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":2}
+  ],
+  "otherSoils": {"count":2,"percent":0.6},
+  "groups": [
+    {"group":"loam","percent":59.9},
+    {"group":"clay-loam","percent":33.5},
+    {"group":"clay","percent":0.6}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":71.3},
+    {"zone":"Highlands","percent":22.1},
+    {"zone":"Uplands","percent":0.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 6
+}

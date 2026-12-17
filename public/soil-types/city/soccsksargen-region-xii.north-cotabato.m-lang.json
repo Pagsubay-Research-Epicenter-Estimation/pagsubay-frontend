@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Quilada sandy clay loam","series":"Quilada","zone":"Uplands","group":"clay-loam","percent":46.3},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":38.3},
+    {"description":"Kidapawan sandy clay loam","series":"Kidapawan","zone":"Uplands","group":"clay-loam","percent":2.1}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"clay-loam","percent":48.4},
+    {"group":"loam","percent":38.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":48.3},
+    {"zone":"Lowlands","percent":38.3}
+  ],
+  "waterPercent": 13.3,
+  "unmappedPercent": 0
+}

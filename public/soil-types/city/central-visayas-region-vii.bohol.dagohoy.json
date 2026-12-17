@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Ubay clay loam","series":"Ubay","zone":"Uplands","group":"clay-loam","percent":80.8},
+    {"description":"Ubay clay","series":"Ubay","zone":"Uplands","group":"clay","percent":19.2}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":80.8},
+    {"group":"clay","percent":19.2}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Rugnan clay loam","series":"Rugnan","zone":"Lowlands","group":"clay-loam","percent":29.3},
+    {"description":"Binidayan silt loam","series":"Binidayan","zone":"Lowlands","group":"loam","percent":27.8}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":29.3},
+    {"group":"loam","percent":27.8}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":57}
+  ],
+  "waterPercent": 43,
+  "unmappedPercent": 0
+}

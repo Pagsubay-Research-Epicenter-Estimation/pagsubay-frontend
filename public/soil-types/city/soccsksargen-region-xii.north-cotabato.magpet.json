@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":84.5},
+    {"description":"Quilada sandy clay loam","series":"Quilada","zone":"Uplands","group":"clay-loam","percent":11},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":3.1},
+    {"description":"Soils undifferentiated","series":"Soils undifferentiated","zone":"Highlands","group":"mountain","percent":1.4}
+  ],
+  "groups": [
+    {"group":"mountain","percent":85.9},
+    {"group":"clay-loam","percent":11},
+    {"group":"loam","percent":3.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":85.9},
+    {"zone":"Uplands","percent":11},
+    {"zone":"Lowlands","percent":3.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

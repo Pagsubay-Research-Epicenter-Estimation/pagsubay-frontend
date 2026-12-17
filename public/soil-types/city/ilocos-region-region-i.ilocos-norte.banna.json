@@ -1,0 +1,26 @@
+{
+  "soils": [
+    {"description":"Cervantes clay loam","series":"Cervantes","zone":"Highlands","group":"clay-loam","percent":35.2},
+    {"description":"Maligaya silty clay loam","series":"Maligaya","zone":"Lowlands","group":"clay-loam","percent":21.7},
+    {"description":"Umingan silty clay loam","series":"Umingan","zone":"Lowlands","group":"clay-loam","percent":18.4},
+    {"description":"Faraon clay loam","series":"Faraon","zone":"Uplands","group":"clay-loam","percent":13.1},
+    {"description":"Bantay clay loam","series":"Bantay","zone":"Uplands","group":"clay-loam","percent":3.8},
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":3.4},
+    {"description":"Riverwash","series":"Riverwash","zone":"Lowlands","group":"sand","percent":2.8},
+    {"description":"Umingan loam","series":"Umingan","zone":"Lowlands","group":"loam","percent":1.3}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"clay-loam","percent":92.5},
+    {"group":"clay","percent":3.4},
+    {"group":"sand","percent":2.8},
+    {"group":"loam","percent":1.3}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":47.9},
+    {"zone":"Highlands","percent":35.2},
+    {"zone":"Uplands","percent":16.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

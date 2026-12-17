@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":77.8},
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":11},
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":4.8},
+    {"description":"Alimodian sandy loam","series":"Alimodian","zone":"Highlands","group":"sandy-loam","percent":3.6},
+    {"description":"Luisiana sandy clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":2.3}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":84.9},
+    {"group":"clay","percent":11},
+    {"group":"sandy-loam","percent":3.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":99.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.5
+}

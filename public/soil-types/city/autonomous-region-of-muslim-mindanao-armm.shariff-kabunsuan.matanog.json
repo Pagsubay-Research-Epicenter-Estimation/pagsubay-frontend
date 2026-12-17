@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Langkong sandy loam","series":"Langkong","zone":"Uplands","group":"sandy-loam","percent":64.5},
+    {"description":"Parang clay loam","series":"Parang","zone":"Uplands","group":"clay-loam","percent":35.4}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":64.5},
+    {"group":"clay-loam","percent":35.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":99.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.1
+}

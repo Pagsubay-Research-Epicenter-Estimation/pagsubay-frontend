@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Quingua silty clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":33.8},
+    {"description":"San Juan clay","series":"San Juan","zone":"Uplands","group":"clay","percent":25.2},
+    {"description":"Bago sandy clay loam","series":"Bago","zone":"Lowlands","group":"clay-loam","percent":19.3},
+    {"description":"Bigaa clay","series":"Bigaa","zone":"Lowlands","group":"clay","percent":11.4},
+    {"description":"Bago clay loam","series":"Bago","zone":"Lowlands","group":"clay-loam","percent":4.5},
+    {"description":"Cauayan sandy loam","series":"Cauayan","zone":"Uplands","group":"sandy-loam","percent":4.3},
+    {"description":"Bantog clay loam","series":"Bantog","zone":"Lowlands","group":"clay-loam","percent":1.5}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"clay-loam","percent":59.1},
+    {"group":"clay","percent":36.6},
+    {"group":"sandy-loam","percent":4.3}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":70.5},
+    {"zone":"Uplands","percent":29.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

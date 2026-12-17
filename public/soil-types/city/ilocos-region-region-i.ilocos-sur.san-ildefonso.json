@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":84.6},
+    {"description":"Bantay loam","series":"Bantay","zone":"Uplands","group":"loam","percent":15.4}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":84.6},
+    {"group":"loam","percent":15.4}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":84.6},
+    {"zone":"Uplands","percent":15.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

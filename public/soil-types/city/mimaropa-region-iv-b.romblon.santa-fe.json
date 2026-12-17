@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Santa Fe sandy loam","series":"Santa Fe","zone":"Uplands","group":"sandy-loam","percent":64.3},
+    {"description":"Santa Fe loam","series":"Santa Fe","zone":"Uplands","group":"loam","percent":16.8},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":9.4},
+    {"description":"Mogpog sandy loam","series":"Mogpog","zone":"Lowlands","group":"sandy-loam","percent":7}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":71.3},
+    {"group":"loam","percent":16.8},
+    {"group":"wet","percent":9.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":81.1},
+    {"zone":"Lowlands","percent":16.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 2.5
+}

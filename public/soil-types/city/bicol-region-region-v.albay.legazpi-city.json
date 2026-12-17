@@ -1,0 +1,26 @@
+{
+  "soils": [
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":33.6},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":31.3},
+    {"description":"Legaspi sandy loam","series":"Legaspi","zone":"Lowlands","group":"sandy-loam","percent":10.1},
+    {"description":"Mayon sandy loam gravelly phase","series":"Mayon","zone":"Highlands","group":"sandy-loam","percent":10},
+    {"description":"Legaspi sandy loam, stony phase","series":"Legaspi","zone":"Lowlands","group":"sandy-loam","percent":6.4},
+    {"description":"Lava flow","series":"Lava flow","group":"mountain","percent":4},
+    {"description":"Bascaran clay","series":"Bascaran","zone":"Lowlands","group":"clay","percent":1.9},
+    {"description":"Castilla clay loam","series":"Castilla","zone":"Uplands","group":"clay-loam","percent":1.4}
+  ],
+  "otherSoils": {"count":2,"percent":0.5},
+  "groups": [
+    {"group":"clay","percent":35.6},
+    {"group":"clay-loam","percent":32.7},
+    {"group":"sandy-loam","percent":26.5},
+    {"group":"mountain","percent":4.4}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":44},
+    {"zone":"Uplands","percent":32.8},
+    {"zone":"Lowlands","percent":18.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.8
+}

@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Mandawe clay loam","series":"Mandawe","zone":"Lowlands","group":"clay-loam","percent":78.4},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":14.1},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1.5}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":78.4},
+    {"group":"clay","percent":14.1},
+    {"group":"wet","percent":1.5}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":79.9},
+    {"zone":"Uplands","percent":14.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 5.9
+}

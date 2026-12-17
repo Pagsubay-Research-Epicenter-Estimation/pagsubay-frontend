@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"La Paz sandy loam","series":"La Paz","zone":"Lowlands","group":"sandy-loam","percent":96.8},
+    {"description":"Zaragosa clay","series":"Zaragosa","zone":"Lowlands","group":"clay","percent":3.2}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":96.8},
+    {"group":"clay","percent":3.2}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

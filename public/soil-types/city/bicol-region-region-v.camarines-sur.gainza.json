@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Pili clay loam","series":"Pili","zone":"Lowlands","group":"clay-loam","percent":100}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":100}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

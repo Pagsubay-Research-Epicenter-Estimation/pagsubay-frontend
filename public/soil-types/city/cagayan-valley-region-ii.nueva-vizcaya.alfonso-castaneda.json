@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":93.2},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":6.8}
+  ],
+  "groups": [
+    {"group":"mountain","percent":93.2},
+    {"group":"clay-loam","percent":6.8}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":93.2},
+    {"zone":"Uplands","percent":6.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

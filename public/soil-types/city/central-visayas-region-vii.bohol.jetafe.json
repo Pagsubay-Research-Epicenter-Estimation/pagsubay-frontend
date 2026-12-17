@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Annam clay","series":"Annam","zone":"Uplands","group":"clay","percent":44.4},
+    {"description":"Ubay clay","series":"Ubay","zone":"Uplands","group":"clay","percent":15.4},
+    {"description":"Ubay sandy loam","series":"Ubay","zone":"Uplands","group":"sandy-loam","percent":12.8},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":7.1}
+  ],
+  "groups": [
+    {"group":"clay","percent":59.8},
+    {"group":"sandy-loam","percent":12.8},
+    {"group":"wet","percent":7.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":72.6},
+    {"zone":"Lowlands","percent":7.1}
+  ],
+  "waterPercent": 6.8,
+  "unmappedPercent": 13.5
+}

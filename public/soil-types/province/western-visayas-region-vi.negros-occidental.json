@@ -1,0 +1,34 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":26},
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":14.8},
+    {"description":"Guimbalaon clay","series":"Guimbalaon","zone":"Uplands","group":"clay","percent":9.1},
+    {"description":"Bantay clay loam","series":"Bantay","zone":"Uplands","group":"clay-loam","percent":7.4},
+    {"description":"Guimbalaon loam","series":"Guimbalaon","zone":"Uplands","group":"loam","percent":4.4},
+    {"description":"Tupi silt loam","series":"Tupi","zone":"Uplands","group":"loam","percent":4.2},
+    {"description":"Silay sandy loam","series":"Silay","zone":"Lowlands","group":"sandy-loam","percent":3.8},
+    {"description":"Manapla loam","series":"Manapla","zone":"Uplands","group":"loam","percent":3.4},
+    {"description":"Isabela clay","series":"Isabela","zone":"Lowlands","group":"clay","percent":3.3},
+    {"description":"Silay loam","series":"Silay","zone":"Lowlands","group":"loam","percent":3.1},
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":3},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":2.5}
+  ],
+  "otherSoils": {"count":21,"percent":14.5},
+  "groups": [
+    {"group":"clay","percent":34.7},
+    {"group":"mountain","percent":26},
+    {"group":"loam","percent":19},
+    {"group":"clay-loam","percent":10},
+    {"group":"sandy-loam","percent":7},
+    {"group":"wet","percent":2.5},
+    {"group":"sand","percent":0.2},
+    {"group":"other","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":51},
+    {"zone":"Highlands","percent":29.1},
+    {"zone":"Lowlands","percent":19.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.5
+}

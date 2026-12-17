@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Alaminos loam","series":"Alaminos","zone":"Uplands","group":"loam","percent":91.4},
+    {"description":"Bolinao clay loam","series":"Bolinao","zone":"Uplands","group":"clay-loam","percent":3.9},
+    {"description":"Alaminos soil (undifferentiated)","series":"Alaminos","zone":"Uplands","group":"other","percent":2.7},
+    {"description":"Legua clay loam","series":"Legua","zone":"Lowlands","group":"clay-loam","percent":0.8}
+  ],
+  "groups": [
+    {"group":"loam","percent":91.4},
+    {"group":"clay-loam","percent":4.7},
+    {"group":"other","percent":2.7}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":98},
+    {"zone":"Lowlands","percent":0.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.2
+}

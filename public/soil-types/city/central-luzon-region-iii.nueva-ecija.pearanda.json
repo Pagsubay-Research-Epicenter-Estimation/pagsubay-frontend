@@ -1,0 +1,24 @@
+{
+  "soils": [
+    {"description":"Prensa silt loam","series":"Prensa","zone":"Lowlands","group":"loam","percent":51.6},
+    {"description":"Annam loam gravelly phase","series":"Annam","zone":"Uplands","group":"loam","percent":19.1},
+    {"description":"Sibul clay","series":"Sibul","zone":"Uplands","group":"clay","percent":12.8},
+    {"description":"Bantog clay loam","series":"Bantog","zone":"Lowlands","group":"clay-loam","percent":6.8},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":6.1},
+    {"description":"Quingua sand","series":"Quingua","zone":"Lowlands","group":"sand","percent":3.5}
+  ],
+  "groups": [
+    {"group":"loam","percent":70.7},
+    {"group":"clay","percent":12.8},
+    {"group":"clay-loam","percent":6.8},
+    {"group":"mountain","percent":6.1},
+    {"group":"sand","percent":3.5}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":62},
+    {"zone":"Uplands","percent":31.9},
+    {"zone":"Highlands","percent":6.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

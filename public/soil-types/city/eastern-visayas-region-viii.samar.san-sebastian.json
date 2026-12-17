@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":46.5},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":37.1},
+    {"description":"Catbalogan clay loam","series":"Catbalogan","zone":"Highlands","group":"clay-loam","percent":16.2}
+  ],
+  "groups": [
+    {"group":"wet","percent":46.5},
+    {"group":"clay","percent":37.1},
+    {"group":"clay-loam","percent":16.2}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":46.5},
+    {"zone":"Uplands","percent":37.1},
+    {"zone":"Highlands","percent":16.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.2
+}

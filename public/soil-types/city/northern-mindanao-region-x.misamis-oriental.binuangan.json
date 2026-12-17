@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Camiguin clay","series":"Camiguin","zone":"Highlands","group":"clay","percent":100}
+  ],
+  "groups": [
+    {"group":"clay","percent":100}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

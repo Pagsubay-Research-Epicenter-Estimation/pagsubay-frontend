@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Quilada sandy clay loam","series":"Quilada","zone":"Uplands","group":"clay-loam","percent":53.2},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":23.9},
+    {"description":"Kidapawan sandy clay loam","series":"Kidapawan","zone":"Uplands","group":"clay-loam","percent":23}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":76.1},
+    {"group":"mountain","percent":23.9}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":76.1},
+    {"zone":"Highlands","percent":23.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

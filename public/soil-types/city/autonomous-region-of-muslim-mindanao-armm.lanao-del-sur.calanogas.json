@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Binidayan silt loam","series":"Binidayan","zone":"Lowlands","group":"loam","percent":84.7},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":15.3}
+  ],
+  "groups": [
+    {"group":"loam","percent":84.7},
+    {"group":"mountain","percent":15.3}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":84.7},
+    {"zone":"Highlands","percent":15.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

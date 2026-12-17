@@ -1,0 +1,29 @@
+{
+  "soils": [
+    {"description":"Cervantes clay loam","series":"Cervantes","zone":"Highlands","group":"clay-loam","percent":26.7},
+    {"description":"Riverwash","series":"Riverwash","zone":"Lowlands","group":"sand","percent":19.1},
+    {"description":"Umingan loam","series":"Umingan","zone":"Lowlands","group":"loam","percent":16.7},
+    {"description":"Bantay clay loam","series":"Bantay","zone":"Uplands","group":"clay-loam","percent":14},
+    {"description":"San Fernando clay loam","series":"San Fernando","zone":"Lowlands","group":"clay-loam","percent":7},
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":6.4},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":5.2},
+    {"description":"Umingan silty clay loam","series":"Umingan","zone":"Lowlands","group":"clay-loam","percent":2.9},
+    {"description":"Umingan clay loam","series":"Umingan","zone":"Lowlands","group":"clay-loam","percent":1.1},
+    {"description":"Bantog clay loam","series":"Bantog","zone":"Lowlands","group":"clay-loam","percent":0.8}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"clay-loam","percent":52.5},
+    {"group":"sand","percent":19.1},
+    {"group":"loam","percent":16.8},
+    {"group":"clay","percent":6.4},
+    {"group":"mountain","percent":5.2}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":54.1},
+    {"zone":"Highlands","percent":31.9},
+    {"zone":"Uplands","percent":14}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

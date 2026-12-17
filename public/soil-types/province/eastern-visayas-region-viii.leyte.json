@@ -1,0 +1,34 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":34.3},
+    {"description":"Tacloban clay","series":"Tacloban","zone":"Highlands","group":"clay","percent":14.5},
+    {"description":"Lugo clay","series":"Lugo","zone":"Uplands","group":"clay","percent":7},
+    {"description":"Guimbalaon clay","series":"Guimbalaon","zone":"Uplands","group":"clay","percent":6.6},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":5.8},
+    {"description":"Maasin clay","series":"Maasin","zone":"Uplands","group":"clay","percent":5.7},
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":4.9},
+    {"description":"Palompon clay","series":"Palompon","zone":"Highlands","group":"clay","percent":3.8},
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":3},
+    {"description":"Umingan clay loam","series":"Umingan","zone":"Lowlands","group":"clay-loam","percent":2},
+    {"description":"San Manuel soil, undifferentiated","series":"San Manuel","zone":"Lowlands","group":"other","percent":1.9},
+    {"description":"Mandawe clay","series":"Mandawe","zone":"Lowlands","group":"clay","percent":1.3}
+  ],
+  "otherSoils": {"count":11,"percent":5.7},
+  "groups": [
+    {"group":"clay","percent":47.3},
+    {"group":"mountain","percent":34.3},
+    {"group":"loam","percent":6.2},
+    {"group":"clay-loam","percent":2.9},
+    {"group":"sandy-loam","percent":2},
+    {"group":"other","percent":1.9},
+    {"group":"sand","percent":1.1},
+    {"group":"wet","percent":0.9}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":56},
+    {"zone":"Uplands","percent":24.8},
+    {"zone":"Lowlands","percent":15.7}
+  ],
+  "waterPercent": 1.3,
+  "unmappedPercent": 2.1
+}

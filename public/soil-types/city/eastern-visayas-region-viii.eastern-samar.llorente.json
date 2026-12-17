@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":36.6},
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":31.8},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":24.3},
+    {"description":"Umingan loam","series":"Umingan","zone":"Lowlands","group":"loam","percent":2.4},
+    {"description":"Bugko loamy sand","series":"Bugko","zone":"Lowlands","group":"sand","percent":1.9}
+  ],
+  "otherSoils": {"count":1,"percent":0.5},
+  "groups": [
+    {"group":"clay","percent":68.4},
+    {"group":"mountain","percent":24.3},
+    {"group":"sand","percent":2.4},
+    {"group":"loam","percent":2.4}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":56.1},
+    {"zone":"Uplands","percent":36.6},
+    {"zone":"Lowlands","percent":4.8}
+  ],
+  "waterPercent": 0.2,
+  "unmappedPercent": 2.4
+}

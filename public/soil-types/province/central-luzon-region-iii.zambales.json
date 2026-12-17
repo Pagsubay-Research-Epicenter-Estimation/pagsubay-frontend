@@ -1,0 +1,34 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":43.1},
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":15.2},
+    {"description":"Angeles sand","series":"Angeles","zone":"Lowlands","group":"sand","percent":10},
+    {"description":"Bani clay","series":"Bani","zone":"Uplands","group":"clay","percent":6.1},
+    {"description":"Alaminos clay","series":"Alaminos","zone":"Uplands","group":"clay","percent":5.1},
+    {"description":"Bulacan sandy clay loam","series":"Bulacan","zone":"Uplands","group":"clay-loam","percent":3.1},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":2.4},
+    {"description":"Tarlac soils","series":"Tarlac","zone":"Uplands","group":"other","percent":1.9},
+    {"description":"Cabangan sandy loam","series":"Cabangan","zone":"Lowlands","group":"sandy-loam","percent":1.9},
+    {"description":"Bancal clay","series":"Bancal","zone":"Lowlands","group":"clay","percent":1.9},
+    {"description":"La Paz sandy loam","series":"La Paz","zone":"Lowlands","group":"sandy-loam","percent":1.5},
+    {"description":"Villar sandy loam","series":"Villar","zone":"Uplands","group":"sandy-loam","percent":1.2}
+  ],
+  "otherSoils": {"count":8,"percent":4.9},
+  "groups": [
+    {"group":"mountain","percent":43.1},
+    {"group":"clay","percent":28.3},
+    {"group":"sand","percent":11.1},
+    {"group":"sandy-loam","percent":6},
+    {"group":"clay-loam","percent":4},
+    {"group":"other","percent":2.7},
+    {"group":"loam","percent":2.4},
+    {"group":"wet","percent":0.8}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":58.3},
+    {"zone":"Lowlands","percent":21.4},
+    {"zone":"Uplands","percent":18.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.7
+}

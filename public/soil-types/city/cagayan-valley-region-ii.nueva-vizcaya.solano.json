@@ -1,0 +1,26 @@
+{
+  "soils": [
+    {"description":"Maligaya clay loam","series":"Maligaya","zone":"Lowlands","group":"clay-loam","percent":45.2},
+    {"description":"Bantog clay loam","series":"Bantog","zone":"Lowlands","group":"clay-loam","percent":12.5},
+    {"description":"Guimbalaon clay loam","series":"Guimbalaon","zone":"Uplands","group":"clay-loam","percent":12},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":8.6},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":5.8},
+    {"description":"Riverwash","series":"Riverwash","zone":"Lowlands","group":"sand","percent":5.6},
+    {"description":"San Manuel sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":4.1},
+    {"description":"Bago sandy clay loam","series":"Bago","zone":"Lowlands","group":"clay-loam","percent":3.7},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":2.2}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"clay-loam","percent":81.7},
+    {"group":"loam","percent":8.6},
+    {"group":"sand","percent":5.6},
+    {"group":"sandy-loam","percent":4.1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":81.8},
+    {"zone":"Uplands","percent":18.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

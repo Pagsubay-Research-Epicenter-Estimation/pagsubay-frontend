@@ -1,0 +1,33 @@
+{
+  "soils": [
+    {"description":"Casiguran clay loam","series":"Casiguran","zone":"Uplands","group":"clay-loam","percent":21.8},
+    {"description":"Castilla clay loam","series":"Castilla","zone":"Uplands","group":"clay-loam","percent":15.6},
+    {"description":"Bulusan sandy loam","series":"Bulusan","zone":"Highlands","group":"sandy-loam","percent":15.1},
+    {"description":"Sevilla clay","series":"Sevilla","zone":"Uplands","group":"clay","percent":10.9},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":8.1},
+    {"description":"Ubay clay loam","series":"Ubay","zone":"Uplands","group":"clay-loam","percent":4.8},
+    {"description":"Bascaran clay","series":"Bascaran","zone":"Lowlands","group":"clay","percent":3.5},
+    {"description":"Bulusan loam","series":"Bulusan","zone":"Highlands","group":"loam","percent":3.2},
+    {"description":"Castilla–Bolinao complex","series":"Castilla","zone":"Uplands","group":"other","percent":3.1},
+    {"description":"Sorsogon silty clay loam","series":"Sorsogon","zone":"Lowlands","group":"clay-loam","percent":2.6},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":1.9},
+    {"description":"Donsol sandy clay","series":"Donsol","zone":"Lowlands","group":"clay","percent":1.5}
+  ],
+  "otherSoils": {"count":13,"percent":6.5},
+  "groups": [
+    {"group":"clay-loam","percent":53},
+    {"group":"clay","percent":18.6},
+    {"group":"sandy-loam","percent":17.5},
+    {"group":"loam","percent":4},
+    {"group":"other","percent":3.1},
+    {"group":"wet","percent":1.4},
+    {"group":"sand","percent":1.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":66.3},
+    {"zone":"Highlands","percent":18.4},
+    {"zone":"Lowlands","percent":13.9}
+  ],
+  "waterPercent": 0.2,
+  "unmappedPercent": 1.2
+}

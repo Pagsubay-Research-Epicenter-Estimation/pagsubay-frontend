@@ -1,0 +1,33 @@
+{
+  "soils": [
+    {"description":"Lipa loam","series":"Lipa","zone":"Uplands","group":"loam","percent":16},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":11.6},
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":8.5},
+    {"description":"Antipolo soils (undifferentiated)","series":"Antipolo","zone":"Highlands","group":"other","percent":5.1},
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":3.8},
+    {"description":"Macolod clay loam (steep phase)","series":"Macolod","zone":"Highlands","group":"clay-loam","percent":3},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":2.3},
+    {"description":"Calumpang clay","series":"Calumpang","zone":"Lowlands","group":"clay","percent":2},
+    {"description":"Macolod clay loam","series":"Macolod","zone":"Highlands","group":"clay-loam","percent":1.9},
+    {"description":"Paete clay loam","series":"Paete","zone":"Highlands","group":"clay-loam","percent":1.9},
+    {"description":"Macolod soil (undifferentiated)","series":"Macolod","zone":"Highlands","group":"other","percent":1.9},
+    {"description":"Candijay clay","series":"Candijay","zone":"Lowlands","group":"clay","percent":1.5}
+  ],
+  "otherSoils": {"count":24,"percent":8.4},
+  "groups": [
+    {"group":"clay-loam","percent":19},
+    {"group":"loam","percent":17.6},
+    {"group":"mountain","percent":11.6},
+    {"group":"clay","percent":9.9},
+    {"group":"other","percent":7},
+    {"group":"wet","percent":2.3},
+    {"group":"sandy-loam","percent":0.4}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":38.9},
+    {"zone":"Uplands","percent":19.8},
+    {"zone":"Lowlands","percent":9.1}
+  ],
+  "waterPercent": 0.5,
+  "unmappedPercent": 31.6
+}

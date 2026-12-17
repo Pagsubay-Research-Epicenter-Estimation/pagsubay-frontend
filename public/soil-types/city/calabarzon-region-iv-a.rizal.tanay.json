@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Antipolo soils (undifferentiated)","series":"Antipolo","zone":"Highlands","group":"other","percent":61.7},
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":26.6},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":9.2},
+    {"description":"Antipolo clay loam","series":"Antipolo","zone":"Highlands","group":"clay-loam","percent":2.1}
+  ],
+  "otherSoils": {"count":1,"percent":0.5},
+  "groups": [
+    {"group":"other","percent":61.7},
+    {"group":"clay","percent":26.6},
+    {"group":"mountain","percent":9.2},
+    {"group":"clay-loam","percent":2.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":99.5},
+    {"zone":"Lowlands","percent":0.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Malimono clay loam","series":"Malimono","zone":"Highlands","group":"clay-loam","percent":51},
+    {"description":"Malalag silt loam","series":"Malalag","zone":"Uplands","group":"loam","percent":24.5},
+    {"description":"Kabatohan loam","series":"Kabatohan","zone":"Highlands","group":"loam","percent":17.8},
+    {"description":"Sison clay loam","series":"Sison","zone":"Highlands","group":"clay-loam","percent":6.6}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":57.5},
+    {"group":"loam","percent":42.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":75.3},
+    {"zone":"Uplands","percent":24.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.1
+}

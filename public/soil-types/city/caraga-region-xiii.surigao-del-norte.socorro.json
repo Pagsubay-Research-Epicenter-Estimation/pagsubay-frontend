@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Kabatohan loam","series":"Kabatohan","zone":"Highlands","group":"loam","percent":55.9},
+    {"description":"Bolinao clay (steep phase)","series":"Bolinao","zone":"Uplands","group":"clay","percent":33.6}
+  ],
+  "groups": [
+    {"group":"loam","percent":55.9},
+    {"group":"clay","percent":33.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":55.9},
+    {"zone":"Uplands","percent":33.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 10.5
+}

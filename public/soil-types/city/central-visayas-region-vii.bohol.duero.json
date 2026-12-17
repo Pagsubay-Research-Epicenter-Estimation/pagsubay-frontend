@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":69.3},
+    {"description":"Ubay clay","series":"Ubay","zone":"Uplands","group":"clay","percent":17.4},
+    {"description":"Annam clay","series":"Annam","zone":"Uplands","group":"clay","percent":7.2},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":6.1}
+  ],
+  "groups": [
+    {"group":"clay","percent":100}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

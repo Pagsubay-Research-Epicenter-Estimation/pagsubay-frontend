@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Pili clay loam","series":"Pili","zone":"Lowlands","group":"clay-loam","percent":57.7},
+    {"description":"Tigaon clay","series":"Tigaon","zone":"Highlands","group":"clay","percent":33.8},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":2.9},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":1.1},
+    {"description":"Balongay clay","series":"Balongay","zone":"Lowlands","group":"clay","percent":0.5}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":57.7},
+    {"group":"clay","percent":34.3},
+    {"group":"wet","percent":2.9},
+    {"group":"mountain","percent":1.1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":61.2},
+    {"zone":"Highlands","percent":34.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 4
+}

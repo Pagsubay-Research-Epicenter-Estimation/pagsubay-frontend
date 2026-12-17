@@ -1,0 +1,26 @@
+{
+  "soils": [
+    {"description":"Tagaytay loam","series":"Tagaytay","zone":"Highlands","group":"loam","percent":48.3},
+    {"description":"Magallanes loam","series":"Magallanes","zone":"Highlands","group":"loam","percent":14.7},
+    {"description":"Carmona clay loam","series":"Carmona","zone":"Uplands","group":"clay-loam","percent":12},
+    {"description":"Tagaytay loam (steep phase)","series":"Tagaytay","zone":"Highlands","group":"loam","percent":8.1},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":7.4},
+    {"description":"Tagaytay sandy loam","series":"Tagaytay","zone":"Highlands","group":"sandy-loam","percent":3.2},
+    {"description":"Magallanes clay loam (steep phase)","series":"Magallanes","zone":"Highlands","group":"clay-loam","percent":3},
+    {"description":"Carmona clay loam (steep phase)","series":"Carmona","zone":"Uplands","group":"clay-loam","percent":2.2},
+    {"description":"Lipa loam","series":"Lipa","zone":"Uplands","group":"loam","percent":0.7}
+  ],
+  "otherSoils": {"count":1,"percent":0.5},
+  "groups": [
+    {"group":"loam","percent":71.8},
+    {"group":"clay-loam","percent":17.7},
+    {"group":"mountain","percent":7.4},
+    {"group":"sandy-loam","percent":3.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":84.6},
+    {"zone":"Uplands","percent":15.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

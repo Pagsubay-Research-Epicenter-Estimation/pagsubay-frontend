@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":77.3},
+    {"description":"Catbalogan clay loam","series":"Catbalogan","zone":"Highlands","group":"clay-loam","percent":20.6},
+    {"description":"Bigaa loam","series":"Bigaa","zone":"Lowlands","group":"loam","percent":0.8}
+  ],
+  "groups": [
+    {"group":"clay","percent":77.3},
+    {"group":"clay-loam","percent":20.6},
+    {"group":"loam","percent":0.8}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":77.3},
+    {"zone":"Highlands","percent":20.6},
+    {"zone":"Lowlands","percent":0.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.3
+}

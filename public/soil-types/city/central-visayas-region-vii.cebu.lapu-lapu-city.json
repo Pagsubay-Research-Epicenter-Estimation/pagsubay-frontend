@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":44.7},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":22},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":2.8}
+  ],
+  "groups": [
+    {"group":"clay","percent":66.8},
+    {"group":"wet","percent":2.8}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":66.8},
+    {"zone":"Lowlands","percent":2.8}
+  ],
+  "waterPercent": 13.8,
+  "unmappedPercent": 16.6
+}

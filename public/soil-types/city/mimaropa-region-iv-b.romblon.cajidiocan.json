@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":39.4},
+    {"description":"Tupi loam","series":"Tupi","zone":"Uplands","group":"loam","percent":35.4},
+    {"description":"Laylay sandy clay loam","series":"Laylay","zone":"Lowlands","group":"clay-loam","percent":15.9},
+    {"description":"España sandy clay loam","series":"España","zone":"Uplands","group":"clay-loam","percent":6.1},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":2.7}
+  ],
+  "groups": [
+    {"group":"mountain","percent":39.4},
+    {"group":"loam","percent":35.4},
+    {"group":"clay-loam","percent":22},
+    {"group":"wet","percent":2.7}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":41.5},
+    {"zone":"Highlands","percent":39.4},
+    {"zone":"Lowlands","percent":18.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.5
+}

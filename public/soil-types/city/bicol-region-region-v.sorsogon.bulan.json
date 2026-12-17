@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Ubay clay loam","series":"Ubay","zone":"Uplands","group":"clay-loam","percent":42.5},
+    {"description":"Bulusan sandy loam","series":"Bulusan","zone":"Highlands","group":"sandy-loam","percent":32.8},
+    {"description":"Bascaran clay","series":"Bascaran","zone":"Lowlands","group":"clay","percent":14.6},
+    {"description":"Casiguran clay loam","series":"Casiguran","zone":"Uplands","group":"clay-loam","percent":2.6},
+    {"description":"Silay sandy loam","series":"Silay","zone":"Lowlands","group":"sandy-loam","percent":2.3},
+    {"description":"Bascaran sandy loam","series":"Bascaran","zone":"Lowlands","group":"sandy-loam","percent":1.6},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":1.2},
+    {"description":"Macabare sandy loam","series":"Macabare","zone":"Lowlands","group":"sandy-loam","percent":1}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":45.1},
+    {"group":"sandy-loam","percent":37.7},
+    {"group":"clay","percent":14.6},
+    {"group":"sand","percent":1.2}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":45.1},
+    {"zone":"Highlands","percent":32.8},
+    {"zone":"Lowlands","percent":20.7}
+  ],
+  "waterPercent": 0.2,
+  "unmappedPercent": 1.2
+}

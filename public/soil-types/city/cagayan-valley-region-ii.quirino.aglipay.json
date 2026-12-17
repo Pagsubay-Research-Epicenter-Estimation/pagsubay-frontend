@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Rugao clay","series":"Rugao","zone":"Uplands","group":"clay","percent":51.5},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":16.6},
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":15.1},
+    {"description":"Cauayan clay loam","series":"Cauayan","zone":"Uplands","group":"clay-loam","percent":6.2},
+    {"description":"Alaminos clay loam","series":"Alaminos","zone":"Uplands","group":"clay-loam","percent":3.4},
+    {"description":"Cauayan clay","series":"Cauayan","zone":"Uplands","group":"clay","percent":3},
+    {"description":"Guimbalaon clay loam","series":"Guimbalaon","zone":"Uplands","group":"clay-loam","percent":2.2},
+    {"description":"Bolinao clay loam","series":"Bolinao","zone":"Uplands","group":"clay-loam","percent":1.7}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"clay","percent":54.5},
+    {"group":"clay-loam","percent":28.9},
+    {"group":"mountain","percent":16.6}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":68},
+    {"zone":"Highlands","percent":31.7},
+    {"zone":"Lowlands","percent":0.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

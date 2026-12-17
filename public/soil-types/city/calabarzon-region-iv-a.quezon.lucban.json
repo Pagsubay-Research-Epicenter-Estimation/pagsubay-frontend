@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Luisiana sandy clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":63.5},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":13.8},
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":11.1},
+    {"description":"Macolod clay loam","series":"Macolod","zone":"Highlands","group":"clay-loam","percent":9.9},
+    {"description":"Antipolo sandy clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":1.7}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":84.5},
+    {"group":"mountain","percent":13.8},
+    {"group":"clay","percent":1.7}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

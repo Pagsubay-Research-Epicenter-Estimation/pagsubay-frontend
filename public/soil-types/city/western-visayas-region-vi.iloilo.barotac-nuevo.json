@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Sta. Rita clay loam","series":"Sta. Rita","zone":"Lowlands","group":"clay-loam","percent":63.2},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":17.7},
+    {"description":"Sta. Rita clay","series":"Sta. Rita","zone":"Lowlands","group":"clay","percent":5.5},
+    {"description":"Umingan clay","series":"Umingan","zone":"Lowlands","group":"clay","percent":4.7},
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":4.3},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":4.2}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":67.5},
+    {"group":"wet","percent":17.7},
+    {"group":"clay","percent":14.4}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":91},
+    {"zone":"Highlands","percent":4.3},
+    {"zone":"Uplands","percent":4.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.5
+}

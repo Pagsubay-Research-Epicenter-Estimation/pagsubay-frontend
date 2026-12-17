@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Zamboanguita sandy loam","series":"Zamboanguita","zone":"Uplands","group":"sandy-loam","percent":94.3}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":94.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":94.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 5.7
+}

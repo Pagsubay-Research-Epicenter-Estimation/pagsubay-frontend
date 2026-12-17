@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Macolod clay loam","series":"Macolod","zone":"Highlands","group":"clay-loam","percent":59.1},
+    {"description":"Bolinao clay loam","series":"Bolinao","zone":"Uplands","group":"clay-loam","percent":22.6},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":13.1},
+    {"description":"Ibaan clay loam","series":"Ibaan","zone":"Uplands","group":"clay-loam","percent":3.8},
+    {"description":"Luisiana sandy clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":1.3}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":86.9},
+    {"group":"mountain","percent":13.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":73.6},
+    {"zone":"Uplands","percent":26.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

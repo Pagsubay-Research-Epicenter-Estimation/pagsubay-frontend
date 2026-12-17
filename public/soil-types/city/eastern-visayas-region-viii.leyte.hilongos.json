@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Maasin clay","series":"Maasin","zone":"Uplands","group":"clay","percent":34.1},
+    {"description":"Mandawe clay","series":"Mandawe","zone":"Lowlands","group":"clay","percent":33.9},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":29.5}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"clay","percent":68},
+    {"group":"mountain","percent":29.5},
+    {"group":"wet","percent":0.4}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":34.4},
+    {"zone":"Uplands","percent":34.1},
+    {"zone":"Highlands","percent":29.5}
+  ],
+  "waterPercent": 2.1,
+  "unmappedPercent": 0
+}

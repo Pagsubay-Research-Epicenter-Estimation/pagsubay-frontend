@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":57.6},
+    {"description":"Adtuyon clay loam","series":"Adtuyon","zone":"Uplands","group":"clay-loam","percent":42.4}
+  ],
+  "groups": [
+    {"group":"mountain","percent":57.6},
+    {"group":"clay-loam","percent":42.4}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":57.6},
+    {"zone":"Uplands","percent":42.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

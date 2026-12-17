@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Bulacan clay loam","series":"Bulacan","zone":"Uplands","group":"clay-loam","percent":53.5},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":30.9},
+    {"description":"Pulupandan sandy loam","series":"Pulupandan","zone":"Lowlands","group":"sandy-loam","percent":0.8}
+  ],
+  "otherSoils": {"count":2,"percent":0.5},
+  "groups": [
+    {"group":"clay-loam","percent":53.6},
+    {"group":"mountain","percent":30.9},
+    {"group":"sandy-loam","percent":0.8},
+    {"group":"wet","percent":0.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":53.5},
+    {"zone":"Highlands","percent":30.9},
+    {"zone":"Lowlands","percent":1.3}
+  ],
+  "waterPercent": 1,
+  "unmappedPercent": 13.3
+}

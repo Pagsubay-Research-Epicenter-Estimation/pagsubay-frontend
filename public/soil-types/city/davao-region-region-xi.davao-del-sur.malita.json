@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Malalag loam","series":"Malalag","zone":"Uplands","group":"loam","percent":53.5},
+    {"description":"Madunga clay loam","series":"Madunga","zone":"Uplands","group":"clay-loam","percent":41.2},
+    {"description":"San Manuel silty clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":5.3}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"loam","percent":53.5},
+    {"group":"clay-loam","percent":46.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":94.7},
+    {"zone":"Lowlands","percent":5.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

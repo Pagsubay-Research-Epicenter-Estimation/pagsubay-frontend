@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Tamontaka clay","series":"Tamontaka","zone":"Lowlands","group":"clay","percent":46.7},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":29.5},
+    {"description":"Balut clay loam","series":"Balut","zone":"Highlands","group":"clay-loam","percent":23.9}
+  ],
+  "groups": [
+    {"group":"clay","percent":46.7},
+    {"group":"loam","percent":29.5},
+    {"group":"clay-loam","percent":23.9}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":76.1},
+    {"zone":"Highlands","percent":23.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":40.1},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":32.5},
+    {"description":"Obando fine sand","series":"Obando","zone":"Lowlands","group":"sand","percent":14.1},
+    {"description":"Tacloban clay","series":"Tacloban","zone":"Highlands","group":"clay","percent":9}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"loam","percent":40.1},
+    {"group":"mountain","percent":32.5},
+    {"group":"sand","percent":14.1},
+    {"group":"clay","percent":9},
+    {"group":"wet","percent":0.4}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":54.6},
+    {"zone":"Highlands","percent":41.5}
+  ],
+  "waterPercent": 0.4,
+  "unmappedPercent": 3.5
+}

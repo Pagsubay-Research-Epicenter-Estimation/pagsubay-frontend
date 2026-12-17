@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":37.6},
+    {"description":"Guimbalaon clay","series":"Guimbalaon","zone":"Uplands","group":"clay","percent":31},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":20.2},
+    {"description":"Obando fine sand","series":"Obando","zone":"Lowlands","group":"sand","percent":4.5},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":3}
+  ],
+  "groups": [
+    {"group":"clay","percent":68.6},
+    {"group":"loam","percent":20.2},
+    {"group":"sand","percent":4.5},
+    {"group":"wet","percent":3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":37.6},
+    {"zone":"Uplands","percent":31},
+    {"zone":"Lowlands","percent":27.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.7
+}

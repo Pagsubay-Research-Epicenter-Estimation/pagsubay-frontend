@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":66.4},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":25},
+    {"description":"Catbalogan clay loam","series":"Catbalogan","zone":"Highlands","group":"clay-loam","percent":7.8},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":0.8}
+  ],
+  "groups": [
+    {"group":"mountain","percent":66.4},
+    {"group":"clay","percent":25},
+    {"group":"clay-loam","percent":8.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":74.2},
+    {"zone":"Uplands","percent":25},
+    {"zone":"Lowlands","percent":0.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

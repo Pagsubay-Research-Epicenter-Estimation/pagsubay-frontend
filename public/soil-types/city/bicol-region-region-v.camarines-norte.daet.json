@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":78.5},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":9.3},
+    {"description":"Indan silt loam","series":"Indan","zone":"Lowlands","group":"loam","percent":5.7},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":4.6}
+  ],
+  "groups": [
+    {"group":"loam","percent":84.2},
+    {"group":"wet","percent":9.3},
+    {"group":"sand","percent":4.6}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":98.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.9
+}

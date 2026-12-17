@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":36.3},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":34.7},
+    {"description":"Kabatohan loam","series":"Kabatohan","zone":"Highlands","group":"loam","percent":29}
+  ],
+  "groups": [
+    {"group":"loam","percent":63.7},
+    {"group":"mountain","percent":36.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":65.3},
+    {"zone":"Lowlands","percent":34.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

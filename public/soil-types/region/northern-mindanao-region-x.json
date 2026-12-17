@@ -1,0 +1,34 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":34},
+    {"description":"Adtuyon clay","series":"Adtuyon","zone":"Uplands","group":"clay","percent":13.1},
+    {"description":"Kidapawan clay loam","series":"Kidapawan","zone":"Uplands","group":"clay-loam","percent":8.7},
+    {"description":"Camiguin clay","series":"Camiguin","zone":"Highlands","group":"clay","percent":4.2},
+    {"description":"Adtuyon clay loam","series":"Adtuyon","zone":"Uplands","group":"clay-loam","percent":4},
+    {"description":"Macolod clay","series":"Macolod","zone":"Highlands","group":"clay","percent":3.6},
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":2.9},
+    {"description":"Jasaan clay loam","series":"Jasaan","zone":"Uplands","group":"clay-loam","percent":2.5},
+    {"description":"Jasaan clay","series":"Jasaan","zone":"Uplands","group":"clay","percent":2.4},
+    {"description":"La Castellana clay loam","series":"La Castellana","zone":"Uplands","group":"clay-loam","percent":2},
+    {"description":"Rough broken land","series":"Rough broken land","zone":"Highlands","group":"mountain","percent":1.9},
+    {"description":"Lourdes clay loam","series":"Lourdes","zone":"Highlands","group":"clay-loam","percent":1.9}
+  ],
+  "otherSoils": {"count":44,"percent":18.6},
+  "groups": [
+    {"group":"mountain","percent":35.9},
+    {"group":"clay","percent":34.5},
+    {"group":"clay-loam","percent":23.8},
+    {"group":"loam","percent":4.6},
+    {"group":"wet","percent":0.4},
+    {"group":"other","percent":0.3},
+    {"group":"sand","percent":0.2},
+    {"group":"sandy-loam","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":50.8},
+    {"zone":"Uplands","percent":43.4},
+    {"zone":"Lowlands","percent":5.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.2
+}
