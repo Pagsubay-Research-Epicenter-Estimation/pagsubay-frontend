@@ -1,14 +1,13 @@
-import { HISTORICAL_CATALOG_LOCATIONS } from "@/data/locations";
-import type { RadiusUnit } from "@/lib/types/historical-catalog";
+import type { LocationOption, RadiusUnit } from "@/lib/types/historical-catalog";
 
 /**
- * Location selected when the map opens: any id from HISTORICAL_CATALOG_LOCATIONS
- * (region, province or city). Set to null to start with an empty search.
+ * Location selected when the map opens. Null: the search starts empty, on
+ * the whole-country view. To open on a place instead, look up any region,
+ * province or city by its id in HISTORICAL_CATALOG_LOCATIONS (from
+ * @/data/locations), e.g.
+ * `HISTORICAL_CATALOG_LOCATIONS.find((location) => location.id === "calabarzon-region-iv-a") ?? null`.
  */
-export const DEFAULT_HISTORICAL_CATALOG_LOCATION =
-  HISTORICAL_CATALOG_LOCATIONS.find(
-    (location) => location.id === "calabarzon-region-iv-a",
-  ) ?? null;
+export const DEFAULT_HISTORICAL_CATALOG_LOCATION: LocationOption | null = null;
 
 /** Whole-country view shown until the selected location's boundary has loaded. */
 export const HISTORICAL_CATALOG_INITIAL_VIEW = {
