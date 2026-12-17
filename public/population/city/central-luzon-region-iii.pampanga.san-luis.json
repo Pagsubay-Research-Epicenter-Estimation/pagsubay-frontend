@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0305417000",
+  "name": "San Luis",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":54106},{"year":2020,"count":58551},{"year":2024,"count":64674}],
+  "parents": [{"code":"0305400000","name":"Pampanga"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0305417001","name":"San Agustin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1475},{"year":2020,"count":1563},{"year":2024,"count":1403}]},
+    {"code":"0305417002","name":"San Carlos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3859},{"year":2020,"count":4458},{"year":2024,"count":4311}]},
+    {"code":"0305417003","name":"San Isidro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6976},{"year":2020,"count":7312},{"year":2024,"count":8037}]},
+    {"code":"0305417004","name":"San Jose","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7463},{"year":2020,"count":7384},{"year":2024,"count":8690}]},
+    {"code":"0305417005","name":"San Juan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5513},{"year":2020,"count":6322},{"year":2024,"count":6988}]},
+    {"code":"0305417006","name":"San Nicolas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1700},{"year":2020,"count":1829},{"year":2024,"count":2116}]},
+    {"code":"0305417008","name":"San Roque","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5406},{"year":2020,"count":5254},{"year":2024,"count":8504}]},
+    {"code":"0305417009","name":"San Sebastian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2334},{"year":2020,"count":2623},{"year":2024,"count":3243}]},
+    {"code":"0305417010","name":"Santa Catalina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3097},{"year":2020,"count":3451},{"year":2024,"count":3457}]},
+    {"code":"0305417011","name":"Santa Cruz Pambilog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1192},{"year":2020,"count":1333},{"year":2024,"count":1531}]},
+    {"code":"0305417012","name":"Santa Cruz Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1535},{"year":2020,"count":1761},{"year":2024,"count":1721}]},
+    {"code":"0305417013","name":"Santa Lucia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1594},{"year":2020,"count":1584},{"year":2024,"count":2194}]},
+    {"code":"0305417014","name":"Santa Monica","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2887},{"year":2020,"count":3207},{"year":2024,"count":3642}]},
+    {"code":"0305417015","name":"Santa Rita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2395},{"year":2020,"count":2645},{"year":2024,"count":2446}]},
+    {"code":"0305417016","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2496},{"year":2020,"count":2921},{"year":2024,"count":1198}]},
+    {"code":"0305417017","name":"Santo Rosario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1972},{"year":2020,"count":2380},{"year":2024,"count":2521}]},
+    {"code":"0305417018","name":"Santo Tomas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2212},{"year":2020,"count":2524},{"year":2024,"count":2672}]}
+  ]
+}

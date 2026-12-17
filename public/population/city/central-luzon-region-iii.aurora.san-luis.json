@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0307708000",
+  "name": "San Luis",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":27352},{"year":2020,"count":29824},{"year":2024,"count":30342}],
+  "parents": [{"code":"0307700000","name":"Aurora"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0307708001","name":"Bacong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1773},{"year":2020,"count":2026},{"year":2024,"count":2073}]},
+    {"code":"0307708002","name":"Barangay I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":368},{"year":2020,"count":449},{"year":2024,"count":388}]},
+    {"code":"0307708003","name":"Barangay II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":756},{"year":2020,"count":737},{"year":2024,"count":688}]},
+    {"code":"0307708004","name":"Barangay III","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":730},{"year":2020,"count":842},{"year":2024,"count":834}]},
+    {"code":"0307708005","name":"Barangay IV","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1301},{"year":2020,"count":1214},{"year":2024,"count":1209}]},
+    {"code":"0307708006","name":"Dibalo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":137},{"year":2020,"count":182},{"year":2024,"count":171}]},
+    {"code":"0307708007","name":"Dibayabay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1177},{"year":2020,"count":1008},{"year":2024,"count":1024}]},
+    {"code":"0307708008","name":"Dibut","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":909},{"year":2020,"count":779},{"year":2024,"count":865}]},
+    {"code":"0307708009","name":"Dikapinisan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2159},{"year":2020,"count":1836},{"year":2024,"count":1895}]},
+    {"code":"0307708010","name":"Dimanayat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1243},{"year":2020,"count":1322},{"year":2024,"count":1427}]},
+    {"code":"0307708011","name":"Diteki","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1573},{"year":2020,"count":1784},{"year":2024,"count":1749}]},
+    {"code":"0307708012","name":"Ditumabo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3485},{"year":2020,"count":3888},{"year":2024,"count":3986}]},
+    {"code":"0307708013","name":"L. Pimentel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1074},{"year":2020,"count":1220},{"year":2024,"count":1242}]},
+    {"code":"0307708014","name":"Nonong Senior","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4278},{"year":2020,"count":5206},{"year":2024,"count":5036}]},
+    {"code":"0307708015","name":"Real","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1228},{"year":2020,"count":1300},{"year":2024,"count":1293}]},
+    {"code":"0307708016","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2171},{"year":2020,"count":2596},{"year":2024,"count":3002}]},
+    {"code":"0307708017","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":541},{"year":2020,"count":547},{"year":2024,"count":552}]},
+    {"code":"0307708018","name":"Zarah","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2449},{"year":2020,"count":2888},{"year":2024,"count":2908}]}
+  ]
+}

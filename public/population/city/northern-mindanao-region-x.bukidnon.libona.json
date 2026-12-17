@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1001311000",
+  "name": "Libona",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":43969},{"year":2020,"count":48965},{"year":2024,"count":51555}],
+  "parents": [{"code":"1001300000","name":"Bukidnon"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1001311001","name":"Capihan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2273},{"year":2020,"count":2626},{"year":2024,"count":2832}]},
+    {"code":"1001311002","name":"Crossing","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4578},{"year":2020,"count":5542},{"year":2024,"count":5751}]},
+    {"code":"1001311003","name":"Gango","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6173},{"year":2020,"count":6176},{"year":2024,"count":6284}]},
+    {"code":"1001311004","name":"Kiliog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2418},{"year":2020,"count":2644},{"year":2024,"count":2860}]},
+    {"code":"1001311005","name":"Kinawe","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4062},{"year":2020,"count":4937},{"year":2024,"count":5189}]},
+    {"code":"1001311006","name":"Laturan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2927},{"year":2020,"count":3002},{"year":2024,"count":3419}]},
+    {"code":"1001311007","name":"Maambong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2239},{"year":2020,"count":2793},{"year":2024,"count":3159}]},
+    {"code":"1001311008","name":"Nangka","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1784},{"year":2020,"count":1837},{"year":2024,"count":1911}]},
+    {"code":"1001311009","name":"Palabucan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1594},{"year":2020,"count":1635},{"year":2024,"count":1714}]},
+    {"code":"1001311010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3471},{"year":2020,"count":3863},{"year":2024,"count":3887}]},
+    {"code":"1001311011","name":"Pongol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3579},{"year":2020,"count":4102},{"year":2024,"count":4195}]},
+    {"code":"1001311012","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3738},{"year":2020,"count":4009},{"year":2024,"count":4263}]},
+    {"code":"1001311013","name":"Santa Fe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2154},{"year":2020,"count":2294},{"year":2024,"count":2371}]},
+    {"code":"1001311014","name":"Sil-ipon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2979},{"year":2020,"count":3505},{"year":2024,"count":3720}]}
+  ]
+}

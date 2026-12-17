@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705913000",
+  "name": "San Fernando",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":23271},{"year":2020,"count":24171},{"year":2024,"count":23660}],
+  "parents": [{"code":"1705900000","name":"Romblon"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705913001","name":"Agtiwa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1397},{"year":2020,"count":1327},{"year":2024,"count":1243}]},
+    {"code":"1705913002","name":"Azarga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1922},{"year":2020,"count":1997},{"year":2024,"count":2011}]},
+    {"code":"1705913003","name":"Campalingo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1725},{"year":2020,"count":1677},{"year":2024,"count":1663}]},
+    {"code":"1705913004","name":"Canjalon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1764},{"year":2020,"count":1827},{"year":2024,"count":1847}]},
+    {"code":"1705913005","name":"España","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2191},{"year":2020,"count":2345},{"year":2024,"count":2314}]},
+    {"code":"1705913006","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1366},{"year":2020,"count":1379},{"year":2024,"count":1397}]},
+    {"code":"1705913007","name":"Mabulo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2046},{"year":2020,"count":2054},{"year":2024,"count":1847}]},
+    {"code":"1705913008","name":"Otod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2000},{"year":2020,"count":2085},{"year":2024,"count":2092}]},
+    {"code":"1705913009","name":"Panangcalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1115},{"year":2020,"count":1171},{"year":2024,"count":1161}]},
+    {"code":"1705913010","name":"Pili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1238},{"year":2020,"count":1357},{"year":2024,"count":1276}]},
+    {"code":"1705913011","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1462},{"year":2020,"count":1485},{"year":2024,"count":1341}]},
+    {"code":"1705913012","name":"Taclobo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5045},{"year":2020,"count":5467},{"year":2024,"count":5468}]}
+  ]
+}

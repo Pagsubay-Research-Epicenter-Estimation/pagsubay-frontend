@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702236000",
+  "name": "Pilar",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":11308},{"year":2020,"count":12506},{"year":2024,"count":12454}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702236001","name":"Biasong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":345},{"year":2020,"count":406},{"year":2024,"count":391}]},
+    {"code":"0702236002","name":"Cawit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1925},{"year":2020,"count":2251},{"year":2024,"count":2329}]},
+    {"code":"0702236003","name":"Dapdap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":563},{"year":2020,"count":671},{"year":2024,"count":716}]},
+    {"code":"0702236004","name":"Esperanza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":815},{"year":2020,"count":855},{"year":2024,"count":706}]},
+    {"code":"0702236005","name":"Lanao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1029},{"year":2020,"count":947},{"year":2024,"count":1094}]},
+    {"code":"0702236006","name":"Lower Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":745},{"year":2020,"count":826},{"year":2024,"count":872}]},
+    {"code":"0702236007","name":"Moabog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1034},{"year":2020,"count":1172},{"year":2024,"count":1118}]},
+    {"code":"0702236008","name":"Montserrat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1202},{"year":2020,"count":1260},{"year":2024,"count":1146}]},
+    {"code":"0702236011","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":482},{"year":2020,"count":643},{"year":2024,"count":620}]},
+    {"code":"0702236012","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":730},{"year":2020,"count":796},{"year":2024,"count":832}]},
+    {"code":"0702236013","name":"Upper Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":865},{"year":2020,"count":925},{"year":2024,"count":923}]},
+    {"code":"0702236014","name":"Villahermosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":991},{"year":2020,"count":1177},{"year":2024,"count":1146}]},
+    {"code":"0702236015","name":"Imelda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":582},{"year":2020,"count":577},{"year":2024,"count":561}]}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0304920000",
+  "name": "Pantabangan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":29925},{"year":2020,"count":31763},{"year":2024,"count":32694}],
+  "parents": [{"code":"0304900000","name":"Nueva Ecija"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0304920001","name":"Cadaclan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2409},{"year":2020,"count":2632},{"year":2024,"count":2907}]},
+    {"code":"0304920003","name":"Cambitala","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2069},{"year":2020,"count":2079},{"year":2024,"count":1768}]},
+    {"code":"0304920004","name":"Conversion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2573},{"year":2020,"count":2743},{"year":2024,"count":2824}]},
+    {"code":"0304920005","name":"Ganduz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2461},{"year":2020,"count":2492},{"year":2024,"count":2668}]},
+    {"code":"0304920007","name":"Liberty","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1153},{"year":2020,"count":1193},{"year":2024,"count":1288}]},
+    {"code":"0304920009","name":"Malbang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2387},{"year":2020,"count":2808},{"year":2024,"count":3041}]},
+    {"code":"0304920010","name":"Marikit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2313},{"year":2020,"count":2582},{"year":2024,"count":2724}]},
+    {"code":"0304920011","name":"Napon-Napon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1214},{"year":2020,"count":1226},{"year":2024,"count":1256}]},
+    {"code":"0304920012","name":"Poblacion East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3517},{"year":2020,"count":3757},{"year":2024,"count":3919}]},
+    {"code":"0304920013","name":"Poblacion West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3015},{"year":2020,"count":2625},{"year":2024,"count":2853}]},
+    {"code":"0304920014","name":"Sampaloc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2056},{"year":2020,"count":2086},{"year":2024,"count":2102}]},
+    {"code":"0304920015","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1717},{"year":2020,"count":2435},{"year":2024,"count":2281}]},
+    {"code":"0304920016","name":"Villarica","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1691},{"year":2020,"count":1913},{"year":2024,"count":1898}]},
+    {"code":"0304920017","name":"Fatima","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1350},{"year":2020,"count":1192},{"year":2024,"count":1165}]}
+  ]
+}

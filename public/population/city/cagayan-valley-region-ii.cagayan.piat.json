@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0201520000",
+  "name": "Piat",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":23597},{"year":2020,"count":24805},{"year":2024,"count":25436}],
+  "parents": [{"code":"0201500000","name":"Cagayan"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0201520001","name":"Apayao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":870},{"year":2020,"count":969},{"year":2024,"count":1001}]},
+    {"code":"0201520002","name":"Aquib","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1078},{"year":2020,"count":1102},{"year":2024,"count":1868}]},
+    {"code":"0201520003","name":"Dugayung","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":858},{"year":2020,"count":875},{"year":2024,"count":837}]},
+    {"code":"0201520004","name":"Gumarueng","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2074},{"year":2020,"count":2044},{"year":2024,"count":1836}]},
+    {"code":"0201520005","name":"Macapil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":613},{"year":2020,"count":782},{"year":2024,"count":824}]},
+    {"code":"0201520006","name":"Maguilling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3130},{"year":2020,"count":3443},{"year":2024,"count":3571}]},
+    {"code":"0201520007","name":"Minanga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":938},{"year":2020,"count":971},{"year":2024,"count":1044}]},
+    {"code":"0201520008","name":"Poblacion I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1294},{"year":2020,"count":1181},{"year":2024,"count":518}]},
+    {"code":"0201520011","name":"Santa Barbara","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1656},{"year":2020,"count":1784},{"year":2024,"count":1809}]},
+    {"code":"0201520012","name":"Santo Domingo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3349},{"year":2020,"count":3502},{"year":2024,"count":3463}]},
+    {"code":"0201520013","name":"Sicatna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":547},{"year":2020,"count":534},{"year":2024,"count":756}]},
+    {"code":"0201520014","name":"Villa Rey","level":"Bgy","urbanRural":"Rural","oldName":"San Gaspar","population":[{"year":2015,"count":1028},{"year":2020,"count":1143},{"year":2024,"count":1200}]},
+    {"code":"0201520015","name":"Warat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":736},{"year":2020,"count":793},{"year":2024,"count":803}]},
+    {"code":"0201520016","name":"Baung","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1372},{"year":2020,"count":1426},{"year":2024,"count":1456}]},
+    {"code":"0201520017","name":"Calaoagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":926},{"year":2020,"count":884},{"year":2024,"count":908}]},
+    {"code":"0201520018","name":"Catarauan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":867},{"year":2020,"count":1008},{"year":2024,"count":1048}]},
+    {"code":"0201520019","name":"Poblacion II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1509},{"year":2020,"count":1492},{"year":2024,"count":1512}]},
+    {"code":"0201520020","name":"Villa Reyno","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":752},{"year":2020,"count":872},{"year":2024,"count":982}]}
+  ]
+}

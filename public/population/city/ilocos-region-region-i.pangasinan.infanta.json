@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0105520000",
+  "name": "Infanta",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":24584},{"year":2020,"count":26242},{"year":2024,"count":26837}],
+  "parents": [{"code":"0105500000","name":"Pangasinan"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0105520002","name":"Bamban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2864},{"year":2020,"count":3025},{"year":2024,"count":2935}]},
+    {"code":"0105520003","name":"Batang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1365},{"year":2020,"count":1398},{"year":2024,"count":1633}]},
+    {"code":"0105520004","name":"Bayambang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2466},{"year":2020,"count":2675},{"year":2024,"count":2627}]},
+    {"code":"0105520005","name":"Cato","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4629},{"year":2020,"count":4849},{"year":2024,"count":4968}]},
+    {"code":"0105520006","name":"Doliman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1429},{"year":2020,"count":1492},{"year":2024,"count":1335}]},
+    {"code":"0105520007","name":"Fatima","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2190},{"year":2020,"count":2357},{"year":2024,"count":2659}]},
+    {"code":"0105520008","name":"Maya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1155},{"year":2020,"count":1385},{"year":2024,"count":1413}]},
+    {"code":"0105520009","name":"Nangalisan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1253},{"year":2020,"count":1217},{"year":2024,"count":1301}]},
+    {"code":"0105520010","name":"Nayom","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1688},{"year":2020,"count":2093},{"year":2024,"count":2120}]},
+    {"code":"0105520011","name":"Pita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":989},{"year":2020,"count":1028},{"year":2024,"count":982}]},
+    {"code":"0105520012","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3256},{"year":2020,"count":3250},{"year":2024,"count":3396}]},
+    {"code":"0105520013","name":"Potol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":741},{"year":2020,"count":854},{"year":2024,"count":753}]},
+    {"code":"0105520014","name":"Babuyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":559},{"year":2020,"count":619},{"year":2024,"count":715}]}
+  ]
+}

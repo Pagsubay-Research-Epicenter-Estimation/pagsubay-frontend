@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "0200905000",
+  "name": "Sabtang",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":1621},{"year":2020,"count":1696},{"year":2024,"count":1774}],
+  "parents": [{"code":"0200900000","name":"Batanes"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0200905001","name":"Chavayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":157},{"year":2020,"count":161},{"year":2024,"count":158}]},
+    {"code":"0200905002","name":"Malakdang","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":234},{"year":2020,"count":277},{"year":2024,"count":300}]},
+    {"code":"0200905003","name":"Nakanmuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":142},{"year":2020,"count":134},{"year":2024,"count":143}]},
+    {"code":"0200905004","name":"Savidug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":201},{"year":2020,"count":201},{"year":2024,"count":214}]},
+    {"code":"0200905005","name":"Sinakan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":509},{"year":2020,"count":563},{"year":2024,"count":568}]},
+    {"code":"0200905006","name":"Sumnanga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":378},{"year":2020,"count":360},{"year":2024,"count":391}]}
+  ]
+}

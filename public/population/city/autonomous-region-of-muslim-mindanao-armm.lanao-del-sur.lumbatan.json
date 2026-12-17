@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "1903612000",
+  "name": "Lumbatan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":19105},{"year":2020,"count":22780},{"year":2024,"count":24988}],
+  "parents": [{"code":"1903600000","name":"Lanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1903612001","name":"Alog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":878},{"year":2020,"count":1070},{"year":2024,"count":1151}]},
+    {"code":"1903612008","name":"Basayungun","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":508},{"year":2020,"count":542},{"year":2024,"count":614}]},
+    {"code":"1903612011","name":"Buad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":756},{"year":2020,"count":831},{"year":2024,"count":922}]},
+    {"code":"1903612012","name":"Budi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":696},{"year":2020,"count":788},{"year":2024,"count":902}]},
+    {"code":"1903612017","name":"Dago-ok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1919},{"year":2020,"count":1999},{"year":2024,"count":2102}]},
+    {"code":"1903612018","name":"Dalama","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1353},{"year":2020,"count":1583},{"year":2024,"count":1741}]},
+    {"code":"1903612021","name":"Dalipuga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":624},{"year":2020,"count":641},{"year":2024,"count":705}]},
+    {"code":"1903612024","name":"Lalapung","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1200},{"year":2020,"count":1268},{"year":2024,"count":1402}]},
+    {"code":"1903612028","name":"Lumbac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":800},{"year":2020,"count":1003},{"year":2024,"count":1104}]},
+    {"code":"1903612029","name":"Lumbac Bacayawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":987},{"year":2020,"count":1100},{"year":2024,"count":1134}]},
+    {"code":"1903612032","name":"Lunay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":904},{"year":2020,"count":1010},{"year":2024,"count":1110}]},
+    {"code":"1903612033","name":"Macadar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1019},{"year":2020,"count":1076},{"year":2024,"count":1201}]},
+    {"code":"1903612034","name":"Madaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":614},{"year":2020,"count":770},{"year":2024,"count":885}]},
+    {"code":"1903612035","name":"Minanga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":684},{"year":2020,"count":851},{"year":2024,"count":930}]},
+    {"code":"1903612038","name":"Pantar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1209},{"year":2020,"count":1324},{"year":2024,"count":1460}]},
+    {"code":"1903612039","name":"Picotaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":971},{"year":2020,"count":2100},{"year":2024,"count":2295}]},
+    {"code":"1903612043","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Lumbatan","population":[{"year":2015,"count":1552},{"year":2020,"count":1652},{"year":2024,"count":1829}]},
+    {"code":"1903612048","name":"Tambac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":709},{"year":2020,"count":800},{"year":2024,"count":895}]},
+    {"code":"1903612050","name":"Bubong Macadar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":681},{"year":2020,"count":854},{"year":2024,"count":950}]},
+    {"code":"1903612051","name":"Penaring","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":524},{"year":2020,"count":915},{"year":2024,"count":999}]},
+    {"code":"1903612052","name":"Ligue","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":517},{"year":2020,"count":603},{"year":2024,"count":657}]}
+  ]
+}

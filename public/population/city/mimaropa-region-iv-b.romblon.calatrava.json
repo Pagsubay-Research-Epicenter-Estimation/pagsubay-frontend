@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705904000",
+  "name": "Calatrava",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":10275},{"year":2020,"count":11342},{"year":2024,"count":11254}],
+  "parents": [{"code":"1705900000","name":"Romblon"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705904001","name":"Balogo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1700},{"year":2020,"count":2052},{"year":2024,"count":1994}]},
+    {"code":"1705904002","name":"Linao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1511},{"year":2020,"count":1624},{"year":2024,"count":1454}]},
+    {"code":"1705904003","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1746},{"year":2020,"count":1764},{"year":2024,"count":1863}]},
+    {"code":"1705904004","name":"Pagsangahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":810},{"year":2020,"count":880},{"year":2024,"count":701}]},
+    {"code":"1705904005","name":"Pangulo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1674},{"year":2020,"count":1750},{"year":2024,"count":1822}]},
+    {"code":"1705904006","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1587},{"year":2020,"count":1927},{"year":2024,"count":2110}]},
+    {"code":"1705904007","name":"Talisay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1247},{"year":2020,"count":1345},{"year":2024,"count":1310}]}
+  ]
+}

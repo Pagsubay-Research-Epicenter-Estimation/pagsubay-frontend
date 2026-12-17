@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702204000",
+  "name": "Aloguinsan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":32100},{"year":2020,"count":34466},{"year":2024,"count":34990}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702204001","name":"Angilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2634},{"year":2020,"count":2656},{"year":2024,"count":2257}]},
+    {"code":"0702204002","name":"Bojo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1869},{"year":2020,"count":2218},{"year":2024,"count":1722}]},
+    {"code":"0702204003","name":"Bonbon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7807},{"year":2020,"count":9023},{"year":2024,"count":9518}]},
+    {"code":"0702204004","name":"Esperanza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1866},{"year":2020,"count":1853},{"year":2024,"count":1711}]},
+    {"code":"0702204005","name":"Kandingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":937},{"year":2020,"count":867},{"year":2024,"count":1099}]},
+    {"code":"0702204006","name":"Kantabogon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1697},{"year":2020,"count":1765},{"year":2024,"count":1895}]},
+    {"code":"0702204007","name":"Kawasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2239},{"year":2020,"count":2450},{"year":2024,"count":2523}]},
+    {"code":"0702204008","name":"Olango","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1151},{"year":2020,"count":1047},{"year":2024,"count":1110}]},
+    {"code":"0702204009","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3392},{"year":2020,"count":3727},{"year":2024,"count":3859}]},
+    {"code":"0702204010","name":"Punay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1544},{"year":2020,"count":1537},{"year":2024,"count":1445}]},
+    {"code":"0702204011","name":"Rosario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1868},{"year":2020,"count":2198},{"year":2024,"count":2285}]},
+    {"code":"0702204012","name":"Saksak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1157},{"year":2020,"count":1085},{"year":2024,"count":1211}]},
+    {"code":"0702204013","name":"Tampa-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2021},{"year":2020,"count":2150},{"year":2024,"count":2348}]},
+    {"code":"0702204014","name":"Toyokon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":693},{"year":2020,"count":612},{"year":2024,"count":621}]},
+    {"code":"0702204015","name":"Zaragosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1225},{"year":2020,"count":1278},{"year":2024,"count":1386}]}
+  ]
+}

@@ -29,6 +29,13 @@ const radiusStyle = new Style({
   stroke: new Stroke({ color: "rgba(15, 23, 42, 0.08)", width: 1 }),
 });
 
+// Boundary of the searched region, province or city: a pagsubay-sky-600
+// (#0284c7) outline over a light tint of the same colour.
+export const boundaryHighlightStyle = new Style({
+  fill: new Fill({ color: "rgba(2, 132, 199, 0.2)" }),
+  stroke: new Stroke({ color: "#0284c7", width: 2 }),
+});
+
 export function historicalCatalogFeatureStyle(feature: FeatureLike) {
   if (!(feature.getGeometry() instanceof Point)) return radiusStyle;
   return feature.get("isSelected") ? selectedEpicenterStyle : epicenterStyle;

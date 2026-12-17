@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0601915000",
+  "name": "Sapi-An",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":25821},{"year":2020,"count":26697},{"year":2024,"count":27377}],
+  "parents": [{"code":"0601900000","name":"Capiz"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0601915001","name":"Agsilab","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1251},{"year":2020,"count":1420},{"year":2024,"count":1576}]},
+    {"code":"0601915002","name":"Agtatacay Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":948},{"year":2020,"count":972},{"year":2024,"count":1017}]},
+    {"code":"0601915003","name":"Agtatacay Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1186},{"year":2020,"count":1193},{"year":2024,"count":1230}]},
+    {"code":"0601915004","name":"Bilao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3317},{"year":2020,"count":3704},{"year":2024,"count":4051}]},
+    {"code":"0601915005","name":"Damayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2416},{"year":2020,"count":2428},{"year":2024,"count":2245}]},
+    {"code":"0601915006","name":"Dapdapan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2664},{"year":2020,"count":2847},{"year":2024,"count":3001}]},
+    {"code":"0601915007","name":"Lonoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3622},{"year":2020,"count":3657},{"year":2024,"count":3678}]},
+    {"code":"0601915008","name":"Majanlud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2297},{"year":2020,"count":2343},{"year":2024,"count":2367}]},
+    {"code":"0601915009","name":"Maninang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2856},{"year":2020,"count":2923},{"year":2024,"count":2986}]},
+    {"code":"0601915010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5264},{"year":2020,"count":5210},{"year":2024,"count":5226}]}
+  ]
+}

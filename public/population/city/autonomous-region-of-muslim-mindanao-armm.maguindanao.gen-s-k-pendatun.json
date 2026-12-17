@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908811000",
+  "name": "Gen. S.K. Pendatun",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":28103},{"year":2020,"count":31263},{"year":2024,"count":33710}],
+  "parents": [{"code":"1908800000","name":"Maguindanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908811001","name":"Badak","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4005},{"year":2020,"count":4522},{"year":2024,"count":5782}]},
+    {"code":"1908811002","name":"Bulod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1631},{"year":2020,"count":1714},{"year":2024,"count":1769}]},
+    {"code":"1908811003","name":"Kaladturan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1248},{"year":2020,"count":1386},{"year":2024,"count":1409}]},
+    {"code":"1908811004","name":"Kulasi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1295},{"year":2020,"count":1352},{"year":2024,"count":1367}]},
+    {"code":"1908811005","name":"Lao-lao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1060},{"year":2020,"count":1151},{"year":2024,"count":1300}]},
+    {"code":"1908811006","name":"Lasangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1856},{"year":2020,"count":1925},{"year":2024,"count":1935}]},
+    {"code":"1908811007","name":"Lower Idtig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1762},{"year":2020,"count":2075},{"year":2024,"count":2110}]},
+    {"code":"1908811008","name":"Lumabao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1536},{"year":2020,"count":1688},{"year":2024,"count":1775}]},
+    {"code":"1908811009","name":"Makainis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1349},{"year":2020,"count":1466},{"year":2024,"count":1480}]},
+    {"code":"1908811010","name":"Midconding","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2040},{"year":2020,"count":2290},{"year":2024,"count":2342}]},
+    {"code":"1908811011","name":"Midpandacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1896},{"year":2020,"count":1960},{"year":2024,"count":2003}]},
+    {"code":"1908811012","name":"Panosolen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":934},{"year":2020,"count":1086},{"year":2024,"count":1129}]},
+    {"code":"1908811013","name":"Ramcor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2511},{"year":2020,"count":2548},{"year":2024,"count":2694}]},
+    {"code":"1908811014","name":"Tonggol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1759},{"year":2020,"count":1863},{"year":2024,"count":1950}]},
+    {"code":"1908811015","name":"Pidtiguian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":680},{"year":2020,"count":916},{"year":2024,"count":1089}]},
+    {"code":"1908811016","name":"Quipolot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":686},{"year":2020,"count":956},{"year":2024,"count":968}]},
+    {"code":"1908811017","name":"Sadangen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":546},{"year":2020,"count":753},{"year":2024,"count":808}]},
+    {"code":"1908811018","name":"Sumakubay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":713},{"year":2020,"count":927},{"year":2024,"count":1026}]},
+    {"code":"1908811019","name":"Upper Lasangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":596},{"year":2020,"count":685},{"year":2024,"count":774}]}
+  ]
+}

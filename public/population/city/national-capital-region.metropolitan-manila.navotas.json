@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1380900000",
+  "name": "City of Navotas",
+  "level": "City",
+  "cityClass": "HUC",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":249463},{"year":2020,"count":247543},{"year":2024,"count":252878}],
+  "parents": [{"code":"1300000000","name":"National Capital Region (NCR)"}],
+  "places": [
+    {"code":"1380900001","name":"Sipac-Almacen","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8635},{"year":2020,"count":9163},{"year":2024,"count":9097}]},
+    {"code":"1380900002","name":"Bagumbayan North","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2579},{"year":2020,"count":1677},{"year":2024,"count":1283}]},
+    {"code":"1380900003","name":"Bagumbayan South","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5051},{"year":2020,"count":4331},{"year":2024,"count":4489}]},
+    {"code":"1380900004","name":"Bangculasi","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7954},{"year":2020,"count":8344},{"year":2024,"count":8621}]},
+    {"code":"1380900005","name":"Daanghari","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":16894},{"year":2020,"count":14348},{"year":2024,"count":14837}]},
+    {"code":"1380900006","name":"Navotas East","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2214},{"year":2020,"count":2126},{"year":2024,"count":2176}]},
+    {"code":"1380900007","name":"Navotas West","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6108},{"year":2020,"count":6367},{"year":2024,"count":6293}]},
+    {"code":"1380900008","name":"North Bay Boulevard North","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":14134},{"year":2020,"count":14743},{"year":2024,"count":14782}]},
+    {"code":"1380900009","name":"NBBS Kaunlaran","level":"Bgy","urbanRural":"Urban","oldName":"North Bay Boulevard South","population":[{"year":2015,"count":70934},{"year":2020,"count":21916},{"year":2024,"count":22647}]},
+    {"code":"1380900010","name":"San Jose","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":25581},{"year":2020,"count":23950},{"year":2024,"count":24722}]},
+    {"code":"1380900011","name":"San Rafael Village","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3595},{"year":2020,"count":3489},{"year":2024,"count":3346}]},
+    {"code":"1380900012","name":"San Roque","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":19641},{"year":2020,"count":19361},{"year":2024,"count":20173}]},
+    {"code":"1380900013","name":"Tangos South","level":"Bgy","urbanRural":"Urban","oldName":"Tangos","population":[{"year":2015,"count":36926},{"year":2020,"count":18359},{"year":2024,"count":18971}]},
+    {"code":"1380900014","name":"Tanza 1","level":"Bgy","urbanRural":"Urban","oldName":"Tanza","population":[{"year":2015,"count":29217},{"year":2020,"count":15319},{"year":2024,"count":15795}]},
+    {"code":"1380900015","name":"NBBS Dagat-dagatan","level":"Bgy","urbanRural":"Urban","oldName":"North Bay Boulevard South","population":[{"year":2015,"count":null},{"year":2020,"count":32681},{"year":2024,"count":33389}]},
+    {"code":"1380900016","name":"NBBS Proper","level":"Bgy","urbanRural":"Urban","oldName":"North Bay Boulevard South","population":[{"year":2015,"count":null},{"year":2020,"count":18217},{"year":2024,"count":18689}]},
+    {"code":"1380900017","name":"Tangos North","level":"Bgy","urbanRural":"Urban","oldName":"Tangos","population":[{"year":2015,"count":null},{"year":2020,"count":17514},{"year":2024,"count":17384}]},
+    {"code":"1380900018","name":"Tanza 2","level":"Bgy","urbanRural":"Urban","oldName":"Tanza","population":[{"year":2015,"count":null},{"year":2020,"count":15638},{"year":2024,"count":16184}]}
+  ]
+}

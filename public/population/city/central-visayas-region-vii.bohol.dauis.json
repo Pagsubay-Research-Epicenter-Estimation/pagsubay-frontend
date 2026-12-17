@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701219000",
+  "name": "Dauis",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":45663},{"year":2020,"count":52492},{"year":2024,"count":53864}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701219001","name":"Biking","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3428},{"year":2020,"count":3870},{"year":2024,"count":3636}]},
+    {"code":"0701219002","name":"Bingag","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4436},{"year":2020,"count":5107},{"year":2024,"count":5659}]},
+    {"code":"0701219003","name":"San Isidro","level":"Bgy","urbanRural":"Rural","oldName":"Canlongon","population":[{"year":2015,"count":1330},{"year":2020,"count":1800},{"year":2024,"count":1750}]},
+    {"code":"0701219004","name":"Catarman","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4749},{"year":2020,"count":5130},{"year":2024,"count":5391}]},
+    {"code":"0701219005","name":"Dao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1514},{"year":2020,"count":2386},{"year":2024,"count":2534}]},
+    {"code":"0701219006","name":"Mayacabac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3934},{"year":2020,"count":4861},{"year":2024,"count":4732}]},
+    {"code":"0701219007","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3074},{"year":2020,"count":2976},{"year":2024,"count":2485}]},
+    {"code":"0701219008","name":"Songculan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4375},{"year":2020,"count":5127},{"year":2024,"count":6112}]},
+    {"code":"0701219009","name":"Tabalong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5375},{"year":2020,"count":6202},{"year":2024,"count":5788}]},
+    {"code":"0701219010","name":"Tinago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2753},{"year":2020,"count":3325},{"year":2024,"count":3360}]},
+    {"code":"0701219011","name":"Totolan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7031},{"year":2020,"count":7911},{"year":2024,"count":8292}]},
+    {"code":"0701219012","name":"Mariveles","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3664},{"year":2020,"count":3797},{"year":2024,"count":4125}]}
+  ]
+}

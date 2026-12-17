@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0305418000",
+  "name": "San Simon",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":53198},{"year":2020,"count":59182},{"year":2024,"count":65760}],
+  "parents": [{"code":"0305400000","name":"Pampanga"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0305418001","name":"Concepcion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6174},{"year":2020,"count":7256},{"year":2024,"count":7681}]},
+    {"code":"0305418002","name":"De La Paz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2842},{"year":2020,"count":2950},{"year":2024,"count":2903}]},
+    {"code":"0305418003","name":"San Juan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2135},{"year":2020,"count":2416},{"year":2024,"count":1993}]},
+    {"code":"0305418004","name":"San Agustin","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2119},{"year":2020,"count":2147},{"year":2024,"count":2180}]},
+    {"code":"0305418005","name":"San Isidro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3345},{"year":2020,"count":3947},{"year":2024,"count":3860}]},
+    {"code":"0305418006","name":"San Jose","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5876},{"year":2020,"count":5528},{"year":2024,"count":5328}]},
+    {"code":"0305418007","name":"San Miguel","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4722},{"year":2020,"count":4699},{"year":2024,"count":5116}]},
+    {"code":"0305418008","name":"San Nicolas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2197},{"year":2020,"count":2485},{"year":2024,"count":3310}]},
+    {"code":"0305418009","name":"San Pablo Libutad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1980},{"year":2020,"count":2165},{"year":2024,"count":3256}]},
+    {"code":"0305418010","name":"San Pablo Proper","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5132},{"year":2020,"count":6482},{"year":2024,"count":6957}]},
+    {"code":"0305418011","name":"San Pedro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7060},{"year":2020,"count":8007},{"year":2024,"count":11113}]},
+    {"code":"0305418012","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1352},{"year":2020,"count":1509},{"year":2024,"count":1324}]},
+    {"code":"0305418013","name":"Santa Monica","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4828},{"year":2020,"count":5762},{"year":2024,"count":6688}]},
+    {"code":"0305418014","name":"Santo Niño","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3436},{"year":2020,"count":3829},{"year":2024,"count":4051}]}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004319000",
+  "name": "Medina",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":32907},{"year":2020,"count":35612},{"year":2024,"count":36692}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004319001","name":"Bangbang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":807},{"year":2020,"count":899},{"year":2024,"count":940}]},
+    {"code":"1004319002","name":"Bulwa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1593},{"year":2020,"count":1854},{"year":2024,"count":1972}]},
+    {"code":"1004319003","name":"Cabug","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3380},{"year":2020,"count":2830},{"year":2024,"count":2378}]},
+    {"code":"1004319004","name":"Dig-aguyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":690},{"year":2020,"count":799},{"year":2024,"count":673}]},
+    {"code":"1004319005","name":"Duka","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1433},{"year":2020,"count":1669},{"year":2024,"count":1876}]},
+    {"code":"1004319006","name":"Gasa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":541},{"year":2020,"count":544},{"year":2024,"count":567}]},
+    {"code":"1004319007","name":"Maanas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4316},{"year":2020,"count":4311},{"year":2024,"count":4694}]},
+    {"code":"1004319008","name":"Mananum Bag-o","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1363},{"year":2020,"count":1418},{"year":2024,"count":1489}]},
+    {"code":"1004319009","name":"Mananum Daan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":861},{"year":2020,"count":1011},{"year":2024,"count":1099}]},
+    {"code":"1004319011","name":"North Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4729},{"year":2020,"count":5643},{"year":2024,"count":5448}]},
+    {"code":"1004319012","name":"Pahindong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1066},{"year":2020,"count":1089},{"year":2024,"count":1174}]},
+    {"code":"1004319013","name":"Portulin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1730},{"year":2020,"count":2011},{"year":2024,"count":2072}]},
+    {"code":"1004319014","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":794},{"year":2020,"count":884},{"year":2024,"count":998}]},
+    {"code":"1004319015","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1175},{"year":2020,"count":1278},{"year":2024,"count":1356}]},
+    {"code":"1004319016","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":662},{"year":2020,"count":801},{"year":2024,"count":847}]},
+    {"code":"1004319017","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":857},{"year":2020,"count":979},{"year":2024,"count":945}]},
+    {"code":"1004319018","name":"South Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3471},{"year":2020,"count":3864},{"year":2024,"count":4112}]},
+    {"code":"1004319019","name":"Tambagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1459},{"year":2020,"count":1659},{"year":2024,"count":1985}]},
+    {"code":"1004319020","name":"Tup-on","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1980},{"year":2020,"count":2069},{"year":2024,"count":2067}]}
+  ]
+}

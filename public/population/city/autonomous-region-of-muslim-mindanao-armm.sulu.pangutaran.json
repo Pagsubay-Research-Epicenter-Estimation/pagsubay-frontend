@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0906608000",
+  "name": "Pangutaran",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2024,"count":41575}],
+  "parents": [{"code":"0906600000","name":"Sulu"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0906608001","name":"Alu Bunah","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":965}]},
+    {"code":"0906608003","name":"Bangkilay","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2415}]},
+    {"code":"0906608004","name":"Kawitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2306}]},
+    {"code":"0906608005","name":"Kehi Niog","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2100}]},
+    {"code":"0906608006","name":"Lantong Babag","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2145}]},
+    {"code":"0906608007","name":"Lumah Dapdap","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3526}]},
+    {"code":"0906608009","name":"Pandan Niog","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5179}]},
+    {"code":"0906608010","name":"Panducan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2600}]},
+    {"code":"0906608011","name":"Panitikan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2001}]},
+    {"code":"0906608012","name":"Patutol","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1355}]},
+    {"code":"0906608013","name":"Simbahan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":6260}]},
+    {"code":"0906608014","name":"Se-ipang","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1866}]},
+    {"code":"0906608016","name":"Suang Bunah","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2361}]},
+    {"code":"0906608017","name":"Tonggasang","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1409}]},
+    {"code":"0906608018","name":"Tubig Nonok","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2051}]},
+    {"code":"0906608019","name":"Tubig Sallang","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3036}]}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "1003521000",
+  "name": "Tangcal",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":15181},{"year":2020,"count":16075},{"year":2024,"count":17247}],
+  "parents": [{"code":"1003500000","name":"Lanao del Norte"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1003521001","name":"Small Banisilon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":753},{"year":2020,"count":804},{"year":2024,"count":927}]},
+    {"code":"1003521003","name":"Bayabao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1116},{"year":2020,"count":1174},{"year":2024,"count":1230}]},
+    {"code":"1003521004","name":"Berwar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":745},{"year":2020,"count":811},{"year":2024,"count":906}]},
+    {"code":"1003521005","name":"Big Banisilon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1356},{"year":2020,"count":1366},{"year":2024,"count":1533}]},
+    {"code":"1003521006","name":"Big Meladoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":537},{"year":2020,"count":592},{"year":2024,"count":611}]},
+    {"code":"1003521007","name":"Bubong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":790},{"year":2020,"count":831},{"year":2024,"count":861}]},
+    {"code":"1003521008","name":"Lamaosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":697},{"year":2020,"count":773},{"year":2024,"count":806}]},
+    {"code":"1003521009","name":"Linao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":700},{"year":2020,"count":746},{"year":2024,"count":875}]},
+    {"code":"1003521010","name":"Lindongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":348},{"year":2020,"count":390},{"year":2024,"count":423}]},
+    {"code":"1003521011","name":"Lingco-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":575},{"year":2020,"count":627},{"year":2024,"count":663}]},
+    {"code":"1003521013","name":"Small Meladoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":356},{"year":2020,"count":369},{"year":2024,"count":437}]},
+    {"code":"1003521014","name":"Papan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":480},{"year":2020,"count":499},{"year":2024,"count":512}]},
+    {"code":"1003521016","name":"Pelingkingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1172},{"year":2020,"count":1218},{"year":2024,"count":1219}]},
+    {"code":"1003521017","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2561},{"year":2020,"count":2666},{"year":2024,"count":2790}]},
+    {"code":"1003521018","name":"Poona Kapatagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":516},{"year":2020,"count":516},{"year":2024,"count":525}]},
+    {"code":"1003521019","name":"Punod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":508},{"year":2020,"count":597},{"year":2024,"count":714}]},
+    {"code":"1003521021","name":"Somiorang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":658},{"year":2020,"count":696},{"year":2024,"count":749}]},
+    {"code":"1003521024","name":"Tangcal Proper","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1313},{"year":2020,"count":1400},{"year":2024,"count":1466}]}
+  ]
+}

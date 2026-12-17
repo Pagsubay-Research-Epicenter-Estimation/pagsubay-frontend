@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804506000",
+  "name": "Candoni",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":22083}],
+  "parents": [{"code":"1804500000","name":"Negros Occidental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804506001","name":"Agboy","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2196}]},
+    {"code":"1804506002","name":"Banga","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":471}]},
+    {"code":"1804506003","name":"Cabia-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":478}]},
+    {"code":"1804506004","name":"Caningay","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3753}]},
+    {"code":"1804506005","name":"Gatuslao","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2331}]},
+    {"code":"1804506006","name":"Haba","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2528}]},
+    {"code":"1804506007","name":"Payauan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2710}]},
+    {"code":"1804506008","name":"Poblacion East","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3710}]},
+    {"code":"1804506009","name":"Poblacion West","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3906}]}
+  ]
+}

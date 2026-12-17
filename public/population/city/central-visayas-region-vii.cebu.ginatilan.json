@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702225000",
+  "name": "Ginatilan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":15919},{"year":2020,"count":16906},{"year":2024,"count":17184}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702225001","name":"Anao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":428},{"year":2020,"count":616},{"year":2024,"count":693}]},
+    {"code":"0702225002","name":"Cagsing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1219},{"year":2020,"count":1171},{"year":2024,"count":1214}]},
+    {"code":"0702225003","name":"Calabawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":553},{"year":2020,"count":654},{"year":2024,"count":669}]},
+    {"code":"0702225004","name":"Cambagte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":518},{"year":2020,"count":472},{"year":2024,"count":741}]},
+    {"code":"0702225005","name":"Campisong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":443},{"year":2020,"count":457},{"year":2024,"count":305}]},
+    {"code":"0702225006","name":"Canorong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":805},{"year":2020,"count":792},{"year":2024,"count":829}]},
+    {"code":"0702225007","name":"Guiwanon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1047},{"year":2020,"count":1205},{"year":2024,"count":1238}]},
+    {"code":"0702225008","name":"Looc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1071},{"year":2020,"count":1172},{"year":2024,"count":1187}]},
+    {"code":"0702225009","name":"Malatbo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":802},{"year":2020,"count":986},{"year":2024,"count":866}]},
+    {"code":"0702225010","name":"Mangaco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1280},{"year":2020,"count":1390},{"year":2024,"count":1410}]},
+    {"code":"0702225011","name":"Palanas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2407},{"year":2020,"count":2490},{"year":2024,"count":2717}]},
+    {"code":"0702225012","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3130},{"year":2020,"count":3219},{"year":2024,"count":2384}]},
+    {"code":"0702225013","name":"Salamanca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":660},{"year":2020,"count":719},{"year":2024,"count":367}]},
+    {"code":"0702225014","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1556},{"year":2020,"count":1563},{"year":2024,"count":2564}]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600311000",
+  "name": "Talacogon",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":38374},{"year":2020,"count":39678},{"year":2024,"count":37744}],
+  "parents": [{"code":"1600300000","name":"Agusan del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1600311001","name":"BuenaGracia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1846},{"year":2020,"count":2187},{"year":2024,"count":2142}]},
+    {"code":"1600311002","name":"Causwagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3055},{"year":2020,"count":3132},{"year":2024,"count":2804}]},
+    {"code":"1600311004","name":"Culi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":511},{"year":2020,"count":566},{"year":2024,"count":529}]},
+    {"code":"1600311005","name":"Del Monte","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7750},{"year":2020,"count":7777},{"year":2024,"count":7203}]},
+    {"code":"1600311006","name":"Desamparados","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1361},{"year":2020,"count":1864},{"year":2024,"count":1707}]},
+    {"code":"1600311007","name":"Labnig","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2888},{"year":2020,"count":3426},{"year":2024,"count":3456}]},
+    {"code":"1600311008","name":"Sabang Gibung","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":961},{"year":2020,"count":833},{"year":2024,"count":720}]},
+    {"code":"1600311009","name":"San Agustin","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4314},{"year":2020,"count":4012},{"year":2024,"count":3552}]},
+    {"code":"1600311010","name":"San Isidro","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":897},{"year":2020,"count":987},{"year":2024,"count":953}]},
+    {"code":"1600311011","name":"San Nicolas","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2307},{"year":2020,"count":2360},{"year":2024,"count":2301}]},
+    {"code":"1600311012","name":"Zamora","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1411},{"year":2020,"count":1316},{"year":2024,"count":1224}]},
+    {"code":"1600311013","name":"Zillovia","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5255},{"year":2020,"count":4856},{"year":2024,"count":4483}]},
+    {"code":"1600311014","name":"La Flora","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1212},{"year":2020,"count":1397},{"year":2024,"count":1596}]},
+    {"code":"1600311015","name":"Maharlika","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":855},{"year":2020,"count":961},{"year":2024,"count":976}]},
+    {"code":"1600311016","name":"Marbon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1570},{"year":2020,"count":1844},{"year":2024,"count":1890}]},
+    {"code":"1600311017","name":"Batucan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2181},{"year":2020,"count":2160},{"year":2024,"count":2208}]}
+  ]
+}

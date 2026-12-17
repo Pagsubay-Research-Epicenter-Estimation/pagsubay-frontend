@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102917000",
+  "name": "San Emilio",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":7407},{"year":2020,"count":7206},{"year":2024,"count":7513}],
+  "parents": [{"code":"0102900000","name":"Ilocos Sur"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102917001","name":"Cabaroan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1146},{"year":2020,"count":1121},{"year":2024,"count":1081}]},
+    {"code":"0102917002","name":"Kalumsing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":710},{"year":2020,"count":731},{"year":2024,"count":767}]},
+    {"code":"0102917003","name":"Lancuas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":889},{"year":2020,"count":932},{"year":2024,"count":990}]},
+    {"code":"0102917004","name":"Matibuey","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1064},{"year":2020,"count":1060},{"year":2024,"count":1118}]},
+    {"code":"0102917005","name":"Paltoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":562},{"year":2020,"count":541},{"year":2024,"count":674}]},
+    {"code":"0102917006","name":"Sibsibbu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":656},{"year":2020,"count":621},{"year":2024,"count":646}]},
+    {"code":"0102917007","name":"Tiagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1710},{"year":2020,"count":1524},{"year":2024,"count":1546}]},
+    {"code":"0102917008","name":"San Miliano","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":670},{"year":2020,"count":676},{"year":2024,"count":691}]}
+  ]
+}

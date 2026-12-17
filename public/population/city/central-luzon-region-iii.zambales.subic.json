@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0307114000",
+  "name": "Subic",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":104771},{"year":2020,"count":111912},{"year":2024,"count":116788}],
+  "parents": [{"code":"0307100000","name":"Zambales"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0307114001","name":"Aningway Sacatihan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5357},{"year":2020,"count":5676},{"year":2024,"count":6050}]},
+    {"code":"0307114002","name":"Asinan Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1212},{"year":2020,"count":1072},{"year":2024,"count":1062}]},
+    {"code":"0307114003","name":"Asinan Proper","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7855},{"year":2020,"count":9049},{"year":2024,"count":9398}]},
+    {"code":"0307114004","name":"Baraca-Camachile","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3596},{"year":2020,"count":3369},{"year":2024,"count":3482}]},
+    {"code":"0307114005","name":"Batiawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1310},{"year":2020,"count":1389},{"year":2024,"count":1455}]},
+    {"code":"0307114008","name":"Calapacuan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":14307},{"year":2020,"count":15626},{"year":2024,"count":16296}]},
+    {"code":"0307114009","name":"Calapandayan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":9684},{"year":2020,"count":10343},{"year":2024,"count":10369}]},
+    {"code":"0307114011","name":"Cawag","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":15956},{"year":2020,"count":16982},{"year":2024,"count":17100}]},
+    {"code":"0307114013","name":"Ilwas","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3226},{"year":2020,"count":2953},{"year":2024,"count":2942}]},
+    {"code":"0307114014","name":"Mangan-Vaca","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11557},{"year":2020,"count":13563},{"year":2024,"count":15642}]},
+    {"code":"0307114016","name":"Matain","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8275},{"year":2020,"count":8230},{"year":2024,"count":8191}]},
+    {"code":"0307114017","name":"Naugsol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2704},{"year":2020,"count":3257},{"year":2024,"count":3345}]},
+    {"code":"0307114019","name":"Pamatawan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4292},{"year":2020,"count":4923},{"year":2024,"count":5227}]},
+    {"code":"0307114021","name":"San Isidro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7869},{"year":2020,"count":8709},{"year":2024,"count":9519}]},
+    {"code":"0307114022","name":"Santo Tomas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5481},{"year":2020,"count":5427},{"year":2024,"count":5409}]},
+    {"code":"0307114023","name":"Wawandue","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2090},{"year":2020,"count":1344},{"year":2024,"count":1301}]}
+  ]
+}

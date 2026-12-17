@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004318000",
+  "name": "Manticao",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":28422},{"year":2020,"count":29469},{"year":2024,"count":30968}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004318001","name":"Argayoso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1050},{"year":2020,"count":1097},{"year":2024,"count":1172}]},
+    {"code":"1004318002","name":"Balintad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":531},{"year":2020,"count":611},{"year":2024,"count":612}]},
+    {"code":"1004318003","name":"Cabalantian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3294},{"year":2020,"count":3308},{"year":2024,"count":3840}]},
+    {"code":"1004318004","name":"Camanga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":970},{"year":2020,"count":1060},{"year":2024,"count":1033}]},
+    {"code":"1004318005","name":"Digkilaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":484},{"year":2020,"count":505},{"year":2024,"count":595}]},
+    {"code":"1004318006","name":"Mahayahay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":631},{"year":2020,"count":650},{"year":2024,"count":740}]},
+    {"code":"1004318007","name":"Pagawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2209},{"year":2020,"count":2451},{"year":2024,"count":3148}]},
+    {"code":"1004318008","name":"Paniangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1537},{"year":2020,"count":1571},{"year":2024,"count":1782}]},
+    {"code":"1004318009","name":"Patag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1526},{"year":2020,"count":1655},{"year":2024,"count":1456}]},
+    {"code":"1004318010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8367},{"year":2020,"count":8781},{"year":2024,"count":8463}]},
+    {"code":"1004318011","name":"Punta Silum","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4154},{"year":2020,"count":4204},{"year":2024,"count":4248}]},
+    {"code":"1004318012","name":"Tuod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3034},{"year":2020,"count":2920},{"year":2024,"count":3088}]},
+    {"code":"1004318013","name":"Upper Malubog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":635},{"year":2020,"count":656},{"year":2024,"count":791}]}
+  ]
+}

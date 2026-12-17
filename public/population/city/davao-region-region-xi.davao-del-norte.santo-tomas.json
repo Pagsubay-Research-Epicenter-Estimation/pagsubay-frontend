@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102318000",
+  "name": "Santo Tomas",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":118750},{"year":2020,"count":128667},{"year":2024,"count":131100}],
+  "parents": [{"code":"1102300000","name":"Davao del Norte"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102318001","name":"Balagunan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6151},{"year":2020,"count":6230},{"year":2024,"count":6244}]},
+    {"code":"1102318002","name":"Bobongon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6551},{"year":2020,"count":7000},{"year":2024,"count":6777}]},
+    {"code":"1102318003","name":"Esperanza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2935},{"year":2020,"count":3052},{"year":2024,"count":2945}]},
+    {"code":"1102318004","name":"Kimamon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7411},{"year":2020,"count":7220},{"year":2024,"count":7358}]},
+    {"code":"1102318005","name":"Kinamayan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5890},{"year":2020,"count":5551},{"year":2024,"count":5522}]},
+    {"code":"1102318006","name":"La Libertad","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6401},{"year":2020,"count":5831},{"year":2024,"count":6235}]},
+    {"code":"1102318007","name":"Lungaog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3598},{"year":2020,"count":3662},{"year":2024,"count":3648}]},
+    {"code":"1102318008","name":"Magwawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1610},{"year":2020,"count":1644},{"year":2024,"count":1654}]},
+    {"code":"1102318009","name":"New Katipunan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6372},{"year":2020,"count":6955},{"year":2024,"count":7391}]},
+    {"code":"1102318010","name":"Pantaron","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2711},{"year":2020,"count":3127},{"year":2024,"count":3315}]},
+    {"code":"1102318011","name":"Tibal-og","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":41354},{"year":2020,"count":48459},{"year":2024,"count":48520}]},
+    {"code":"1102318013","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3376},{"year":2020,"count":3541},{"year":2024,"count":3640}]},
+    {"code":"1102318014","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3399},{"year":2020,"count":3300},{"year":2024,"count":3354}]},
+    {"code":"1102318015","name":"Talomo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4589},{"year":2020,"count":4473},{"year":2024,"count":4580}]},
+    {"code":"1102318016","name":"Casig-Ang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3504},{"year":2020,"count":2768},{"year":2024,"count":2746}]},
+    {"code":"1102318017","name":"New Visayas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2716},{"year":2020,"count":3848},{"year":2024,"count":4053}]},
+    {"code":"1102318018","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3493},{"year":2020,"count":4845},{"year":2024,"count":4860}]},
+    {"code":"1102318019","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2307},{"year":2020,"count":2555},{"year":2024,"count":3667}]},
+    {"code":"1102318020","name":"Tulalian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4382},{"year":2020,"count":4606},{"year":2024,"count":4591}]}
+  ]
+}

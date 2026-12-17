@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0301411000",
+  "name": "Marilao",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":221965},{"year":2020,"count":254453},{"year":2024,"count":263507}],
+  "parents": [{"code":"0301400000","name":"Bulacan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0301411001","name":"Abangan Norte","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9424},{"year":2020,"count":11417},{"year":2024,"count":12204}]},
+    {"code":"0301411002","name":"Abangan Sur","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9625},{"year":2020,"count":10595},{"year":2024,"count":11526}]},
+    {"code":"0301411003","name":"Ibayo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10103},{"year":2020,"count":8310},{"year":2024,"count":7608}]},
+    {"code":"0301411004","name":"Lambakin","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":42821},{"year":2020,"count":48184},{"year":2024,"count":52078}]},
+    {"code":"0301411005","name":"Lias","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12900},{"year":2020,"count":15256},{"year":2024,"count":16117}]},
+    {"code":"0301411006","name":"Loma de Gato","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":57569},{"year":2020,"count":71258},{"year":2024,"count":74133}]},
+    {"code":"0301411007","name":"Nagbalon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4015},{"year":2020,"count":3518},{"year":2024,"count":3004}]},
+    {"code":"0301411008","name":"Patubig","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7501},{"year":2020,"count":8419},{"year":2024,"count":9316}]},
+    {"code":"0301411009","name":"Poblacion I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1826},{"year":2020,"count":1419},{"year":2024,"count":1385}]},
+    {"code":"0301411010","name":"Poblacion II","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5475},{"year":2020,"count":4968},{"year":2024,"count":4727}]},
+    {"code":"0301411011","name":"Prenza I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7065},{"year":2020,"count":9019},{"year":2024,"count":8972}]},
+    {"code":"0301411012","name":"Prenza II","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11229},{"year":2020,"count":13784},{"year":2024,"count":14623}]},
+    {"code":"0301411013","name":"Santa Rosa I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10793},{"year":2020,"count":11260},{"year":2024,"count":11492}]},
+    {"code":"0301411014","name":"Santa Rosa II","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9648},{"year":2020,"count":13378},{"year":2024,"count":14374}]},
+    {"code":"0301411015","name":"Saog","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":14950},{"year":2020,"count":15612},{"year":2024,"count":14789}]},
+    {"code":"0301411016","name":"Tabing Ilog","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7021},{"year":2020,"count":8056},{"year":2024,"count":7159}]}
+  ]
+}

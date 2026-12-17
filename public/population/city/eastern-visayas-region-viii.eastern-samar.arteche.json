@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0802601000",
+  "name": "Arteche",
+  "level": "Mun",
+  "incomeClass": "4th*",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":16026},{"year":2020,"count":16360},{"year":2024,"count":16648}],
+  "parents": [{"code":"0802600000","name":"Eastern Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0802601001","name":"Aguinaldo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":173},{"year":2020,"count":244},{"year":2024,"count":274}]},
+    {"code":"0802601002","name":"Balud","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1363},{"year":2020,"count":1563},{"year":2024,"count":1670}]},
+    {"code":"0802601003","name":"Bato","level":"Bgy","urbanRural":"Rural","oldName":"San Luis","population":[{"year":2015,"count":233},{"year":2020,"count":245},{"year":2024,"count":253}]},
+    {"code":"0802601004","name":"Beri","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":709},{"year":2020,"count":686},{"year":2024,"count":800}]},
+    {"code":"0802601005","name":"Bigo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":335},{"year":2020,"count":388},{"year":2024,"count":399}]},
+    {"code":"0802601006","name":"Buenavista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":463},{"year":2020,"count":455},{"year":2024,"count":489}]},
+    {"code":"0802601008","name":"Cagsalay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":372},{"year":2020,"count":431},{"year":2024,"count":385}]},
+    {"code":"0802601009","name":"Campacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":217},{"year":2020,"count":243},{"year":2024,"count":261}]},
+    {"code":"0802601010","name":"Carapdapan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1928},{"year":2020,"count":1898},{"year":2024,"count":1977}]},
+    {"code":"0802601011","name":"Casidman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":223},{"year":2020,"count":261},{"year":2024,"count":221}]},
+    {"code":"0802601013","name":"Catumsan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1262},{"year":2020,"count":1325},{"year":2024,"count":1245}]},
+    {"code":"0802601014","name":"Central","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":415},{"year":2020,"count":377},{"year":2024,"count":402}]},
+    {"code":"0802601015","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1696},{"year":2020,"count":1543},{"year":2024,"count":1546}]},
+    {"code":"0802601016","name":"Garden","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2412},{"year":2020,"count":2270},{"year":2024,"count":2399}]},
+    {"code":"0802601017","name":"Inayawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":218},{"year":2020,"count":175},{"year":2024,"count":174}]},
+    {"code":"0802601020","name":"Macarthur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":419},{"year":2020,"count":467},{"year":2024,"count":460}]},
+    {"code":"0802601022","name":"Rawis","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1391},{"year":2020,"count":1532},{"year":2024,"count":1480}]},
+    {"code":"0802601024","name":"Tangbo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1393},{"year":2020,"count":1444},{"year":2024,"count":1510}]},
+    {"code":"0802601025","name":"Tawagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":658},{"year":2020,"count":645},{"year":2024,"count":535}]},
+    {"code":"0802601026","name":"Tebalawon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":146},{"year":2020,"count":168},{"year":2024,"count":168}]}
+  ]
+}

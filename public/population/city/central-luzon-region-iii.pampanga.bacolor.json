@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0305404000",
+  "name": "Bacolor",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":39460},{"year":2020,"count":48066},{"year":2024,"count":59361}],
+  "parents": [{"code":"0305400000","name":"Pampanga"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0305404001","name":"Balas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":239},{"year":2020,"count":554},{"year":2024,"count":570}]},
+    {"code":"0305404002","name":"Cabalantian","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4466},{"year":2020,"count":6126},{"year":2024,"count":6016}]},
+    {"code":"0305404003","name":"Cabambangan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":615},{"year":2020,"count":509},{"year":2024,"count":1712}]},
+    {"code":"0305404004","name":"Cabetican","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3486},{"year":2020,"count":3510},{"year":2024,"count":3580}]},
+    {"code":"0305404005","name":"Calibutbut","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12048},{"year":2020,"count":12701},{"year":2024,"count":13216}]},
+    {"code":"0305404006","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":160},{"year":2020,"count":223},{"year":2024,"count":289}]},
+    {"code":"0305404007","name":"Dolores","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":544},{"year":2020,"count":724},{"year":2024,"count":661}]},
+    {"code":"0305404008","name":"Duat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":210},{"year":2020,"count":358},{"year":2024,"count":317}]},
+    {"code":"0305404009","name":"Macabacle","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":780},{"year":2020,"count":1001},{"year":2024,"count":1609}]},
+    {"code":"0305404010","name":"Magliman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2156},{"year":2020,"count":2461},{"year":2024,"count":2424}]},
+    {"code":"0305404011","name":"Maliwalu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1203},{"year":2020,"count":1438},{"year":2024,"count":3483}]},
+    {"code":"0305404012","name":"Mesalipit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":191},{"year":2020,"count":75},{"year":2024,"count":256}]},
+    {"code":"0305404013","name":"Parulog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":656},{"year":2020,"count":967},{"year":2024,"count":1095}]},
+    {"code":"0305404015","name":"Potrero","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":350},{"year":2020,"count":804},{"year":2024,"count":979}]},
+    {"code":"0305404016","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":747},{"year":2020,"count":1231},{"year":2024,"count":2142}]},
+    {"code":"0305404018","name":"San Isidro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5703},{"year":2020,"count":6865},{"year":2024,"count":10400}]},
+    {"code":"0305404019","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2643},{"year":2020,"count":2905},{"year":2024,"count":2632}]},
+    {"code":"0305404020","name":"Santa Barbara","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1061},{"year":2020,"count":1514},{"year":2024,"count":2485}]},
+    {"code":"0305404021","name":"Santa Ines","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1112},{"year":2020,"count":1400},{"year":2024,"count":2330}]},
+    {"code":"0305404023","name":"Talba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":135},{"year":2020,"count":168},{"year":2024,"count":393}]},
+    {"code":"0305404024","name":"Tinajero","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":955},{"year":2020,"count":2532},{"year":2024,"count":2772}]}
+  ]
+}

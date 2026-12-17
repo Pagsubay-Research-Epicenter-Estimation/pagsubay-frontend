@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0806026000",
+  "name": "Pagsanghan",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":7945},{"year":2020,"count":7959},{"year":2024,"count":8145}],
+  "parents": [{"code":"0806000000","name":"Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0806026001","name":"Bangon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":543},{"year":2020,"count":593},{"year":2024,"count":608}]},
+    {"code":"0806026006","name":"Buenos Aires","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":609},{"year":2020,"count":586},{"year":2024,"count":511}]},
+    {"code":"0806026007","name":"Calanyugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":374},{"year":2020,"count":403},{"year":2024,"count":392}]},
+    {"code":"0806026008","name":"Caloloma","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":443},{"year":2020,"count":416},{"year":2024,"count":475}]},
+    {"code":"0806026009","name":"Cambaye","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":239},{"year":2020,"count":291},{"year":2024,"count":263}]},
+    {"code":"0806026010","name":"Pañge","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":387},{"year":2020,"count":339},{"year":2024,"count":347}]},
+    {"code":"0806026011","name":"San Luis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":758},{"year":2020,"count":659},{"year":2024,"count":637}]},
+    {"code":"0806026012","name":"Villahermosa Occidental","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":639},{"year":2020,"count":620},{"year":2024,"count":721}]},
+    {"code":"0806026013","name":"Canlapwas","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1053},{"year":2020,"count":1086},{"year":2024,"count":1136}]},
+    {"code":"0806026014","name":"Libertad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":816},{"year":2020,"count":930},{"year":2024,"count":858}]},
+    {"code":"0806026015","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1044},{"year":2020,"count":1009},{"year":2024,"count":1138}]},
+    {"code":"0806026016","name":"Viejo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":502},{"year":2020,"count":486},{"year":2024,"count":457}]},
+    {"code":"0806026017","name":"Villahermosa Oriental","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":538},{"year":2020,"count":541},{"year":2024,"count":602}]}
+  ]
+}

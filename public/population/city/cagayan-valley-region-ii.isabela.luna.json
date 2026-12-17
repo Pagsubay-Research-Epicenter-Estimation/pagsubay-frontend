@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0203116000",
+  "name": "Luna",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":19326},{"year":2020,"count":20697},{"year":2024,"count":21015}],
+  "parents": [{"code":"0203100000","name":"Isabela"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0203116001","name":"Bustamante","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":940},{"year":2020,"count":1130},{"year":2024,"count":1054}]},
+    {"code":"0203116002","name":"Centro 1","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":764},{"year":2020,"count":612},{"year":2024,"count":681}]},
+    {"code":"0203116003","name":"Centro 2","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1562},{"year":2020,"count":1673},{"year":2024,"count":1874}]},
+    {"code":"0203116004","name":"Centro 3","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":646},{"year":2020,"count":644},{"year":2024,"count":642}]},
+    {"code":"0203116005","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":754},{"year":2020,"count":843},{"year":2024,"count":866}]},
+    {"code":"0203116006","name":"Dadap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1113},{"year":2020,"count":1121},{"year":2024,"count":1128}]},
+    {"code":"0203116007","name":"Harana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1528},{"year":2020,"count":1658},{"year":2024,"count":1663}]},
+    {"code":"0203116008","name":"Lalog 1","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1277},{"year":2020,"count":1416},{"year":2024,"count":1447}]},
+    {"code":"0203116009","name":"Lalog 2","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":776},{"year":2020,"count":723},{"year":2024,"count":718}]},
+    {"code":"0203116010","name":"Luyao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":527},{"year":2020,"count":660},{"year":2024,"count":653}]},
+    {"code":"0203116011","name":"Macañao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":875},{"year":2020,"count":879},{"year":2024,"count":857}]},
+    {"code":"0203116012","name":"Macugay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":392},{"year":2020,"count":424},{"year":2024,"count":493}]},
+    {"code":"0203116013","name":"Mambabanga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2344},{"year":2020,"count":2759},{"year":2024,"count":2767}]},
+    {"code":"0203116014","name":"Pulay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1021},{"year":2020,"count":1074},{"year":2024,"count":1086}]},
+    {"code":"0203116015","name":"Puroc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1323},{"year":2020,"count":1466},{"year":2024,"count":1408}]},
+    {"code":"0203116016","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":361},{"year":2020,"count":408},{"year":2024,"count":414}]},
+    {"code":"0203116017","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1397},{"year":2020,"count":1364},{"year":2024,"count":1393}]},
+    {"code":"0203116018","name":"Santo Domingo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1263},{"year":2020,"count":1374},{"year":2024,"count":1377}]},
+    {"code":"0203116019","name":"Union Kalinga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":463},{"year":2020,"count":469},{"year":2024,"count":494}]}
+  ]
+}

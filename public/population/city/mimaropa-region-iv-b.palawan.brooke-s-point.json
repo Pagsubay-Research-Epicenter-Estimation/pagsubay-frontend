@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705306000",
+  "name": "Brooke's Point",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":66374},{"year":2020,"count":73994},{"year":2024,"count":76715}],
+  "parents": [{"code":"1705300000","name":"Palawan"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705306001","name":"Amas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2157},{"year":2020,"count":2491},{"year":2024,"count":2886}]},
+    {"code":"1705306002","name":"Aribungos","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4746},{"year":2020,"count":5584},{"year":2024,"count":5678}]},
+    {"code":"1705306003","name":"Barong-barong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4197},{"year":2020,"count":4564},{"year":2024,"count":7164}]},
+    {"code":"1705306004","name":"Calasaguen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2942},{"year":2020,"count":3650},{"year":2024,"count":3809}]},
+    {"code":"1705306005","name":"Imulnod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2392},{"year":2020,"count":2893},{"year":2024,"count":2963}]},
+    {"code":"1705306006","name":"Ipilan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5944},{"year":2020,"count":6377},{"year":2024,"count":5751}]},
+    {"code":"1705306010","name":"Maasin","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3445},{"year":2020,"count":3945},{"year":2024,"count":4248}]},
+    {"code":"1705306011","name":"Mainit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2956},{"year":2020,"count":3028},{"year":2024,"count":3133}]},
+    {"code":"1705306012","name":"Malis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3133},{"year":2020,"count":3625},{"year":2024,"count":3575}]},
+    {"code":"1705306013","name":"Mambalot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2769},{"year":2020,"count":2758},{"year":2024,"count":2575}]},
+    {"code":"1705306014","name":"Oring-oring","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1892},{"year":2020,"count":2231},{"year":2024,"count":2467}]},
+    {"code":"1705306015","name":"Pangobilian","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9581},{"year":2020,"count":10368},{"year":2024,"count":10132}]},
+    {"code":"1705306017","name":"Poblacion I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5385},{"year":2020,"count":4830},{"year":2024,"count":4567}]},
+    {"code":"1705306018","name":"Poblacion II","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3253},{"year":2020,"count":3351},{"year":2024,"count":3116}]},
+    {"code":"1705306023","name":"Salogon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3623},{"year":2020,"count":4270},{"year":2024,"count":4266}]},
+    {"code":"1705306024","name":"Samareñana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3042},{"year":2020,"count":3602},{"year":2024,"count":3978}]},
+    {"code":"1705306025","name":"Saraza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3529},{"year":2020,"count":4131},{"year":2024,"count":3981}]},
+    {"code":"1705306026","name":"Tubtub","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1388},{"year":2020,"count":2296},{"year":2024,"count":2426}]}
+  ]
+}

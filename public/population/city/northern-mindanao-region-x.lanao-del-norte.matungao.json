@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1003513000",
+  "name": "Matungao",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":13975},{"year":2020,"count":14756},{"year":2024,"count":16404}],
+  "parents": [{"code":"1003500000","name":"Lanao del Norte"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1003513001","name":"Bubong Radapan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":830},{"year":2020,"count":745},{"year":2024,"count":852}]},
+    {"code":"1003513002","name":"Bangco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":915},{"year":2020,"count":983},{"year":2024,"count":1161}]},
+    {"code":"1003513003","name":"Batal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1225},{"year":2020,"count":1323},{"year":2024,"count":1419}]},
+    {"code":"1003513004","name":"Batangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1943},{"year":2020,"count":2086},{"year":2024,"count":2446}]},
+    {"code":"1003513005","name":"Cadayonan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1174},{"year":2020,"count":1244},{"year":2024,"count":1450}]},
+    {"code":"1003513013","name":"Matampay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":767},{"year":2020,"count":804},{"year":2024,"count":673}]},
+    {"code":"1003513015","name":"Pangi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":759},{"year":2020,"count":844},{"year":2024,"count":1030}]},
+    {"code":"1003513016","name":"Pasayanon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1990},{"year":2020,"count":2087},{"year":2024,"count":2317}]},
+    {"code":"1003513018","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Matungao","population":[{"year":2015,"count":2030},{"year":2020,"count":2211},{"year":2024,"count":2310}]},
+    {"code":"1003513019","name":"Puntod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":599},{"year":2020,"count":640},{"year":2024,"count":734}]},
+    {"code":"1003513020","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":466},{"year":2020,"count":458},{"year":2024,"count":510}]},
+    {"code":"1003513021","name":"Somiorang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1277},{"year":2020,"count":1331},{"year":2024,"count":1502}]}
+  ]
+}

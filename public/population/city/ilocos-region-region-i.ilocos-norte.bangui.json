@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102804000",
+  "name": "Bangui",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":14672},{"year":2020,"count":15019},{"year":2024,"count":15227}],
+  "parents": [{"code":"0102800000","name":"Ilocos Norte"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102804001","name":"Abaca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1729},{"year":2020,"count":1842},{"year":2024,"count":1806}]},
+    {"code":"0102804002","name":"Bacsil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":725},{"year":2020,"count":683},{"year":2024,"count":719}]},
+    {"code":"0102804003","name":"Banban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":740},{"year":2020,"count":777},{"year":2024,"count":745}]},
+    {"code":"0102804004","name":"Baruyen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1541},{"year":2020,"count":1742},{"year":2024,"count":1834}]},
+    {"code":"0102804005","name":"Dadaor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":426},{"year":2020,"count":405},{"year":2024,"count":393}]},
+    {"code":"0102804006","name":"Lanao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1958},{"year":2020,"count":2017},{"year":2024,"count":1947}]},
+    {"code":"0102804007","name":"Malasin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1000},{"year":2020,"count":1028},{"year":2024,"count":1016}]},
+    {"code":"0102804008","name":"Manayon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1092},{"year":2020,"count":997},{"year":2024,"count":1093}]},
+    {"code":"0102804009","name":"Masikil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":629},{"year":2020,"count":649},{"year":2024,"count":623}]},
+    {"code":"0102804010","name":"Nagbalagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":701},{"year":2020,"count":707},{"year":2024,"count":733}]},
+    {"code":"0102804011","name":"Payac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":758},{"year":2020,"count":781},{"year":2024,"count":783}]},
+    {"code":"0102804012","name":"San Lorenzo","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":2176},{"year":2020,"count":2261},{"year":2024,"count":2387}]},
+    {"code":"0102804014","name":"Taguiporo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":547},{"year":2020,"count":491},{"year":2024,"count":585}]},
+    {"code":"0102804015","name":"Utol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":650},{"year":2020,"count":639},{"year":2024,"count":563}]}
+  ]
+}

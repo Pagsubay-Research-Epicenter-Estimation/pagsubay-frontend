@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0401001000",
+  "name": "Agoncillo",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":38059},{"year":2020,"count":39101},{"year":2024,"count":40662}],
+  "parents": [{"code":"0401000000","name":"Batangas"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0401001001","name":"Adia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":897},{"year":2020,"count":918},{"year":2024,"count":1004}]},
+    {"code":"0401001002","name":"Bagong Sikat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":963},{"year":2020,"count":951},{"year":2024,"count":941}]},
+    {"code":"0401001004","name":"Balangon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1605},{"year":2020,"count":1709},{"year":2024,"count":1806}]},
+    {"code":"0401001005","name":"Bilibinwang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2695},{"year":2020,"count":2886},{"year":2024,"count":3065}]},
+    {"code":"0401001006","name":"Bangin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1822},{"year":2020,"count":2506},{"year":2024,"count":2793}]},
+    {"code":"0401001007","name":"Barigon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1629},{"year":2020,"count":1823},{"year":2024,"count":1722}]},
+    {"code":"0401001008","name":"Coral Na Munti","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3803},{"year":2020,"count":4347},{"year":2024,"count":4447}]},
+    {"code":"0401001009","name":"Guitna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":583},{"year":2020,"count":503},{"year":2024,"count":594}]},
+    {"code":"0401001010","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1185},{"year":2020,"count":1308},{"year":2024,"count":1355}]},
+    {"code":"0401001012","name":"Pamiga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1599},{"year":2020,"count":1606},{"year":2024,"count":1644}]},
+    {"code":"0401001013","name":"Panhulan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":996},{"year":2020,"count":911},{"year":2024,"count":1002}]},
+    {"code":"0401001014","name":"Pansipit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1632},{"year":2020,"count":1789},{"year":2024,"count":1766}]},
+    {"code":"0401001015","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1873},{"year":2020,"count":1868},{"year":2024,"count":1853}]},
+    {"code":"0401001016","name":"Pook","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2697},{"year":2020,"count":2798},{"year":2024,"count":2710}]},
+    {"code":"0401001017","name":"San Jacinto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":753},{"year":2020,"count":717},{"year":2024,"count":767}]},
+    {"code":"0401001018","name":"San Teodoro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":575},{"year":2020,"count":555},{"year":2024,"count":534}]},
+    {"code":"0401001019","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1153},{"year":2020,"count":1130},{"year":2024,"count":1175}]},
+    {"code":"0401001020","name":"Santo Tomas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":728},{"year":2020,"count":803},{"year":2024,"count":746}]},
+    {"code":"0401001021","name":"Subic Ibaba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3987},{"year":2020,"count":3647},{"year":2024,"count":3814}]},
+    {"code":"0401001022","name":"Subic Ilaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3833},{"year":2020,"count":3658},{"year":2024,"count":3793}]},
+    {"code":"0401001023","name":"Banyaga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3051},{"year":2020,"count":2668},{"year":2024,"count":3131}]}
+  ]
+}

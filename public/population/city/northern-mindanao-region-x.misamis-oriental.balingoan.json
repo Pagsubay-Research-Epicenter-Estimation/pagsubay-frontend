@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004303000",
+  "name": "Balingoan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":11051},{"year":2020,"count":11020},{"year":2024,"count":11896}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004303002","name":"Dahilig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":309},{"year":2020,"count":324},{"year":2024,"count":332}]},
+    {"code":"1004303003","name":"Baukbauk Pob.","level":"Bgy","urbanRural":"Urban","oldName":"G.E. Antonino","population":[{"year":2015,"count":2983},{"year":2020,"count":2819},{"year":2024,"count":2431}]},
+    {"code":"1004303004","name":"Kabangasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":404},{"year":2020,"count":738},{"year":2024,"count":646}]},
+    {"code":"1004303005","name":"Kabulakan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":711},{"year":2020,"count":412},{"year":2024,"count":825}]},
+    {"code":"1004303006","name":"Kauswagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":582},{"year":2020,"count":933},{"year":2024,"count":795}]},
+    {"code":"1004303007","name":"Lapinig","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1972},{"year":2020,"count":1417},{"year":2024,"count":1966}]},
+    {"code":"1004303008","name":"Mantangale","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1691},{"year":2020,"count":1823},{"year":2024,"count":2305}]},
+    {"code":"1004303009","name":"Mapua","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":831},{"year":2020,"count":889},{"year":2024,"count":975}]},
+    {"code":"1004303010","name":"San Alonzo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1568},{"year":2020,"count":1665},{"year":2024,"count":1621}]}
+  ]
+}

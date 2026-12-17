@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1900706000",
+  "name": "Tipo-Tipo",
+  "level": "Mun",
+  "incomeClass": "4th*",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":19163},{"year":2020,"count":25531},{"year":2024,"count":32734}],
+  "parents": [{"code":"1900700000","name":"Basilan"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1900706002","name":"Badja","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3072},{"year":2020,"count":3540},{"year":2024,"count":4573}]},
+    {"code":"1900706003","name":"Bohebaca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1288},{"year":2020,"count":1425},{"year":2024,"count":2137}]},
+    {"code":"1900706004","name":"Bohelebung","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2305},{"year":2020,"count":2461},{"year":2024,"count":2502}]},
+    {"code":"1900706011","name":"Lagayas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":955},{"year":2020,"count":1021},{"year":2024,"count":1943}]},
+    {"code":"1900706012","name":"Limbo-Upas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1117},{"year":2020,"count":1305},{"year":2024,"count":1426}]},
+    {"code":"1900706016","name":"Tipo-tipo Proper","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":2983},{"year":2020,"count":6385},{"year":2024,"count":7431}]},
+    {"code":"1900706017","name":"Baguindan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1989},{"year":2020,"count":2147},{"year":2024,"count":1742}]},
+    {"code":"1900706018","name":"Banah","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1900},{"year":2020,"count":3074},{"year":2024,"count":5560}]},
+    {"code":"1900706019","name":"Bohe-Tambak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":958},{"year":2020,"count":1219},{"year":2024,"count":2101}]},
+    {"code":"1900706030","name":"Silangkum","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1705},{"year":2020,"count":1921},{"year":2024,"count":1397}]},
+    {"code":"1900706038","name":"Bangcuang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":891},{"year":2020,"count":1033},{"year":2024,"count":1922}]}
+  ]
+}

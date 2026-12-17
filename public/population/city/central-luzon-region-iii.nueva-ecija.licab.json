@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0304914000",
+  "name": "Licab",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":28254},{"year":2020,"count":29269},{"year":2024,"count":29590}],
+  "parents": [{"code":"0304900000","name":"Nueva Ecija"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0304914002","name":"Linao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1388},{"year":2020,"count":1498},{"year":2024,"count":1183}]},
+    {"code":"0304914003","name":"Poblacion Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1393},{"year":2020,"count":1356},{"year":2024,"count":2933}]},
+    {"code":"0304914004","name":"Poblacion Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2565},{"year":2020,"count":2561},{"year":2024,"count":1464}]},
+    {"code":"0304914005","name":"San Casimiro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3268},{"year":2020,"count":3211},{"year":2024,"count":3162}]},
+    {"code":"0304914006","name":"San Cristobal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3721},{"year":2020,"count":3863},{"year":2024,"count":3520}]},
+    {"code":"0304914007","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1449},{"year":2020,"count":1624},{"year":2024,"count":1541}]},
+    {"code":"0304914008","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3641},{"year":2020,"count":3758},{"year":2024,"count":2931}]},
+    {"code":"0304914009","name":"Santa Maria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4249},{"year":2020,"count":4347},{"year":2024,"count":4337}]},
+    {"code":"0304914011","name":"Tabing Ilog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1031},{"year":2020,"count":1080},{"year":2024,"count":1249}]},
+    {"code":"0304914012","name":"Villarosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3073},{"year":2020,"count":3236},{"year":2024,"count":4427}]},
+    {"code":"0304914013","name":"Aquino","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2476},{"year":2020,"count":2735},{"year":2024,"count":2843}]}
+  ]
+}

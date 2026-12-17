@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "0103308000",
+  "name": "Burgos",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":8067},{"year":2020,"count":9006},{"year":2024,"count":9121}],
+  "parents": [{"code":"0103300000","name":"La Union"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0103308001","name":"Agpay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":709},{"year":2020,"count":905},{"year":2024,"count":876}]},
+    {"code":"0103308002","name":"Bilis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1130},{"year":2020,"count":1212},{"year":2024,"count":1307}]},
+    {"code":"0103308003","name":"Caoayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":471},{"year":2020,"count":508},{"year":2024,"count":493}]},
+    {"code":"0103308004","name":"Dalacdac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":308},{"year":2020,"count":400},{"year":2024,"count":397}]},
+    {"code":"0103308005","name":"Delles","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1443},{"year":2020,"count":1615},{"year":2024,"count":1612}]},
+    {"code":"0103308006","name":"Imelda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":387},{"year":2020,"count":478},{"year":2024,"count":469}]},
+    {"code":"0103308007","name":"Libtong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":640},{"year":2020,"count":695},{"year":2024,"count":683}]},
+    {"code":"0103308008","name":"Linuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":427},{"year":2020,"count":469},{"year":2024,"count":486}]},
+    {"code":"0103308009","name":"New Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":885},{"year":2020,"count":891},{"year":2024,"count":898}]},
+    {"code":"0103308010","name":"Old Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":511},{"year":2020,"count":509},{"year":2024,"count":572}]},
+    {"code":"0103308011","name":"Lower Tumapoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":332},{"year":2020,"count":426},{"year":2024,"count":432}]},
+    {"code":"0103308012","name":"Upper Tumapoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":824},{"year":2020,"count":898},{"year":2024,"count":896}]}
+  ]
+}

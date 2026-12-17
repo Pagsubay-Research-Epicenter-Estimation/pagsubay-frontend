@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0205008000",
+  "name": "Dupax del Sur",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":19111},{"year":2020,"count":21224},{"year":2024,"count":22388}],
+  "parents": [{"code":"0205000000","name":"Nueva Vizcaya"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0205008001","name":"Abaca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":571},{"year":2020,"count":576},{"year":2024,"count":580}]},
+    {"code":"0205008003","name":"Banila","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":728},{"year":2020,"count":817},{"year":2024,"count":826}]},
+    {"code":"0205008004","name":"Carolotan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1016},{"year":2020,"count":1103},{"year":2024,"count":1116}]},
+    {"code":"0205008007","name":"Gabut","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1268},{"year":2020,"count":1293},{"year":2024,"count":1384}]},
+    {"code":"0205008008","name":"Ganao","level":"Bgy","urbanRural":"Rural","oldName":"Lingad","population":[{"year":2015,"count":1045},{"year":2020,"count":1226},{"year":2024,"count":1284}]},
+    {"code":"0205008010","name":"Lukidnon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":369},{"year":2020,"count":320},{"year":2024,"count":313}]},
+    {"code":"0205008011","name":"Mangayang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2140},{"year":2020,"count":2340},{"year":2024,"count":2352}]},
+    {"code":"0205008012","name":"Palabotan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1083},{"year":2020,"count":1195},{"year":2024,"count":1249}]},
+    {"code":"0205008013","name":"Biruk","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":926},{"year":2020,"count":1220},{"year":2024,"count":1276}]},
+    {"code":"0205008014","name":"Bagumbayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":788},{"year":2020,"count":963},{"year":2024,"count":1140}]},
+    {"code":"0205008015","name":"Balsain","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":609},{"year":2020,"count":709},{"year":2024,"count":783}]},
+    {"code":"0205008016","name":"Canabay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1039},{"year":2020,"count":1158},{"year":2024,"count":1274}]},
+    {"code":"0205008017","name":"Domang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1449},{"year":2020,"count":1573},{"year":2024,"count":1667}]},
+    {"code":"0205008018","name":"Dopaj","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1722},{"year":2020,"count":1900},{"year":2024,"count":2125}]},
+    {"code":"0205008019","name":"Kimbutan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1240},{"year":2020,"count":1394},{"year":2024,"count":1495}]},
+    {"code":"0205008020","name":"Kinabuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1059},{"year":2020,"count":1261},{"year":2024,"count":1301}]},
+    {"code":"0205008021","name":"Sanguit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1033},{"year":2020,"count":1024},{"year":2024,"count":1028}]},
+    {"code":"0205008022","name":"Santa Maria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":555},{"year":2020,"count":668},{"year":2024,"count":700}]},
+    {"code":"0205008023","name":"Talbek","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":471},{"year":2020,"count":484},{"year":2024,"count":495}]}
+  ]
+}

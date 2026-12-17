@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600212000",
+  "name": "Remedios T. Romualdez",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":16058},{"year":2020,"count":17155},{"year":2024,"count":17250}],
+  "parents": [{"code":"1600200000","name":"Agusan del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1600212001","name":"Poblacion I","level":"Bgy","urbanRural":"Rural","oldName":"Agay","population":[{"year":2015,"count":2611},{"year":2020,"count":2703},{"year":2024,"count":2649}]},
+    {"code":"1600212002","name":"Balangbalang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2482},{"year":2020,"count":2970},{"year":2024,"count":3728}]},
+    {"code":"1600212003","name":"Basilisa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2181},{"year":2020,"count":2311},{"year":2024,"count":2363}]},
+    {"code":"1600212004","name":"Humilog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1768},{"year":2020,"count":1719},{"year":2024,"count":1721}]},
+    {"code":"1600212005","name":"Panaytayon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1084},{"year":2020,"count":1000},{"year":2024,"count":1157}]},
+    {"code":"1600212006","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2122},{"year":2020,"count":2254},{"year":2024,"count":2290}]},
+    {"code":"1600212007","name":"Tagbongabong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2046},{"year":2020,"count":1982},{"year":2024,"count":2042}]},
+    {"code":"1600212008","name":"Poblacion II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1764},{"year":2020,"count":2216},{"year":2024,"count":1300}]}
+  ]
+}

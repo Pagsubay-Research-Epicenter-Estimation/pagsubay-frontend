@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1204715000",
+  "name": "Antipas",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":25304},{"year":2020,"count":26817},{"year":2024,"count":26946}],
+  "parents": [{"code":"1204700000","name":"Cotabato"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1204715001","name":"Camutan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2128},{"year":2020,"count":2009},{"year":2024,"count":1995}]},
+    {"code":"1204715002","name":"Canaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":719},{"year":2020,"count":892},{"year":2024,"count":903}]},
+    {"code":"1204715003","name":"Dolores","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":955},{"year":2020,"count":1011},{"year":2024,"count":1009}]},
+    {"code":"1204715004","name":"Kiyaab","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2434},{"year":2020,"count":2453},{"year":2024,"count":2401}]},
+    {"code":"1204715005","name":"Luhong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1326},{"year":2020,"count":1970},{"year":2024,"count":1901}]},
+    {"code":"1204715006","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1484},{"year":2020,"count":1615},{"year":2024,"count":1563}]},
+    {"code":"1204715007","name":"Malangag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":988},{"year":2020,"count":1098},{"year":2024,"count":1059}]},
+    {"code":"1204715008","name":"Malatad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3198},{"year":2020,"count":3391},{"year":2024,"count":3526}]},
+    {"code":"1204715009","name":"Malire","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1580},{"year":2020,"count":1694},{"year":2024,"count":1715}]},
+    {"code":"1204715010","name":"New Pontevedra","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1418},{"year":2020,"count":1357},{"year":2024,"count":1489}]},
+    {"code":"1204715011","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7205},{"year":2020,"count":7423},{"year":2024,"count":7513}]},
+    {"code":"1204715012","name":"B. Cadungon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":844},{"year":2020,"count":1036},{"year":2024,"count":1037}]},
+    {"code":"1204715013","name":"Datu Agod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1025},{"year":2020,"count":868},{"year":2024,"count":835}]}
+  ]
+}

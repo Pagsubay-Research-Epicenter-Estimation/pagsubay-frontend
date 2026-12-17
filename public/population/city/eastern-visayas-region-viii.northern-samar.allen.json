@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0804801000",
+  "name": "Allen",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":25469},{"year":2020,"count":25228},{"year":2024,"count":26527}],
+  "parents": [{"code":"0804800000","name":"Northern Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0804801001","name":"Alejandro Village","level":"Bgy","urbanRural":"Rural","oldName":"Santiago","population":[{"year":2015,"count":302},{"year":2020,"count":251},{"year":2024,"count":297}]},
+    {"code":"0804801002","name":"Bonifacio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":690},{"year":2020,"count":795},{"year":2024,"count":764}]},
+    {"code":"0804801003","name":"Cabacungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2176},{"year":2020,"count":2086},{"year":2024,"count":2169}]},
+    {"code":"0804801004","name":"Calarayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":807},{"year":2020,"count":850},{"year":2024,"count":912}]},
+    {"code":"0804801006","name":"Guin-arawayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":630},{"year":2020,"count":622},{"year":2024,"count":609}]},
+    {"code":"0804801007","name":"Jubasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3228},{"year":2020,"count":3023},{"year":2024,"count":3473}]},
+    {"code":"0804801008","name":"Kinabranan Zone I","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1023},{"year":2020,"count":1017},{"year":2024,"count":1566}]},
+    {"code":"0804801009","name":"Kinaguitman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1187},{"year":2020,"count":1183},{"year":2024,"count":1225}]},
+    {"code":"0804801010","name":"Lagundi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1380},{"year":2020,"count":1350},{"year":2024,"count":1297}]},
+    {"code":"0804801011","name":"Lipata","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1940},{"year":2020,"count":1723},{"year":2024,"count":1771}]},
+    {"code":"0804801012","name":"Londres","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1047},{"year":2020,"count":1077},{"year":2024,"count":980}]},
+    {"code":"0804801015","name":"Sabang Zone I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1015},{"year":2020,"count":960},{"year":2024,"count":927}]},
+    {"code":"0804801016","name":"Santa Rita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":394},{"year":2020,"count":380},{"year":2024,"count":440}]},
+    {"code":"0804801017","name":"Tasvilla","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":607},{"year":2020,"count":518},{"year":2024,"count":531}]},
+    {"code":"0804801018","name":"Frederic","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":765},{"year":2020,"count":763},{"year":2024,"count":758}]},
+    {"code":"0804801019","name":"Imelda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":388},{"year":2020,"count":376},{"year":2024,"count":384}]},
+    {"code":"0804801020","name":"Lo-oc","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":816},{"year":2020,"count":799},{"year":2024,"count":803}]},
+    {"code":"0804801021","name":"Kinabranan Zone II","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":2894},{"year":2020,"count":3139},{"year":2024,"count":3132}]},
+    {"code":"0804801022","name":"Sabang Zone II","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3680},{"year":2020,"count":3845},{"year":2024,"count":4169}]},
+    {"code":"0804801023","name":"Victoria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":500},{"year":2020,"count":471},{"year":2024,"count":320}]}
+  ]
+}

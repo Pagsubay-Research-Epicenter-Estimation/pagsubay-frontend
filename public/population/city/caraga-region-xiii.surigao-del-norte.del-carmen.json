@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606708000",
+  "name": "Del Carmen",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":18392},{"year":2020,"count":20127},{"year":2024,"count":20786}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606708001","name":"Bagakay","level":"Bgy","urbanRural":"Rural","oldName":"Alburo","population":[{"year":2015,"count":579},{"year":2020,"count":667},{"year":2024,"count":766}]},
+    {"code":"1606708002","name":"Antipolo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":852},{"year":2020,"count":1003},{"year":2024,"count":1031}]},
+    {"code":"1606708004","name":"Bitoon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":797},{"year":2020,"count":899},{"year":2024,"count":929}]},
+    {"code":"1606708006","name":"Cabugao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":640},{"year":2020,"count":681},{"year":2024,"count":745}]},
+    {"code":"1606708007","name":"Cancohoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":966},{"year":2020,"count":888},{"year":2024,"count":1035}]},
+    {"code":"1606708008","name":"Caub","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1571},{"year":2020,"count":1839},{"year":2024,"count":1868}]},
+    {"code":"1606708009","name":"Del Carmen","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3420},{"year":2020,"count":3573},{"year":2024,"count":3719}]},
+    {"code":"1606708010","name":"Domoyog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":312},{"year":2020,"count":336},{"year":2024,"count":337}]},
+    {"code":"1606708011","name":"Esperanza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":896},{"year":2020,"count":1142},{"year":2024,"count":988}]},
+    {"code":"1606708012","name":"Jamoyaon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1118},{"year":2020,"count":1044},{"year":2024,"count":982}]},
+    {"code":"1606708013","name":"Katipunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":449},{"year":2020,"count":549},{"year":2024,"count":591}]},
+    {"code":"1606708014","name":"Lobogon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":584},{"year":2020,"count":927},{"year":2024,"count":939}]},
+    {"code":"1606708016","name":"Mabuhay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":296},{"year":2020,"count":425},{"year":2024,"count":444}]},
+    {"code":"1606708017","name":"Mahayahay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":517},{"year":2020,"count":436},{"year":2024,"count":421}]},
+    {"code":"1606708019","name":"Quezon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":384},{"year":2020,"count":579},{"year":2024,"count":584}]},
+    {"code":"1606708021","name":"San Fernando","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":575},{"year":2020,"count":520},{"year":2024,"count":659}]},
+    {"code":"1606708022","name":"San Jose","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1859},{"year":2020,"count":1853},{"year":2024,"count":1915}]},
+    {"code":"1606708025","name":"Sayak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":986},{"year":2020,"count":876},{"year":2024,"count":1050}]},
+    {"code":"1606708027","name":"Tuboran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":730},{"year":2020,"count":932},{"year":2024,"count":899}]},
+    {"code":"1606708028","name":"Halian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":861},{"year":2020,"count":958},{"year":2024,"count":884}]}
+  ]
+}

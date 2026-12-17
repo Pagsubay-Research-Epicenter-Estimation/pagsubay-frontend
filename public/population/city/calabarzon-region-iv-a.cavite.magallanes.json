@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0402112000",
+  "name": "Magallanes",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":22727},{"year":2020,"count":23851},{"year":2024,"count":25826}],
+  "parents": [{"code":"0402100000","name":"Cavite"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0402112001","name":"Baliwag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1528},{"year":2020,"count":1617},{"year":2024,"count":1596}]},
+    {"code":"0402112002","name":"Bendita I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1944},{"year":2020,"count":1999},{"year":2024,"count":2394}]},
+    {"code":"0402112003","name":"Caluangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1698},{"year":2020,"count":1532},{"year":2024,"count":1852}]},
+    {"code":"0402112004","name":"Medina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1770},{"year":2020,"count":2345},{"year":2024,"count":2170}]},
+    {"code":"0402112005","name":"Pacheco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1849},{"year":2020,"count":2107},{"year":2024,"count":2454}]},
+    {"code":"0402112006","name":"Barangay 1","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1071},{"year":2020,"count":1155},{"year":2024,"count":1031}]},
+    {"code":"0402112007","name":"Barangay 2","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":339},{"year":2020,"count":276},{"year":2024,"count":301}]},
+    {"code":"0402112008","name":"Barangay 3","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":279},{"year":2020,"count":351},{"year":2024,"count":279}]},
+    {"code":"0402112009","name":"Barangay 4","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":590},{"year":2020,"count":598},{"year":2024,"count":605}]},
+    {"code":"0402112010","name":"Barangay 5","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":607},{"year":2020,"count":829},{"year":2024,"count":695}]},
+    {"code":"0402112011","name":"Ramirez","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1756},{"year":2020,"count":1841},{"year":2024,"count":2030}]},
+    {"code":"0402112012","name":"Tua","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2079},{"year":2020,"count":1940},{"year":2024,"count":2306}]},
+    {"code":"0402112013","name":"Urdaneta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2191},{"year":2020,"count":2225},{"year":2024,"count":2458}]},
+    {"code":"0402112014","name":"Kabulusan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1978},{"year":2020,"count":1854},{"year":2024,"count":2386}]},
+    {"code":"0402112015","name":"Bendita II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1432},{"year":2020,"count":1354},{"year":2024,"count":1528}]},
+    {"code":"0402112016","name":"San Agustin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1616},{"year":2020,"count":1828},{"year":2024,"count":1741}]}
+  ]
+}

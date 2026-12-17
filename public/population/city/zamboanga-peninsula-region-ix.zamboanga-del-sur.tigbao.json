@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907344000",
+  "name": "Tigbao",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":20979},{"year":2020,"count":21675},{"year":2024,"count":19716}],
+  "parents": [{"code":"0907300000","name":"Zamboanga del Sur"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907344001","name":"Begong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3359},{"year":2020,"count":3598},{"year":2024,"count":3354}]},
+    {"code":"0907344002","name":"Busol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":714},{"year":2020,"count":718},{"year":2024,"count":521}]},
+    {"code":"0907344003","name":"Caluma","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":548},{"year":2020,"count":560},{"year":2024,"count":711}]},
+    {"code":"0907344004","name":"Diana Countryside","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":775},{"year":2020,"count":777},{"year":2024,"count":715}]},
+    {"code":"0907344005","name":"Guinlin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":779},{"year":2020,"count":790},{"year":2024,"count":695}]},
+    {"code":"0907344006","name":"Lacarayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":985},{"year":2020,"count":569},{"year":2024,"count":597}]},
+    {"code":"0907344007","name":"Lacupayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":793},{"year":2020,"count":937},{"year":2024,"count":996}]},
+    {"code":"0907344008","name":"Libayoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":733},{"year":2020,"count":859},{"year":2024,"count":895}]},
+    {"code":"0907344009","name":"Limas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":924},{"year":2020,"count":1116},{"year":2024,"count":1124}]},
+    {"code":"0907344010","name":"Longmot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1131},{"year":2020,"count":1245},{"year":2024,"count":1202}]},
+    {"code":"0907344011","name":"Maragang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1752},{"year":2020,"count":1810},{"year":2024,"count":1586}]},
+    {"code":"0907344012","name":"Mate","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1022},{"year":2020,"count":1061},{"year":2024,"count":907}]},
+    {"code":"0907344013","name":"Nangan-nangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":683},{"year":2020,"count":699},{"year":2024,"count":583}]},
+    {"code":"0907344014","name":"New Tuburan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":507},{"year":2020,"count":523},{"year":2024,"count":392}]},
+    {"code":"0907344015","name":"Nilo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1630},{"year":2020,"count":1607},{"year":2024,"count":1224}]},
+    {"code":"0907344016","name":"Tigbao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2875},{"year":2020,"count":3042},{"year":2024,"count":2685}]},
+    {"code":"0907344017","name":"Timolan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":772},{"year":2020,"count":752},{"year":2024,"count":650}]},
+    {"code":"0907344018","name":"Upper Nilo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":997},{"year":2020,"count":1012},{"year":2024,"count":879}]}
+  ]
+}

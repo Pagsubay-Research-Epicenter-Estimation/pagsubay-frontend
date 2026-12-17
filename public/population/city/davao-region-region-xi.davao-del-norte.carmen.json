@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102303000",
+  "name": "Carmen",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":74679},{"year":2020,"count":82018},{"year":2024,"count":85423}],
+  "parents": [{"code":"1102300000","name":"Davao del Norte"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102303001","name":"Alejal","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8148},{"year":2020,"count":8174},{"year":2024,"count":8366}]},
+    {"code":"1102303002","name":"Anibongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2846},{"year":2020,"count":3234},{"year":2024,"count":3293}]},
+    {"code":"1102303003","name":"Asuncion","level":"Bgy","urbanRural":"Rural","oldName":"Cuatro-Cuatro","population":[{"year":2015,"count":1404},{"year":2020,"count":1860},{"year":2024,"count":1907}]},
+    {"code":"1102303005","name":"Cebulano","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2266},{"year":2020,"count":2662},{"year":2024,"count":3301}]},
+    {"code":"1102303006","name":"Guadalupe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2337},{"year":2020,"count":3150},{"year":2024,"count":3190}]},
+    {"code":"1102303007","name":"Ising","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":12426},{"year":2020,"count":14204},{"year":2024,"count":14509}]},
+    {"code":"1102303008","name":"La Paz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3551},{"year":2020,"count":2757},{"year":2024,"count":2709}]},
+    {"code":"1102303010","name":"Mabaus","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1626},{"year":2020,"count":1714},{"year":2024,"count":1756}]},
+    {"code":"1102303011","name":"Mabuhay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2916},{"year":2020,"count":1656},{"year":2024,"count":1633}]},
+    {"code":"1102303012","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4053},{"year":2020,"count":4208},{"year":2024,"count":4346}]},
+    {"code":"1102303014","name":"Mangalcal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3729},{"year":2020,"count":4243},{"year":2024,"count":4563}]},
+    {"code":"1102303015","name":"Minda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1071},{"year":2020,"count":1226},{"year":2024,"count":1277}]},
+    {"code":"1102303016","name":"New Camiling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2601},{"year":2020,"count":3829},{"year":2024,"count":4438}]},
+    {"code":"1102303018","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2150},{"year":2020,"count":2377},{"year":2024,"count":2474}]},
+    {"code":"1102303019","name":"Sto. Niño","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5784},{"year":2020,"count":6210},{"year":2024,"count":6352}]},
+    {"code":"1102303020","name":"Tibulao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1445},{"year":2020,"count":1574},{"year":2024,"count":1587}]},
+    {"code":"1102303021","name":"Tubod","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8944},{"year":2020,"count":10631},{"year":2024,"count":11235}]},
+    {"code":"1102303022","name":"Tuganay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4068},{"year":2020,"count":4966},{"year":2024,"count":5038}]},
+    {"code":"1102303023","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1644},{"year":2020,"count":1724},{"year":2024,"count":1766}]},
+    {"code":"1102303024","name":"Taba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1670},{"year":2020,"count":1619},{"year":2024,"count":1683}]}
+  ]
+}

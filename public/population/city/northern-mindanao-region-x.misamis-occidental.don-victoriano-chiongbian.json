@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004217000",
+  "name": "Don Victoriano",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "oldName": "Don Mariano Marcos",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":10183},{"year":2020,"count":9664},{"year":2024,"count":10214}],
+  "parents": [{"code":"1004200000","name":"Misamis Occidental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004217001","name":"Bagong Clarin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":694},{"year":2020,"count":744},{"year":2024,"count":753}]},
+    {"code":"1004217002","name":"Gandawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":373},{"year":2020,"count":385},{"year":2024,"count":494}]},
+    {"code":"1004217003","name":"Lake Duminagat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":231},{"year":2020,"count":155},{"year":2024,"count":220}]},
+    {"code":"1004217004","name":"Lalud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2138},{"year":2020,"count":2278},{"year":2024,"count":2333}]},
+    {"code":"1004217005","name":"Lampasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1085},{"year":2020,"count":1117},{"year":2024,"count":1227}]},
+    {"code":"1004217006","name":"Liboron","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":212},{"year":2020,"count":170},{"year":2024,"count":211}]},
+    {"code":"1004217007","name":"Maramara","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":487},{"year":2020,"count":518},{"year":2024,"count":480}]},
+    {"code":"1004217008","name":"Napangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1053},{"year":2020,"count":988},{"year":2024,"count":1028}]},
+    {"code":"1004217009","name":"Nueva Vista","level":"Bgy","urbanRural":"Rural","oldName":"Masawan","population":[{"year":2015,"count":1465},{"year":2020,"count":1002},{"year":2024,"count":1020}]},
+    {"code":"1004217010","name":"Petianan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1117},{"year":2020,"count":864},{"year":2024,"count":938}]},
+    {"code":"1004217011","name":"Tuno","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1328},{"year":2020,"count":1443},{"year":2024,"count":1510}]}
+  ]
+}

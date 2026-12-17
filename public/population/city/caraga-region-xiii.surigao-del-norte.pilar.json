@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606716000",
+  "name": "Pilar",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":9752},{"year":2020,"count":10374},{"year":2024,"count":11135}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606716001","name":"Caridad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1349},{"year":2020,"count":1462},{"year":2024,"count":1526}]},
+    {"code":"1606716002","name":"Katipunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":578},{"year":2020,"count":653},{"year":2024,"count":831}]},
+    {"code":"1606716003","name":"Maasin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1084},{"year":2020,"count":1085},{"year":2024,"count":1259}]},
+    {"code":"1606716004","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":275},{"year":2020,"count":372},{"year":2024,"count":409}]},
+    {"code":"1606716005","name":"Mabuhay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":510},{"year":2020,"count":538},{"year":2024,"count":580}]},
+    {"code":"1606716006","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":864},{"year":2020,"count":902},{"year":2024,"count":982}]},
+    {"code":"1606716007","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1057},{"year":2020,"count":1044},{"year":2024,"count":1044}]},
+    {"code":"1606716008","name":"Asinan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":950},{"year":2020,"count":1037},{"year":2024,"count":1042}]},
+    {"code":"1606716009","name":"Centro","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":329},{"year":2020,"count":304},{"year":2024,"count":294}]},
+    {"code":"1606716010","name":"Pilaring","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":929},{"year":2020,"count":914},{"year":2024,"count":928}]},
+    {"code":"1606716011","name":"Punta","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":424},{"year":2020,"count":342},{"year":2024,"count":343}]},
+    {"code":"1606716012","name":"Consolacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":223},{"year":2020,"count":235},{"year":2024,"count":264}]},
+    {"code":"1606716013","name":"Datu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":564},{"year":2020,"count":666},{"year":2024,"count":758}]},
+    {"code":"1606716014","name":"Dayaohay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":304},{"year":2020,"count":418},{"year":2024,"count":461}]},
+    {"code":"1606716015","name":"Jaboy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":312},{"year":2020,"count":402},{"year":2024,"count":414}]}
+  ]
+}

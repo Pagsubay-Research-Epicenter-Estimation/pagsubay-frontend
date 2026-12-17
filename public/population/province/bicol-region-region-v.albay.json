@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0500500000",
+  "name": "Albay",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":1314826},{"year":2020,"count":1374768},{"year":2024,"count":1379398}],
+  "parents": [{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0500501000","name":"Bacacay","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":68906},{"year":2020,"count":72485},{"year":2024,"count":72298}]},
+    {"code":"0500502000","name":"Camalig","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":66904},{"year":2020,"count":72042},{"year":2024,"count":73087}]},
+    {"code":"0500503000","name":"Daraga","level":"Mun","incomeClass":"1st","oldName":"Locsin","population":[{"year":2015,"count":126595},{"year":2020,"count":133893},{"year":2024,"count":138000}]},
+    {"code":"0500504000","name":"Guinobatan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":82361},{"year":2020,"count":85786},{"year":2024,"count":84420}]},
+    {"code":"0500505000","name":"Jovellar","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":17308},{"year":2020,"count":17795},{"year":2024,"count":17538}]},
+    {"code":"0500506000","name":"City of Legazpi","level":"City","cityClass":"CC","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":196639},{"year":2020,"count":209533},{"year":2024,"count":210616}]},
+    {"code":"0500507000","name":"Libon","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":75172},{"year":2020,"count":75073},{"year":2024,"count":72135}]},
+    {"code":"0500508000","name":"City of Ligao","level":"City","cityClass":"CC","incomeClass":"3rd","population":[{"year":2015,"count":111399},{"year":2020,"count":118096},{"year":2024,"count":119779}]},
+    {"code":"0500509000","name":"Malilipot","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":37785},{"year":2020,"count":40857},{"year":2024,"count":41066}]},
+    {"code":"0500510000","name":"Malinao","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":45301},{"year":2020,"count":47395},{"year":2024,"count":49570}]},
+    {"code":"0500511000","name":"Manito","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":24707},{"year":2020,"count":26162},{"year":2024,"count":26425}]},
+    {"code":"0500512000","name":"Oas","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":67960},{"year":2020,"count":66084},{"year":2024,"count":64890}]},
+    {"code":"0500513000","name":"Pio Duran","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":46693},{"year":2020,"count":49070},{"year":2024,"count":48713}]},
+    {"code":"0500514000","name":"Polangui","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":88221},{"year":2020,"count":89176},{"year":2024,"count":89344}]},
+    {"code":"0500515000","name":"Rapu-Rapu","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":36920},{"year":2020,"count":36151},{"year":2024,"count":36281}]},
+    {"code":"0500516000","name":"Santo Domingo","level":"Mun","incomeClass":"2nd","oldName":"Libog","population":[{"year":2015,"count":34967},{"year":2020,"count":37765},{"year":2024,"count":37586}]},
+    {"code":"0500517000","name":"City of Tabaco","level":"City","cityClass":"CC","incomeClass":"3rd","population":[{"year":2015,"count":133868},{"year":2020,"count":140961},{"year":2024,"count":140779}]},
+    {"code":"0500518000","name":"Tiwi","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":53120},{"year":2020,"count":56444},{"year":2024,"count":56871}]}
+  ]
+}

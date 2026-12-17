@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1206505000",
+  "name": "Kalamansig",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":49059},{"year":2020,"count":50900},{"year":2024,"count":52257}],
+  "parents": [{"code":"1206500000","name":"Sultan Kudarat"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1206505001","name":"Bantogon","level":"Bgy","urbanRural":"Urban","oldName":"Santa Clara","population":[{"year":2015,"count":4897},{"year":2020,"count":5404},{"year":2024,"count":5320}]},
+    {"code":"1206505004","name":"Cadiz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2277},{"year":2020,"count":2586},{"year":2024,"count":3026}]},
+    {"code":"1206505006","name":"Dumangas Nuevo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2380},{"year":2020,"count":2704},{"year":2024,"count":2670}]},
+    {"code":"1206505007","name":"Hinalaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2948},{"year":2020,"count":3473},{"year":2024,"count":3285}]},
+    {"code":"1206505011","name":"Limulan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2840},{"year":2020,"count":2986},{"year":2024,"count":3120}]},
+    {"code":"1206505013","name":"Obial","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2945},{"year":2020,"count":2737},{"year":2024,"count":3106}]},
+    {"code":"1206505014","name":"Paril","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1732},{"year":2020,"count":1636},{"year":2024,"count":1605}]},
+    {"code":"1206505015","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7085},{"year":2020,"count":5951},{"year":2024,"count":6207}]},
+    {"code":"1206505016","name":"Sangay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2969},{"year":2020,"count":3312},{"year":2024,"count":3377}]},
+    {"code":"1206505017","name":"Santa Maria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2265},{"year":2020,"count":2654},{"year":2024,"count":2764}]},
+    {"code":"1206505018","name":"Datu Ito Andong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3140},{"year":2020,"count":1550},{"year":2024,"count":1415}]},
+    {"code":"1206505019","name":"Datu Wasay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2606},{"year":2020,"count":2620},{"year":2024,"count":2890}]},
+    {"code":"1206505020","name":"Nalilidan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3180},{"year":2020,"count":3872},{"year":2024,"count":3809}]},
+    {"code":"1206505021","name":"Sabanal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2859},{"year":2020,"count":3748},{"year":2024,"count":3518}]},
+    {"code":"1206505022","name":"Pag-asa","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4936},{"year":2020,"count":5667},{"year":2024,"count":6145}]}
+  ]
+}

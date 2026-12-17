@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1907009000",
+  "name": "Languyan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":33494},{"year":2020,"count":37096},{"year":2024,"count":41587}],
+  "parents": [{"code":"1907000000","name":"Tawi-Tawi"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1907009001","name":"Bakong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1657},{"year":2020,"count":1814},{"year":2024,"count":1725}]},
+    {"code":"1907009002","name":"Bas-bas Proper","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1135},{"year":2020,"count":1338},{"year":2024,"count":1448}]},
+    {"code":"1907009003","name":"Basnunuk","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1734},{"year":2020,"count":1810},{"year":2024,"count":1985}]},
+    {"code":"1907009004","name":"Darussalam","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4206},{"year":2020,"count":4634},{"year":2024,"count":5028}]},
+    {"code":"1907009005","name":"Languyan Proper","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3441},{"year":2020,"count":4013},{"year":2024,"count":4868}]},
+    {"code":"1907009006","name":"Maraning","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1616},{"year":2020,"count":1767},{"year":2024,"count":2074}]},
+    {"code":"1907009009","name":"Simalak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1424},{"year":2020,"count":1665},{"year":2024,"count":1875}]},
+    {"code":"1907009010","name":"Tuhog-tuhog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1816},{"year":2020,"count":1906},{"year":2024,"count":2148}]},
+    {"code":"1907009011","name":"Tumahubong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1110},{"year":2020,"count":1224},{"year":2024,"count":1380}]},
+    {"code":"1907009012","name":"Tumbagaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1714},{"year":2020,"count":1805},{"year":2024,"count":2034}]},
+    {"code":"1907009013","name":"Parang Pantay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2085},{"year":2020,"count":2156},{"year":2024,"count":2428}]},
+    {"code":"1907009014","name":"Adnin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1174},{"year":2020,"count":1312},{"year":2024,"count":1476}]},
+    {"code":"1907009015","name":"Bakaw-bakaw","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1142},{"year":2020,"count":1295},{"year":2024,"count":1459}]},
+    {"code":"1907009016","name":"BasLikud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1507},{"year":2020,"count":1734},{"year":2024,"count":1954}]},
+    {"code":"1907009017","name":"Jakarta","level":"Bgy","urbanRural":"Rural","oldName":"Lookan Latuan","population":[{"year":2015,"count":1465},{"year":2020,"count":1665},{"year":2024,"count":1874}]},
+    {"code":"1907009018","name":"Kalupag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1146},{"year":2020,"count":1295},{"year":2024,"count":1459}]},
+    {"code":"1907009019","name":"Kiniktal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1547},{"year":2020,"count":1601},{"year":2024,"count":1802}]},
+    {"code":"1907009020","name":"Marang-marang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1480},{"year":2020,"count":1653},{"year":2024,"count":1864}]},
+    {"code":"1907009021","name":"Sikullis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1043},{"year":2020,"count":1228},{"year":2024,"count":1378}]},
+    {"code":"1907009022","name":"Tubig Dakula","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1052},{"year":2020,"count":1181},{"year":2024,"count":1328}]}
+  ]
+}

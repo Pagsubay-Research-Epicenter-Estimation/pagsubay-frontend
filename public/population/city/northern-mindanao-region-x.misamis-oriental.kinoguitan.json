@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004312000",
+  "name": "Kinoguitan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":14391},{"year":2020,"count":14091},{"year":2024,"count":15763}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004312001","name":"Beray","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":622},{"year":2020,"count":693},{"year":2024,"count":948}]},
+    {"code":"1004312002","name":"Bolisong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":974},{"year":2020,"count":1291},{"year":2024,"count":1309}]},
+    {"code":"1004312003","name":"Buko","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2635},{"year":2020,"count":2497},{"year":2024,"count":2382}]},
+    {"code":"1004312004","name":"Kalitian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":472},{"year":2020,"count":243},{"year":2024,"count":408}]},
+    {"code":"1004312005","name":"Calubo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1215},{"year":2020,"count":1123},{"year":2024,"count":1341}]},
+    {"code":"1004312006","name":"Campo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":490},{"year":2020,"count":469},{"year":2024,"count":473}]},
+    {"code":"1004312007","name":"Esperanza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1441},{"year":2020,"count":1339},{"year":2024,"count":1490}]},
+    {"code":"1004312008","name":"Kagumahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":260},{"year":2020,"count":242},{"year":2024,"count":299}]},
+    {"code":"1004312009","name":"Kitotok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":417},{"year":2020,"count":341},{"year":2024,"count":462}]},
+    {"code":"1004312010","name":"Panabol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1037},{"year":2020,"count":980},{"year":2024,"count":1096}]},
+    {"code":"1004312011","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2249},{"year":2020,"count":2320},{"year":2024,"count":2493}]},
+    {"code":"1004312012","name":"Salicapawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":449},{"year":2020,"count":343},{"year":2024,"count":388}]},
+    {"code":"1004312013","name":"Salubsob","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":412},{"year":2020,"count":442},{"year":2024,"count":556}]},
+    {"code":"1004312014","name":"Suarez","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":738},{"year":2020,"count":745},{"year":2024,"count":848}]},
+    {"code":"1004312015","name":"Sumalag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":980},{"year":2020,"count":1023},{"year":2024,"count":1270}]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004310000",
+  "name": "Initao",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":32370},{"year":2020,"count":33902},{"year":2024,"count":34445}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004310001","name":"Aluna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1288},{"year":2020,"count":1181},{"year":2024,"count":1202}]},
+    {"code":"1004310002","name":"Andales","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":920},{"year":2020,"count":997},{"year":2024,"count":1070}]},
+    {"code":"1004310003","name":"Apas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1163},{"year":2020,"count":1531},{"year":2024,"count":1929}]},
+    {"code":"1004310004","name":"Calacapan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1208},{"year":2020,"count":1164},{"year":2024,"count":1249}]},
+    {"code":"1004310005","name":"Gimangpang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2576},{"year":2020,"count":2931},{"year":2024,"count":2934}]},
+    {"code":"1004310006","name":"Jampason","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2124},{"year":2020,"count":2267},{"year":2024,"count":2376}]},
+    {"code":"1004310007","name":"Kamelon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1198},{"year":2020,"count":1213},{"year":2024,"count":1271}]},
+    {"code":"1004310008","name":"Kanitoan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1640},{"year":2020,"count":1834},{"year":2024,"count":1926}]},
+    {"code":"1004310009","name":"Oguis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":948},{"year":2020,"count":1285},{"year":2024,"count":1117}]},
+    {"code":"1004310010","name":"Pagahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1020},{"year":2020,"count":1326},{"year":2024,"count":1355}]},
+    {"code":"1004310011","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7817},{"year":2020,"count":7847},{"year":2024,"count":7406}]},
+    {"code":"1004310012","name":"Pontacon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":799},{"year":2020,"count":606},{"year":2024,"count":538}]},
+    {"code":"1004310013","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3146},{"year":2020,"count":3062},{"year":2024,"count":3133}]},
+    {"code":"1004310014","name":"Sinalac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1585},{"year":2020,"count":1731},{"year":2024,"count":1803}]},
+    {"code":"1004310015","name":"Tawantawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1874},{"year":2020,"count":1598},{"year":2024,"count":1764}]},
+    {"code":"1004310016","name":"Tubigan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3064},{"year":2020,"count":3329},{"year":2024,"count":3372}]}
+  ]
+}

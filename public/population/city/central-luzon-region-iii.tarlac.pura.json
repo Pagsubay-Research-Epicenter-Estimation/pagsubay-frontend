@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0306911000",
+  "name": "Pura",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":23712},{"year":2020,"count":25781},{"year":2024,"count":27017}],
+  "parents": [{"code":"0306900000","name":"Tarlac"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0306911001","name":"Balite","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1730},{"year":2020,"count":1835},{"year":2024,"count":1876}]},
+    {"code":"0306911002","name":"Buenavista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2932},{"year":2020,"count":3105},{"year":2024,"count":3290}]},
+    {"code":"0306911003","name":"Cadanglaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":756},{"year":2020,"count":886},{"year":2024,"count":935}]},
+    {"code":"0306911004","name":"Estipona","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4201},{"year":2020,"count":4505},{"year":2024,"count":4738}]},
+    {"code":"0306911005","name":"Linao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1437},{"year":2020,"count":1609},{"year":2024,"count":1702}]},
+    {"code":"0306911006","name":"Maasin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":783},{"year":2020,"count":722},{"year":2024,"count":774}]},
+    {"code":"0306911007","name":"Matindeg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1193},{"year":2020,"count":1296},{"year":2024,"count":1310}]},
+    {"code":"0306911008","name":"Maungib","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1406},{"year":2020,"count":1601},{"year":2024,"count":1618}]},
+    {"code":"0306911009","name":"Naya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1062},{"year":2020,"count":1284},{"year":2024,"count":1431}]},
+    {"code":"0306911010","name":"Nilasin 1st","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1040},{"year":2020,"count":1225},{"year":2024,"count":1282}]},
+    {"code":"0306911011","name":"Nilasin 2nd","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1098},{"year":2020,"count":1163},{"year":2024,"count":1170}]},
+    {"code":"0306911012","name":"Poblacion 1","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1266},{"year":2020,"count":1204},{"year":2024,"count":1254}]},
+    {"code":"0306911013","name":"Poblacion 2","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1059},{"year":2020,"count":1208},{"year":2024,"count":1266}]},
+    {"code":"0306911014","name":"Poblacion 3","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1207},{"year":2020,"count":1192},{"year":2024,"count":1176}]},
+    {"code":"0306911015","name":"Poroc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":847},{"year":2020,"count":942},{"year":2024,"count":1069}]},
+    {"code":"0306911018","name":"Singat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1695},{"year":2020,"count":2004},{"year":2024,"count":2126}]}
+  ]
+}

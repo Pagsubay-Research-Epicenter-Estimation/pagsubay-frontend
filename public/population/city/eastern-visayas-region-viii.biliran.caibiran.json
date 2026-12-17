@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0807804000",
+  "name": "Caibiran",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":22524},{"year":2020,"count":24167},{"year":2024,"count":24444}],
+  "parents": [{"code":"0807800000","name":"Biliran"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0807804001","name":"Alegria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":784},{"year":2020,"count":804},{"year":2024,"count":838}]},
+    {"code":"0807804002","name":"Asug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":558},{"year":2020,"count":715},{"year":2024,"count":689}]},
+    {"code":"0807804003","name":"Bari-is","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1257},{"year":2020,"count":1228},{"year":2024,"count":1284}]},
+    {"code":"0807804004","name":"Binohangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1044},{"year":2020,"count":945},{"year":2024,"count":935}]},
+    {"code":"0807804005","name":"Cabibihan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1710},{"year":2020,"count":3277},{"year":2024,"count":3717}]},
+    {"code":"0807804006","name":"Kawayanon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":430},{"year":2020,"count":486},{"year":2024,"count":465}]},
+    {"code":"0807804007","name":"Looc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":703},{"year":2020,"count":726},{"year":2024,"count":725}]},
+    {"code":"0807804009","name":"Manlabang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2055},{"year":2020,"count":2196},{"year":2024,"count":2170}]},
+    {"code":"0807804010","name":"Caulangohan","level":"Bgy","urbanRural":"Rural","oldName":"Marevil","population":[{"year":2015,"count":554},{"year":2020,"count":656},{"year":2024,"count":615}]},
+    {"code":"0807804011","name":"Maurang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1878},{"year":2020,"count":2130},{"year":2024,"count":2161}]},
+    {"code":"0807804012","name":"Palanay","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1089},{"year":2020,"count":1023},{"year":2024,"count":865}]},
+    {"code":"0807804013","name":"Palengke","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1357},{"year":2020,"count":1125},{"year":2024,"count":1115}]},
+    {"code":"0807804014","name":"Tomalistis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":946},{"year":2020,"count":959},{"year":2024,"count":898}]},
+    {"code":"0807804015","name":"Union","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1116},{"year":2020,"count":1180},{"year":2024,"count":1258}]},
+    {"code":"0807804016","name":"Uson","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2013},{"year":2020,"count":2041},{"year":2024,"count":2006}]},
+    {"code":"0807804017","name":"Victory","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":4102},{"year":2020,"count":3729},{"year":2024,"count":3837}]},
+    {"code":"0807804018","name":"Villa Vicenta","level":"Bgy","urbanRural":"Rural","oldName":"Mainit","population":[{"year":2015,"count":928},{"year":2020,"count":947},{"year":2024,"count":866}]}
+  ]
+}

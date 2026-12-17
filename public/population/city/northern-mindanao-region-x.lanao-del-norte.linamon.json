@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1003510000",
+  "name": "Linamon",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":20341},{"year":2020,"count":21269},{"year":2024,"count":21385}],
+  "parents": [{"code":"1003500000","name":"Lanao del Norte"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1003510001","name":"Busque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1437},{"year":2020,"count":1391},{"year":2024,"count":1254}]},
+    {"code":"1003510002","name":"Larapan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":814},{"year":2020,"count":903},{"year":2024,"count":860}]},
+    {"code":"1003510003","name":"Magoong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3004},{"year":2020,"count":2423},{"year":2024,"count":2874}]},
+    {"code":"1003510004","name":"Napo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":745},{"year":2020,"count":978},{"year":2024,"count":984}]},
+    {"code":"1003510005","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7098},{"year":2020,"count":7367},{"year":2024,"count":7247}]},
+    {"code":"1003510006","name":"Purakan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1081},{"year":2020,"count":1401},{"year":2024,"count":1467}]},
+    {"code":"1003510007","name":"Robocon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2626},{"year":2020,"count":2918},{"year":2024,"count":2976}]},
+    {"code":"1003510008","name":"Samburon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3536},{"year":2020,"count":3888},{"year":2024,"count":3723}]}
+  ]
+}

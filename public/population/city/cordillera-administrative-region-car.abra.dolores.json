@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400107000",
+  "name": "Dolores",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":11315},{"year":2020,"count":11512},{"year":2024,"count":11967}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400107001","name":"Bayaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":478},{"year":2020,"count":507},{"year":2024,"count":511}]},
+    {"code":"1400107002","name":"Cabaroan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":478},{"year":2020,"count":522},{"year":2024,"count":519}]},
+    {"code":"1400107003","name":"Calumbaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":458},{"year":2020,"count":514},{"year":2024,"count":513}]},
+    {"code":"1400107004","name":"Cardona","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":553},{"year":2020,"count":574},{"year":2024,"count":657}]},
+    {"code":"1400107005","name":"Isit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":757},{"year":2020,"count":846},{"year":2024,"count":837}]},
+    {"code":"1400107006","name":"Kimmalaba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":894},{"year":2020,"count":856},{"year":2024,"count":917}]},
+    {"code":"1400107007","name":"Libtec","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":665},{"year":2020,"count":771},{"year":2024,"count":777}]},
+    {"code":"1400107008","name":"Lub-lubba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":313},{"year":2020,"count":323},{"year":2024,"count":317}]},
+    {"code":"1400107009","name":"Mudiit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1465},{"year":2020,"count":1564},{"year":2024,"count":1553}]},
+    {"code":"1400107010","name":"Namit-ingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":462},{"year":2020,"count":406},{"year":2024,"count":481}]},
+    {"code":"1400107011","name":"Pacac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":642},{"year":2020,"count":459},{"year":2024,"count":575}]},
+    {"code":"1400107012","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2185},{"year":2020,"count":2105},{"year":2024,"count":2125}]},
+    {"code":"1400107013","name":"Salucag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":397},{"year":2020,"count":394},{"year":2024,"count":522}]},
+    {"code":"1400107014","name":"Talogtog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1175},{"year":2020,"count":1254},{"year":2024,"count":1296}]},
+    {"code":"1400107015","name":"Taping","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":393},{"year":2020,"count":417},{"year":2024,"count":367}]}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1001303000",
+  "name": "Dangcagan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":23723},{"year":2020,"count":26076},{"year":2024,"count":27128}],
+  "parents": [{"code":"1001300000","name":"Bukidnon"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1001303001","name":"Barongcot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2192},{"year":2020,"count":2537},{"year":2024,"count":2610}]},
+    {"code":"1001303002","name":"Bugwak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":653},{"year":2020,"count":726},{"year":2024,"count":837}]},
+    {"code":"1001303003","name":"Dolorosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1134},{"year":2020,"count":1220},{"year":2024,"count":1301}]},
+    {"code":"1001303004","name":"Kapalaran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1503},{"year":2020,"count":1552},{"year":2024,"count":1580}]},
+    {"code":"1001303005","name":"Kianggat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1654},{"year":2020,"count":1631},{"year":2024,"count":1652}]},
+    {"code":"1001303006","name":"Lourdes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":636},{"year":2020,"count":613},{"year":2024,"count":642}]},
+    {"code":"1001303007","name":"Macarthur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":822},{"year":2020,"count":1138},{"year":2024,"count":1193}]},
+    {"code":"1001303008","name":"Miaray","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3607},{"year":2020,"count":3984},{"year":2024,"count":4018}]},
+    {"code":"1001303009","name":"Migcuya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1094},{"year":2020,"count":1095},{"year":2024,"count":1110}]},
+    {"code":"1001303010","name":"New Visayas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":995},{"year":2020,"count":1015},{"year":2024,"count":1138}]},
+    {"code":"1001303011","name":"Osmeña","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1487},{"year":2020,"count":1448},{"year":2024,"count":1535}]},
+    {"code":"1001303012","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5956},{"year":2020,"count":6888},{"year":2024,"count":7250}]},
+    {"code":"1001303013","name":"Sagbayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1093},{"year":2020,"count":1288},{"year":2024,"count":1317}]},
+    {"code":"1001303014","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":897},{"year":2020,"count":941},{"year":2024,"count":945}]}
+  ]
+}

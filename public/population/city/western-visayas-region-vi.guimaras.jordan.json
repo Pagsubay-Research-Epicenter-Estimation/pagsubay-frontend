@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0607902000",
+  "name": "Jordan",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "status": "Capital",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":36096},{"year":2020,"count":39566},{"year":2024,"count":40647}],
+  "parents": [{"code":"0607900000","name":"Guimaras"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0607902002","name":"Alaguisoc","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2615},{"year":2020,"count":3213},{"year":2024,"count":3419}]},
+    {"code":"0607902005","name":"Balcon Maravilla","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1644},{"year":2020,"count":2895},{"year":2024,"count":3084}]},
+    {"code":"0607902006","name":"Balcon Melliza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1424},{"year":2020,"count":1627},{"year":2024,"count":1712}]},
+    {"code":"0607902008","name":"Bugnay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2036},{"year":2020,"count":2123},{"year":2024,"count":2158}]},
+    {"code":"0607902009","name":"Buluangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":812},{"year":2020,"count":827},{"year":2024,"count":794}]},
+    {"code":"0607902013","name":"Espinosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1454},{"year":2020,"count":1405},{"year":2024,"count":1466}]},
+    {"code":"0607902014","name":"Hoskyn","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2161},{"year":2020,"count":2208},{"year":2024,"count":2250}]},
+    {"code":"0607902017","name":"Lawi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1481},{"year":2020,"count":1530},{"year":2024,"count":1593}]},
+    {"code":"0607902020","name":"Morobuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2587},{"year":2020,"count":2490},{"year":2024,"count":2708}]},
+    {"code":"0607902021","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3738},{"year":2020,"count":3808},{"year":2024,"count":4015}]},
+    {"code":"0607902023","name":"Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2519},{"year":2020,"count":2452},{"year":2024,"count":2256}]},
+    {"code":"0607902026","name":"San Miguel","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6771},{"year":2020,"count":8109},{"year":2024,"count":8021}]},
+    {"code":"0607902030","name":"Sinapsapan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1646},{"year":2020,"count":1562},{"year":2024,"count":1538}]},
+    {"code":"0607902031","name":"Santa Teresa","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5208},{"year":2020,"count":5317},{"year":2024,"count":5633}]}
+  ]
+}

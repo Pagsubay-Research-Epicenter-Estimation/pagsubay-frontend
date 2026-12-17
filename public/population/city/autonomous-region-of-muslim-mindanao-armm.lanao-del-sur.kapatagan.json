@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1903639000",
+  "name": "Kapatagan",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":15521},{"year":2020,"count":20498},{"year":2024,"count":23228}],
+  "parents": [{"code":"1903600000","name":"Lanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1903639001","name":"Bakikis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":894},{"year":2020,"count":1114},{"year":2024,"count":1735}]},
+    {"code":"1903639002","name":"Barao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":720},{"year":2020,"count":905},{"year":2024,"count":951}]},
+    {"code":"1903639003","name":"Bongabong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1227},{"year":2020,"count":1328},{"year":2024,"count":1443}]},
+    {"code":"1903639004","name":"Daguan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2231},{"year":2020,"count":5245},{"year":2024,"count":5887}]},
+    {"code":"1903639005","name":"Inudaran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":747},{"year":2020,"count":793},{"year":2024,"count":823}]},
+    {"code":"1903639006","name":"Kabaniakawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":538},{"year":2020,"count":616},{"year":2024,"count":690}]},
+    {"code":"1903639007","name":"Kapatagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1391},{"year":2020,"count":1568},{"year":2024,"count":1588}]},
+    {"code":"1903639008","name":"Lusain","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":950},{"year":2020,"count":1075},{"year":2024,"count":1630}]},
+    {"code":"1903639009","name":"Matimos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":609},{"year":2020,"count":692},{"year":2024,"count":965}]},
+    {"code":"1903639010","name":"Minimao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1175},{"year":2020,"count":1330},{"year":2024,"count":1445}]},
+    {"code":"1903639011","name":"Pinantao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1515},{"year":2020,"count":1700},{"year":2024,"count":1718}]},
+    {"code":"1903639012","name":"Salaman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1425},{"year":2020,"count":1637},{"year":2024,"count":1748}]},
+    {"code":"1903639013","name":"Sigayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":865},{"year":2020,"count":985},{"year":2024,"count":1015}]},
+    {"code":"1903639014","name":"Tabuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":668},{"year":2020,"count":860},{"year":2024,"count":862}]},
+    {"code":"1903639015","name":"Upper Igabay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":566},{"year":2020,"count":650},{"year":2024,"count":728}]}
+  ]
+}

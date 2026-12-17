@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "0301424000",
+  "name": "Doña Remedios Trinidad",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":22663},{"year":2020,"count":28656},{"year":2024,"count":30064}],
+  "parents": [{"code":"0301400000","name":"Bulacan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0301424001","name":"Bayabas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1575},{"year":2020,"count":2050},{"year":2024,"count":2082}]},
+    {"code":"0301424002","name":"Kabayunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1745},{"year":2020,"count":2196},{"year":2024,"count":1704}]},
+    {"code":"0301424003","name":"Camachin","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1043},{"year":2020,"count":1744},{"year":2024,"count":1667}]},
+    {"code":"0301424004","name":"Camachile","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4166},{"year":2020,"count":4611},{"year":2024,"count":5663}]},
+    {"code":"0301424005","name":"Kalawakan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6909},{"year":2020,"count":8802},{"year":2024,"count":9154}]},
+    {"code":"0301424006","name":"Pulong Sampalok","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2859},{"year":2020,"count":3574},{"year":2024,"count":3841}]},
+    {"code":"0301424007","name":"Talbak","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1746},{"year":2020,"count":1869},{"year":2024,"count":2093}]},
+    {"code":"0301424008","name":"Sapang Bulak","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2620},{"year":2020,"count":3810},{"year":2024,"count":3860}]}
+  ]
+}

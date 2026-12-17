@@ -1,0 +1,17 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405621000",
+  "name": "Jomalig",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":7417},{"year":2020,"count":7667},{"year":2024,"count":7884}],
+  "parents": [{"code":"0405600000","name":"Quezon"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405621001","name":"Bukal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1398},{"year":2020,"count":1296},{"year":2024,"count":1360}]},
+    {"code":"0405621002","name":"Casuguran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1004},{"year":2020,"count":1021},{"year":2024,"count":1027}]},
+    {"code":"0405621003","name":"Gango","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":669},{"year":2020,"count":592},{"year":2024,"count":661}]},
+    {"code":"0405621004","name":"Talisoy","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2819},{"year":2020,"count":3161},{"year":2024,"count":3212}]},
+    {"code":"0405621005","name":"Apad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1527},{"year":2020,"count":1597},{"year":2024,"count":1624}]}
+  ]
+}

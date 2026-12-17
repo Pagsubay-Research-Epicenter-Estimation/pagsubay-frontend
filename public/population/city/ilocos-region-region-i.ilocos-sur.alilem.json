@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102901000",
+  "name": "Alilem",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":6695},{"year":2020,"count":7361},{"year":2024,"count":7736}],
+  "parents": [{"code":"0102900000","name":"Ilocos Sur"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102901001","name":"Alilem Daya","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1575},{"year":2020,"count":1684},{"year":2024,"count":1630}]},
+    {"code":"0102901002","name":"Amilongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":520},{"year":2020,"count":624},{"year":2024,"count":668}]},
+    {"code":"0102901003","name":"Anaao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":772},{"year":2020,"count":871},{"year":2024,"count":934}]},
+    {"code":"0102901004","name":"Apang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":489},{"year":2020,"count":455},{"year":2024,"count":509}]},
+    {"code":"0102901005","name":"Apaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":531},{"year":2020,"count":598},{"year":2024,"count":596}]},
+    {"code":"0102901006","name":"Batbato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":502},{"year":2020,"count":566},{"year":2024,"count":561}]},
+    {"code":"0102901010","name":"Daddaay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":608},{"year":2020,"count":700},{"year":2024,"count":886}]},
+    {"code":"0102901011","name":"Dalawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1241},{"year":2020,"count":1421},{"year":2024,"count":1435}]},
+    {"code":"0102901013","name":"Kiat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":457},{"year":2020,"count":442},{"year":2024,"count":517}]}
+  ]
+}

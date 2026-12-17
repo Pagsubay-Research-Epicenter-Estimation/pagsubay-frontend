@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0401017000",
+  "name": "Malvar",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":56270},{"year":2020,"count":64379},{"year":2024,"count":74565}],
+  "parents": [{"code":"0401000000","name":"Batangas"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0401017001","name":"Bagong Pook","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2049},{"year":2020,"count":2472},{"year":2024,"count":2667}]},
+    {"code":"0401017002","name":"Bilucao","level":"Bgy","urbanRural":"Rural","oldName":"San Isidro Western","population":[{"year":2015,"count":1842},{"year":2020,"count":2127},{"year":2024,"count":2216}]},
+    {"code":"0401017003","name":"Bulihan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2311},{"year":2020,"count":3755},{"year":2024,"count":4571}]},
+    {"code":"0401017004","name":"San Gregorio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1336},{"year":2020,"count":1505},{"year":2024,"count":1611}]},
+    {"code":"0401017005","name":"Luta Del Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3989},{"year":2020,"count":4392},{"year":2024,"count":4158}]},
+    {"code":"0401017006","name":"Luta Del Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4661},{"year":2020,"count":4953},{"year":2024,"count":4997}]},
+    {"code":"0401017008","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7632},{"year":2020,"count":8803},{"year":2024,"count":9885}]},
+    {"code":"0401017012","name":"San Andres","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3074},{"year":2020,"count":3234},{"year":2024,"count":3375}]},
+    {"code":"0401017013","name":"San Fernando","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5446},{"year":2020,"count":5676},{"year":2024,"count":6993}]},
+    {"code":"0401017015","name":"San Isidro East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1603},{"year":2020,"count":2033},{"year":2024,"count":2196}]},
+    {"code":"0401017016","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3069},{"year":2020,"count":3065},{"year":2024,"count":3381}]},
+    {"code":"0401017017","name":"San Pedro II","level":"Bgy","urbanRural":"Rural","oldName":"Western","population":[{"year":2015,"count":1988},{"year":2020,"count":2548},{"year":2024,"count":2900}]},
+    {"code":"0401017018","name":"San Pedro I","level":"Bgy","urbanRural":"Rural","oldName":"Eastern","population":[{"year":2015,"count":2448},{"year":2020,"count":3771},{"year":2024,"count":3841}]},
+    {"code":"0401017019","name":"San Pioquinto","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7068},{"year":2020,"count":7810},{"year":2024,"count":7939}]},
+    {"code":"0401017020","name":"Santiago","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7754},{"year":2020,"count":8235},{"year":2024,"count":13835}]}
+  ]
+}

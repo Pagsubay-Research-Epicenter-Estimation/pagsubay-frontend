@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702244000",
+  "name": "Santa Fe",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":28603},{"year":2020,"count":34471},{"year":2024,"count":34834}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702244002","name":"Hagdan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3486},{"year":2020,"count":3957},{"year":2024,"count":3837}]},
+    {"code":"0702244003","name":"Hilantagaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3726},{"year":2020,"count":4318},{"year":2024,"count":4357}]},
+    {"code":"0702244004","name":"Kinatarkan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1667},{"year":2020,"count":2124},{"year":2024,"count":2141}]},
+    {"code":"0702244005","name":"Langub","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2055},{"year":2020,"count":2532},{"year":2024,"count":2553}]},
+    {"code":"0702244006","name":"Maricaban","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3286},{"year":2020,"count":5771},{"year":2024,"count":6076}]},
+    {"code":"0702244007","name":"Okoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3916},{"year":2020,"count":4692},{"year":2024,"count":4844}]},
+    {"code":"0702244008","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2458},{"year":2020,"count":2487},{"year":2024,"count":2374}]},
+    {"code":"0702244009","name":"Balidbid","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1853},{"year":2020,"count":2006},{"year":2024,"count":2213}]},
+    {"code":"0702244010","name":"Pooc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3280},{"year":2020,"count":3423},{"year":2024,"count":3587}]},
+    {"code":"0702244011","name":"Talisay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2876},{"year":2020,"count":3161},{"year":2024,"count":2852}]}
+  ]
+}

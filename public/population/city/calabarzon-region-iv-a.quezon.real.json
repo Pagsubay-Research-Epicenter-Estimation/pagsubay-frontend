@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405638000",
+  "name": "Real",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":35979},{"year":2020,"count":38678},{"year":2024,"count":39969}],
+  "parents": [{"code":"0405600000","name":"Quezon"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405638001","name":"Poblacion I","level":"Bgy","urbanRural":"Urban","oldName":"Barangay 1","population":[{"year":2015,"count":5568},{"year":2020,"count":6023},{"year":2024,"count":5907}]},
+    {"code":"0405638002","name":"Capalong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2053},{"year":2020,"count":2049},{"year":2024,"count":2232}]},
+    {"code":"0405638003","name":"Cawayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2240},{"year":2020,"count":2450},{"year":2024,"count":2411}]},
+    {"code":"0405638004","name":"Kiloloran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2189},{"year":2020,"count":2498},{"year":2024,"count":2679}]},
+    {"code":"0405638005","name":"Llavac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2517},{"year":2020,"count":3828},{"year":2024,"count":4816}]},
+    {"code":"0405638006","name":"Lubayat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1478},{"year":2020,"count":1914},{"year":2024,"count":2140}]},
+    {"code":"0405638007","name":"Malapad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1223},{"year":2020,"count":1295},{"year":2024,"count":1378}]},
+    {"code":"0405638008","name":"Maragondon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2267},{"year":2020,"count":2233},{"year":2024,"count":2382}]},
+    {"code":"0405638009","name":"Pandan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1196},{"year":2020,"count":1389},{"year":2024,"count":1470}]},
+    {"code":"0405638011","name":"Tanauan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1945},{"year":2020,"count":1886},{"year":2024,"count":1928}]},
+    {"code":"0405638012","name":"Tignoan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3603},{"year":2020,"count":3971},{"year":2024,"count":3899}]},
+    {"code":"0405638013","name":"Ungos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4504},{"year":2020,"count":4234},{"year":2024,"count":4249}]},
+    {"code":"0405638014","name":"Poblacion 61","level":"Bgy","urbanRural":"Rural","oldName":"Barangay 2","population":[{"year":2015,"count":2806},{"year":2020,"count":2647},{"year":2024,"count":2617}]},
+    {"code":"0405638015","name":"Maunlad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":661},{"year":2020,"count":796},{"year":2024,"count":645}]},
+    {"code":"0405638016","name":"Bagong Silang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":888},{"year":2020,"count":910},{"year":2024,"count":662}]},
+    {"code":"0405638017","name":"Masikap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":376},{"year":2020,"count":276},{"year":2024,"count":224}]},
+    {"code":"0405638018","name":"Tagumpay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":465},{"year":2020,"count":279},{"year":2024,"count":330}]}
+  ]
+}

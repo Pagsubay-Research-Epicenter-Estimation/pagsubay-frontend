@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0906614000",
+  "name": "Tapul",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2024,"count":21830}],
+  "parents": [{"code":"0906600000","name":"Sulu"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0906614003","name":"Banting","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1023}]},
+    {"code":"0906614010","name":"Hawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1394}]},
+    {"code":"0906614013","name":"Alu-Kabingaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1790}]},
+    {"code":"0906614014","name":"Kalang","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":2900}]},
+    {"code":"0906614016","name":"Kamaunggi","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1736}]},
+    {"code":"0906614017","name":"Kanmangon","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1040}]},
+    {"code":"0906614018","name":"Kanaway","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1280}]},
+    {"code":"0906614019","name":"Kaumpang","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":884}]},
+    {"code":"0906614025","name":"Pagatpat","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1326}]},
+    {"code":"0906614027","name":"Pangdan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2006}]},
+    {"code":"0906614028","name":"Puok","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1360}]},
+    {"code":"0906614030","name":"Sayli","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1003}]},
+    {"code":"0906614032","name":"Sumambat","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":680}]},
+    {"code":"0906614033","name":"Tangkapaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1625}]},
+    {"code":"0906614035","name":"Tulakan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1783}]}
+  ]
+}

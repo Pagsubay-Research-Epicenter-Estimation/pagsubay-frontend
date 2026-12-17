@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405806000",
+  "name": "Cardona",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":49034},{"year":2020,"count":50143},{"year":2024,"count":51493}],
+  "parents": [{"code":"0405800000","name":"Rizal"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405806002","name":"Balibago","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1839},{"year":2020,"count":1581},{"year":2024,"count":1792}]},
+    {"code":"0405806005","name":"Boor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":825},{"year":2020,"count":978},{"year":2024,"count":1341}]},
+    {"code":"0405806007","name":"Calahan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5536},{"year":2020,"count":6033},{"year":2024,"count":5963}]},
+    {"code":"0405806008","name":"Dalig","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6436},{"year":2020,"count":7104},{"year":2024,"count":6955}]},
+    {"code":"0405806009","name":"Del Remedio","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":2074},{"year":2020,"count":2360},{"year":2024,"count":2125}]},
+    {"code":"0405806012","name":"Iglesia","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1682},{"year":2020,"count":1645},{"year":2024,"count":1921}]},
+    {"code":"0405806013","name":"Lambac","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1836},{"year":2020,"count":1621},{"year":2024,"count":1789}]},
+    {"code":"0405806014","name":"Looc","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9981},{"year":2020,"count":10372},{"year":2024,"count":10433}]},
+    {"code":"0405806016","name":"Malanggam-Calubacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":396},{"year":2020,"count":346},{"year":2024,"count":497}]},
+    {"code":"0405806017","name":"Nagsulo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":270},{"year":2020,"count":277},{"year":2024,"count":387}]},
+    {"code":"0405806018","name":"Navotas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3262},{"year":2020,"count":3390},{"year":2024,"count":3375}]},
+    {"code":"0405806019","name":"Patunhay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1916},{"year":2020,"count":1519},{"year":2024,"count":2098}]},
+    {"code":"0405806022","name":"Real","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":500},{"year":2020,"count":381},{"year":2024,"count":337}]},
+    {"code":"0405806023","name":"Sampad","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2125},{"year":2020,"count":2271},{"year":2024,"count":2358}]},
+    {"code":"0405806027","name":"San Roque","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3457},{"year":2020,"count":3076},{"year":2024,"count":3071}]},
+    {"code":"0405806030","name":"Subay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3810},{"year":2020,"count":4051},{"year":2024,"count":4080}]},
+    {"code":"0405806032","name":"Ticulio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2266},{"year":2020,"count":2459},{"year":2024,"count":2269}]},
+    {"code":"0405806033","name":"Tuna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":823},{"year":2020,"count":679},{"year":2024,"count":702}]}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606720000",
+  "name": "San Isidro",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":7325},{"year":2020,"count":8519},{"year":2024,"count":8813}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606720001","name":"Buhing Calipay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":365},{"year":2020,"count":456},{"year":2024,"count":460}]},
+    {"code":"1606720002","name":"Del Carmen","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2134},{"year":2020,"count":2360},{"year":2024,"count":2387}]},
+    {"code":"1606720003","name":"Del Pilar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":452},{"year":2020,"count":597},{"year":2024,"count":616}]},
+    {"code":"1606720004","name":"Macapagal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":205},{"year":2020,"count":255},{"year":2024,"count":263}]},
+    {"code":"1606720006","name":"Pacifico","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":344},{"year":2020,"count":454},{"year":2024,"count":473}]},
+    {"code":"1606720007","name":"Pelaez","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":337},{"year":2020,"count":360},{"year":2024,"count":381}]},
+    {"code":"1606720008","name":"Roxas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1039},{"year":2020,"count":1182},{"year":2024,"count":1258}]},
+    {"code":"1606720009","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":221},{"year":2020,"count":171},{"year":2024,"count":157}]},
+    {"code":"1606720010","name":"Santa Paz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":632},{"year":2020,"count":881},{"year":2024,"count":916}]},
+    {"code":"1606720011","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":454},{"year":2020,"count":489},{"year":2024,"count":501}]},
+    {"code":"1606720012","name":"Tambacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":394},{"year":2020,"count":450},{"year":2024,"count":518}]},
+    {"code":"1606720013","name":"Tigasao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":748},{"year":2020,"count":864},{"year":2024,"count":883}]}
+  ]
+}

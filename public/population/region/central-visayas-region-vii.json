@@ -1,0 +1,17 @@
+{
+  "edition": "Q3_2026",
+  "code": "0700000000",
+  "name": "Region VII (Central Visayas)",
+  "level": "Reg",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":7396898},{"year":2020,"count":8081988},{"year":2024,"count":6640875}],
+  "parents": [],
+  "note": "PSA's figures leave out Negros Oriental and Siquijor, which moved to the Negros Island Region in 2024. The map's outline still includes them.",
+  "places": [
+    {"code":"0701200000","name":"Bohol","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":1313560},{"year":2020,"count":1394329},{"year":2024,"count":1412726}]},
+    {"code":"0702200000","name":"Cebu","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":2938982,"remark":"excluding the cities of CEBU, LAPU-LAPU, AND MANDAUE"},{"year":2020,"count":3325385,"remark":"excluding the cities of CEBU, LAPU-LAPU, AND MANDAUE"},{"year":2024,"count":3400522}]},
+    {"code":"0730600000","name":"City of Cebu","level":"City","cityClass":"HUC","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":922611},{"year":2020,"count":964169},{"year":2024,"count":965332}]},
+    {"code":"0731100000","name":"City of Lapu-Lapu","level":"City","cityClass":"HUC","incomeClass":"1st","oldName":"Opon","population":[{"year":2015,"count":408112},{"year":2020,"count":497604},{"year":2024,"count":497813}]},
+    {"code":"0731300000","name":"City of Mandaue","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":362654},{"year":2020,"count":364116},{"year":2024,"count":364482}]}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606727000",
+  "name": "Tubod",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":14206},{"year":2020,"count":15043},{"year":2024,"count":16675}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606727001","name":"Capayahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1081},{"year":2020,"count":1214},{"year":2024,"count":1048}]},
+    {"code":"1606727002","name":"Cawilan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1755},{"year":2020,"count":1931},{"year":2024,"count":2480}]},
+    {"code":"1606727003","name":"Del Rosario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1443},{"year":2020,"count":1400},{"year":2024,"count":1556}]},
+    {"code":"1606727004","name":"Marga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1563},{"year":2020,"count":1703},{"year":2024,"count":1827}]},
+    {"code":"1606727005","name":"Motorpool","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1594},{"year":2020,"count":1698},{"year":2024,"count":2119}]},
+    {"code":"1606727006","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Tubod","population":[{"year":2015,"count":1624},{"year":2020,"count":1646},{"year":2024,"count":1736}]},
+    {"code":"1606727007","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1378},{"year":2020,"count":1493},{"year":2024,"count":1602}]},
+    {"code":"1606727008","name":"Timamana","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2406},{"year":2020,"count":2404},{"year":2024,"count":2613}]},
+    {"code":"1606727009","name":"San Pablo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1362},{"year":2020,"count":1554},{"year":2024,"count":1694}]}
+  ]
+}

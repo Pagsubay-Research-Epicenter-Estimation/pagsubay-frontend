@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102910000",
+  "name": "Gregorio del Pilar",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "oldName": "Concepcion",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":4875},{"year":2020,"count":4472},{"year":2024,"count":4385}],
+  "parents": [{"code":"0102900000","name":"Ilocos Sur"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102910001","name":"Alfonso","level":"Bgy","urbanRural":"Rural","oldName":"Tangaoan","population":[{"year":2015,"count":958},{"year":2020,"count":997},{"year":2024,"count":976}]},
+    {"code":"0102910002","name":"Bussot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":529},{"year":2020,"count":452},{"year":2024,"count":436}]},
+    {"code":"0102910003","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":825},{"year":2020,"count":747},{"year":2024,"count":731}]},
+    {"code":"0102910004","name":"Dapdappig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":536},{"year":2020,"count":546},{"year":2024,"count":553}]},
+    {"code":"0102910005","name":"Matue-Butarag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":771},{"year":2020,"count":687},{"year":2024,"count":578}]},
+    {"code":"0102910007","name":"Poblacion Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":616},{"year":2020,"count":560},{"year":2024,"count":598}]},
+    {"code":"0102910008","name":"Poblacion Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":640},{"year":2020,"count":483},{"year":2024,"count":513}]}
+  ]
+}

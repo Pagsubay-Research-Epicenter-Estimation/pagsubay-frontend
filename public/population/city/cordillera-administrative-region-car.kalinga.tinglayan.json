@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1403215000",
+  "name": "Tinglayan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":12868},{"year":2020,"count":13148},{"year":2024,"count":13311}],
+  "parents": [{"code":"1403200000","name":"Kalinga"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1403215001","name":"Ambato Legleg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":467},{"year":2020,"count":435},{"year":2024,"count":547}]},
+    {"code":"1403215003","name":"Bangad Centro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":535},{"year":2020,"count":658},{"year":2024,"count":668}]},
+    {"code":"1403215004","name":"Basao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1203},{"year":2020,"count":1114},{"year":2024,"count":966}]},
+    {"code":"1403215006","name":"Belong Manubal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":437},{"year":2020,"count":525},{"year":2024,"count":499}]},
+    {"code":"1403215007","name":"Butbut","level":"Bgy","urbanRural":"Rural","oldName":"Butbut-Ngibat","population":[{"year":2015,"count":598},{"year":2020,"count":649},{"year":2024,"count":645}]},
+    {"code":"1403215008","name":"Bugnay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1025},{"year":2020,"count":1265},{"year":2024,"count":1277}]},
+    {"code":"1403215009","name":"Buscalan","level":"Bgy","urbanRural":"Rural","oldName":"Buscalan-Locong","population":[{"year":2015,"count":732},{"year":2020,"count":809},{"year":2024,"count":898}]},
+    {"code":"1403215010","name":"Dananao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":692},{"year":2020,"count":646},{"year":2024,"count":636}]},
+    {"code":"1403215011","name":"Loccong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":507},{"year":2020,"count":504},{"year":2024,"count":581}]},
+    {"code":"1403215012","name":"Luplupa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":631},{"year":2020,"count":606},{"year":2024,"count":584}]},
+    {"code":"1403215013","name":"Mallango","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":690},{"year":2020,"count":799},{"year":2024,"count":805}]},
+    {"code":"1403215014","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":948},{"year":2020,"count":913},{"year":2024,"count":980}]},
+    {"code":"1403215016","name":"Sumadel 1","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":566},{"year":2020,"count":522},{"year":2024,"count":533}]},
+    {"code":"1403215017","name":"Sumadel 2","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":568},{"year":2020,"count":517},{"year":2024,"count":458}]},
+    {"code":"1403215018","name":"Tulgao East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":570},{"year":2020,"count":570},{"year":2024,"count":572}]},
+    {"code":"1403215019","name":"Tulgao West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":523},{"year":2020,"count":504},{"year":2024,"count":473}]},
+    {"code":"1403215020","name":"Upper Bangad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":490},{"year":2020,"count":536},{"year":2024,"count":580}]},
+    {"code":"1403215021","name":"Ngibat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":297},{"year":2020,"count":310},{"year":2024,"count":326}]},
+    {"code":"1403215022","name":"Old Tinglayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":327},{"year":2020,"count":303},{"year":2024,"count":287}]},
+    {"code":"1403215023","name":"Lower Bangad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1062},{"year":2020,"count":963},{"year":2024,"count":996}]}
+  ]
+}

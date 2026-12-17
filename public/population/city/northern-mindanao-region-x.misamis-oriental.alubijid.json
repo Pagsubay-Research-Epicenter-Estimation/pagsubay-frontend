@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004301000",
+  "name": "Alubijid",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":29724},{"year":2020,"count":32163},{"year":2024,"count":35411}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004301001","name":"Baybay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1959},{"year":2020,"count":2013},{"year":2024,"count":2243}]},
+    {"code":"1004301002","name":"Benigwayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1249},{"year":2020,"count":899},{"year":2024,"count":1086}]},
+    {"code":"1004301003","name":"Calatcat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1430},{"year":2020,"count":1738},{"year":2024,"count":1875}]},
+    {"code":"1004301004","name":"Lagtang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1183},{"year":2020,"count":1578},{"year":2024,"count":1832}]},
+    {"code":"1004301005","name":"Lanao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2142},{"year":2020,"count":2268},{"year":2024,"count":2436}]},
+    {"code":"1004301006","name":"Loguilo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3074},{"year":2020,"count":3469},{"year":2024,"count":3729}]},
+    {"code":"1004301007","name":"Lourdes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3188},{"year":2020,"count":3385},{"year":2024,"count":3898}]},
+    {"code":"1004301008","name":"Lumbo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1879},{"year":2020,"count":2159},{"year":2024,"count":2225}]},
+    {"code":"1004301009","name":"Molocboloc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":910},{"year":2020,"count":977},{"year":2024,"count":969}]},
+    {"code":"1004301010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2986},{"year":2020,"count":3680},{"year":2024,"count":3813}]},
+    {"code":"1004301011","name":"Sampatulog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1885},{"year":2020,"count":2179},{"year":2024,"count":2542}]},
+    {"code":"1004301012","name":"Sungay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1760},{"year":2020,"count":1879},{"year":2024,"count":2059}]},
+    {"code":"1004301013","name":"Talaba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1294},{"year":2020,"count":1452},{"year":2024,"count":1829}]},
+    {"code":"1004301014","name":"Taparak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1697},{"year":2020,"count":1744},{"year":2024,"count":1767}]},
+    {"code":"1004301015","name":"Tugasnon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2188},{"year":2020,"count":1853},{"year":2024,"count":1883}]},
+    {"code":"1004301016","name":"Tula","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":900},{"year":2020,"count":890},{"year":2024,"count":1225}]}
+  ]
+}

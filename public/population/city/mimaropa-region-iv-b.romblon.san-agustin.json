@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705911000",
+  "name": "San Agustin",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":22598},{"year":2020,"count":24115},{"year":2024,"count":23698}],
+  "parents": [{"code":"1705900000","name":"Romblon"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705911001","name":"Bachawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1986},{"year":2020,"count":1822},{"year":2024,"count":1862}]},
+    {"code":"1705911002","name":"Binonga-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1774},{"year":2020,"count":2183},{"year":2024,"count":2074}]},
+    {"code":"1705911004","name":"Buli","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":824},{"year":2020,"count":1061},{"year":2024,"count":1034}]},
+    {"code":"1705911005","name":"Cabolutan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1795},{"year":2020,"count":1933},{"year":2024,"count":2004}]},
+    {"code":"1705911006","name":"Cagbo-aya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1398},{"year":2020,"count":1588},{"year":2024,"count":1737}]},
+    {"code":"1705911007","name":"Carmen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1953},{"year":2020,"count":2083},{"year":2024,"count":2064}]},
+    {"code":"1705911008","name":"Cawayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":858},{"year":2020,"count":844},{"year":2024,"count":826}]},
+    {"code":"1705911011","name":"Doña Juana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2514},{"year":2020,"count":2731},{"year":2024,"count":2679}]},
+    {"code":"1705911012","name":"Dubduban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2148},{"year":2020,"count":2450},{"year":2024,"count":2472}]},
+    {"code":"1705911013","name":"Hinugusan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":819},{"year":2020,"count":801},{"year":2024,"count":802}]},
+    {"code":"1705911015","name":"Lusong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1000},{"year":2020,"count":953},{"year":2024,"count":995}]},
+    {"code":"1705911016","name":"Mahabang Baybay","level":"Bgy","urbanRural":"Rural","oldName":"Long Beach","population":[{"year":2015,"count":2013},{"year":2020,"count":2347},{"year":2024,"count":2103}]},
+    {"code":"1705911017","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1496},{"year":2020,"count":1343},{"year":2024,"count":1038}]},
+    {"code":"1705911018","name":"Sugod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1515},{"year":2020,"count":1502},{"year":2024,"count":1520}]},
+    {"code":"1705911019","name":"Camantaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":505},{"year":2020,"count":474},{"year":2024,"count":488}]}
+  ]
+}

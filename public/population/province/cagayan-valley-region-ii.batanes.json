@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "0200900000",
+  "name": "Batanes",
+  "level": "Prov",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":17246},{"year":2020,"count":18831},{"year":2024,"count":18937}],
+  "parents": [{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0200901000","name":"Basco","level":"Mun","incomeClass":"4th","status":"Capital","population":[{"year":2015,"count":8579},{"year":2020,"count":9517},{"year":2024,"count":9647}]},
+    {"code":"0200902000","name":"Itbayat","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":2867},{"year":2020,"count":3128},{"year":2024,"count":2937}]},
+    {"code":"0200903000","name":"Ivana","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":1327},{"year":2020,"count":1407},{"year":2024,"count":1368}]},
+    {"code":"0200904000","name":"Mahatao","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":1555},{"year":2020,"count":1703},{"year":2024,"count":1745}]},
+    {"code":"0200905000","name":"Sabtang","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":1621},{"year":2020,"count":1696},{"year":2024,"count":1774}]},
+    {"code":"0200906000","name":"Uyugan","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":1297},{"year":2020,"count":1380},{"year":2024,"count":1466}]}
+  ]
+}

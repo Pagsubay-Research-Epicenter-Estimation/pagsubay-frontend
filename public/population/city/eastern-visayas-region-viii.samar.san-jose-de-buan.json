@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0806014000",
+  "name": "San Jose De Buan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":7769},{"year":2020,"count":7767},{"year":2024,"count":7939}],
+  "parents": [{"code":"0806000000","name":"Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0806014001","name":"Aguingayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":368},{"year":2020,"count":385},{"year":2024,"count":386}]},
+    {"code":"0806014002","name":"Babaclayon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":423},{"year":2020,"count":440},{"year":2024,"count":476}]},
+    {"code":"0806014004","name":"Can-aponte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":611},{"year":2020,"count":532},{"year":2024,"count":519}]},
+    {"code":"0806014005","name":"Cataydongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":364},{"year":2020,"count":319},{"year":2024,"count":248}]},
+    {"code":"0806014006","name":"Gusa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":347},{"year":2020,"count":388},{"year":2024,"count":370}]},
+    {"code":"0806014007","name":"Hagbay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":196},{"year":2020,"count":174},{"year":2024,"count":143}]},
+    {"code":"0806014008","name":"Hiduroma","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":312},{"year":2020,"count":276},{"year":2024,"count":304}]},
+    {"code":"0806014009","name":"Hilumot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":286},{"year":2020,"count":339},{"year":2024,"count":371}]},
+    {"code":"0806014010","name":"Barangay 1","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1511},{"year":2020,"count":1904},{"year":2024,"count":2212}]},
+    {"code":"0806014011","name":"Barangay 2","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":393},{"year":2020,"count":294},{"year":2024,"count":350}]},
+    {"code":"0806014012","name":"Barangay 3","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":403},{"year":2020,"count":368},{"year":2024,"count":347}]},
+    {"code":"0806014013","name":"Barangay 4","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1356},{"year":2020,"count":1075},{"year":2024,"count":1097}]},
+    {"code":"0806014014","name":"San Nicolas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":838},{"year":2020,"count":830},{"year":2024,"count":659}]},
+    {"code":"0806014015","name":"Hibaca-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":361},{"year":2020,"count":443},{"year":2024,"count":457}]}
+  ]
+}

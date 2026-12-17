@@ -1,0 +1,16 @@
+{
+  "edition": "Q3_2026",
+  "code": "0200000000",
+  "name": "Region II (Cagayan Valley)",
+  "level": "Reg",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":3451410},{"year":2020,"count":3685744},{"year":2024,"count":3777608}],
+  "parents": [],
+  "places": [
+    {"code":"0200900000","name":"Batanes","level":"Prov","incomeClass":"4th","population":[{"year":2015,"count":17246},{"year":2020,"count":18831},{"year":2024,"count":18937}]},
+    {"code":"0201500000","name":"Cagayan","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":1199320},{"year":2020,"count":1268603},{"year":2024,"count":1284676}]},
+    {"code":"0203100000","name":"Isabela","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":1593566},{"year":2020,"count":1697050},{"year":2024,"count":1733048}]},
+    {"code":"0205000000","name":"Nueva Vizcaya","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":452287},{"year":2020,"count":497432},{"year":2024,"count":530106}]},
+    {"code":"0205700000","name":"Quirino","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":188991},{"year":2020,"count":203828},{"year":2024,"count":210841}]}
+  ]
+}

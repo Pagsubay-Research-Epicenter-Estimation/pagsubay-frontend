@@ -1,0 +1,17 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705914000",
+  "name": "San Jose",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":10881},{"year":2020,"count":11759},{"year":2024,"count":11626}],
+  "parents": [{"code":"1705900000","name":"Romblon"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705914001","name":"Busay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1760},{"year":2020,"count":1832},{"year":2024,"count":1489}]},
+    {"code":"1705914002","name":"Combot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":905},{"year":2020,"count":1133},{"year":2024,"count":1111}]},
+    {"code":"1705914003","name":"Lanas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2966},{"year":2020,"count":2909},{"year":2024,"count":2445}]},
+    {"code":"1705914004","name":"Pinamihagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1852},{"year":2020,"count":1927},{"year":2024,"count":2395}]},
+    {"code":"1705914005","name":"Poblacion","level":"Bgy","urbanRural":"Urban","oldName":"Agcogon","population":[{"year":2015,"count":3398},{"year":2020,"count":3958},{"year":2024,"count":4186}]}
+  ]
+}

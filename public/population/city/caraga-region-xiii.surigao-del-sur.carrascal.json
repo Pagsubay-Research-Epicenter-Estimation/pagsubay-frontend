@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606807000",
+  "name": "Carrascal",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":22479},{"year":2020,"count":24586},{"year":2024,"count":25672}],
+  "parents": [{"code":"1606800000","name":"Surigao del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606807001","name":"Adlay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6332},{"year":2020,"count":6666},{"year":2024,"count":7222}]},
+    {"code":"1606807002","name":"Babuyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":721},{"year":2020,"count":760},{"year":2024,"count":663}]},
+    {"code":"1606807003","name":"Bacolod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1018},{"year":2020,"count":1101},{"year":2024,"count":1210}]},
+    {"code":"1606807004","name":"Baybay","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1527},{"year":2020,"count":1644},{"year":2024,"count":1625}]},
+    {"code":"1606807005","name":"Bon-ot","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1862},{"year":2020,"count":1881},{"year":2024,"count":2004}]},
+    {"code":"1606807006","name":"Caglayag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":382},{"year":2020,"count":425},{"year":2024,"count":342}]},
+    {"code":"1606807007","name":"Dahican","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":866},{"year":2020,"count":885},{"year":2024,"count":1009}]},
+    {"code":"1606807008","name":"Doyos","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1725},{"year":2020,"count":1887},{"year":2024,"count":1959}]},
+    {"code":"1606807009","name":"Embarcadero","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":645},{"year":2020,"count":705},{"year":2024,"count":715}]},
+    {"code":"1606807010","name":"Gamuton","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2171},{"year":2020,"count":2869},{"year":2024,"count":2893}]},
+    {"code":"1606807011","name":"Panikian","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2910},{"year":2020,"count":3204},{"year":2024,"count":3107}]},
+    {"code":"1606807012","name":"Pantukan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":737},{"year":2020,"count":933},{"year":2024,"count":1233}]},
+    {"code":"1606807013","name":"Saca","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1100},{"year":2020,"count":1108},{"year":2024,"count":1051}]},
+    {"code":"1606807014","name":"Tag-Anito","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":483},{"year":2020,"count":518},{"year":2024,"count":639}]}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804512000",
+  "name": "Hinoba-an",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "oldName": "Asia",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":64364}],
+  "parents": [{"code":"1804500000","name":"Negros Occidental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804512001","name":"Alim","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5120}]},
+    {"code":"1804512002","name":"Asia","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":9407}]},
+    {"code":"1804512003","name":"Bacuyangan","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":8922}]},
+    {"code":"1804512004","name":"Barangay I","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":3026}]},
+    {"code":"1804512005","name":"Barangay II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":3195}]},
+    {"code":"1804512006","name":"Bulwangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3847}]},
+    {"code":"1804512007","name":"Culipapa","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":8500}]},
+    {"code":"1804512008","name":"Damutan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1824}]},
+    {"code":"1804512009","name":"Daug","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2030}]},
+    {"code":"1804512010","name":"Po-ok","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3639}]},
+    {"code":"1804512011","name":"San Rafael","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5212}]},
+    {"code":"1804512012","name":"Sangke","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2265}]},
+    {"code":"1804512013","name":"Talacagay","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":7377}]}
+  ]
+}

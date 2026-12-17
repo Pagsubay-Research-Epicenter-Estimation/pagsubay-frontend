@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1900704000",
+  "name": "Maluso",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":40646},{"year":2020,"count":45730},{"year":2024,"count":66817}],
+  "parents": [{"code":"1900700000","name":"Basilan"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1900704001","name":"Abong-Abong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":965},{"year":2020,"count":1105},{"year":2024,"count":1538}]},
+    {"code":"1900704002","name":"Batungal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1207},{"year":2020,"count":1465},{"year":2024,"count":2096}]},
+    {"code":"1900704003","name":"Calang Canas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2862},{"year":2020,"count":2949},{"year":2024,"count":2957}]},
+    {"code":"1900704004","name":"Guanan North","level":"Bgy","urbanRural":"Rural","oldName":"Zone I","population":[{"year":2015,"count":1079},{"year":2020,"count":1022},{"year":2024,"count":1362}]},
+    {"code":"1900704005","name":"Guanan South","level":"Bgy","urbanRural":"Rural","oldName":"Zone II","population":[{"year":2015,"count":1336},{"year":2020,"count":1347},{"year":2024,"count":1475}]},
+    {"code":"1900704006","name":"Limbubong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":976},{"year":2020,"count":700},{"year":2024,"count":730}]},
+    {"code":"1900704007","name":"Mahayahay Lower","level":"Bgy","urbanRural":"Rural","oldName":"Zone I","population":[{"year":2015,"count":595},{"year":2020,"count":766},{"year":2024,"count":1939}]},
+    {"code":"1900704008","name":"Muslim Area","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":509},{"year":2020,"count":1720},{"year":2024,"count":2245}]},
+    {"code":"1900704009","name":"Port Holland Zone I Pob.","level":"Bgy","urbanRural":"Urban","oldName":"Upper","population":[{"year":2015,"count":3784},{"year":2020,"count":5012},{"year":2024,"count":6636}]},
+    {"code":"1900704010","name":"Port Holland Zone II Pob.","level":"Bgy","urbanRural":"Rural","oldName":"Shipyard Main","population":[{"year":2015,"count":2649},{"year":2020,"count":2862},{"year":2024,"count":4037}]},
+    {"code":"1900704011","name":"Port Holland Zone III Pob.","level":"Bgy","urbanRural":"Urban","oldName":"Samal Village","population":[{"year":2015,"count":4532},{"year":2020,"count":4904},{"year":2024,"count":7940}]},
+    {"code":"1900704012","name":"Port Holland Zone IV","level":"Bgy","urbanRural":"Urban","oldName":"Lower","population":[{"year":2015,"count":5834},{"year":2020,"count":6013},{"year":2024,"count":7084}]},
+    {"code":"1900704013","name":"Townsite","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4993},{"year":2020,"count":5128},{"year":2024,"count":8989}]},
+    {"code":"1900704015","name":"Taberlongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1855},{"year":2020,"count":2114},{"year":2024,"count":3283}]},
+    {"code":"1900704016","name":"Fuente Maluso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1185},{"year":2020,"count":1258},{"year":2024,"count":2420}]},
+    {"code":"1900704017","name":"Tamuk","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":976},{"year":2020,"count":1191},{"year":2024,"count":2282}]},
+    {"code":"1900704018","name":"Tubigan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1424},{"year":2020,"count":1673},{"year":2024,"count":2256}]},
+    {"code":"1900704019","name":"Mahayahay Upper","level":"Bgy","urbanRural":"Rural","oldName":"Zone II","population":[{"year":2015,"count":1252},{"year":2020,"count":1389},{"year":2024,"count":2030}]},
+    {"code":"1900704020","name":"Port Holland Zone V","level":"Bgy","urbanRural":"Rural","oldName":"Shipyard Tabuk","population":[{"year":2015,"count":2054},{"year":2020,"count":2354},{"year":2024,"count":3990}]},
+    {"code":"1900704021","name":"Upper Garlayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":579},{"year":2020,"count":758},{"year":2024,"count":1528}]}
+  ]
+}

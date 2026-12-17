@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0501709000",
+  "name": "Camaligan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":24109},{"year":2020,"count":25036},{"year":2024,"count":25218}],
+  "parents": [{"code":"0501700000","name":"Camarines Sur"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0501709001","name":"Dugcal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4464},{"year":2020,"count":4842},{"year":2024,"count":4581}]},
+    {"code":"0501709002","name":"Marupit","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4510},{"year":2020,"count":5037},{"year":2024,"count":5443}]},
+    {"code":"0501709003","name":"San Francisco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":745},{"year":2020,"count":874},{"year":2024,"count":897}]},
+    {"code":"0501709005","name":"San Juan-San Ramon","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":982},{"year":2020,"count":1067},{"year":2024,"count":933}]},
+    {"code":"0501709007","name":"San Lucas","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":578},{"year":2020,"count":496},{"year":2024,"count":477}]},
+    {"code":"0501709008","name":"San Marcos","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1388},{"year":2020,"count":1495},{"year":2024,"count":1282}]},
+    {"code":"0501709009","name":"San Mateo","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1508},{"year":2020,"count":1596},{"year":2024,"count":624}]},
+    {"code":"0501709011","name":"San Jose-San Pablo","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":671},{"year":2020,"count":671},{"year":2024,"count":600}]},
+    {"code":"0501709013","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3585},{"year":2020,"count":3098},{"year":2024,"count":3439}]},
+    {"code":"0501709014","name":"Santo Domingo","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":618},{"year":2020,"count":506},{"year":2024,"count":505}]},
+    {"code":"0501709015","name":"Santo Tomas","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":810},{"year":2020,"count":707},{"year":2024,"count":1808}]},
+    {"code":"0501709016","name":"Sua","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2154},{"year":2020,"count":2419},{"year":2024,"count":2546}]},
+    {"code":"0501709017","name":"Tarosanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2096},{"year":2020,"count":2228},{"year":2024,"count":2083}]}
+  ]
+}

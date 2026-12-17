@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0803720000",
+  "name": "Hindang",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":20924},{"year":2020,"count":20849},{"year":2024,"count":21520}],
+  "parents": [{"code":"0803700000","name":"Leyte"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0803720001","name":"Anahaw","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":446},{"year":2020,"count":390},{"year":2024,"count":470}]},
+    {"code":"0803720002","name":"Anolon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":627},{"year":2020,"count":643},{"year":2024,"count":654}]},
+    {"code":"0803720003","name":"Baldoza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":265},{"year":2020,"count":370},{"year":2024,"count":481}]},
+    {"code":"0803720004","name":"Bontoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1639},{"year":2020,"count":1505},{"year":2024,"count":1575}]},
+    {"code":"0803720006","name":"Bulacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":880},{"year":2020,"count":842},{"year":2024,"count":895}]},
+    {"code":"0803720007","name":"Canha-ayon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":542},{"year":2020,"count":534},{"year":2024,"count":569}]},
+    {"code":"0803720008","name":"Capudlosan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":619},{"year":2020,"count":624},{"year":2024,"count":698}]},
+    {"code":"0803720009","name":"Himacugo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":314},{"year":2020,"count":339},{"year":2024,"count":386}]},
+    {"code":"0803720010","name":"Doos Del Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1252},{"year":2020,"count":1224},{"year":2024,"count":1445}]},
+    {"code":"0803720011","name":"Doos Del Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1729},{"year":2020,"count":1718},{"year":2024,"count":1717}]},
+    {"code":"0803720012","name":"Himokilan Island","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":525},{"year":2020,"count":523},{"year":2024,"count":410}]},
+    {"code":"0803720013","name":"Katipunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":295},{"year":2020,"count":387},{"year":2024,"count":393}]},
+    {"code":"0803720014","name":"Maasin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1447},{"year":2020,"count":1458},{"year":2024,"count":1511}]},
+    {"code":"0803720015","name":"Mabagon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":709},{"year":2020,"count":754},{"year":2024,"count":877}]},
+    {"code":"0803720016","name":"Mahilum","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":318},{"year":2020,"count":313},{"year":2024,"count":301}]},
+    {"code":"0803720017","name":"Poblacion 1","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2791},{"year":2020,"count":2723},{"year":2024,"count":2725}]},
+    {"code":"0803720018","name":"Poblacion 2","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1368},{"year":2020,"count":1320},{"year":2024,"count":1379}]},
+    {"code":"0803720019","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":812},{"year":2020,"count":972},{"year":2024,"count":981}]},
+    {"code":"0803720020","name":"Tabok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2241},{"year":2020,"count":2155},{"year":2024,"count":1767}]},
+    {"code":"0803720021","name":"Tagbibi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2105},{"year":2020,"count":2055},{"year":2024,"count":2286}]}
+  ]
+}

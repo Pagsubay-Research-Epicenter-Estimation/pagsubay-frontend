@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004324000",
+  "name": "Tagoloan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":73150},{"year":2020,"count":80319},{"year":2024,"count":80424}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004324001","name":"Baluarte","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9612},{"year":2020,"count":10860},{"year":2024,"count":11505}]},
+    {"code":"1004324002","name":"Casinglot","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9711},{"year":2020,"count":10207},{"year":2024,"count":9970}]},
+    {"code":"1004324003","name":"Gracia","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2574},{"year":2020,"count":2935},{"year":2024,"count":2371}]},
+    {"code":"1004324004","name":"Mohon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4037},{"year":2020,"count":4349},{"year":2024,"count":4449}]},
+    {"code":"1004324005","name":"Natumolan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8466},{"year":2020,"count":10878},{"year":2024,"count":11550}]},
+    {"code":"1004324006","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10235},{"year":2020,"count":10326},{"year":2024,"count":10406}]},
+    {"code":"1004324007","name":"Rosario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1045},{"year":2020,"count":1130},{"year":2024,"count":1210}]},
+    {"code":"1004324008","name":"Santa Ana","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8140},{"year":2020,"count":9010},{"year":2024,"count":9552}]},
+    {"code":"1004324009","name":"Santa Cruz","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":14758},{"year":2020,"count":16022},{"year":2024,"count":14909}]},
+    {"code":"1004324010","name":"Sugbongcogon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4572},{"year":2020,"count":4602},{"year":2024,"count":4502}]}
+  ]
+}

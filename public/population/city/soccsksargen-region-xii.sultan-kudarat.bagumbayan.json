@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1206501000",
+  "name": "Bagumbayan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":67061},{"year":2020,"count":68947},{"year":2024,"count":69830}],
+  "parents": [{"code":"1206500000","name":"Sultan Kudarat"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1206501001","name":"Bai Sarifinang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7651},{"year":2020,"count":7443},{"year":2024,"count":7376}]},
+    {"code":"1206501002","name":"Biwang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4767},{"year":2020,"count":5352},{"year":2024,"count":5531}]},
+    {"code":"1206501003","name":"Busok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3861},{"year":2020,"count":3878},{"year":2024,"count":3520}]},
+    {"code":"1206501004","name":"Daguma","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4297},{"year":2020,"count":4878},{"year":2024,"count":5151}]},
+    {"code":"1206501005","name":"Kapaya","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5357},{"year":2020,"count":5956},{"year":2024,"count":6819}]},
+    {"code":"1206501006","name":"Kinayao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2614},{"year":2020,"count":2287},{"year":2024,"count":2269}]},
+    {"code":"1206501008","name":"Masiag","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7102},{"year":2020,"count":6371},{"year":2024,"count":6159}]},
+    {"code":"1206501009","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5465},{"year":2020,"count":5965},{"year":2024,"count":6321}]},
+    {"code":"1206501010","name":"South Sepaka","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2487},{"year":2020,"count":2543},{"year":2024,"count":2618}]},
+    {"code":"1206501011","name":"Tuka","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4323},{"year":2020,"count":4869},{"year":2024,"count":4751}]},
+    {"code":"1206501012","name":"Chua","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1871},{"year":2020,"count":2449},{"year":2024,"count":2487}]},
+    {"code":"1206501013","name":"Daluga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1947},{"year":2020,"count":1613},{"year":2024,"count":1557}]},
+    {"code":"1206501014","name":"Kabulanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2565},{"year":2020,"count":2004},{"year":2024,"count":1749}]},
+    {"code":"1206501015","name":"Kanulay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":884},{"year":2020,"count":875},{"year":2024,"count":788}]},
+    {"code":"1206501016","name":"Monteverde","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2229},{"year":2020,"count":1949},{"year":2024,"count":2073}]},
+    {"code":"1206501017","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3010},{"year":2020,"count":3387},{"year":2024,"count":3260}]},
+    {"code":"1206501018","name":"Sumilil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2447},{"year":2020,"count":2402},{"year":2024,"count":2494}]},
+    {"code":"1206501019","name":"Titulok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1857},{"year":2020,"count":2045},{"year":2024,"count":2110}]},
+    {"code":"1206501020","name":"Sison","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2327},{"year":2020,"count":2681},{"year":2024,"count":2797}]}
+  ]
+}

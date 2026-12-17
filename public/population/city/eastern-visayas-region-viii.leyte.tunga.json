@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "0803750000",
+  "name": "Tunga",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":7584},{"year":2020,"count":7656},{"year":2024,"count":8301}],
+  "parents": [{"code":"0803700000","name":"Leyte"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0803750001","name":"Astorga","level":"Bgy","urbanRural":"Rural","oldName":"Upart","population":[{"year":2015,"count":1050},{"year":2020,"count":1039},{"year":2024,"count":1060}]},
+    {"code":"0803750002","name":"Balire","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":818},{"year":2020,"count":757},{"year":2024,"count":849}]},
+    {"code":"0803750003","name":"Banawang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":586},{"year":2020,"count":510},{"year":2024,"count":610}]},
+    {"code":"0803750004","name":"San Antonio","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":846},{"year":2020,"count":851},{"year":2024,"count":851}]},
+    {"code":"0803750005","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1132},{"year":2020,"count":1179},{"year":2024,"count":1182}]},
+    {"code":"0803750006","name":"San Roque","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1059},{"year":2020,"count":1359},{"year":2024,"count":1389}]},
+    {"code":"0803750007","name":"San Vicente","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":927},{"year":2020,"count":856},{"year":2024,"count":1229}]},
+    {"code":"0803750008","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1166},{"year":2020,"count":1105},{"year":2024,"count":1131}]}
+  ]
+}

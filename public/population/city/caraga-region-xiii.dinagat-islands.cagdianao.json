@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1608502000",
+  "name": "Cagdianao",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":16808},{"year":2020,"count":18350},{"year":2024,"count":18679}],
+  "parents": [{"code":"1608500000","name":"Dinagat Islands"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1608502001","name":"Boa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":979},{"year":2020,"count":1040},{"year":2024,"count":1085}]},
+    {"code":"1608502002","name":"Cabunga-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1164},{"year":2020,"count":1260},{"year":2024,"count":1329}]},
+    {"code":"1608502003","name":"Del Pilar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1757},{"year":2020,"count":1717},{"year":2024,"count":1509}]},
+    {"code":"1608502004","name":"Laguna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":659},{"year":2020,"count":754},{"year":2024,"count":777}]},
+    {"code":"1608502005","name":"Legaspi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":946},{"year":2020,"count":1029},{"year":2024,"count":1065}]},
+    {"code":"1608502006","name":"Ma-atas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":886},{"year":2020,"count":943},{"year":2024,"count":952}]},
+    {"code":"1608502007","name":"Nueva Estrella","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":668},{"year":2020,"count":844},{"year":2024,"count":796}]},
+    {"code":"1608502008","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3329},{"year":2020,"count":3537},{"year":2024,"count":3743}]},
+    {"code":"1608502009","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":354},{"year":2020,"count":402},{"year":2024,"count":384}]},
+    {"code":"1608502010","name":"Santa Rita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":534},{"year":2020,"count":530},{"year":2024,"count":533}]},
+    {"code":"1608502011","name":"Tigbao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1143},{"year":2020,"count":1254},{"year":2024,"count":1192}]},
+    {"code":"1608502012","name":"Valencia","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1832},{"year":2020,"count":2253},{"year":2024,"count":2382}]},
+    {"code":"1608502013","name":"Mabini","level":"Bgy","urbanRural":"Rural","oldName":"Borja","population":[{"year":2015,"count":914},{"year":2020,"count":1016},{"year":2024,"count":956}]},
+    {"code":"1608502014","name":"R. Ecleo, Sr.","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1643},{"year":2020,"count":1771},{"year":2024,"count":1976}]}
+  ]
+}

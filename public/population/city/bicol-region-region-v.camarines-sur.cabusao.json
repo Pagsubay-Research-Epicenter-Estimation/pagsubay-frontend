@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0501707000",
+  "name": "Cabusao",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":18397},{"year":2020,"count":19257},{"year":2024,"count":18882}],
+  "parents": [{"code":"0501700000","name":"Camarines Sur"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0501707001","name":"Barcelonita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2506},{"year":2020,"count":2484},{"year":2024,"count":2447}]},
+    {"code":"0501707002","name":"Biong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1509},{"year":2020,"count":1761},{"year":2024,"count":1587}]},
+    {"code":"0501707004","name":"Camagong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1424},{"year":2020,"count":1521},{"year":2024,"count":1560}]},
+    {"code":"0501707005","name":"Castillo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":5143},{"year":2020,"count":5104},{"year":2024,"count":4907}]},
+    {"code":"0501707006","name":"New Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1385},{"year":2020,"count":1304},{"year":2024,"count":1298}]},
+    {"code":"0501707007","name":"Pandan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2443},{"year":2020,"count":2854},{"year":2024,"count":2835}]},
+    {"code":"0501707008","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2220},{"year":2020,"count":2360},{"year":2024,"count":2382}]},
+    {"code":"0501707009","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1112},{"year":2020,"count":1074},{"year":2024,"count":1105}]},
+    {"code":"0501707010","name":"Santa Lutgarda","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":655},{"year":2020,"count":795},{"year":2024,"count":761}]}
+  ]
+}

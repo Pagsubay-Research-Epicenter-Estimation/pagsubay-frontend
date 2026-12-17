@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102929000",
+  "name": "Sigay",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":2737},{"year":2020,"count":2552},{"year":2024,"count":2577}],
+  "parents": [{"code":"0102900000","name":"Ilocos Sur"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102929001","name":"Abaccan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":254},{"year":2020,"count":212},{"year":2024,"count":216}]},
+    {"code":"0102929002","name":"Mabileg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":327},{"year":2020,"count":315},{"year":2024,"count":347}]},
+    {"code":"0102929003","name":"Matallucod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":278},{"year":2020,"count":225},{"year":2024,"count":246}]},
+    {"code":"0102929004","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Madayaw","population":[{"year":2015,"count":335},{"year":2020,"count":305},{"year":2024,"count":299}]},
+    {"code":"0102929005","name":"San Elias","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":481},{"year":2020,"count":465},{"year":2024,"count":428}]},
+    {"code":"0102929006","name":"San Ramon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":601},{"year":2020,"count":537},{"year":2024,"count":532}]},
+    {"code":"0102929007","name":"Santo Rosario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":461},{"year":2020,"count":493},{"year":2024,"count":509}]}
+  ]
+}

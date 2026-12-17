@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0600400000",
+  "name": "Aklan",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":574823},{"year":2020,"count":615475},{"year":2024,"count":634422}],
+  "parents": [{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0600401000","name":"Altavas","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":24619},{"year":2020,"count":25639},{"year":2024,"count":26181}]},
+    {"code":"0600402000","name":"Balete","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":28920},{"year":2020,"count":30090},{"year":2024,"count":30310}]},
+    {"code":"0600403000","name":"Banga","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":39505},{"year":2020,"count":40318},{"year":2024,"count":41188}]},
+    {"code":"0600404000","name":"Batan","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":32032},{"year":2020,"count":33484},{"year":2024,"count":33932}]},
+    {"code":"0600405000","name":"Buruanga","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":19003},{"year":2020,"count":19357},{"year":2024,"count":19878}]},
+    {"code":"0600406000","name":"Ibajay","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":49564},{"year":2020,"count":52364},{"year":2024,"count":53399}]},
+    {"code":"0600407000","name":"Kalibo","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":80605},{"year":2020,"count":89127},{"year":2024,"count":93218}]},
+    {"code":"0600408000","name":"Lezo","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":15224},{"year":2020,"count":15639},{"year":2024,"count":16200}]},
+    {"code":"0600409000","name":"Libacao","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":28241},{"year":2020,"count":28272},{"year":2024,"count":28525}]},
+    {"code":"0600410000","name":"Madalag","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":18389},{"year":2020,"count":18890},{"year":2024,"count":19043}]},
+    {"code":"0600411000","name":"Makato","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":27262},{"year":2020,"count":29717},{"year":2024,"count":30650}]},
+    {"code":"0600412000","name":"Malay","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":52973},{"year":2020,"count":60077},{"year":2024,"count":64723}]},
+    {"code":"0600413000","name":"Malinao","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":23194},{"year":2020,"count":24517},{"year":2024,"count":24971}]},
+    {"code":"0600414000","name":"Nabas","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":36435},{"year":2020,"count":40632},{"year":2024,"count":41568}]},
+    {"code":"0600415000","name":"New Washington","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":45007},{"year":2020,"count":47955},{"year":2024,"count":49204}]},
+    {"code":"0600416000","name":"Numancia","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":31934},{"year":2020,"count":35693},{"year":2024,"count":37428}]},
+    {"code":"0600417000","name":"Tangalan","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":21916},{"year":2020,"count":23704},{"year":2024,"count":24004}]}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600300000",
+  "name": "Agusan del Sur",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":700653},{"year":2020,"count":739367},{"year":2024,"count":740531}],
+  "parents": [{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1600301000","name":"City of Bayugan","level":"City","cityClass":"CC","incomeClass":"1st","population":[{"year":2015,"count":103202},{"year":2020,"count":109499},{"year":2024,"count":110313}]},
+    {"code":"1600302000","name":"Bunawan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":45151},{"year":2020,"count":47512},{"year":2024,"count":50999}]},
+    {"code":"1600303000","name":"Esperanza","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":54801},{"year":2020,"count":59353},{"year":2024,"count":59065}]},
+    {"code":"1600304000","name":"La Paz","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":28217},{"year":2020,"count":30969},{"year":2024,"count":29096}]},
+    {"code":"1600305000","name":"Loreto","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":42501},{"year":2020,"count":43880},{"year":2024,"count":43761}]},
+    {"code":"1600306000","name":"Prosperidad","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":82631},{"year":2020,"count":88321},{"year":2024,"count":90162}]},
+    {"code":"1600307000","name":"Rosario","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":46683},{"year":2020,"count":49610},{"year":2024,"count":51207}]},
+    {"code":"1600308000","name":"San Francisco","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":74542},{"year":2020,"count":80760},{"year":2024,"count":79718}]},
+    {"code":"1600309000","name":"San Luis","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":32109},{"year":2020,"count":35196},{"year":2024,"count":36264}]},
+    {"code":"1600310000","name":"Santa Josefa","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":26729},{"year":2020,"count":26432},{"year":2024,"count":24667}]},
+    {"code":"1600311000","name":"Talacogon","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":38374},{"year":2020,"count":39678},{"year":2024,"count":37744}]},
+    {"code":"1600312000","name":"Trento","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":51565},{"year":2020,"count":54492},{"year":2024,"count":51179}]},
+    {"code":"1600313000","name":"Veruela","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":43706},{"year":2020,"count":39708},{"year":2024,"count":43085}]},
+    {"code":"1600314000","name":"Sibagat","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":30442},{"year":2020,"count":33957},{"year":2024,"count":33271}]}
+  ]
+}

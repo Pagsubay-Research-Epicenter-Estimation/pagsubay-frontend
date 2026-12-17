@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0607905000",
+  "name": "Sibunag",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":22158},{"year":2020,"count":23162},{"year":2024,"count":23787}],
+  "parents": [{"code":"0607900000","name":"Guimaras"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0607905001","name":"Alegria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1846},{"year":2020,"count":1866},{"year":2024,"count":2061}]},
+    {"code":"0607905002","name":"Ayangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1654},{"year":2020,"count":1721},{"year":2024,"count":1714}]},
+    {"code":"0607905003","name":"Bubog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":738},{"year":2020,"count":770},{"year":2024,"count":810}]},
+    {"code":"0607905004","name":"Concordia Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":945},{"year":2020,"count":1005},{"year":2024,"count":1215}]},
+    {"code":"0607905005","name":"Dasal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1856},{"year":2020,"count":1807},{"year":2024,"count":1813}]},
+    {"code":"0607905006","name":"Inampologan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":215},{"year":2020,"count":199},{"year":2024,"count":179}]},
+    {"code":"0607905007","name":"Maabay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2394},{"year":2020,"count":2533},{"year":2024,"count":2565}]},
+    {"code":"0607905008","name":"Millan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1867},{"year":2020,"count":1967},{"year":2024,"count":2072}]},
+    {"code":"0607905009","name":"Oracon Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1065},{"year":2020,"count":1229},{"year":2024,"count":1014}]},
+    {"code":"0607905010","name":"Ravina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2034},{"year":2020,"count":2160},{"year":2024,"count":2223}]},
+    {"code":"0607905011","name":"Sabang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2047},{"year":2020,"count":2097},{"year":2024,"count":2070}]},
+    {"code":"0607905012","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2131},{"year":2020,"count":2081},{"year":2024,"count":2220}]},
+    {"code":"0607905013","name":"Sebaste","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2362},{"year":2020,"count":2587},{"year":2024,"count":2677}]},
+    {"code":"0607905014","name":"Tanglad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1004},{"year":2020,"count":1140},{"year":2024,"count":1154}]}
+  ]
+}

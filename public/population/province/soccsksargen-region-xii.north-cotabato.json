@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1204700000",
+  "name": "Cotabato",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "oldName": "North Cotabato",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":1379747},{"year":2020,"count":1490618},{"year":2024,"count":1286142}],
+  "parents": [{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "note": "Called Cotabato in PSA's list. Its figures leave out the Special Geographic Area, barangays that joined BARMM in 2019. The map's outline still includes them.",
+  "places": [
+    {"code":"1204701000","name":"Alamada","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":64596},{"year":2020,"count":68659},{"year":2024,"count":71523}]},
+    {"code":"1204702000","name":"Carmen","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":95921},{"year":2020,"count":107603},{"year":2024,"count":79741}]},
+    {"code":"1204703000","name":"Kabacan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":89161},{"year":2020,"count":93822},{"year":2024,"count":77945}]},
+    {"code":"1204704000","name":"City of Kidapawan","level":"City","cityClass":"CC","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":140195},{"year":2020,"count":160791},{"year":2024,"count":160864}]},
+    {"code":"1204705000","name":"Libungan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":48768},{"year":2020,"count":56269},{"year":2024,"count":57776}]},
+    {"code":"1204706000","name":"Magpet","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":49201},{"year":2020,"count":53800},{"year":2024,"count":55255}]},
+    {"code":"1204707000","name":"Makilala","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":83851},{"year":2020,"count":87927},{"year":2024,"count":88522}]},
+    {"code":"1204708000","name":"Matalam","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":79361},{"year":2020,"count":81355},{"year":2024,"count":81610}]},
+    {"code":"1204709000","name":"Midsayap","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":151684},{"year":2020,"count":165376},{"year":2024,"count":115735}]},
+    {"code":"1204710000","name":"M'Lang","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":95070},{"year":2020,"count":98195},{"year":2024,"count":98646}]},
+    {"code":"1204711000","name":"Pigkawayan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":66796},{"year":2020,"count":72371},{"year":2024,"count":53593}]},
+    {"code":"1204712000","name":"Pikit","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":154441},{"year":2020,"count":164646},{"year":2024,"count":67220}]},
+    {"code":"1204713000","name":"President Roxas","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":47575},{"year":2020,"count":52512},{"year":2024,"count":51245}]},
+    {"code":"1204714000","name":"Tulunan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":56513},{"year":2020,"count":60978},{"year":2024,"count":61901}]},
+    {"code":"1204715000","name":"Antipas","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":25304},{"year":2020,"count":26817},{"year":2024,"count":26946}]},
+    {"code":"1204716000","name":"Banisilan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":43677},{"year":2020,"count":46995},{"year":2024,"count":48013}]},
+    {"code":"1204717000","name":"Aleosan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":39405},{"year":2020,"count":41944},{"year":2024,"count":38023}]},
+    {"code":"1204718000","name":"Arakan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":48228},{"year":2020,"count":50558},{"year":2024,"count":51584}]}
+  ]
+}

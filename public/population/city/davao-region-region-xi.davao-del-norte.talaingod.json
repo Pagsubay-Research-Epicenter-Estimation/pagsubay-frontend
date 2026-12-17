@@ -1,0 +1,15 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102322000",
+  "name": "Talaingod",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":27482},{"year":2020,"count":28333},{"year":2024,"count":28665}],
+  "parents": [{"code":"1102300000","name":"Davao del Norte"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102322001","name":"Dagohoy","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6116},{"year":2020,"count":6798},{"year":2024,"count":6320}]},
+    {"code":"1102322002","name":"Palma Gil","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8038},{"year":2020,"count":7532},{"year":2024,"count":7919}]},
+    {"code":"1102322003","name":"Santo Niño","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":13328},{"year":2020,"count":14003},{"year":2024,"count":14426}]}
+  ]
+}

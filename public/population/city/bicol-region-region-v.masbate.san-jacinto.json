@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0504119000",
+  "name": "San Jacinto",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":30372},{"year":2020,"count":29686},{"year":2024,"count":29458}],
+  "parents": [{"code":"0504100000","name":"Masbate"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0504119001","name":"Almiñe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":569},{"year":2020,"count":662},{"year":2024,"count":678}]},
+    {"code":"0504119002","name":"Bagacay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":477},{"year":2020,"count":341},{"year":2024,"count":290}]},
+    {"code":"0504119003","name":"Bagahanglad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3198},{"year":2020,"count":3671},{"year":2024,"count":3475}]},
+    {"code":"0504119004","name":"Bartolabac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1246},{"year":2020,"count":1043},{"year":2024,"count":980}]},
+    {"code":"0504119005","name":"Burgos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1980},{"year":2020,"count":2294},{"year":2024,"count":2546}]},
+    {"code":"0504119006","name":"Calipat-An","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2027},{"year":2020,"count":2118},{"year":2024,"count":2376}]},
+    {"code":"0504119007","name":"Danao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1495},{"year":2020,"count":1429},{"year":2024,"count":1616}]},
+    {"code":"0504119008","name":"Dorong-an Daplian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":523},{"year":2020,"count":524},{"year":2024,"count":536}]},
+    {"code":"0504119009","name":"Interior","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":716},{"year":2020,"count":601},{"year":2024,"count":787}]},
+    {"code":"0504119010","name":"Jagna-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1270},{"year":2020,"count":1006},{"year":2024,"count":892}]},
+    {"code":"0504119011","name":"Luna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":840},{"year":2020,"count":713},{"year":2024,"count":673}]},
+    {"code":"0504119012","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1547},{"year":2020,"count":1587},{"year":2024,"count":1620}]},
+    {"code":"0504119013","name":"Piña","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1021},{"year":2020,"count":898},{"year":2024,"count":890}]},
+    {"code":"0504119014","name":"District I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1099},{"year":2020,"count":1108},{"year":2024,"count":978}]},
+    {"code":"0504119015","name":"District II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":4374},{"year":2020,"count":4483},{"year":2024,"count":3895}]},
+    {"code":"0504119016","name":"District III","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1976},{"year":2020,"count":1902},{"year":2024,"count":1736}]},
+    {"code":"0504119017","name":"District IV","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1384},{"year":2020,"count":1378},{"year":2024,"count":1373}]},
+    {"code":"0504119018","name":"Roosevelt","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":864},{"year":2020,"count":814},{"year":2024,"count":726}]},
+    {"code":"0504119019","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":598},{"year":2020,"count":360},{"year":2024,"count":249}]},
+    {"code":"0504119020","name":"Santa Rosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2094},{"year":2020,"count":1802},{"year":2024,"count":2082}]},
+    {"code":"0504119021","name":"Washington","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1074},{"year":2020,"count":952},{"year":2024,"count":1060}]}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1401101000",
+  "name": "Atok",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":19668},{"year":2020,"count":19218},{"year":2024,"count":19346}],
+  "parents": [{"code":"1401100000","name":"Benguet"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1401101001","name":"Abiang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1757},{"year":2020,"count":1643},{"year":2024,"count":1659}]},
+    {"code":"1401101002","name":"Caliking","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3402},{"year":2020,"count":3368},{"year":2024,"count":3270}]},
+    {"code":"1401101003","name":"Cattubo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2482},{"year":2020,"count":2674},{"year":2024,"count":2897}]},
+    {"code":"1401101004","name":"Naguey","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1723},{"year":2020,"count":1678},{"year":2024,"count":1659}]},
+    {"code":"1401101005","name":"Paoay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4395},{"year":2020,"count":4285},{"year":2024,"count":4220}]},
+    {"code":"1401101006","name":"Pasdong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1193},{"year":2020,"count":1304},{"year":2024,"count":1352}]},
+    {"code":"1401101007","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2077},{"year":2020,"count":1914},{"year":2024,"count":1814}]},
+    {"code":"1401101008","name":"Topdac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2639},{"year":2020,"count":2352},{"year":2024,"count":2475}]}
+  ]
+}

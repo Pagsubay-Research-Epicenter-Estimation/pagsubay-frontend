@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0807807000",
+  "name": "Maripipi",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":7159},{"year":2020,"count":6373},{"year":2024,"count":6070}],
+  "parents": [{"code":"0807800000","name":"Biliran"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0807807001","name":"Agutay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":523},{"year":2020,"count":522},{"year":2024,"count":472}]},
+    {"code":"0807807002","name":"Banlas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":235},{"year":2020,"count":237},{"year":2024,"count":238}]},
+    {"code":"0807807003","name":"Bato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":576},{"year":2020,"count":538},{"year":2024,"count":515}]},
+    {"code":"0807807004","name":"Binalayan West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":509},{"year":2020,"count":429},{"year":2024,"count":393}]},
+    {"code":"0807807005","name":"Binalayan East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":479},{"year":2020,"count":430},{"year":2024,"count":389}]},
+    {"code":"0807807008","name":"Burabod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":222},{"year":2020,"count":231},{"year":2024,"count":198}]},
+    {"code":"0807807009","name":"Calbani","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":381},{"year":2020,"count":345},{"year":2024,"count":309}]},
+    {"code":"0807807010","name":"Canduhao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":356},{"year":2020,"count":326},{"year":2024,"count":339}]},
+    {"code":"0807807011","name":"Casibang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":431},{"year":2020,"count":316},{"year":2024,"count":316}]},
+    {"code":"0807807012","name":"Danao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":306},{"year":2020,"count":302},{"year":2024,"count":292}]},
+    {"code":"0807807014","name":"Ol-og","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":362},{"year":2020,"count":336},{"year":2024,"count":296}]},
+    {"code":"0807807015","name":"Binongto-an","level":"Bgy","urbanRural":"Rural","oldName":"Poblacion Norte","population":[{"year":2015,"count":653},{"year":2020,"count":578},{"year":2024,"count":559}]},
+    {"code":"0807807016","name":"Ermita","level":"Bgy","urbanRural":"Rural","oldName":"Poblacion Sur","population":[{"year":2015,"count":988},{"year":2020,"count":746},{"year":2024,"count":774}]},
+    {"code":"0807807017","name":"Trabugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":177},{"year":2020,"count":173},{"year":2024,"count":187}]},
+    {"code":"0807807018","name":"Viga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":961},{"year":2020,"count":864},{"year":2024,"count":793}]}
+  ]
+}

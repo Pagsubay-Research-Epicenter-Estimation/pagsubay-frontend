@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0304918000",
+  "name": "Nampicuan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":14954},{"year":2020,"count":14471},{"year":2024,"count":15297}],
+  "parents": [{"code":"0304900000","name":"Nueva Ecija"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0304918001","name":"Alemania","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":377},{"year":2020,"count":123},{"year":2024,"count":293}]},
+    {"code":"0304918002","name":"Ambasador Alzate Village","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1573},{"year":2020,"count":1620},{"year":2024,"count":1735}]},
+    {"code":"0304918003","name":"Cabaducan East","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1727},{"year":2020,"count":1707},{"year":2024,"count":1802}]},
+    {"code":"0304918004","name":"Cabaducan West","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":400},{"year":2020,"count":391},{"year":2024,"count":451}]},
+    {"code":"0304918005","name":"Cabawangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":896},{"year":2020,"count":957},{"year":2024,"count":1106}]},
+    {"code":"0304918008","name":"East Central Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":429},{"year":2020,"count":408},{"year":2024,"count":433}]},
+    {"code":"0304918009","name":"Edy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":179},{"year":2020,"count":128},{"year":2024,"count":134}]},
+    {"code":"0304918011","name":"Maeling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":494},{"year":2020,"count":479},{"year":2024,"count":509}]},
+    {"code":"0304918012","name":"Mayantoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1186},{"year":2020,"count":1111},{"year":2024,"count":1126}]},
+    {"code":"0304918013","name":"Medico","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":542},{"year":2020,"count":656},{"year":2024,"count":622}]},
+    {"code":"0304918014","name":"Monic","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":975},{"year":2020,"count":962},{"year":2024,"count":1053}]},
+    {"code":"0304918016","name":"North Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":544},{"year":2020,"count":551},{"year":2024,"count":602}]},
+    {"code":"0304918017","name":"Northwest Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":507},{"year":2020,"count":513},{"year":2024,"count":540}]},
+    {"code":"0304918019","name":"Estacion","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":653},{"year":2020,"count":658},{"year":2024,"count":662}]},
+    {"code":"0304918021","name":"West Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":555},{"year":2020,"count":744},{"year":2024,"count":585}]},
+    {"code":"0304918023","name":"Recuerdo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1359},{"year":2020,"count":1354},{"year":2024,"count":1378}]},
+    {"code":"0304918024","name":"South Central Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":648},{"year":2020,"count":541},{"year":2024,"count":549}]},
+    {"code":"0304918025","name":"Southeast Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":458},{"year":2020,"count":450},{"year":2024,"count":454}]},
+    {"code":"0304918026","name":"Southwest Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":847},{"year":2020,"count":816},{"year":2024,"count":821}]},
+    {"code":"0304918027","name":"Tony","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":205},{"year":2020,"count":21},{"year":2024,"count":113}]},
+    {"code":"0304918028","name":"West Central Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":400},{"year":2020,"count":281},{"year":2024,"count":329}]}
+  ]
+}

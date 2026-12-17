@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804605000",
+  "name": "Basay",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":30018}],
+  "parents": [{"code":"1804600000","name":"Negros Oriental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804605001","name":"Actin","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2514}]},
+    {"code":"1804605002","name":"Bal-os","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4290}]},
+    {"code":"1804605003","name":"Bongalonan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4555}]},
+    {"code":"1804605004","name":"Cabalayongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1209}]},
+    {"code":"1804605005","name":"Cabatuanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1102}]},
+    {"code":"1804605006","name":"Linantayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1136}]},
+    {"code":"1804605007","name":"Maglinao","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3126}]},
+    {"code":"1804605008","name":"Nagbo-alao","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5712}]},
+    {"code":"1804605009","name":"Olandao","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1040}]},
+    {"code":"1804605010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5334}]}
+  ]
+}

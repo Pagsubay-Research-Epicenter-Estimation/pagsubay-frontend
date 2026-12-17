@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "0600000000",
+  "name": "Region VI (Western Visayas)",
+  "level": "Reg",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":7536383},{"year":2020,"count":7954723},{"year":2024,"count":4861911}],
+  "parents": [],
+  "note": "PSA's figures leave out Negros Occidental and Bacolod City, which moved to the Negros Island Region in 2024. The map's outline still includes them.",
+  "places": [
+    {"code":"0600400000","name":"Aklan","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":574823},{"year":2020,"count":615475},{"year":2024,"count":634422}]},
+    {"code":"0600600000","name":"Antique","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":582012},{"year":2020,"count":612974},{"year":2024,"count":643173}]},
+    {"code":"0601900000","name":"Capiz","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":761384},{"year":2020,"count":804952},{"year":2024,"count":835098}]},
+    {"code":"0603000000","name":"Iloilo","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":1936423,"remark":"excluding ILOILO CITY"},{"year":2020,"count":2051899,"remark":"excluding ILOILO CITY"},{"year":2024,"count":2082616}]},
+    {"code":"0607900000","name":"Guimaras","level":"Prov","incomeClass":"2nd","population":[{"year":2015,"count":174613},{"year":2020,"count":187842},{"year":2024,"count":192874}]},
+    {"code":"0631000000","name":"City of Iloilo","level":"City","cityClass":"HUC","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":447992},{"year":2020,"count":457626},{"year":2024,"count":473728}]}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1208001000",
+  "name": "Alabel",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "status": "Capital",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":80359},{"year":2020,"count":88294},{"year":2024,"count":90120}],
+  "parents": [{"code":"1208000000","name":"Sarangani"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1208001001","name":"Alegria","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7848},{"year":2020,"count":8899},{"year":2024,"count":8983}]},
+    {"code":"1208001002","name":"Bagacay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3310},{"year":2020,"count":4647},{"year":2024,"count":4977}]},
+    {"code":"1208001003","name":"Baluntay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4346},{"year":2020,"count":4736},{"year":2024,"count":4788}]},
+    {"code":"1208001004","name":"Datal Anggas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":7672},{"year":2020,"count":6083},{"year":2024,"count":4787}]},
+    {"code":"1208001005","name":"Domolok","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4371},{"year":2020,"count":5432},{"year":2024,"count":5567}]},
+    {"code":"1208001006","name":"Kawas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6337},{"year":2020,"count":7009},{"year":2024,"count":7541}]},
+    {"code":"1208001007","name":"Maribulan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6526},{"year":2020,"count":7299},{"year":2024,"count":8100}]},
+    {"code":"1208001008","name":"Pag-asa","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7587},{"year":2020,"count":8463},{"year":2024,"count":5202}]},
+    {"code":"1208001009","name":"Paraiso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2307},{"year":2020,"count":2139},{"year":2024,"count":2310}]},
+    {"code":"1208001010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","oldName":"Alabel","population":[{"year":2015,"count":18104},{"year":2020,"count":19440},{"year":2024,"count":19696}]},
+    {"code":"1208001011","name":"Spring","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4430},{"year":2020,"count":5635},{"year":2024,"count":6193}]},
+    {"code":"1208001012","name":"Tokawal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3422},{"year":2020,"count":3398},{"year":2024,"count":3411}]},
+    {"code":"1208001013","name":"Ladol","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4099},{"year":2020,"count":5114},{"year":2024,"count":5120}]},
+    {"code":"1208001014","name":"New Canaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":null},{"year":2020,"count":null},{"year":2024,"count":3445}]}
+  ]
+}

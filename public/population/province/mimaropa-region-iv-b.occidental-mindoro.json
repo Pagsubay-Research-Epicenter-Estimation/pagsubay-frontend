@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705100000",
+  "name": "Occidental Mindoro",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":487414},{"year":2020,"count":525354},{"year":2024,"count":511417}],
+  "parents": [{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705101000","name":"Abra De Ilog","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":31306},{"year":2020,"count":35176},{"year":2024,"count":31910}]},
+    {"code":"1705102000","name":"Calintaan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":29826},{"year":2020,"count":30190},{"year":2024,"count":31088}]},
+    {"code":"1705103000","name":"Looc","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":10117},{"year":2020,"count":7802},{"year":2024,"count":9426}]},
+    {"code":"1705104000","name":"Lubang","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":18803},{"year":2020,"count":17437},{"year":2024,"count":18761}]},
+    {"code":"1705105000","name":"Magsaysay","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":36016},{"year":2020,"count":39767},{"year":2024,"count":40987}]},
+    {"code":"1705106000","name":"Mamburao","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":42975},{"year":2020,"count":47705},{"year":2024,"count":44554}]},
+    {"code":"1705107000","name":"Paluan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":16025},{"year":2020,"count":18566},{"year":2024,"count":19461}]},
+    {"code":"1705108000","name":"Rizal","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":38263},{"year":2020,"count":40429},{"year":2024,"count":40319}]},
+    {"code":"1705109000","name":"Sablayan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":83169},{"year":2020,"count":92598},{"year":2024,"count":91406}]},
+    {"code":"1705110000","name":"San Jose","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":143430},{"year":2020,"count":153267},{"year":2024,"count":143495}]},
+    {"code":"1705111000","name":"Santa Cruz","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":37484},{"year":2020,"count":42417},{"year":2024,"count":40010}]}
+  ]
+}

@@ -41,6 +41,8 @@ interface RadiusDropdownProps {
   className?: string
   controlClassName?: string
   inputClassName?: string
+  /** Classes for the up/down arrow column, e.g. border-l-0 to drop its divider line. */
+  stepperClassName?: string
 }
 
 export function RadiusDropdown({
@@ -54,6 +56,7 @@ export function RadiusDropdown({
   className,
   controlClassName,
   inputClassName,
+  stepperClassName,
 }: RadiusDropdownProps) {
   const [inputValue, setInputValue] = useState<string>(String(defaultValue))
   const [unit, setUnit] = useState<RadiusUnit>(defaultUnit)
@@ -163,7 +166,7 @@ export function RadiusDropdown({
         </Select>
 
         {/* Stepper Arrows */}
-        <div className="flex flex-col border-l border-pagsubay-slate-200">
+        <div className={cn("flex flex-col border-l border-pagsubay-slate-200", stepperClassName)}>
           <button
             type="button"
             onClick={() => handleStep("up")}

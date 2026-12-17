@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1806101000",
+  "name": "Enrique Villanueva",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":6965}],
+  "parents": [{"code":"1806100000","name":"Siquijor"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1806101001","name":"Balolong","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":148}]},
+    {"code":"1806101002","name":"Bino-ongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":511}]},
+    {"code":"1806101003","name":"Bitaug","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1014}]},
+    {"code":"1806101004","name":"Bolot","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":205}]},
+    {"code":"1806101005","name":"Camogao","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":370}]},
+    {"code":"1806101006","name":"Cangmangki","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":459}]},
+    {"code":"1806101007","name":"Libo","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":928}]},
+    {"code":"1806101008","name":"Lomangcapan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":765}]},
+    {"code":"1806101009","name":"Lotloton","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":524}]},
+    {"code":"1806101010","name":"Manan-ao","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":185}]},
+    {"code":"1806101011","name":"Olave","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":208}]},
+    {"code":"1806101012","name":"Parian","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":217}]},
+    {"code":"1806101013","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":570}]},
+    {"code":"1806101014","name":"Tulapos","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":861}]}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102810000",
+  "name": "Dumalneg",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":2947},{"year":2020,"count":3087},{"year":2024,"count":3452}],
+  "parents": [{"code":"0102800000","name":"Ilocos Norte"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102810001","name":"Cabaritan","level":"Bgy","urbanRural":"Rural","oldName":"Dumalneg","population":[{"year":2015,"count":1964},{"year":2020,"count":448},{"year":2024,"count":421}]},
+    {"code":"0102810002","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":983},{"year":2020,"count":1026},{"year":2024,"count":1122}]},
+    {"code":"0102810003","name":"Kalaw","level":"Bgy","urbanRural":"Urban","oldName":"Dumalneg","population":[{"year":2015,"count":null},{"year":2020,"count":644},{"year":2024,"count":791}]},
+    {"code":"0102810004","name":"Quibel","level":"Bgy","urbanRural":"Rural","oldName":"Dumalneg","population":[{"year":2015,"count":null},{"year":2020,"count":969},{"year":2024,"count":1118}]}
+  ]
+}

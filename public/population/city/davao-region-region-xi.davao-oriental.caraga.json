@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102504000",
+  "name": "Caraga",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":40379},{"year":2020,"count":39704},{"year":2024,"count":39630}],
+  "parents": [{"code":"1102500000","name":"Davao Oriental"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102504001","name":"Alvar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":776},{"year":2020,"count":688},{"year":2024,"count":695}]},
+    {"code":"1102504002","name":"Caningag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1145},{"year":2020,"count":1148},{"year":2024,"count":1186}]},
+    {"code":"1102504004","name":"Don Leon Balante","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":925},{"year":2020,"count":1034},{"year":2024,"count":1123}]},
+    {"code":"1102504005","name":"Lamiawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1625},{"year":2020,"count":1482},{"year":2024,"count":1521}]},
+    {"code":"1102504006","name":"Manorigao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1837},{"year":2020,"count":1661},{"year":2024,"count":1740}]},
+    {"code":"1102504007","name":"Mercedes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1243},{"year":2020,"count":1190},{"year":2024,"count":1292}]},
+    {"code":"1102504008","name":"Palma Gil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1904},{"year":2020,"count":1887},{"year":2024,"count":1800}]},
+    {"code":"1102504009","name":"Pichon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":6095},{"year":2020,"count":4946},{"year":2024,"count":4552}]},
+    {"code":"1102504010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5647},{"year":2020,"count":5484},{"year":2024,"count":5123}]},
+    {"code":"1102504011","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2247},{"year":2020,"count":2333},{"year":2024,"count":2265}]},
+    {"code":"1102504012","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1554},{"year":2020,"count":1598},{"year":2024,"count":1635}]},
+    {"code":"1102504013","name":"San Luis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2457},{"year":2020,"count":2491},{"year":2024,"count":2521}]},
+    {"code":"1102504014","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1004},{"year":2020,"count":1138},{"year":2024,"count":1270}]},
+    {"code":"1102504015","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2791},{"year":2020,"count":2880},{"year":2024,"count":2960}]},
+    {"code":"1102504016","name":"Santa Fe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1722},{"year":2020,"count":2028},{"year":2024,"count":2118}]},
+    {"code":"1102504017","name":"Santiago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2812},{"year":2020,"count":2659},{"year":2024,"count":2727}]},
+    {"code":"1102504018","name":"Sobrecarey","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4595},{"year":2020,"count":5057},{"year":2024,"count":5102}]}
+  ]
+}

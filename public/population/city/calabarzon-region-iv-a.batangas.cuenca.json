@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0401009000",
+  "name": "Cuenca",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":32783},{"year":2020,"count":36235},{"year":2024,"count":36453}],
+  "parents": [{"code":"0401000000","name":"Batangas"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0401009001","name":"Balagbag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":848},{"year":2020,"count":817},{"year":2024,"count":871}]},
+    {"code":"0401009002","name":"Bungahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2032},{"year":2020,"count":2491},{"year":2024,"count":2428}]},
+    {"code":"0401009003","name":"Calumayin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":326},{"year":2020,"count":219},{"year":2024,"count":221}]},
+    {"code":"0401009005","name":"Dalipit East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":609},{"year":2020,"count":710},{"year":2024,"count":846}]},
+    {"code":"0401009006","name":"Dalipit West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":593},{"year":2020,"count":910},{"year":2024,"count":960}]},
+    {"code":"0401009007","name":"Dita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4579},{"year":2020,"count":4655},{"year":2024,"count":4812}]},
+    {"code":"0401009008","name":"Don Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":885},{"year":2020,"count":711},{"year":2024,"count":654}]},
+    {"code":"0401009009","name":"Emmanuel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1985},{"year":2020,"count":2320},{"year":2024,"count":2343}]},
+    {"code":"0401009010","name":"Ibabao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3343},{"year":2020,"count":3822},{"year":2024,"count":3529}]},
+    {"code":"0401009011","name":"Labac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2037},{"year":2020,"count":2220},{"year":2024,"count":2099}]},
+    {"code":"0401009012","name":"Pinagkaisahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1978},{"year":2020,"count":1962},{"year":2024,"count":1886}]},
+    {"code":"0401009013","name":"San Felipe","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3377},{"year":2020,"count":3896},{"year":2024,"count":4356}]},
+    {"code":"0401009014","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2091},{"year":2020,"count":2565},{"year":2024,"count":2696}]},
+    {"code":"0401009015","name":"Barangay 1","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1883},{"year":2020,"count":1999},{"year":2024,"count":2107}]},
+    {"code":"0401009016","name":"Barangay 2","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":263},{"year":2020,"count":395},{"year":2024,"count":294}]},
+    {"code":"0401009017","name":"Barangay 3","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":735},{"year":2020,"count":833},{"year":2024,"count":668}]},
+    {"code":"0401009018","name":"Barangay 4","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":930},{"year":2020,"count":1008},{"year":2024,"count":907}]},
+    {"code":"0401009019","name":"Barangay 5","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":378},{"year":2020,"count":347},{"year":2024,"count":359}]},
+    {"code":"0401009020","name":"Barangay 6","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":513},{"year":2020,"count":500},{"year":2024,"count":393}]},
+    {"code":"0401009021","name":"Barangay 7","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1861},{"year":2020,"count":2167},{"year":2024,"count":2232}]},
+    {"code":"0401009022","name":"Barangay 8","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1537},{"year":2020,"count":1688},{"year":2024,"count":1792}]}
+  ]
+}

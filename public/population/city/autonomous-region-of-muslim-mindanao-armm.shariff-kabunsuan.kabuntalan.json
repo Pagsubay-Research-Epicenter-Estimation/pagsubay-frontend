@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908706000",
+  "name": "Kabuntalan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "oldName": "Tumbao",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":17276},{"year":2020,"count":25439},{"year":2024,"count":31863}],
+  "parents": [{"code":"1908700000","name":"Maguindanao del Norte"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908706001","name":"Bagumbayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":969},{"year":2020,"count":1170},{"year":2024,"count":1652}]},
+    {"code":"1908706002","name":"Buterin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":916},{"year":2020,"count":1431},{"year":2024,"count":1711}]},
+    {"code":"1908706003","name":"Dadtumog","level":"Bgy","urbanRural":"Rural","oldName":"Dadtumeg","population":[{"year":2015,"count":1228},{"year":2020,"count":2047},{"year":2024,"count":2249}]},
+    {"code":"1908706004","name":"Gambar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1545},{"year":2020,"count":2282},{"year":2024,"count":3129}]},
+    {"code":"1908706005","name":"Ganta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1056},{"year":2020,"count":1331},{"year":2024,"count":1531}]},
+    {"code":"1908706006","name":"Katidtuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":798},{"year":2020,"count":1319},{"year":2024,"count":1322}]},
+    {"code":"1908706007","name":"Langeban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":945},{"year":2020,"count":1690},{"year":2024,"count":1957}]},
+    {"code":"1908706008","name":"Liong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":836},{"year":2020,"count":1541},{"year":2024,"count":1809}]},
+    {"code":"1908706009","name":"Lower Taviran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1007},{"year":2020,"count":2232},{"year":2024,"count":3539}]},
+    {"code":"1908706010","name":"Maitong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1424},{"year":2020,"count":1765},{"year":2024,"count":1970}]},
+    {"code":"1908706011","name":"Matilak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":748},{"year":2020,"count":1186},{"year":2024,"count":1460}]},
+    {"code":"1908706012","name":"Pagalungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":842},{"year":2020,"count":1124},{"year":2024,"count":1467}]},
+    {"code":"1908706013","name":"Payan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":416},{"year":2020,"count":671},{"year":2024,"count":897}]},
+    {"code":"1908706014","name":"Pedtad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1161},{"year":2020,"count":1480},{"year":2024,"count":1912}]},
+    {"code":"1908706015","name":"Pened","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":665},{"year":2020,"count":812},{"year":2024,"count":1079}]},
+    {"code":"1908706016","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":932},{"year":2020,"count":1285},{"year":2024,"count":1414}]},
+    {"code":"1908706017","name":"Upper Taviran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1788},{"year":2020,"count":2073},{"year":2024,"count":2765}]}
+  ]
+}

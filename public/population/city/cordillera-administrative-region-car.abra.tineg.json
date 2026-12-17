@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400125000",
+  "name": "Tineg",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":5097},{"year":2020,"count":4977},{"year":2024,"count":5059}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400125001","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Agsimao","population":[{"year":2015,"count":673},{"year":2020,"count":712},{"year":2024,"count":707}]},
+    {"code":"1400125002","name":"Alaoa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":842},{"year":2020,"count":837},{"year":2024,"count":872}]},
+    {"code":"1400125003","name":"Anayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":271},{"year":2020,"count":235},{"year":2024,"count":245}]},
+    {"code":"1400125004","name":"Apao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":290},{"year":2020,"count":274},{"year":2024,"count":320}]},
+    {"code":"1400125005","name":"Belaat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":298},{"year":2020,"count":243},{"year":2024,"count":309}]},
+    {"code":"1400125006","name":"Caganayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1238},{"year":2020,"count":1206},{"year":2024,"count":1168}]},
+    {"code":"1400125007","name":"Cogon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":510},{"year":2020,"count":548},{"year":2024,"count":501}]},
+    {"code":"1400125008","name":"Lanec","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":215},{"year":2020,"count":162},{"year":2024,"count":141}]},
+    {"code":"1400125009","name":"Lapat-Balantay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":375},{"year":2020,"count":395},{"year":2024,"count":411}]},
+    {"code":"1400125010","name":"Naglibacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":385},{"year":2020,"count":365},{"year":2024,"count":385}]}
+  ]
+}

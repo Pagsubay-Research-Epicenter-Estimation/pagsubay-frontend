@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705319000",
+  "name": "San Vicente",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":31232},{"year":2020,"count":33507},{"year":2024,"count":33768}],
+  "parents": [{"code":"1705300000","name":"Palawan"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705319001","name":"Alimanguan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4711},{"year":2020,"count":4592},{"year":2024,"count":4542}]},
+    {"code":"1705319002","name":"Binga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1600},{"year":2020,"count":1808},{"year":2024,"count":1778}]},
+    {"code":"1705319003","name":"Caruray","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4534},{"year":2020,"count":4550},{"year":2024,"count":4595}]},
+    {"code":"1705319004","name":"Kemdeng","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1044},{"year":2020,"count":1119},{"year":2024,"count":1339}]},
+    {"code":"1705319005","name":"New Agutaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3384},{"year":2020,"count":4374},{"year":2024,"count":4347}]},
+    {"code":"1705319006","name":"New Canipo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1426},{"year":2020,"count":1544},{"year":2024,"count":1562}]},
+    {"code":"1705319007","name":"Port Barton","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5844},{"year":2020,"count":6621},{"year":2024,"count":6677}]},
+    {"code":"1705319008","name":"Poblacion","level":"Bgy","urbanRural":"Urban","oldName":"San Vicente","population":[{"year":2015,"count":6502},{"year":2020,"count":6330},{"year":2024,"count":6394}]},
+    {"code":"1705319009","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":908},{"year":2020,"count":1012},{"year":2024,"count":1106}]},
+    {"code":"1705319010","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1279},{"year":2020,"count":1557},{"year":2024,"count":1428}]}
+  ]
+}

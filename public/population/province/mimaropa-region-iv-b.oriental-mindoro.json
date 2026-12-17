@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705200000",
+  "name": "Oriental Mindoro",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":844059},{"year":2020,"count":908339},{"year":2024,"count":919504}],
+  "parents": [{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705201000","name":"Baco","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":37215},{"year":2020,"count":39817},{"year":2024,"count":40159}]},
+    {"code":"1705202000","name":"Bansud","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":40992},{"year":2020,"count":42671},{"year":2024,"count":44396}]},
+    {"code":"1705203000","name":"Bongabong","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":72073},{"year":2020,"count":76973},{"year":2024,"count":77540}]},
+    {"code":"1705204000","name":"Bulalacao","level":"Mun","incomeClass":"1st","oldName":"San Pedro","population":[{"year":2015,"count":39107},{"year":2020,"count":44366},{"year":2024,"count":46439}]},
+    {"code":"1705205000","name":"City of Calapan","level":"City","cityClass":"CC","incomeClass":"2nd","status":"Capital","population":[{"year":2015,"count":133893},{"year":2020,"count":145786},{"year":2024,"count":148558}]},
+    {"code":"1705206000","name":"Gloria","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":45073},{"year":2020,"count":50496},{"year":2024,"count":52296}]},
+    {"code":"1705207000","name":"Mansalay","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":54533},{"year":2020,"count":59114},{"year":2024,"count":60597}]},
+    {"code":"1705208000","name":"Naujan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":102998},{"year":2020,"count":109587},{"year":2024,"count":109122}]},
+    {"code":"1705209000","name":"Pinamalayan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":86172},{"year":2020,"count":90383},{"year":2024,"count":90420}]},
+    {"code":"1705210000","name":"Pola","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":34701},{"year":2020,"count":35455},{"year":2024,"count":35771}]},
+    {"code":"1705211000","name":"Puerto Galera","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":36606},{"year":2020,"count":41961},{"year":2024,"count":42301}]},
+    {"code":"1705212000","name":"Roxas","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":53201},{"year":2020,"count":58849},{"year":2024,"count":58428}]},
+    {"code":"1705213000","name":"San Teodoro","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":17904},{"year":2020,"count":19121},{"year":2024,"count":19650}]},
+    {"code":"1705214000","name":"Socorro","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":39099},{"year":2020,"count":41585},{"year":2024,"count":41612}]},
+    {"code":"1705215000","name":"Victoria","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":50492},{"year":2020,"count":52175},{"year":2024,"count":52215}]}
+  ]
+}

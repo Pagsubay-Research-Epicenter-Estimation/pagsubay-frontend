@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "1003520000",
+  "name": "Tagoloan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":13253},{"year":2020,"count":15091},{"year":2024,"count":16204}],
+  "parents": [{"code":"1003500000","name":"Lanao del Norte"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1003520001","name":"Dalamas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1376},{"year":2020,"count":1636},{"year":2024,"count":1897}]},
+    {"code":"1003520002","name":"Darimbang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1345},{"year":2020,"count":1846},{"year":2024,"count":2038}]},
+    {"code":"1003520003","name":"Dimayon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3057},{"year":2020,"count":2779},{"year":2024,"count":3126}]},
+    {"code":"1003520004","name":"Inagongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2711},{"year":2020,"count":3578},{"year":2024,"count":3725}]},
+    {"code":"1003520005","name":"Kiazar","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1941},{"year":2020,"count":2153},{"year":2024,"count":2276}]},
+    {"code":"1003520006","name":"Malimbato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1153},{"year":2020,"count":1359},{"year":2024,"count":1391}]},
+    {"code":"1003520007","name":"Panalawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1670},{"year":2020,"count":1740},{"year":2024,"count":1751}]}
+  ]
+}

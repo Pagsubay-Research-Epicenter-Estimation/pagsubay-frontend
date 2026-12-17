@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908819000",
+  "name": "Rajah Buayan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":23652},{"year":2020,"count":27832},{"year":2024,"count":31329}],
+  "parents": [{"code":"1908800000","name":"Maguindanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908819001","name":"Baital","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2416},{"year":2020,"count":2780},{"year":2024,"count":2952}]},
+    {"code":"1908819002","name":"Bakat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1646},{"year":2020,"count":2295},{"year":2024,"count":2570}]},
+    {"code":"1908819003","name":"Dapantis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2747},{"year":2020,"count":2893},{"year":2024,"count":3280}]},
+    {"code":"1908819004","name":"Gaunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1517},{"year":2020,"count":1715},{"year":2024,"count":1901}]},
+    {"code":"1908819005","name":"Malibpolok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2017},{"year":2020,"count":2465},{"year":2024,"count":2754}]},
+    {"code":"1908819006","name":"Mileb","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2565},{"year":2020,"count":2651},{"year":2024,"count":2967}]},
+    {"code":"1908819007","name":"Panadtaban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2492},{"year":2020,"count":2667},{"year":2024,"count":2971}]},
+    {"code":"1908819008","name":"Pidsandawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1199},{"year":2020,"count":2375},{"year":2024,"count":2678}]},
+    {"code":"1908819009","name":"Sampao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1556},{"year":2020,"count":1772},{"year":2024,"count":2367}]},
+    {"code":"1908819010","name":"Sapakan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2464},{"year":2020,"count":3043},{"year":2024,"count":3427}]},
+    {"code":"1908819011","name":"Tabungao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3033},{"year":2020,"count":3176},{"year":2024,"count":3462}]}
+  ]
+}

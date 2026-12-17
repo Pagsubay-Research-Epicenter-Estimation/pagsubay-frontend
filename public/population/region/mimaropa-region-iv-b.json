@@ -1,0 +1,17 @@
+{
+  "edition": "Q3_2026",
+  "code": "1700000000",
+  "name": "MIMAROPA Region",
+  "level": "Reg",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":2963360},{"year":2020,"count":3228558},{"year":2024,"count":3245446}],
+  "parents": [],
+  "places": [
+    {"code":"1704000000","name":"Marinduque","level":"Prov","incomeClass":"2nd","population":[{"year":2015,"count":234521},{"year":2020,"count":239207},{"year":2024,"count":226522}]},
+    {"code":"1705100000","name":"Occidental Mindoro","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":487414},{"year":2020,"count":525354},{"year":2024,"count":511417}]},
+    {"code":"1705200000","name":"Oriental Mindoro","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":844059},{"year":2020,"count":908339},{"year":2024,"count":919504}]},
+    {"code":"1705300000","name":"Palawan","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":849469,"remark":"excluding CITY OF PUERTO PRINCESA"},{"year":2020,"count":939594,"remark":"excluding CITY OF PUERTO PRINCESA"},{"year":2024,"count":968795}]},
+    {"code":"1705900000","name":"Romblon","level":"Prov","incomeClass":"2nd","population":[{"year":2015,"count":292781},{"year":2020,"count":308985},{"year":2024,"count":302824}]},
+    {"code":"1731500000","name":"City of Puerto Princesa","level":"City","cityClass":"HUC","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":255116},{"year":2020,"count":307079},{"year":2024,"count":316384}]}
+  ]
+}

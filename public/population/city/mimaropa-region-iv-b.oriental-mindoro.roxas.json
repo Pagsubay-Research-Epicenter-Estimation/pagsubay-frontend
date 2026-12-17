@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705212000",
+  "name": "Roxas",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":53201},{"year":2020,"count":58849},{"year":2024,"count":58428}],
+  "parents": [{"code":"1705200000","name":"Oriental Mindoro"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705212001","name":"Bagumbayan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":6868},{"year":2020,"count":7128},{"year":2024,"count":7052}]},
+    {"code":"1705212002","name":"Cantil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3148},{"year":2020,"count":3301},{"year":2024,"count":3291}]},
+    {"code":"1705212003","name":"Dangay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3743},{"year":2020,"count":3833},{"year":2024,"count":3753}]},
+    {"code":"1705212004","name":"Happy Valley","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1199},{"year":2020,"count":1323},{"year":2024,"count":1379}]},
+    {"code":"1705212005","name":"Libertad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1663},{"year":2020,"count":1875},{"year":2024,"count":1940}]},
+    {"code":"1705212006","name":"Libtong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2249},{"year":2020,"count":2400},{"year":2024,"count":2417}]},
+    {"code":"1705212007","name":"Mabuhay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1433},{"year":2020,"count":1468},{"year":2024,"count":1587}]},
+    {"code":"1705212008","name":"Maraska","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":611},{"year":2020,"count":662},{"year":2024,"count":688}]},
+    {"code":"1705212009","name":"Odiong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3525},{"year":2020,"count":3864},{"year":2024,"count":3896}]},
+    {"code":"1705212010","name":"Paclasan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":5202},{"year":2020,"count":5283},{"year":2024,"count":5294}]},
+    {"code":"1705212011","name":"San Aquilino","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3245},{"year":2020,"count":3581},{"year":2024,"count":3667}]},
+    {"code":"1705212012","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2073},{"year":2020,"count":2293},{"year":2024,"count":2372}]},
+    {"code":"1705212013","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3305},{"year":2020,"count":3561},{"year":2024,"count":3659}]},
+    {"code":"1705212014","name":"San Mariano","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4475},{"year":2020,"count":4798},{"year":2024,"count":4805}]},
+    {"code":"1705212015","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1386},{"year":2020,"count":1378},{"year":2024,"count":1365}]},
+    {"code":"1705212016","name":"San Rafael","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1596},{"year":2020,"count":1690},{"year":2024,"count":1746}]},
+    {"code":"1705212017","name":"San Vicente","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3672},{"year":2020,"count":6294},{"year":2024,"count":5184}]},
+    {"code":"1705212018","name":"Uyao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":920},{"year":2020,"count":1043},{"year":2024,"count":1176}]},
+    {"code":"1705212019","name":"Victoria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2007},{"year":2020,"count":2091},{"year":2024,"count":2144}]},
+    {"code":"1705212020","name":"Little Tanauan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":881},{"year":2020,"count":983},{"year":2024,"count":1013}]}
+  ]
+}

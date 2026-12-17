@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400000000",
+  "name": "Cordillera Administrative Region (CAR)",
+  "level": "Reg",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":1722006},{"year":2020,"count":1797660},{"year":2024,"count":1808985}],
+  "parents": [],
+  "places": [
+    {"code":"1400100000","name":"Abra","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":241160},{"year":2020,"count":250985},{"year":2024,"count":246948}]},
+    {"code":"1401100000","name":"Benguet","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":444224,"remark":"excluding BAGUIO CITY"},{"year":2020,"count":460683,"remark":"excluding BAGUIO CITY"},{"year":2024,"count":473190}]},
+    {"code":"1402700000","name":"Ifugao","level":"Prov","incomeClass":"2nd","population":[{"year":2015,"count":202802},{"year":2020,"count":207498},{"year":2024,"count":208668}]},
+    {"code":"1403200000","name":"Kalinga","level":"Prov","incomeClass":"2nd","population":[{"year":2015,"count":212680},{"year":2020,"count":229570},{"year":2024,"count":235391}]},
+    {"code":"1404400000","name":"Mountain Province","level":"Prov","incomeClass":"2nd","population":[{"year":2015,"count":154590},{"year":2020,"count":158200},{"year":2024,"count":149775}]},
+    {"code":"1408100000","name":"Apayao","level":"Prov","incomeClass":"2nd","population":[{"year":2015,"count":119184},{"year":2020,"count":124366},{"year":2024,"count":126587}]},
+    {"code":"1430300000","name":"City of Baguio","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":345366},{"year":2020,"count":366358},{"year":2024,"count":368426}]}
+  ]
+}

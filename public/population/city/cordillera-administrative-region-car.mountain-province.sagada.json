@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1404409000",
+  "name": "Sagada",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":11127},{"year":2020,"count":11510},{"year":2024,"count":10702}],
+  "parents": [{"code":"1404400000","name":"Mountain Province"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1404409001","name":"Aguid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":681},{"year":2020,"count":647},{"year":2024,"count":559}]},
+    {"code":"1404409002","name":"Tetepan Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":380},{"year":2020,"count":420},{"year":2024,"count":266}]},
+    {"code":"1404409003","name":"Ambasing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":774},{"year":2020,"count":826},{"year":2024,"count":823}]},
+    {"code":"1404409004","name":"Angkeling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":907},{"year":2020,"count":1023},{"year":2024,"count":976}]},
+    {"code":"1404409005","name":"Antadao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":357},{"year":2020,"count":338},{"year":2024,"count":354}]},
+    {"code":"1404409006","name":"Balugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":780},{"year":2020,"count":841},{"year":2024,"count":909}]},
+    {"code":"1404409007","name":"Bangaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":924},{"year":2020,"count":911},{"year":2024,"count":875}]},
+    {"code":"1404409008","name":"Dagdag","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":731},{"year":2020,"count":806},{"year":2024,"count":673}]},
+    {"code":"1404409009","name":"Demang","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":768},{"year":2020,"count":742},{"year":2024,"count":681}]},
+    {"code":"1404409010","name":"Fidelisan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":428},{"year":2020,"count":444},{"year":2024,"count":416}]},
+    {"code":"1404409011","name":"Kilong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":409},{"year":2020,"count":411},{"year":2024,"count":338}]},
+    {"code":"1404409012","name":"Madongo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":561},{"year":2020,"count":525},{"year":2024,"count":563}]},
+    {"code":"1404409014","name":"Poblacion","level":"Bgy","urbanRural":"Urban","oldName":"Patay","population":[{"year":2015,"count":1347},{"year":2020,"count":1490},{"year":2024,"count":1335}]},
+    {"code":"1404409015","name":"Pide","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":375},{"year":2020,"count":423},{"year":2024,"count":397}]},
+    {"code":"1404409017","name":"Nacagang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":174},{"year":2020,"count":200},{"year":2024,"count":217}]},
+    {"code":"1404409018","name":"Suyo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":439},{"year":2020,"count":397},{"year":2024,"count":430}]},
+    {"code":"1404409019","name":"Taccong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":314},{"year":2020,"count":347},{"year":2024,"count":336}]},
+    {"code":"1404409020","name":"Tanulong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":415},{"year":2020,"count":388},{"year":2024,"count":312}]},
+    {"code":"1404409022","name":"Tetepan Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":363},{"year":2020,"count":331},{"year":2024,"count":242}]}
+  ]
+}

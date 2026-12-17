@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405642000",
+  "name": "San Francisco",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "oldName": "Aurora",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":61473},{"year":2020,"count":62097},{"year":2024,"count":63789}],
+  "parents": [{"code":"0405600000","name":"Quezon"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405642001","name":"Butanguiad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4260},{"year":2020,"count":4056},{"year":2024,"count":4167}]},
+    {"code":"0405642003","name":"Casay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4250},{"year":2020,"count":4494},{"year":2024,"count":4393}]},
+    {"code":"0405642004","name":"Cawayan I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4365},{"year":2020,"count":4318},{"year":2024,"count":4649}]},
+    {"code":"0405642005","name":"Cawayan II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2496},{"year":2020,"count":2560},{"year":2024,"count":2401}]},
+    {"code":"0405642006","name":"Huyon-Uyon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3800},{"year":2020,"count":3962},{"year":2024,"count":4110}]},
+    {"code":"0405642007","name":"Ibabang Tayuman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2094},{"year":2020,"count":1734},{"year":2024,"count":2282}]},
+    {"code":"0405642008","name":"Ilayang Tayuman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3266},{"year":2020,"count":3025},{"year":2024,"count":2979}]},
+    {"code":"0405642009","name":"Inabuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3809},{"year":2020,"count":3972},{"year":2024,"count":4121}]},
+    {"code":"0405642010","name":"Nasalaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3491},{"year":2020,"count":3289},{"year":2024,"count":3270}]},
+    {"code":"0405642011","name":"Pagsangahan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7508},{"year":2020,"count":7706},{"year":2024,"count":7884}]},
+    {"code":"0405642012","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5937},{"year":2020,"count":6114},{"year":2024,"count":5693}]},
+    {"code":"0405642013","name":"Pugon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2831},{"year":2020,"count":2337},{"year":2024,"count":2552}]},
+    {"code":"0405642014","name":"Silongin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2610},{"year":2020,"count":2936},{"year":2024,"count":3013}]},
+    {"code":"0405642015","name":"Don Juan Vercelos","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4399},{"year":2020,"count":5004},{"year":2024,"count":5603}]},
+    {"code":"0405642016","name":"Mabuñga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2538},{"year":2020,"count":2866},{"year":2024,"count":3029}]},
+    {"code":"0405642017","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3819},{"year":2020,"count":3724},{"year":2024,"count":3643}]}
+  ]
+}

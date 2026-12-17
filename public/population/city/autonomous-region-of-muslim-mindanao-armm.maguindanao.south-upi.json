@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908822000",
+  "name": "South Upi",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":40178},{"year":2020,"count":43197},{"year":2024,"count":50018}],
+  "parents": [{"code":"1908800000","name":"Maguindanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908822001","name":"Biarong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1335},{"year":2020,"count":1362},{"year":2024,"count":1450}]},
+    {"code":"1908822002","name":"Bongo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2149},{"year":2020,"count":2283},{"year":2024,"count":2368}]},
+    {"code":"1908822003","name":"Itaw","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1426},{"year":2020,"count":1562},{"year":2024,"count":2093}]},
+    {"code":"1908822004","name":"Kigan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2623},{"year":2020,"count":2878},{"year":2024,"count":3388}]},
+    {"code":"1908822005","name":"Kuya","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5510},{"year":2020,"count":6025},{"year":2024,"count":7490}]},
+    {"code":"1908822006","name":"Lamud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1944},{"year":2020,"count":1995},{"year":2024,"count":2001}]},
+    {"code":"1908822007","name":"Looy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3937},{"year":2020,"count":4085},{"year":2024,"count":4906}]},
+    {"code":"1908822008","name":"Pandan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4340},{"year":2020,"count":4647},{"year":2024,"count":5661}]},
+    {"code":"1908822009","name":"Pilar","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5266},{"year":2020,"count":5416},{"year":2024,"count":5694}]},
+    {"code":"1908822010","name":"Romangaob","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":10026},{"year":2020,"count":11243},{"year":2024,"count":12866}]},
+    {"code":"1908822011","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1622},{"year":2020,"count":1701},{"year":2024,"count":2101}]}
+  ]
+}

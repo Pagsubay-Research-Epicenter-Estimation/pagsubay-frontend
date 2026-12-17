@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405632000",
+  "name": "Patnanungan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":14606},{"year":2020,"count":15052},{"year":2024,"count":15554}],
+  "parents": [{"code":"0405600000","name":"Quezon"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405632001","name":"Amaga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":573},{"year":2020,"count":622},{"year":2024,"count":516}]},
+    {"code":"0405632002","name":"Busdak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3312},{"year":2020,"count":3564},{"year":2024,"count":3637}]},
+    {"code":"0405632003","name":"Kilogan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1531},{"year":2020,"count":1246},{"year":2024,"count":1197}]},
+    {"code":"0405632004","name":"Luod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1013},{"year":2020,"count":1125},{"year":2024,"count":1233}]},
+    {"code":"0405632005","name":"Patnanungan Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2137},{"year":2020,"count":1999},{"year":2024,"count":2023}]},
+    {"code":"0405632006","name":"Patnanungan Sur","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":6040},{"year":2020,"count":6496},{"year":2024,"count":6948}]}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701211000",
+  "name": "Candijay",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":29475},{"year":2020,"count":30119},{"year":2024,"count":30142}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701211001","name":"Abihilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1603},{"year":2020,"count":1093},{"year":2024,"count":1156}]},
+    {"code":"0701211002","name":"Anoling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1113},{"year":2020,"count":1520},{"year":2024,"count":1396}]},
+    {"code":"0701211003","name":"Boyo-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1610},{"year":2020,"count":1428},{"year":2024,"count":1566}]},
+    {"code":"0701211004","name":"Cadapdapan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1273},{"year":2020,"count":1336},{"year":2024,"count":1204}]},
+    {"code":"0701211005","name":"Cambane","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":416},{"year":2020,"count":420},{"year":2024,"count":471}]},
+    {"code":"0701211006","name":"Can-olin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2155},{"year":2020,"count":2200},{"year":2024,"count":2228}]},
+    {"code":"0701211007","name":"Canawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1370},{"year":2020,"count":1226},{"year":2024,"count":1198}]},
+    {"code":"0701211008","name":"Cogtong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2605},{"year":2020,"count":2496},{"year":2024,"count":2504}]},
+    {"code":"0701211009","name":"La Union","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1449},{"year":2020,"count":1507},{"year":2024,"count":1476}]},
+    {"code":"0701211010","name":"Luan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":731},{"year":2020,"count":867},{"year":2024,"count":855}]},
+    {"code":"0701211011","name":"Lungsoda-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1499},{"year":2020,"count":1542},{"year":2024,"count":1592}]},
+    {"code":"0701211012","name":"Mahangin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":891},{"year":2020,"count":914},{"year":2024,"count":1044}]},
+    {"code":"0701211013","name":"Pagahat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":430},{"year":2020,"count":333},{"year":2024,"count":386}]},
+    {"code":"0701211014","name":"Panadtaran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":940},{"year":2020,"count":922},{"year":2024,"count":954}]},
+    {"code":"0701211015","name":"Panas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1675},{"year":2020,"count":1767},{"year":2024,"count":1643}]},
+    {"code":"0701211016","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3421},{"year":2020,"count":3476},{"year":2024,"count":3486}]},
+    {"code":"0701211017","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1124},{"year":2020,"count":1346},{"year":2024,"count":1245}]},
+    {"code":"0701211018","name":"Tambongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1542},{"year":2020,"count":1792},{"year":2024,"count":1545}]},
+    {"code":"0701211019","name":"Tawid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1090},{"year":2020,"count":1208},{"year":2024,"count":1390}]},
+    {"code":"0701211021","name":"Tugas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1650},{"year":2020,"count":1803},{"year":2024,"count":1812}]},
+    {"code":"0701211022","name":"Tubod","level":"Bgy","urbanRural":"Rural","oldName":"Tres Rosas","population":[{"year":2015,"count":888},{"year":2020,"count":923},{"year":2024,"count":991}]}
+  ]
+}

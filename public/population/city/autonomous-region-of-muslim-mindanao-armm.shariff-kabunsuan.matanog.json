@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908707000",
+  "name": "Matanog",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":29770},{"year":2020,"count":36034},{"year":2024,"count":41146}],
+  "parents": [{"code":"1908700000","name":"Maguindanao del Norte"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908707001","name":"Bayanga Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2306},{"year":2020,"count":4203},{"year":2024,"count":4514}]},
+    {"code":"1908707002","name":"Bayanga Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3645},{"year":2020,"count":4515},{"year":2024,"count":4943}]},
+    {"code":"1908707003","name":"Bugasan Norte","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4088},{"year":2020,"count":4706},{"year":2024,"count":5442}]},
+    {"code":"1908707004","name":"Bugasan Sur","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":6412},{"year":2020,"count":7699},{"year":2024,"count":9530}]},
+    {"code":"1908707005","name":"Kidama","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1931},{"year":2020,"count":2214},{"year":2024,"count":2301}]},
+    {"code":"1908707006","name":"Langco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2485},{"year":2020,"count":2671},{"year":2024,"count":2773}]},
+    {"code":"1908707007","name":"Langkong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2862},{"year":2020,"count":3003},{"year":2024,"count":3462}]},
+    {"code":"1908707008","name":"Sapad","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6041},{"year":2020,"count":7023},{"year":2024,"count":8181}]}
+  ]
+}

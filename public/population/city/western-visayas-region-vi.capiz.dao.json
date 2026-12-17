@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0601902000",
+  "name": "Dao",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":32496},{"year":2020,"count":33842},{"year":2024,"count":34555}],
+  "parents": [{"code":"0601900000","name":"Capiz"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0601902001","name":"Aganan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":590},{"year":2020,"count":620},{"year":2024,"count":631}]},
+    {"code":"0601902002","name":"Agtambi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1179},{"year":2020,"count":1310},{"year":2024,"count":1340}]},
+    {"code":"0601902003","name":"Agtanguay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1333},{"year":2020,"count":1380},{"year":2024,"count":1406}]},
+    {"code":"0601902004","name":"Balucuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3308},{"year":2020,"count":3389},{"year":2024,"count":3442}]},
+    {"code":"0601902005","name":"Bita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":570},{"year":2020,"count":612},{"year":2024,"count":640}]},
+    {"code":"0601902006","name":"Centro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":869},{"year":2020,"count":989},{"year":2024,"count":1075}]},
+    {"code":"0601902007","name":"Daplas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":803},{"year":2020,"count":873},{"year":2024,"count":872}]},
+    {"code":"0601902008","name":"Duyoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2782},{"year":2020,"count":2733},{"year":2024,"count":2770}]},
+    {"code":"0601902009","name":"Ilas Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1570},{"year":2020,"count":1650},{"year":2024,"count":1659}]},
+    {"code":"0601902012","name":"Lacaron","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2347},{"year":2020,"count":2355},{"year":2024,"count":2366}]},
+    {"code":"0601902013","name":"Malonoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1424},{"year":2020,"count":1452},{"year":2024,"count":1486}]},
+    {"code":"0601902014","name":"Manhoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1994},{"year":2020,"count":1902},{"year":2024,"count":1912}]},
+    {"code":"0601902015","name":"Mapulang Bato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":610},{"year":2020,"count":641},{"year":2024,"count":658}]},
+    {"code":"0601902016","name":"Matagnop","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3667},{"year":2020,"count":4008},{"year":2024,"count":4127}]},
+    {"code":"0601902017","name":"Nasunogan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2659},{"year":2020,"count":2836},{"year":2024,"count":2917}]},
+    {"code":"0601902018","name":"Poblacion Ilawod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":939},{"year":2020,"count":959},{"year":2024,"count":965}]},
+    {"code":"0601902019","name":"Poblacion Ilaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1741},{"year":2020,"count":1923},{"year":2024,"count":1979}]},
+    {"code":"0601902020","name":"Quinabcaban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1403},{"year":2020,"count":1420},{"year":2024,"count":1462}]},
+    {"code":"0601902021","name":"Quinayuya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1270},{"year":2020,"count":1281},{"year":2024,"count":1291}]},
+    {"code":"0601902022","name":"San Agustin","level":"Bgy","urbanRural":"Rural","oldName":"Ilas Norte","population":[{"year":2015,"count":1438},{"year":2020,"count":1509},{"year":2024,"count":1557}]}
+  ]
+}

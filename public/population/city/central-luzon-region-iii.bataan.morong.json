@@ -1,0 +1,17 @@
+{
+  "edition": "Q3_2026",
+  "code": "0300808000",
+  "name": "Morong",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":29901},{"year":2020,"count":35394},{"year":2024,"count":37024}],
+  "parents": [{"code":"0300800000","name":"Bataan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0300808001","name":"Binaritan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5966},{"year":2020,"count":7122},{"year":2024,"count":7255}]},
+    {"code":"0300808002","name":"Mabayo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4771},{"year":2020,"count":6156},{"year":2024,"count":5352}]},
+    {"code":"0300808003","name":"Nagbalayong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6207},{"year":2020,"count":6756},{"year":2024,"count":12199}]},
+    {"code":"0300808004","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5511},{"year":2020,"count":7329},{"year":2024,"count":3157}]},
+    {"code":"0300808005","name":"Sabang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7446},{"year":2020,"count":8031},{"year":2024,"count":9061}]}
+  ]
+}

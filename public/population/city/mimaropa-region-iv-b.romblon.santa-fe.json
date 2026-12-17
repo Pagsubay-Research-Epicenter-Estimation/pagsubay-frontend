@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705915000",
+  "name": "Santa Fe",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":16098},{"year":2020,"count":17802},{"year":2024,"count":17578}],
+  "parents": [{"code":"1705900000","name":"Romblon"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705915001","name":"Agmanic","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1729},{"year":2020,"count":1918},{"year":2024,"count":1846}]},
+    {"code":"1705915002","name":"Canyayo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1552},{"year":2020,"count":1834},{"year":2024,"count":1706}]},
+    {"code":"1705915003","name":"Danao Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1200},{"year":2020,"count":1345},{"year":2024,"count":1295}]},
+    {"code":"1705915004","name":"Danao Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":751},{"year":2020,"count":786},{"year":2024,"count":853}]},
+    {"code":"1705915005","name":"Guinbirayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1714},{"year":2020,"count":1810},{"year":2024,"count":1763}]},
+    {"code":"1705915006","name":"Guintigbasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":741},{"year":2020,"count":754},{"year":2024,"count":774}]},
+    {"code":"1705915007","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1409},{"year":2020,"count":1665},{"year":2024,"count":1769}]},
+    {"code":"1705915008","name":"Mat-i","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1191},{"year":2020,"count":1274},{"year":2024,"count":1286}]},
+    {"code":"1705915009","name":"Pandan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1360},{"year":2020,"count":1616},{"year":2024,"count":1542}]},
+    {"code":"1705915010","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2342},{"year":2020,"count":2555},{"year":2024,"count":2442}]},
+    {"code":"1705915011","name":"Tabugon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2109},{"year":2020,"count":2245},{"year":2024,"count":2302}]}
+  ]
+}

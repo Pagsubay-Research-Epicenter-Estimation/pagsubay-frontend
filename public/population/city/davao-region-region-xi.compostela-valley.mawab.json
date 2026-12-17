@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1108206000",
+  "name": "Mawab",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":37065},{"year":2020,"count":39631},{"year":2024,"count":41050}],
+  "parents": [{"code":"1108200000","name":"Davao de Oro"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1108206001","name":"Andili","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4886},{"year":2020,"count":5141},{"year":2024,"count":5333}]},
+    {"code":"1108206002","name":"Bawani","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1948},{"year":2020,"count":2062},{"year":2024,"count":2069}]},
+    {"code":"1108206003","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1119},{"year":2020,"count":983},{"year":2024,"count":865}]},
+    {"code":"1108206004","name":"Malinawon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2810},{"year":2020,"count":2823},{"year":2024,"count":3006}]},
+    {"code":"1108206005","name":"Nueva Visayas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2329},{"year":2020,"count":2508},{"year":2024,"count":2575}]},
+    {"code":"1108206006","name":"Nuevo Iloco","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4543},{"year":2020,"count":5115},{"year":2024,"count":5221}]},
+    {"code":"1108206007","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10524},{"year":2020,"count":11423},{"year":2024,"count":11866}]},
+    {"code":"1108206008","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2261},{"year":2020,"count":2114},{"year":2024,"count":2425}]},
+    {"code":"1108206009","name":"Saosao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1519},{"year":2020,"count":1738},{"year":2024,"count":1761}]},
+    {"code":"1108206010","name":"Sawangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2360},{"year":2020,"count":2479},{"year":2024,"count":2679}]},
+    {"code":"1108206011","name":"Tuboran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2766},{"year":2020,"count":3245},{"year":2024,"count":3250}]}
+  ]
+}

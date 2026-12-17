@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907317000",
+  "name": "Margosatubig",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":37873},{"year":2020,"count":38660},{"year":2024,"count":36025}],
+  "parents": [{"code":"0907300000","name":"Zamboanga del Sur"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907317001","name":"Balintawak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":831},{"year":2020,"count":834},{"year":2024,"count":672}]},
+    {"code":"0907317003","name":"Bularong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1039},{"year":2020,"count":1043},{"year":2024,"count":959}]},
+    {"code":"0907317005","name":"Kalian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2734},{"year":2020,"count":3098},{"year":2024,"count":2909}]},
+    {"code":"0907317008","name":"Kolot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":484},{"year":2020,"count":486},{"year":2024,"count":459}]},
+    {"code":"0907317010","name":"Digon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1388},{"year":2020,"count":1454},{"year":2024,"count":1464}]},
+    {"code":"0907317011","name":"Guinimanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":892},{"year":2020,"count":896},{"year":2024,"count":760}]},
+    {"code":"0907317012","name":"Igat Island","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1927},{"year":2020,"count":2110},{"year":2024,"count":1775}]},
+    {"code":"0907317014","name":"Limamawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":838},{"year":2020,"count":912},{"year":2024,"count":878}]},
+    {"code":"0907317016","name":"Limbatong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1559},{"year":2020,"count":1720},{"year":2024,"count":1491}]},
+    {"code":"0907317018","name":"Lumbog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2327},{"year":2020,"count":2454},{"year":2024,"count":2597}]},
+    {"code":"0907317024","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":14981},{"year":2020,"count":15860},{"year":2024,"count":15598}]},
+    {"code":"0907317025","name":"Sagua","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":701},{"year":2020,"count":829},{"year":2024,"count":892}]},
+    {"code":"0907317027","name":"Talanusa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1257},{"year":2020,"count":831},{"year":2024,"count":491}]},
+    {"code":"0907317028","name":"Tiguian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2555},{"year":2020,"count":2565},{"year":2024,"count":2173}]},
+    {"code":"0907317029","name":"Tulapok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2345},{"year":2020,"count":2062},{"year":2024,"count":1662}]},
+    {"code":"0907317031","name":"Magahis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":683},{"year":2020,"count":686},{"year":2024,"count":563}]},
+    {"code":"0907317032","name":"Josefina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1332},{"year":2020,"count":820},{"year":2024,"count":682}]}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1381000000",
+  "name": "City of Parañaque",
+  "level": "City",
+  "cityClass": "HUC",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":665822},{"year":2020,"count":689992},{"year":2024,"count":703245}],
+  "parents": [{"code":"1300000000","name":"National Capital Region (NCR)"}],
+  "places": [
+    {"code":"1381000001","name":"Baclaran","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":28385},{"year":2020,"count":33850},{"year":2024,"count":35290}]},
+    {"code":"1381000002","name":"Don Galo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11645},{"year":2020,"count":10550},{"year":2024,"count":12397}]},
+    {"code":"1381000003","name":"La Huerta","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9569},{"year":2020,"count":8592},{"year":2024,"count":11850}]},
+    {"code":"1381000004","name":"San Dionisio","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":63506},{"year":2020,"count":72522},{"year":2024,"count":69550}]},
+    {"code":"1381000005","name":"Santo Niño","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":34860},{"year":2020,"count":28925},{"year":2024,"count":33329}]},
+    {"code":"1381000006","name":"Tambo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":25699},{"year":2020,"count":26928},{"year":2024,"count":35356}]},
+    {"code":"1381000007","name":"B. F. Homes","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":88035},{"year":2020,"count":92752},{"year":2024,"count":96523}]},
+    {"code":"1381000008","name":"Don Bosco","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":52297},{"year":2020,"count":54188},{"year":2024,"count":56113}]},
+    {"code":"1381000009","name":"Marcelo Green Village","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":34554},{"year":2020,"count":37574},{"year":2024,"count":34237}]},
+    {"code":"1381000010","name":"Merville","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":27508},{"year":2020,"count":26615},{"year":2024,"count":34153}]},
+    {"code":"1381000011","name":"Moonwalk","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":67723},{"year":2020,"count":72520},{"year":2024,"count":71860}]},
+    {"code":"1381000012","name":"San Antonio","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":67401},{"year":2020,"count":70134},{"year":2024,"count":73832}]},
+    {"code":"1381000013","name":"San Isidro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":78912},{"year":2020,"count":79372},{"year":2024,"count":78765}]},
+    {"code":"1381000014","name":"San Martin De Porres","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":21181},{"year":2020,"count":20283},{"year":2024,"count":15377}]},
+    {"code":"1381000015","name":"Sun Valley","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":48913},{"year":2020,"count":50087},{"year":2024,"count":39136}]},
+    {"code":"1381000016","name":"Vitalez","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5634},{"year":2020,"count":5100},{"year":2024,"count":5477}]}
+  ]
+}

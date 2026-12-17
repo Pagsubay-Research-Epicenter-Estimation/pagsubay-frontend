@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1404404000",
+  "name": "Bontoc",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "status": "Capital",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":24643},{"year":2020,"count":24104},{"year":2024,"count":23466}],
+  "parents": [{"code":"1404400000","name":"Mountain Province"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1404404001","name":"Alab Proper","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":892},{"year":2020,"count":893},{"year":2024,"count":858}]},
+    {"code":"1404404002","name":"Alab Oriente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":615},{"year":2020,"count":519},{"year":2024,"count":467}]},
+    {"code":"1404404003","name":"Balili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":470},{"year":2020,"count":435},{"year":2024,"count":464}]},
+    {"code":"1404404004","name":"Bayyo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":350},{"year":2020,"count":347},{"year":2024,"count":299}]},
+    {"code":"1404404005","name":"Bontoc Ili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4985},{"year":2020,"count":4642},{"year":2024,"count":4921}]},
+    {"code":"1404404006","name":"Caneo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":604},{"year":2020,"count":637},{"year":2024,"count":666}]},
+    {"code":"1404404007","name":"Dalican","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":885},{"year":2020,"count":949},{"year":2024,"count":999}]},
+    {"code":"1404404009","name":"Gonogon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":557},{"year":2020,"count":646},{"year":2024,"count":617}]},
+    {"code":"1404404010","name":"Guinaang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1547},{"year":2020,"count":1390},{"year":2024,"count":1308}]},
+    {"code":"1404404011","name":"Mainit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1203},{"year":2020,"count":1250},{"year":2024,"count":1269}]},
+    {"code":"1404404012","name":"Maligcong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":708},{"year":2020,"count":764},{"year":2024,"count":809}]},
+    {"code":"1404404013","name":"Samoki","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3215},{"year":2020,"count":3206},{"year":2024,"count":3112}]},
+    {"code":"1404404014","name":"Talubin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1673},{"year":2020,"count":1753},{"year":2024,"count":1420}]},
+    {"code":"1404404015","name":"Tocucan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1250},{"year":2020,"count":1156},{"year":2024,"count":1119}]},
+    {"code":"1404404016","name":"Poblacion","level":"Bgy","urbanRural":"Urban","oldName":"Bontoc","population":[{"year":2015,"count":3091},{"year":2020,"count":2946},{"year":2024,"count":2430}]},
+    {"code":"1404404017","name":"Caluttit","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2598},{"year":2020,"count":2571},{"year":2024,"count":2708}]}
+  ]
+}

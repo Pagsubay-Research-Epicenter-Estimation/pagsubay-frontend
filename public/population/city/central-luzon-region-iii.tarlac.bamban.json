@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0306902000",
+  "name": "Bamban",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":69466},{"year":2020,"count":78260},{"year":2024,"count":81012}],
+  "parents": [{"code":"0306900000","name":"Tarlac"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0306902001","name":"Anupul","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":19762},{"year":2020,"count":21794},{"year":2024,"count":21415}]},
+    {"code":"0306902002","name":"Banaba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":801},{"year":2020,"count":1115},{"year":2024,"count":1156}]},
+    {"code":"0306902003","name":"Bangcu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":191},{"year":2020,"count":266},{"year":2024,"count":895}]},
+    {"code":"0306902004","name":"Culubasa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":271},{"year":2020,"count":434},{"year":2024,"count":697}]},
+    {"code":"0306902005","name":"Dela Cruz","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2292},{"year":2020,"count":2381},{"year":2024,"count":2462}]},
+    {"code":"0306902006","name":"La Paz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1135},{"year":2020,"count":1349},{"year":2024,"count":1424}]},
+    {"code":"0306902007","name":"Lourdes","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5420},{"year":2020,"count":6671},{"year":2024,"count":7238}]},
+    {"code":"0306902008","name":"Malonzo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":34},{"year":2020,"count":40},{"year":2024,"count":34}]},
+    {"code":"0306902009","name":"Virgen de los Remedios","level":"Bgy","urbanRural":"Urban","oldName":"Pacalcal","population":[{"year":2015,"count":2109},{"year":2020,"count":2870},{"year":2024,"count":3147}]},
+    {"code":"0306902010","name":"San Nicolas","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":19739},{"year":2020,"count":19777},{"year":2024,"count":20142}]},
+    {"code":"0306902011","name":"San Pedro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":189},{"year":2020,"count":480},{"year":2024,"count":623}]},
+    {"code":"0306902012","name":"San Rafael","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2058},{"year":2020,"count":2906},{"year":2024,"count":3115}]},
+    {"code":"0306902013","name":"San Roque","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10678},{"year":2020,"count":11986},{"year":2024,"count":12190}]},
+    {"code":"0306902014","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2676},{"year":2020,"count":3772},{"year":2024,"count":4152}]},
+    {"code":"0306902015","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2111},{"year":2020,"count":2419},{"year":2024,"count":2322}]}
+  ]
+}

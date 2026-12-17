@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0403418000",
+  "name": "Paete",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":25096},{"year":2020,"count":24945},{"year":2024,"count":25254}],
+  "parents": [{"code":"0403400000","name":"Laguna"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0403418001","name":"Bagumbayan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4894},{"year":2020,"count":5503},{"year":2024,"count":6184}]},
+    {"code":"0403418002","name":"Bangkusay","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":534},{"year":2020,"count":474},{"year":2024,"count":572}]},
+    {"code":"0403418003","name":"Ermita","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":578},{"year":2020,"count":556},{"year":2024,"count":569}]},
+    {"code":"0403418004","name":"Ibaba del Norte","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3233},{"year":2020,"count":3108},{"year":2024,"count":2912}]},
+    {"code":"0403418005","name":"Ibaba del Sur","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2636},{"year":2020,"count":2277},{"year":2024,"count":2138}]},
+    {"code":"0403418006","name":"Ilaya del Norte","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2384},{"year":2020,"count":2392},{"year":2024,"count":2399}]},
+    {"code":"0403418007","name":"Ilaya del Sur","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1697},{"year":2020,"count":1571},{"year":2024,"count":1487}]},
+    {"code":"0403418008","name":"Maytoong","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1799},{"year":2020,"count":1809},{"year":2024,"count":2129}]},
+    {"code":"0403418009","name":"Quinale","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":7341},{"year":2020,"count":7255},{"year":2024,"count":6864}]}
+  ]
+}

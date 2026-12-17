@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705917000",
+  "name": "Santa Maria",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "oldName": "Imelda",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":8508},{"year":2020,"count":8989},{"year":2024,"count":8360}],
+  "parents": [{"code":"1705900000","name":"Romblon"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705917001","name":"Bonga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1184},{"year":2020,"count":1244},{"year":2024,"count":1018}]},
+    {"code":"1705917002","name":"Concepcion Norte","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2641},{"year":2020,"count":2852},{"year":2024,"count":2787}]},
+    {"code":"1705917003","name":"Concepcion Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2175},{"year":2020,"count":2328},{"year":2024,"count":2079}]},
+    {"code":"1705917004","name":"Paroyhog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":701},{"year":2020,"count":725},{"year":2024,"count":697}]},
+    {"code":"1705917005","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1239},{"year":2020,"count":1270},{"year":2024,"count":1227}]},
+    {"code":"1705917006","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":568},{"year":2020,"count":570},{"year":2024,"count":552}]}
+  ]
+}

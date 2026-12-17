@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400115000",
+  "name": "Malibcong",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":3428},{"year":2020,"count":4027},{"year":2024,"count":4167}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400115001","name":"Bayabas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":206},{"year":2020,"count":222},{"year":2024,"count":228}]},
+    {"code":"1400115002","name":"Binasaran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":172},{"year":2020,"count":177},{"year":2024,"count":186}]},
+    {"code":"1400115003","name":"Buanao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":270},{"year":2020,"count":345},{"year":2024,"count":356}]},
+    {"code":"1400115004","name":"Dulao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":205},{"year":2020,"count":252},{"year":2024,"count":285}]},
+    {"code":"1400115005","name":"Duldulao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":307},{"year":2020,"count":368},{"year":2024,"count":408}]},
+    {"code":"1400115006","name":"Gacab","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":408},{"year":2020,"count":506},{"year":2024,"count":456}]},
+    {"code":"1400115007","name":"Lat-ey","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":204},{"year":2020,"count":220},{"year":2024,"count":223}]},
+    {"code":"1400115008","name":"Malibcong","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":516},{"year":2020,"count":571},{"year":2024,"count":589}]},
+    {"code":"1400115009","name":"Mataragan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":474},{"year":2020,"count":585},{"year":2024,"count":618}]},
+    {"code":"1400115010","name":"Pacgued","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":235},{"year":2020,"count":288},{"year":2024,"count":302}]},
+    {"code":"1400115011","name":"Taripan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":177},{"year":2020,"count":210},{"year":2024,"count":237}]},
+    {"code":"1400115012","name":"Umnap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":254},{"year":2020,"count":283},{"year":2024,"count":279}]}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400113000",
+  "name": "Licuan-Baay",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "oldName": "Licuan",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":4689},{"year":2020,"count":4566},{"year":2024,"count":4301}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400113001","name":"Bonglo","level":"Bgy","urbanRural":"Rural","oldName":"Patagui","population":[{"year":2015,"count":319},{"year":2020,"count":261},{"year":2024,"count":284}]},
+    {"code":"1400113002","name":"Bulbulala","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":374},{"year":2020,"count":389},{"year":2024,"count":348}]},
+    {"code":"1400113003","name":"Cawayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":443},{"year":2020,"count":426},{"year":2024,"count":455}]},
+    {"code":"1400113004","name":"Domenglay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":441},{"year":2020,"count":450},{"year":2024,"count":383}]},
+    {"code":"1400113005","name":"Lenneng","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":395},{"year":2020,"count":332},{"year":2024,"count":316}]},
+    {"code":"1400113006","name":"Mapisla","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":398},{"year":2020,"count":415},{"year":2024,"count":336}]},
+    {"code":"1400113007","name":"Mogao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":281},{"year":2020,"count":265},{"year":2024,"count":295}]},
+    {"code":"1400113008","name":"Nalbuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":778},{"year":2020,"count":783},{"year":2024,"count":674}]},
+    {"code":"1400113009","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":434},{"year":2020,"count":276},{"year":2024,"count":274}]},
+    {"code":"1400113010","name":"Subagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":510},{"year":2020,"count":615},{"year":2024,"count":647}]},
+    {"code":"1400113011","name":"Tumalip","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":316},{"year":2020,"count":354},{"year":2024,"count":289}]}
+  ]
+}

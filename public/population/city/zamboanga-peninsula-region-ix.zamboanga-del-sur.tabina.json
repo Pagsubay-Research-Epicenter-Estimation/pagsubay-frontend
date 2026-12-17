@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907327000",
+  "name": "Tabina",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":25061},{"year":2020,"count":25734},{"year":2024,"count":24591}],
+  "parents": [{"code":"0907300000","name":"Zamboanga del Sur"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907327001","name":"Abong-abong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2136},{"year":2020,"count":2148},{"year":2024,"count":2082}]},
+    {"code":"0907327002","name":"Baganian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3121},{"year":2020,"count":3143},{"year":2024,"count":3434}]},
+    {"code":"0907327003","name":"Baya-baya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1190},{"year":2020,"count":1219},{"year":2024,"count":999}]},
+    {"code":"0907327004","name":"Capisan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":744},{"year":2020,"count":785},{"year":2024,"count":758}]},
+    {"code":"0907327005","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1185},{"year":2020,"count":1202},{"year":2024,"count":1176}]},
+    {"code":"0907327006","name":"Culabay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1899},{"year":2020,"count":1933},{"year":2024,"count":1948}]},
+    {"code":"0907327008","name":"Lumbia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":769},{"year":2020,"count":775},{"year":2024,"count":776}]},
+    {"code":"0907327009","name":"Mabuhay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1878},{"year":2020,"count":1899},{"year":2024,"count":1666}]},
+    {"code":"0907327010","name":"Malim","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2820},{"year":2020,"count":2840},{"year":2024,"count":2376}]},
+    {"code":"0907327011","name":"Manikaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":987},{"year":2020,"count":996},{"year":2024,"count":979}]},
+    {"code":"0907327012","name":"New Oroquieta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":718},{"year":2020,"count":725},{"year":2024,"count":727}]},
+    {"code":"0907327013","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5392},{"year":2020,"count":5786},{"year":2024,"count":5859}]},
+    {"code":"0907327014","name":"San Francisco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":720},{"year":2020,"count":756},{"year":2024,"count":578}]},
+    {"code":"0907327015","name":"Tultolan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":673},{"year":2020,"count":686},{"year":2024,"count":577}]},
+    {"code":"0907327016","name":"Doña Josefina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":829},{"year":2020,"count":841},{"year":2024,"count":656}]}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1001803000",
+  "name": "Mahinog",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":14038},{"year":2020,"count":14634},{"year":2024,"count":14905}],
+  "parents": [{"code":"1001800000","name":"Camiguin"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1001803001","name":"Benoni","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1610},{"year":2020,"count":1602},{"year":2024,"count":1549}]},
+    {"code":"1001803002","name":"Binatubo","level":"Bgy","urbanRural":"Rural","oldName":"Binaliwan","population":[{"year":2015,"count":1100},{"year":2020,"count":1160},{"year":2024,"count":1189}]},
+    {"code":"1001803004","name":"Catohugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1075},{"year":2020,"count":1123},{"year":2024,"count":1060}]},
+    {"code":"1001803005","name":"Hubangon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1273},{"year":2020,"count":1321},{"year":2024,"count":1390}]},
+    {"code":"1001803006","name":"Owakan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":436},{"year":2020,"count":450},{"year":2024,"count":487}]},
+    {"code":"1001803007","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2932},{"year":2020,"count":3030},{"year":2024,"count":2937}]},
+    {"code":"1001803008","name":"Puntod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":955},{"year":2020,"count":1014},{"year":2024,"count":1033}]},
+    {"code":"1001803009","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":659},{"year":2020,"count":657},{"year":2024,"count":681}]},
+    {"code":"1001803010","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":746},{"year":2020,"count":872},{"year":2024,"count":984}]},
+    {"code":"1001803011","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":376},{"year":2020,"count":394},{"year":2024,"count":388}]},
+    {"code":"1001803012","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1315},{"year":2020,"count":1347},{"year":2024,"count":1470}]},
+    {"code":"1001803013","name":"Tubod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":344},{"year":2020,"count":370},{"year":2024,"count":394}]},
+    {"code":"1001803014","name":"Tupsan Pequeño","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1217},{"year":2020,"count":1294},{"year":2024,"count":1343}]}
+  ]
+}

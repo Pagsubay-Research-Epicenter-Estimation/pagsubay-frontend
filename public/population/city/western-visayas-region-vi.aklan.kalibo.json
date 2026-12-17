@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0600407000",
+  "name": "Kalibo",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "status": "Capital",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":80605},{"year":2020,"count":89127},{"year":2024,"count":93218}],
+  "parents": [{"code":"0600400000","name":"Aklan"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0600407001","name":"Andagaw","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12703},{"year":2020,"count":15404},{"year":2024,"count":15906}]},
+    {"code":"0600407002","name":"Bachaw Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2336},{"year":2020,"count":2611},{"year":2024,"count":2699}]},
+    {"code":"0600407003","name":"Bachaw Sur","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3131},{"year":2020,"count":3594},{"year":2024,"count":3643}]},
+    {"code":"0600407004","name":"Briones","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1321},{"year":2020,"count":1296},{"year":2024,"count":2382}]},
+    {"code":"0600407005","name":"Buswang New","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10431},{"year":2020,"count":11382},{"year":2024,"count":11840}]},
+    {"code":"0600407006","name":"Buswang Old","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3247},{"year":2020,"count":3683},{"year":2024,"count":3781}]},
+    {"code":"0600407007","name":"Caano","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1803},{"year":2020,"count":1891},{"year":2024,"count":1972}]},
+    {"code":"0600407008","name":"Estancia","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8372},{"year":2020,"count":9587},{"year":2024,"count":9888}]},
+    {"code":"0600407009","name":"Linabuan Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4130},{"year":2020,"count":4221},{"year":2024,"count":4503}]},
+    {"code":"0600407010","name":"Mabilo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2378},{"year":2020,"count":2576},{"year":2024,"count":2647}]},
+    {"code":"0600407011","name":"Mobo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1543},{"year":2020,"count":1807},{"year":2024,"count":1864}]},
+    {"code":"0600407012","name":"Nalook","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3323},{"year":2020,"count":3352},{"year":2024,"count":3407}]},
+    {"code":"0600407013","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11751},{"year":2020,"count":12000},{"year":2024,"count":12276}]},
+    {"code":"0600407014","name":"Pook","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5744},{"year":2020,"count":6315},{"year":2024,"count":6528}]},
+    {"code":"0600407015","name":"Tigayon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5640},{"year":2020,"count":6139},{"year":2024,"count":6379}]},
+    {"code":"0600407016","name":"Tinigaw","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2752},{"year":2020,"count":3269},{"year":2024,"count":3503}]}
+  ]
+}

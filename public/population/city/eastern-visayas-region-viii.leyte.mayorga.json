@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0803735000",
+  "name": "Mayorga",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":17161},{"year":2020,"count":18071},{"year":2024,"count":18713}],
+  "parents": [{"code":"0803700000","name":"Leyte"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0803735001","name":"A. Bonifacio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1131},{"year":2020,"count":2059},{"year":2024,"count":2102}]},
+    {"code":"0803735002","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1020},{"year":2020,"count":913},{"year":2024,"count":955}]},
+    {"code":"0803735003","name":"Burgos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":665},{"year":2020,"count":730},{"year":2024,"count":925}]},
+    {"code":"0803735004","name":"Calipayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":696},{"year":2020,"count":714},{"year":2024,"count":795}]},
+    {"code":"0803735005","name":"Camansi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":520},{"year":2020,"count":513},{"year":2024,"count":515}]},
+    {"code":"0803735006","name":"General Antonio Luna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1037},{"year":2020,"count":1165},{"year":2024,"count":1146}]},
+    {"code":"0803735007","name":"Liberty","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1144},{"year":2020,"count":1194},{"year":2024,"count":1211}]},
+    {"code":"0803735008","name":"Ormocay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":901},{"year":2020,"count":949},{"year":2024,"count":956}]},
+    {"code":"0803735009","name":"Poblacion Zone 1","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1254},{"year":2020,"count":1180},{"year":2024,"count":1246}]},
+    {"code":"0803735010","name":"Poblacion Zone 2","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1287},{"year":2020,"count":1283},{"year":2024,"count":1155}]},
+    {"code":"0803735011","name":"Poblacion Zone 3","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":963},{"year":2020,"count":918},{"year":2024,"count":981}]},
+    {"code":"0803735012","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2192},{"year":2020,"count":2176},{"year":2024,"count":2189}]},
+    {"code":"0803735013","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":664},{"year":2020,"count":703},{"year":2024,"count":827}]},
+    {"code":"0803735014","name":"Talisay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":887},{"year":2020,"count":941},{"year":2024,"count":991}]},
+    {"code":"0803735015","name":"Union","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2097},{"year":2020,"count":1929},{"year":2024,"count":2014}]},
+    {"code":"0803735016","name":"Wilson","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":703},{"year":2020,"count":704},{"year":2024,"count":705}]}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600307000",
+  "name": "Rosario",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":46683},{"year":2020,"count":49610},{"year":2024,"count":51207}],
+  "parents": [{"code":"1600300000","name":"Agusan del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1600307001","name":"Bayugan 3","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":13922},{"year":2020,"count":14848},{"year":2024,"count":14754}]},
+    {"code":"1600307002","name":"Cabantao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1723},{"year":2020,"count":1892},{"year":2024,"count":1971}]},
+    {"code":"1600307003","name":"Cabawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1357},{"year":2020,"count":1570},{"year":2024,"count":1733}]},
+    {"code":"1600307004","name":"Marfil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1914},{"year":2020,"count":1914},{"year":2024,"count":1875}]},
+    {"code":"1600307005","name":"Novele","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2695},{"year":2020,"count":2653},{"year":2024,"count":2649}]},
+    {"code":"1600307006","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5131},{"year":2020,"count":5431},{"year":2024,"count":5519}]},
+    {"code":"1600307007","name":"Santa Cruz","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8659},{"year":2020,"count":9479},{"year":2024,"count":10359}]},
+    {"code":"1600307008","name":"Tagbayagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2100},{"year":2020,"count":2447},{"year":2024,"count":2610}]},
+    {"code":"1600307009","name":"Wasi-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4391},{"year":2020,"count":4651},{"year":2024,"count":4729}]},
+    {"code":"1600307010","name":"Libuac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3085},{"year":2020,"count":3208},{"year":2024,"count":3296}]},
+    {"code":"1600307011","name":"Maligaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1706},{"year":2020,"count":1517},{"year":2024,"count":1712}]}
+  ]
+}

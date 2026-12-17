@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "0804802000",
+  "name": "Biri",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":11767},{"year":2020,"count":11274},{"year":2024,"count":11005}],
+  "parents": [{"code":"0804800000","name":"Northern Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0804802002","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Biri","population":[{"year":2015,"count":3605},{"year":2020,"count":3400},{"year":2024,"count":3191}]},
+    {"code":"0804802003","name":"MacArthur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":525},{"year":2020,"count":547},{"year":2024,"count":539}]},
+    {"code":"0804802004","name":"Kauswagan","level":"Bgy","urbanRural":"Rural","oldName":"Basud","population":[{"year":2015,"count":760},{"year":2020,"count":764},{"year":2024,"count":835}]},
+    {"code":"0804802005","name":"Pio Del Pilar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1103},{"year":2020,"count":991},{"year":2024,"count":921}]},
+    {"code":"0804802007","name":"Progresso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":750},{"year":2020,"count":892},{"year":2024,"count":1036}]},
+    {"code":"0804802008","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1752},{"year":2020,"count":1798},{"year":2024,"count":1639}]},
+    {"code":"0804802009","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1272},{"year":2020,"count":1173},{"year":2024,"count":1137}]},
+    {"code":"0804802010","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2000},{"year":2020,"count":1709},{"year":2024,"count":1707}]}
+  ]
+}

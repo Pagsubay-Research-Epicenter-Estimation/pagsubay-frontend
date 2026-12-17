@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907343000",
+  "name": "Guipos",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":20729},{"year":2020,"count":21738},{"year":2024,"count":22173}],
+  "parents": [{"code":"0907300000","name":"Zamboanga del Sur"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907343001","name":"Bagong Oroquieta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1632},{"year":2020,"count":1806},{"year":2024,"count":1851}]},
+    {"code":"0907343002","name":"Baguitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1260},{"year":2020,"count":1278},{"year":2024,"count":1343}]},
+    {"code":"0907343003","name":"Balongating","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2065},{"year":2020,"count":2160},{"year":2024,"count":2121}]},
+    {"code":"0907343004","name":"Canunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2050},{"year":2020,"count":1992},{"year":2024,"count":1844}]},
+    {"code":"0907343005","name":"Dacsol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":383},{"year":2020,"count":489},{"year":2024,"count":507}]},
+    {"code":"0907343006","name":"Dagohoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":706},{"year":2020,"count":767},{"year":2024,"count":789}]},
+    {"code":"0907343007","name":"Dalapang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":891},{"year":2020,"count":967},{"year":2024,"count":979}]},
+    {"code":"0907343008","name":"Datagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":652},{"year":2020,"count":688},{"year":2024,"count":683}]},
+    {"code":"0907343009","name":"Poblacion","level":"Bgy","urbanRural":"Urban","oldName":"Guipos","population":[{"year":2015,"count":4988},{"year":2020,"count":5463},{"year":2024,"count":5657}]},
+    {"code":"0907343010","name":"Guling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1717},{"year":2020,"count":1595},{"year":2024,"count":1630}]},
+    {"code":"0907343011","name":"Katipunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1102},{"year":2020,"count":1214},{"year":2024,"count":1251}]},
+    {"code":"0907343012","name":"Lintum","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":506},{"year":2020,"count":453},{"year":2024,"count":459}]},
+    {"code":"0907343013","name":"Litan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":515},{"year":2020,"count":459},{"year":2024,"count":465}]},
+    {"code":"0907343014","name":"Magting","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":377},{"year":2020,"count":319},{"year":2024,"count":323}]},
+    {"code":"0907343015","name":"Regla","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":874},{"year":2020,"count":976},{"year":2024,"count":1013}]},
+    {"code":"0907343016","name":"Sikatuna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":341},{"year":2020,"count":422},{"year":2024,"count":509}]},
+    {"code":"0907343017","name":"Singclot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":670},{"year":2020,"count":690},{"year":2024,"count":749}]}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0600416000",
+  "name": "Numancia",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":31934},{"year":2020,"count":35693},{"year":2024,"count":37428}],
+  "parents": [{"code":"0600400000","name":"Aklan"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0600416001","name":"Albasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1526},{"year":2020,"count":1603},{"year":2024,"count":1622}]},
+    {"code":"0600416002","name":"Aliputos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2493},{"year":2020,"count":2564},{"year":2024,"count":3349}]},
+    {"code":"0600416003","name":"Badio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1551},{"year":2020,"count":1872},{"year":2024,"count":1884}]},
+    {"code":"0600416004","name":"Bubog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1647},{"year":2020,"count":1846},{"year":2024,"count":1861}]},
+    {"code":"0600416006","name":"Bulwang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4401},{"year":2020,"count":5175},{"year":2024,"count":5460}]},
+    {"code":"0600416007","name":"Camanci Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2880},{"year":2020,"count":3358},{"year":2024,"count":3382}]},
+    {"code":"0600416008","name":"Camanci Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1085},{"year":2020,"count":1253},{"year":2024,"count":1426}]},
+    {"code":"0600416009","name":"Dongon East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1915},{"year":2020,"count":1693},{"year":2024,"count":1725}]},
+    {"code":"0600416010","name":"Dongon West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2185},{"year":2020,"count":2190},{"year":2024,"count":2194}]},
+    {"code":"0600416011","name":"Joyao-joyao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1696},{"year":2020,"count":2159},{"year":2024,"count":2254}]},
+    {"code":"0600416012","name":"Laguinbanua East","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2354},{"year":2020,"count":2669},{"year":2024,"count":2773}]},
+    {"code":"0600416013","name":"Laguinbanua West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1714},{"year":2020,"count":1917},{"year":2024,"count":1968}]},
+    {"code":"0600416014","name":"Marianos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1052},{"year":2020,"count":1174},{"year":2024,"count":1186}]},
+    {"code":"0600416015","name":"Navitas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1451},{"year":2020,"count":1601},{"year":2024,"count":1604}]},
+    {"code":"0600416016","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1573},{"year":2020,"count":1774},{"year":2024,"count":1787}]},
+    {"code":"0600416017","name":"Pusiw","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1454},{"year":2020,"count":1712},{"year":2024,"count":1796}]},
+    {"code":"0600416018","name":"Tabangka","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":957},{"year":2020,"count":1133},{"year":2024,"count":1157}]}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0203121000",
+  "name": "Palanan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":17260},{"year":2020,"count":17684},{"year":2024,"count":18091}],
+  "parents": [{"code":"0203100000","name":"Isabela"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0203121001","name":"Bisag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":864},{"year":2020,"count":879},{"year":2024,"count":884}]},
+    {"code":"0203121002","name":"Dialaoyao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1080},{"year":2020,"count":1011},{"year":2024,"count":1118}]},
+    {"code":"0203121003","name":"Dicadyuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":785},{"year":2020,"count":790},{"year":2024,"count":778}]},
+    {"code":"0203121004","name":"Didiyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1544},{"year":2020,"count":1673},{"year":2024,"count":1643}]},
+    {"code":"0203121005","name":"Dimalicu-licu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":448},{"year":2020,"count":463},{"year":2024,"count":495}]},
+    {"code":"0203121006","name":"Dimasari","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":779},{"year":2020,"count":794},{"year":2024,"count":810}]},
+    {"code":"0203121007","name":"Dimatican","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":862},{"year":2020,"count":1001},{"year":2024,"count":1081}]},
+    {"code":"0203121008","name":"Maligaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1748},{"year":2020,"count":1732},{"year":2024,"count":1709}]},
+    {"code":"0203121009","name":"Marikit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":761},{"year":2020,"count":926},{"year":2024,"count":944}]},
+    {"code":"0203121010","name":"Dicabisagan East","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1105},{"year":2020,"count":1041},{"year":2024,"count":1078}]},
+    {"code":"0203121011","name":"Dicabisagan West","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2336},{"year":2020,"count":2068},{"year":2024,"count":2105}]},
+    {"code":"0203121012","name":"Santa Jacinta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":883},{"year":2020,"count":871},{"year":2024,"count":865}]},
+    {"code":"0203121013","name":"Villa Robles","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":809},{"year":2020,"count":884},{"year":2024,"count":900}]},
+    {"code":"0203121014","name":"Culasi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1219},{"year":2020,"count":1327},{"year":2024,"count":1495}]},
+    {"code":"0203121015","name":"Alomanay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":657},{"year":2020,"count":615},{"year":2024,"count":562}]},
+    {"code":"0203121016","name":"Didaddungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":580},{"year":2020,"count":745},{"year":2024,"count":750}]},
+    {"code":"0203121017","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":800},{"year":2020,"count":864},{"year":2024,"count":874}]}
+  ]
+}

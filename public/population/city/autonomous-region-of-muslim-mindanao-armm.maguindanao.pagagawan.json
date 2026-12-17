@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908815000",
+  "name": "Pagagawan",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":34820},{"year":2020,"count":37314},{"year":2024,"count":42181}],
+  "parents": [{"code":"1908800000","name":"Maguindanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908815001","name":"Balatungkayo","level":"Bgy","urbanRural":"Rural","oldName":"Batungkayo","population":[{"year":2015,"count":2000},{"year":2020,"count":2364},{"year":2024,"count":2393}]},
+    {"code":"1908815002","name":"Bulit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2376},{"year":2020,"count":2743},{"year":2024,"count":3303}]},
+    {"code":"1908815003","name":"Bulod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3023},{"year":2020,"count":3084},{"year":2024,"count":3169}]},
+    {"code":"1908815004","name":"Dungguan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5999},{"year":2020,"count":6059},{"year":2024,"count":6811}]},
+    {"code":"1908815005","name":"Limbalud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2062},{"year":2020,"count":2143},{"year":2024,"count":2236}]},
+    {"code":"1908815006","name":"Maridagao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2817},{"year":2020,"count":3024},{"year":2024,"count":3706}]},
+    {"code":"1908815007","name":"Nabundas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2521},{"year":2020,"count":2624},{"year":2024,"count":2898}]},
+    {"code":"1908815008","name":"Pagagawan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4047},{"year":2020,"count":4578},{"year":2024,"count":5888}]},
+    {"code":"1908815009","name":"Talapas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1791},{"year":2020,"count":1966},{"year":2024,"count":2444}]},
+    {"code":"1908815010","name":"Talitay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3208},{"year":2020,"count":3276},{"year":2024,"count":3553}]},
+    {"code":"1908815011","name":"Tunggol","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4976},{"year":2020,"count":5453},{"year":2024,"count":5780}]}
+  ]
+}

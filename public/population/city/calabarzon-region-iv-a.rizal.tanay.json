@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405812000",
+  "name": "Tanay",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":117830},{"year":2020,"count":139420},{"year":2024,"count":145597}],
+  "parents": [{"code":"0405800000","name":"Rizal"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405812001","name":"Cayabu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":698},{"year":2020,"count":1013},{"year":2024,"count":1116}]},
+    {"code":"0405812002","name":"Cuyambay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2899},{"year":2020,"count":4112},{"year":2024,"count":4205}]},
+    {"code":"0405812003","name":"Daraitan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4682},{"year":2020,"count":5743},{"year":2024,"count":5870}]},
+    {"code":"0405812004","name":"Katipunan-Bayan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":5727},{"year":2020,"count":6100},{"year":2024,"count":6246}]},
+    {"code":"0405812005","name":"Kaybuto","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":7669},{"year":2020,"count":9148},{"year":2024,"count":9166}]},
+    {"code":"0405812006","name":"Laiban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1952},{"year":2020,"count":2332},{"year":2024,"count":2425}]},
+    {"code":"0405812007","name":"Mag-Ampon","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2036},{"year":2020,"count":1874},{"year":2024,"count":1989}]},
+    {"code":"0405812008","name":"Mamuyao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":767},{"year":2020,"count":918},{"year":2024,"count":919}]},
+    {"code":"0405812009","name":"Pinagkamaligan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2851},{"year":2020,"count":3626},{"year":2024,"count":3629}]},
+    {"code":"0405812011","name":"Plaza Aldea","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":21355},{"year":2020,"count":30160},{"year":2024,"count":33322}]},
+    {"code":"0405812012","name":"Sampaloc","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":30341},{"year":2020,"count":31000},{"year":2024,"count":32624}]},
+    {"code":"0405812013","name":"San Andres","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1405},{"year":2020,"count":1454},{"year":2024,"count":1477}]},
+    {"code":"0405812014","name":"San Isidro","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3383},{"year":2020,"count":3329},{"year":2024,"count":3288}]},
+    {"code":"0405812015","name":"Santa Inez","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2202},{"year":2020,"count":2420},{"year":2024,"count":2460}]},
+    {"code":"0405812016","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1075},{"year":2020,"count":1226},{"year":2024,"count":1549}]},
+    {"code":"0405812017","name":"Tabing Ilog","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1871},{"year":2020,"count":1995},{"year":2024,"count":1891}]},
+    {"code":"0405812018","name":"Tandang Kutyo","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":18023},{"year":2020,"count":20754},{"year":2024,"count":21243}]},
+    {"code":"0405812019","name":"Tinucan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":842},{"year":2020,"count":1016},{"year":2024,"count":1230}]},
+    {"code":"0405812020","name":"Wawa","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":8052},{"year":2020,"count":8394},{"year":2024,"count":8106}]},
+    {"code":"0405812021","name":"Madilay-dilay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":null},{"year":2020,"count":2806},{"year":2024,"count":2842}]}
+  ]
+}

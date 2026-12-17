@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0306918000",
+  "name": "San Jose",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":36253},{"year":2020,"count":41182},{"year":2024,"count":43185}],
+  "parents": [{"code":"0306900000","name":"Tarlac"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0306918001","name":"Burgos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2972},{"year":2020,"count":3172},{"year":2024,"count":3400}]},
+    {"code":"0306918002","name":"David","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1579},{"year":2020,"count":1749},{"year":2024,"count":2087}]},
+    {"code":"0306918003","name":"Iba","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4983},{"year":2020,"count":5598},{"year":2024,"count":5848}]},
+    {"code":"0306918004","name":"Labney","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1878},{"year":2020,"count":2073},{"year":2024,"count":2200}]},
+    {"code":"0306918005","name":"Lawacamulag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1209},{"year":2020,"count":1371},{"year":2024,"count":1494}]},
+    {"code":"0306918006","name":"Lubigan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1421},{"year":2020,"count":1709},{"year":2024,"count":1778}]},
+    {"code":"0306918007","name":"Maamot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2726},{"year":2020,"count":2627},{"year":2024,"count":2249}]},
+    {"code":"0306918008","name":"Mababanaba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3919},{"year":2020,"count":4404},{"year":2024,"count":4373}]},
+    {"code":"0306918009","name":"Moriones","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3705},{"year":2020,"count":4401},{"year":2024,"count":4652}]},
+    {"code":"0306918010","name":"Pao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1709},{"year":2020,"count":1737},{"year":2024,"count":2004}]},
+    {"code":"0306918011","name":"San Juan de Valdez","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1546},{"year":2020,"count":1572},{"year":2024,"count":1595}]},
+    {"code":"0306918012","name":"Sula","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3682},{"year":2020,"count":5122},{"year":2024,"count":5691}]},
+    {"code":"0306918013","name":"Villa Aglipay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4924},{"year":2020,"count":5647},{"year":2024,"count":5814}]}
+  ]
+}

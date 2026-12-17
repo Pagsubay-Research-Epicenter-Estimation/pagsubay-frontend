@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0806018000",
+  "name": "Santo Niño",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":12863},{"year":2020,"count":12519},{"year":2024,"count":13088}],
+  "parents": [{"code":"0806000000","name":"Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0806018001","name":"Balatguti","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":713},{"year":2020,"count":566},{"year":2024,"count":581}]},
+    {"code":"0806018002","name":"Baras","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":853},{"year":2020,"count":874},{"year":2024,"count":805}]},
+    {"code":"0806018003","name":"Basud","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1346},{"year":2020,"count":1349},{"year":2024,"count":1504}]},
+    {"code":"0806018004","name":"Buenavista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1670},{"year":2020,"count":1694},{"year":2024,"count":1903}]},
+    {"code":"0806018005","name":"Cabunga-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1150},{"year":2020,"count":1176},{"year":2024,"count":1294}]},
+    {"code":"0806018006","name":"Corocawayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":940},{"year":2020,"count":960},{"year":2024,"count":875}]},
+    {"code":"0806018007","name":"Ilijan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1075},{"year":2020,"count":984},{"year":2024,"count":989}]},
+    {"code":"0806018008","name":"Ilo","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1391},{"year":2020,"count":1460},{"year":2024,"count":1583}]},
+    {"code":"0806018009","name":"Lobelobe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":446},{"year":2020,"count":377},{"year":2024,"count":415}]},
+    {"code":"0806018010","name":"Pinanangnan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":357},{"year":2020,"count":401},{"year":2024,"count":363}]},
+    {"code":"0806018011","name":"Sevilla","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":816},{"year":2020,"count":779},{"year":2024,"count":764}]},
+    {"code":"0806018012","name":"Takut","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1110},{"year":2020,"count":1017},{"year":2024,"count":1128}]},
+    {"code":"0806018013","name":"Villahermosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":996},{"year":2020,"count":882},{"year":2024,"count":884}]}
+  ]
+}

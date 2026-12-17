@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0807805000",
+  "name": "Culaba",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":12325},{"year":2020,"count":12972},{"year":2024,"count":13563}],
+  "parents": [{"code":"0807800000","name":"Biliran"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0807805001","name":"Acaban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":615},{"year":2020,"count":552},{"year":2024,"count":582}]},
+    {"code":"0807805002","name":"Bacolod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":331},{"year":2020,"count":345},{"year":2024,"count":382}]},
+    {"code":"0807805003","name":"Binongtoan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":827},{"year":2020,"count":893},{"year":2024,"count":924}]},
+    {"code":"0807805004","name":"Bool Central","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":494},{"year":2020,"count":456},{"year":2024,"count":488}]},
+    {"code":"0807805005","name":"Bool East","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1012},{"year":2020,"count":1011},{"year":2024,"count":1052}]},
+    {"code":"0807805006","name":"Bool West","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":745},{"year":2020,"count":791},{"year":2024,"count":813}]},
+    {"code":"0807805007","name":"Calipayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":569},{"year":2020,"count":684},{"year":2024,"count":663}]},
+    {"code":"0807805008","name":"Guindapunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":440},{"year":2020,"count":1170},{"year":2024,"count":1351}]},
+    {"code":"0807805009","name":"Habuhab","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":329},{"year":2020,"count":267},{"year":2024,"count":243}]},
+    {"code":"0807805010","name":"Looc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":862},{"year":2020,"count":896},{"year":2024,"count":948}]},
+    {"code":"0807805011","name":"Marvel","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1720},{"year":2020,"count":1616},{"year":2024,"count":1725}]},
+    {"code":"0807805012","name":"Patag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":496},{"year":2020,"count":531},{"year":2024,"count":576}]},
+    {"code":"0807805013","name":"Pinamihagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":828},{"year":2020,"count":817},{"year":2024,"count":825}]},
+    {"code":"0807805014","name":"Culaba Central","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":625},{"year":2020,"count":415},{"year":2024,"count":425}]},
+    {"code":"0807805015","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":321},{"year":2020,"count":336},{"year":2024,"count":367}]},
+    {"code":"0807805016","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":509},{"year":2020,"count":356},{"year":2024,"count":371}]},
+    {"code":"0807805017","name":"Virginia","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1602},{"year":2020,"count":1836},{"year":2024,"count":1828}]}
+  ]
+}

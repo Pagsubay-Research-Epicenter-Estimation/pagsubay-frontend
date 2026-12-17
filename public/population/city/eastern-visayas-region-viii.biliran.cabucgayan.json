@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0807803000",
+  "name": "Cabucgayan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":20788},{"year":2020,"count":21542},{"year":2024,"count":21923}],
+  "parents": [{"code":"0807800000","name":"Biliran"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0807803001","name":"Balaquid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2688},{"year":2020,"count":2672},{"year":2024,"count":2751}]},
+    {"code":"0807803002","name":"Baso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1563},{"year":2020,"count":1650},{"year":2024,"count":1650}]},
+    {"code":"0807803003","name":"Bunga","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4041},{"year":2020,"count":4400},{"year":2024,"count":4126}]},
+    {"code":"0807803004","name":"Caanibongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":270},{"year":2020,"count":372},{"year":2024,"count":344}]},
+    {"code":"0807803005","name":"Casiawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1274},{"year":2020,"count":1272},{"year":2024,"count":1280}]},
+    {"code":"0807803007","name":"Esperanza","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1071},{"year":2020,"count":1224},{"year":2024,"count":1225}]},
+    {"code":"0807803008","name":"Langgao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1299},{"year":2020,"count":1259},{"year":2024,"count":1271}]},
+    {"code":"0807803009","name":"Libertad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1402},{"year":2020,"count":1464},{"year":2024,"count":1736}]},
+    {"code":"0807803010","name":"Looc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2758},{"year":2020,"count":2707},{"year":2024,"count":2771}]},
+    {"code":"0807803011","name":"Magbangon","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1611},{"year":2020,"count":1704},{"year":2024,"count":1810}]},
+    {"code":"0807803012","name":"Pawikan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1480},{"year":2020,"count":1564},{"year":2024,"count":1773}]},
+    {"code":"0807803013","name":"Salawad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":546},{"year":2020,"count":464},{"year":2024,"count":425}]},
+    {"code":"0807803014","name":"Talibong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":785},{"year":2020,"count":790},{"year":2024,"count":761}]}
+  ]
+}

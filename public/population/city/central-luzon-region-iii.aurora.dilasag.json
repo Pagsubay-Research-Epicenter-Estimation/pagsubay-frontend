@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0307703000",
+  "name": "Dilasag",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":15835},{"year":2020,"count":17102},{"year":2024,"count":17536}],
+  "parents": [{"code":"0307700000","name":"Aurora"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0307703001","name":"Diagyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2418},{"year":2020,"count":2579},{"year":2024,"count":2604}]},
+    {"code":"0307703002","name":"Dicabasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":734},{"year":2020,"count":776},{"year":2024,"count":815}]},
+    {"code":"0307703003","name":"Dilaguidi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":915},{"year":2020,"count":920},{"year":2024,"count":923}]},
+    {"code":"0307703004","name":"Dimaseset","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1420},{"year":2020,"count":1466},{"year":2024,"count":1428}]},
+    {"code":"0307703005","name":"Diniog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2485},{"year":2020,"count":2726},{"year":2024,"count":2943}]},
+    {"code":"0307703006","name":"Lawang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":511},{"year":2020,"count":473},{"year":2024,"count":519}]},
+    {"code":"0307703007","name":"Maligaya","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1869},{"year":2020,"count":1915},{"year":2024,"count":1956}]},
+    {"code":"0307703008","name":"Manggitahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1742},{"year":2020,"count":1841},{"year":2024,"count":1907}]},
+    {"code":"0307703009","name":"Masagana","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1841},{"year":2020,"count":2280},{"year":2024,"count":2305}]},
+    {"code":"0307703010","name":"Ura","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":634},{"year":2020,"count":719},{"year":2024,"count":756}]},
+    {"code":"0307703011","name":"Esperanza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1266},{"year":2020,"count":1407},{"year":2024,"count":1380}]}
+  ]
+}

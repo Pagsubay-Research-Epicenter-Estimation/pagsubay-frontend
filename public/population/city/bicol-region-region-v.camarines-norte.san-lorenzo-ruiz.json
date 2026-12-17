@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0501604000",
+  "name": "San Lorenzo Ruiz",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "oldName": "Imelda",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":14063},{"year":2020,"count":15757},{"year":2024,"count":15072}],
+  "parents": [{"code":"0501600000","name":"Camarines Norte"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0501604001","name":"Daculang Bolo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1540},{"year":2020,"count":1939},{"year":2024,"count":1664}]},
+    {"code":"0501604002","name":"Dagotdotan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1031},{"year":2020,"count":1120},{"year":2024,"count":1149}]},
+    {"code":"0501604003","name":"Langga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":290},{"year":2020,"count":399},{"year":2024,"count":348}]},
+    {"code":"0501604004","name":"Laniton","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":760},{"year":2020,"count":965},{"year":2024,"count":984}]},
+    {"code":"0501604005","name":"Maisog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":471},{"year":2020,"count":553},{"year":2024,"count":578}]},
+    {"code":"0501604006","name":"Mampurog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2663},{"year":2020,"count":2967},{"year":2024,"count":2757}]},
+    {"code":"0501604007","name":"Manlimonsito","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":647},{"year":2020,"count":682},{"year":2024,"count":593}]},
+    {"code":"0501604008","name":"Matacong","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3725},{"year":2020,"count":3989},{"year":2024,"count":3898}]},
+    {"code":"0501604009","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":456},{"year":2020,"count":492},{"year":2024,"count":450}]},
+    {"code":"0501604010","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":476},{"year":2020,"count":486},{"year":2024,"count":497}]},
+    {"code":"0501604011","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1300},{"year":2020,"count":1449},{"year":2024,"count":1466}]},
+    {"code":"0501604012","name":"San Ramon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":704},{"year":2020,"count":716},{"year":2024,"count":688}]}
+  ]
+}

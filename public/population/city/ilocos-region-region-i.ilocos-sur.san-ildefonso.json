@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102919000",
+  "name": "San Ildefonso",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":7787},{"year":2020,"count":8190},{"year":2024,"count":8213}],
+  "parents": [{"code":"0102900000","name":"Ilocos Sur"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102919001","name":"Arnap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":218},{"year":2020,"count":244},{"year":2024,"count":234}]},
+    {"code":"0102919002","name":"Bahet","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":836},{"year":2020,"count":990},{"year":2024,"count":943}]},
+    {"code":"0102919003","name":"Belen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":140},{"year":2020,"count":120},{"year":2024,"count":114}]},
+    {"code":"0102919004","name":"Bungro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":702},{"year":2020,"count":688},{"year":2024,"count":733}]},
+    {"code":"0102919006","name":"Busiing Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":584},{"year":2020,"count":664},{"year":2024,"count":712}]},
+    {"code":"0102919007","name":"Busiing Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":824},{"year":2020,"count":934},{"year":2024,"count":971}]},
+    {"code":"0102919009","name":"Dongalo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":347},{"year":2020,"count":379},{"year":2024,"count":414}]},
+    {"code":"0102919010","name":"Gongogong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":336},{"year":2020,"count":350},{"year":2024,"count":319}]},
+    {"code":"0102919011","name":"Iboy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":446},{"year":2020,"count":467},{"year":2024,"count":509}]},
+    {"code":"0102919013","name":"Otol-Patac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":486},{"year":2020,"count":597},{"year":2024,"count":627}]},
+    {"code":"0102919014","name":"Poblacion East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1001},{"year":2020,"count":722},{"year":2024,"count":710}]},
+    {"code":"0102919015","name":"Poblacion West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":559},{"year":2020,"count":616},{"year":2024,"count":602}]},
+    {"code":"0102919016","name":"Kinamantirisan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":276},{"year":2020,"count":296},{"year":2024,"count":268}]},
+    {"code":"0102919017","name":"Sagneb","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":336},{"year":2020,"count":357},{"year":2024,"count":319}]},
+    {"code":"0102919018","name":"Sagsagat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":696},{"year":2020,"count":766},{"year":2024,"count":738}]}
+  ]
+}

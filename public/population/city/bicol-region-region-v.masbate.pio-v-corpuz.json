@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0504116000",
+  "name": "Pio V. Corpus",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "oldName": "Limbuhan",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":23236},{"year":2020,"count":23744},{"year":2024,"count":23641}],
+  "parents": [{"code":"0504100000","name":"Masbate"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0504116001","name":"Alegria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1547},{"year":2020,"count":1582},{"year":2024,"count":1667}]},
+    {"code":"0504116002","name":"Buenasuerte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1322},{"year":2020,"count":1414},{"year":2024,"count":1433}]},
+    {"code":"0504116003","name":"Bugang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":667},{"year":2020,"count":851},{"year":2024,"count":876}]},
+    {"code":"0504116004","name":"Bugtong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":905},{"year":2020,"count":866},{"year":2024,"count":903}]},
+    {"code":"0504116005","name":"Bunducan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1253},{"year":2020,"count":1264},{"year":2024,"count":1195}]},
+    {"code":"0504116006","name":"Cabangrayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1583},{"year":2020,"count":1522},{"year":2024,"count":1430}]},
+    {"code":"0504116007","name":"Calongongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1120},{"year":2020,"count":1057},{"year":2024,"count":1019}]},
+    {"code":"0504116008","name":"Casabangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1194},{"year":2020,"count":1258},{"year":2024,"count":1299}]},
+    {"code":"0504116009","name":"Guindawahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1939},{"year":2020,"count":2158},{"year":2024,"count":2197}]},
+    {"code":"0504116010","name":"Labigan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":750},{"year":2020,"count":724},{"year":2024,"count":825}]},
+    {"code":"0504116011","name":"Lampuyang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":764},{"year":2020,"count":834},{"year":2024,"count":846}]},
+    {"code":"0504116012","name":"Mabuhay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":618},{"year":2020,"count":590},{"year":2024,"count":582}]},
+    {"code":"0504116014","name":"Palho","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1058},{"year":2020,"count":1159},{"year":2024,"count":1031}]},
+    {"code":"0504116015","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3244},{"year":2020,"count":3335},{"year":2024,"count":3409}]},
+    {"code":"0504116016","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1401},{"year":2020,"count":1505},{"year":2024,"count":1428}]},
+    {"code":"0504116017","name":"Tanque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1668},{"year":2020,"count":1611},{"year":2024,"count":1446}]},
+    {"code":"0504116018","name":"Tubigan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1014},{"year":2020,"count":950},{"year":2024,"count":1047}]},
+    {"code":"0504116019","name":"Tubog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1189},{"year":2020,"count":1064},{"year":2024,"count":1008}]}
+  ]
+}

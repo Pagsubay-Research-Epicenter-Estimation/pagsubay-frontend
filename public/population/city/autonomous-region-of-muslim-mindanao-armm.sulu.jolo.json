@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0906602000",
+  "name": "Jolo",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "status": "Capital",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2024,"count":152067}],
+  "parents": [{"code":"0906600000","name":"Sulu"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0906602001","name":"Alat","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":11916}]},
+    {"code":"0906602002","name":"Asturias","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":27000}]},
+    {"code":"0906602003","name":"Bus-bus","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":39070}]},
+    {"code":"0906602004","name":"Chinese Pier","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":8733}]},
+    {"code":"0906602007","name":"San Raymundo","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":28035}]},
+    {"code":"0906602008","name":"Takut-takut","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":8500}]},
+    {"code":"0906602009","name":"Tulay","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":15259}]},
+    {"code":"0906602010","name":"Walled City","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":13554}]}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804608000",
+  "name": "City of Canlaon",
+  "level": "City",
+  "cityClass": "CC",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":62785}],
+  "parents": [{"code":"1804600000","name":"Negros Oriental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804608001","name":"Bayog","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2996}]},
+    {"code":"1804608002","name":"Binalbagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3039}]},
+    {"code":"1804608003","name":"Bucalan","level":"Bgy","urbanRural":"Rural","oldName":"East Budsalan","population":[{"year":2024,"count":3324}]},
+    {"code":"1804608004","name":"Linothangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4426}]},
+    {"code":"1804608005","name":"Lumapao","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3605}]},
+    {"code":"1804608006","name":"Malaiba","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5054}]},
+    {"code":"1804608007","name":"Masulog","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":6081}]},
+    {"code":"1804608008","name":"Panubigan","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":8456}]},
+    {"code":"1804608009","name":"Mabigo","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":13183}]},
+    {"code":"1804608010","name":"Pula","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5851}]},
+    {"code":"1804608011","name":"Budlasan","level":"Bgy","urbanRural":"Rural","oldName":"West Budlasan","population":[{"year":2024,"count":4649}]},
+    {"code":"1804608012","name":"Ninoy Aquino","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2121}]}
+  ]
+}

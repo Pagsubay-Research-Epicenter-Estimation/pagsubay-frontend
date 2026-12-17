@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0307705000",
+  "name": "Dingalan",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":25482},{"year":2020,"count":27878},{"year":2024,"count":29286}],
+  "parents": [{"code":"0307700000","name":"Aurora"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0307705001","name":"Aplaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1802},{"year":2020,"count":2148},{"year":2024,"count":2206}]},
+    {"code":"0307705002","name":"Butas Na Bato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":909},{"year":2020,"count":996},{"year":2024,"count":978}]},
+    {"code":"0307705003","name":"Cabog","level":"Bgy","urbanRural":"Rural","oldName":"Matawe","population":[{"year":2015,"count":3356},{"year":2020,"count":3502},{"year":2024,"count":3822}]},
+    {"code":"0307705004","name":"Caragsacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2992},{"year":2020,"count":3502},{"year":2024,"count":3688}]},
+    {"code":"0307705005","name":"Davildavilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1036},{"year":2020,"count":1064},{"year":2024,"count":1105}]},
+    {"code":"0307705006","name":"Dikapanikian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":404},{"year":2020,"count":414},{"year":2024,"count":453}]},
+    {"code":"0307705007","name":"Ibona","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3624},{"year":2020,"count":3814},{"year":2024,"count":3905}]},
+    {"code":"0307705009","name":"Paltic","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5075},{"year":2020,"count":5754},{"year":2024,"count":6049}]},
+    {"code":"0307705010","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1084},{"year":2020,"count":1092},{"year":2024,"count":1065}]},
+    {"code":"0307705011","name":"Tanawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":820},{"year":2020,"count":1039},{"year":2024,"count":1238}]},
+    {"code":"0307705013","name":"Umiray","level":"Bgy","urbanRural":"Rural","oldName":"Malamig","population":[{"year":2015,"count":4380},{"year":2020,"count":4553},{"year":2024,"count":4777}]}
+  ]
+}

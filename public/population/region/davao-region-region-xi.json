@@ -1,0 +1,17 @@
+{
+  "edition": "Q3_2026",
+  "code": "1100000000",
+  "name": "Region XI (Davao Region)",
+  "level": "Reg",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":4893318},{"year":2020,"count":5243536},{"year":2024,"count":5389422}],
+  "parents": [],
+  "places": [
+    {"code":"1102300000","name":"Davao del Norte","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":1016332},{"year":2020,"count":1125057},{"year":2024,"count":1143931}]},
+    {"code":"1102400000","name":"Davao del Sur","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":632588,"remark":"excluding CITY OF DAVAO"},{"year":2020,"count":680481,"remark":"excluding CITY OF DAVAO"},{"year":2024,"count":705129}]},
+    {"code":"1102500000","name":"Davao Oriental","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":558958},{"year":2020,"count":576343},{"year":2024,"count":590042}]},
+    {"code":"1108200000","name":"Davao de Oro","level":"Prov","incomeClass":"1st","oldName":"Compostela Valley","population":[{"year":2015,"count":736107},{"year":2020,"count":767547},{"year":2024,"count":783775}]},
+    {"code":"1108600000","name":"Davao Occidental","level":"Prov","incomeClass":"2nd","population":[{"year":2015,"count":316342},{"year":2020,"count":317159},{"year":2024,"count":317598}]},
+    {"code":"1130700000","name":"City of Davao","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":1632991},{"year":2020,"count":1776949},{"year":2024,"count":1848947}]}
+  ]
+}

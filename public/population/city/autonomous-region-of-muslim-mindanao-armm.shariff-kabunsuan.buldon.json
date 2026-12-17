@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908702000",
+  "name": "Buldon",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":35282},{"year":2020,"count":39684},{"year":2024,"count":45676}],
+  "parents": [{"code":"1908700000","name":"Maguindanao del Norte"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908702001","name":"Ampuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1099},{"year":2020,"count":1228},{"year":2024,"count":1350}]},
+    {"code":"1908702002","name":"Aratuc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1079},{"year":2020,"count":1258},{"year":2024,"count":1582}]},
+    {"code":"1908702003","name":"Cabayuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2314},{"year":2020,"count":2557},{"year":2024,"count":3293}]},
+    {"code":"1908702004","name":"Calaan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3998},{"year":2020,"count":5009},{"year":2024,"count":5559}]},
+    {"code":"1908702005","name":"Dinganen","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3966},{"year":2020,"count":4546},{"year":2024,"count":5487}]},
+    {"code":"1908702006","name":"Edcor","level":"Bgy","urbanRural":"Rural","oldName":"Gallego Edcor","population":[{"year":2015,"count":2555},{"year":2020,"count":2885},{"year":2024,"count":2954}]},
+    {"code":"1908702007","name":"Karim","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3803},{"year":2020,"count":3813},{"year":2024,"count":4770}]},
+    {"code":"1908702008","name":"Kulimpang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2277},{"year":2020,"count":2410},{"year":2024,"count":2576}]},
+    {"code":"1908702009","name":"Mataya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2925},{"year":2020,"count":3291},{"year":2024,"count":3725}]},
+    {"code":"1908702010","name":"Minabay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2134},{"year":2020,"count":2379},{"year":2024,"count":2718}]},
+    {"code":"1908702011","name":"Nuyo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2279},{"year":2020,"count":2947},{"year":2024,"count":3552}]},
+    {"code":"1908702012","name":"Oring","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1819},{"year":2020,"count":2098},{"year":2024,"count":2333}]},
+    {"code":"1908702013","name":"Pantawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1782},{"year":2020,"count":1826},{"year":2024,"count":1837}]},
+    {"code":"1908702014","name":"Piers","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1278},{"year":2020,"count":1425},{"year":2024,"count":1694}]},
+    {"code":"1908702015","name":"Rumidas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1974},{"year":2020,"count":2012},{"year":2024,"count":2246}]}
+  ]
+}

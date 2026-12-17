@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1206500000",
+  "name": "Sultan Kudarat",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":812095},{"year":2020,"count":854052},{"year":2024,"count":863651}],
+  "parents": [{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1206501000","name":"Bagumbayan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":67061},{"year":2020,"count":68947},{"year":2024,"count":69830}]},
+    {"code":"1206502000","name":"Columbio","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":33258},{"year":2020,"count":33527},{"year":2024,"count":33337}]},
+    {"code":"1206503000","name":"Esperanza","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":66095},{"year":2020,"count":74696},{"year":2024,"count":73822}]},
+    {"code":"1206504000","name":"Isulan","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":90682},{"year":2020,"count":97490},{"year":2024,"count":101455}]},
+    {"code":"1206505000","name":"Kalamansig","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":49059},{"year":2020,"count":50900},{"year":2024,"count":52257}]},
+    {"code":"1206506000","name":"Lebak","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":88868},{"year":2020,"count":91344},{"year":2024,"count":93312}]},
+    {"code":"1206507000","name":"Lutayan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":63029},{"year":2020,"count":65644},{"year":2024,"count":65425}]},
+    {"code":"1206508000","name":"Lambayong","level":"Mun","incomeClass":"1st","oldName":"Mariano Marcos","population":[{"year":2015,"count":77013},{"year":2020,"count":79739},{"year":2024,"count":81288}]},
+    {"code":"1206509000","name":"Palimbang","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":90424},{"year":2020,"count":92828},{"year":2024,"count":83633}]},
+    {"code":"1206510000","name":"President Quirino","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":41408},{"year":2020,"count":42244},{"year":2024,"count":44344}]},
+    {"code":"1206511000","name":"City of Tacurong","level":"City","cityClass":"CC","incomeClass":"3rd","population":[{"year":2015,"count":98316},{"year":2020,"count":109319},{"year":2024,"count":116945}]},
+    {"code":"1206512000","name":"Sen. Ninoy Aquino","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":46882},{"year":2020,"count":47374},{"year":2024,"count":48003}]}
+  ]
+}

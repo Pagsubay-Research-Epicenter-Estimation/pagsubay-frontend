@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1402710000",
+  "name": "Tinoc",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":16559},{"year":2020,"count":18475},{"year":2024,"count":18749}],
+  "parents": [{"code":"1402700000","name":"Ifugao"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1402710001","name":"Ahin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1543},{"year":2020,"count":1940},{"year":2024,"count":2331}]},
+    {"code":"1402710002","name":"Ap-apid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1153},{"year":2020,"count":1240},{"year":2024,"count":1168}]},
+    {"code":"1402710003","name":"Binablayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1562},{"year":2020,"count":1541},{"year":2024,"count":1546}]},
+    {"code":"1402710004","name":"Danggo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1085},{"year":2020,"count":1134},{"year":2024,"count":1073}]},
+    {"code":"1402710005","name":"Eheb","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":712},{"year":2020,"count":744},{"year":2024,"count":744}]},
+    {"code":"1402710006","name":"Gumhang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1399},{"year":2020,"count":1360},{"year":2024,"count":1310}]},
+    {"code":"1402710007","name":"Impugong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1542},{"year":2020,"count":1905},{"year":2024,"count":1715}]},
+    {"code":"1402710008","name":"Luhong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1358},{"year":2020,"count":1478},{"year":2024,"count":1411}]},
+    {"code":"1402710009","name":"Tinoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2609},{"year":2020,"count":3105},{"year":2024,"count":3252}]},
+    {"code":"1402710010","name":"Tukucan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1629},{"year":2020,"count":1710},{"year":2024,"count":1784}]},
+    {"code":"1402710011","name":"Tulludan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":960},{"year":2020,"count":1135},{"year":2024,"count":1209}]},
+    {"code":"1402710012","name":"Wangwang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1007},{"year":2020,"count":1183},{"year":2024,"count":1206}]}
+  ]
+}

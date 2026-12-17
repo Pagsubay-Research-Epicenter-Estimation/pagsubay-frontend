@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "1000000000",
+  "name": "Region X (Northern Mindanao)",
+  "level": "Reg",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":4689302},{"year":2020,"count":5022768},{"year":2024,"count":5178326}],
+  "parents": [],
+  "places": [
+    {"code":"1001300000","name":"Bukidnon","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":1415226},{"year":2020,"count":1541308},{"year":2024,"count":1601902}]},
+    {"code":"1001800000","name":"Camiguin","level":"Prov","incomeClass":"3rd","population":[{"year":2015,"count":88478},{"year":2020,"count":92808},{"year":2024,"count":94892}]},
+    {"code":"1003500000","name":"Lanao del Norte","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":676395,"remark":"excluding CITY OF ILIGAN"},{"year":2020,"count":722902,"remark":"excluding CITY OF ILIGAN"},{"year":2024,"count":761725}]},
+    {"code":"1004200000","name":"Misamis Occidental","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":602126},{"year":2020,"count":617333},{"year":2024,"count":621993}]},
+    {"code":"1004300000","name":"Misamis Oriental","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":888509,"remark":"excluding CITY OF CAGAYAN DE ORO"},{"year":2020,"count":956900,"remark":"excluding CITY OF CAGAYAN DE ORO"},{"year":2024,"count":988065}]},
+    {"code":"1030500000","name":"City of Cagayan De Oro","level":"City","cityClass":"HUC","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":675950},{"year":2020,"count":728402},{"year":2024,"count":741617}]},
+    {"code":"1030900000","name":"City of Iligan","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":342618},{"year":2020,"count":363115},{"year":2024,"count":368132}]}
+  ]
+}

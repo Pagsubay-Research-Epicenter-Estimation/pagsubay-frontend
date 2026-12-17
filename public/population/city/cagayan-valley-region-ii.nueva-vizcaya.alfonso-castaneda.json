@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "0205015000",
+  "name": "Alfonso Castaneda",
+  "level": "Mun",
+  "incomeClass": "2nd*",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":7940},{"year":2020,"count":8539},{"year":2024,"count":8933}],
+  "parents": [{"code":"0205000000","name":"Nueva Vizcaya"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0205015001","name":"Abuyo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1521},{"year":2020,"count":1440},{"year":2024,"count":1603}]},
+    {"code":"0205015002","name":"Galintuja","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":770},{"year":2020,"count":925},{"year":2024,"count":952}]},
+    {"code":"0205015003","name":"Cawayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":415},{"year":2020,"count":393},{"year":2024,"count":447}]},
+    {"code":"0205015004","name":"Lipuga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":410},{"year":2020,"count":469},{"year":2024,"count":528}]},
+    {"code":"0205015005","name":"Lublub","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3634},{"year":2020,"count":3980},{"year":2024,"count":4020}]},
+    {"code":"0205015006","name":"Pelaway","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1190},{"year":2020,"count":1332},{"year":2024,"count":1383}]}
+  ]
+}

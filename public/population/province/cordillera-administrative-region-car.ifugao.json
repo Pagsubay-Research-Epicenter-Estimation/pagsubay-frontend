@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1402700000",
+  "name": "Ifugao",
+  "level": "Prov",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":202802},{"year":2020,"count":207498},{"year":2024,"count":208668}],
+  "parents": [{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1402701000","name":"Banaue","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":21837},{"year":2020,"count":20652},{"year":2024,"count":20143}]},
+    {"code":"1402702000","name":"Hungduan","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":9400},{"year":2020,"count":8866},{"year":2024,"count":8970}]},
+    {"code":"1402703000","name":"Kiangan","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":17048},{"year":2020,"count":17691},{"year":2024,"count":17849}]},
+    {"code":"1402704000","name":"Lagawe","level":"Mun","incomeClass":"3rd","status":"Capital","population":[{"year":2015,"count":19333},{"year":2020,"count":18876},{"year":2024,"count":19124}]},
+    {"code":"1402705000","name":"Lamut","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":25279},{"year":2020,"count":26235},{"year":2024,"count":26520}]},
+    {"code":"1402706000","name":"Mayoyao","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":17331},{"year":2020,"count":15621},{"year":2024,"count":15525}]},
+    {"code":"1402707000","name":"Alfonso Lista","level":"Mun","incomeClass":"1st","oldName":"Potia","population":[{"year":2015,"count":32119},{"year":2020,"count":34061},{"year":2024,"count":34810}]},
+    {"code":"1402708000","name":"Aguinaldo","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":19408},{"year":2020,"count":21128},{"year":2024,"count":20924}]},
+    {"code":"1402709000","name":"Hingyon","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":9227},{"year":2020,"count":9930},{"year":2024,"count":9966}]},
+    {"code":"1402710000","name":"Tinoc","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":16559},{"year":2020,"count":18475},{"year":2024,"count":18749}]},
+    {"code":"1402711000","name":"Asipulo","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":15261},{"year":2020,"count":15963},{"year":2024,"count":16088}]}
+  ]
+}

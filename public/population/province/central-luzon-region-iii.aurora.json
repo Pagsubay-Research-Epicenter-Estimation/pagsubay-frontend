@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "0307700000",
+  "name": "Aurora",
+  "level": "Prov",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":214336},{"year":2020,"count":235750},{"year":2024,"count":240824}],
+  "parents": [{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0307701000","name":"Baler","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":39562},{"year":2020,"count":43785},{"year":2024,"count":44684}]},
+    {"code":"0307702000","name":"Casiguran","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":24313},{"year":2020,"count":26564},{"year":2024,"count":26855}]},
+    {"code":"0307703000","name":"Dilasag","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":15835},{"year":2020,"count":17102},{"year":2024,"count":17536}]},
+    {"code":"0307704000","name":"Dinalungan","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":11322},{"year":2020,"count":12508},{"year":2024,"count":12552}]},
+    {"code":"0307705000","name":"Dingalan","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":25482},{"year":2020,"count":27878},{"year":2024,"count":29286}]},
+    {"code":"0307706000","name":"Dipaculao","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":29736},{"year":2020,"count":33131},{"year":2024,"count":33597}]},
+    {"code":"0307707000","name":"Maria Aurora","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":40734},{"year":2020,"count":44958},{"year":2024,"count":45972}]},
+    {"code":"0307708000","name":"San Luis","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":27352},{"year":2020,"count":29824},{"year":2024,"count":30342}]}
+  ]
+}

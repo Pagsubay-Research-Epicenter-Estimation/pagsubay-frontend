@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600209000",
+  "name": "Nasipit",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":41957},{"year":2020,"count":44822},{"year":2024,"count":46382}],
+  "parents": [{"code":"1600200000","name":"Agusan del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1600209001","name":"Aclan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2354},{"year":2020,"count":2553},{"year":2024,"count":2677}]},
+    {"code":"1600209002","name":"Amontay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1840},{"year":2020,"count":1920},{"year":2024,"count":1993}]},
+    {"code":"1600209004","name":"Ata-atahon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1820},{"year":2020,"count":2047},{"year":2024,"count":2276}]},
+    {"code":"1600209005","name":"Camagong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5204},{"year":2020,"count":5634},{"year":2024,"count":5995}]},
+    {"code":"1600209006","name":"Cubi-cubi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1338},{"year":2020,"count":1682},{"year":2024,"count":1730}]},
+    {"code":"1600209007","name":"Culit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3039},{"year":2020,"count":3429},{"year":2024,"count":3739}]},
+    {"code":"1600209008","name":"Jaguimitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1647},{"year":2020,"count":1585},{"year":2024,"count":1533}]},
+    {"code":"1600209009","name":"Kinabjangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3714},{"year":2020,"count":3817},{"year":2024,"count":3910}]},
+    {"code":"1600209010","name":"Barangay 1","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1108},{"year":2020,"count":1225},{"year":2024,"count":1254}]},
+    {"code":"1600209011","name":"Barangay 2","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1197},{"year":2020,"count":1050},{"year":2024,"count":1132}]},
+    {"code":"1600209012","name":"Barangay 3","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":841},{"year":2020,"count":994},{"year":2024,"count":1005}]},
+    {"code":"1600209013","name":"Barangay 4","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":731},{"year":2020,"count":711},{"year":2024,"count":694}]},
+    {"code":"1600209014","name":"Barangay 5","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1270},{"year":2020,"count":1467},{"year":2024,"count":1451}]},
+    {"code":"1600209015","name":"Barangay 6","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1319},{"year":2020,"count":1240},{"year":2024,"count":1175}]},
+    {"code":"1600209016","name":"Barangay 7","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1976},{"year":2020,"count":2049},{"year":2024,"count":2115}]},
+    {"code":"1600209017","name":"Punta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3685},{"year":2020,"count":3902},{"year":2024,"count":3964}]},
+    {"code":"1600209018","name":"Santa Ana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2307},{"year":2020,"count":2810},{"year":2024,"count":3016}]},
+    {"code":"1600209019","name":"Talisay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3729},{"year":2020,"count":3911},{"year":2024,"count":3963}]},
+    {"code":"1600209020","name":"Triangulo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2838},{"year":2020,"count":2796},{"year":2024,"count":2760}]}
+  ]
+}

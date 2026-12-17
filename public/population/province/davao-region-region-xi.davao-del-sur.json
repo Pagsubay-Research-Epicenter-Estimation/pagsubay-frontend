@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102400000",
+  "name": "Davao del Sur",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":632588,"remark":"excluding CITY OF DAVAO"},{"year":2020,"count":680481,"remark":"excluding CITY OF DAVAO"},{"year":2024,"count":705129}],
+  "parents": [{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "note": "Davao Occidental was created from Davao del Sur's southern towns in 2013. PSA's figures leave it out; the map's outline still includes it. Doesn't count City of Davao: PSA counts highly urbanized cities on their own.",
+  "places": [
+    {"code":"1102401000","name":"Bansalan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":60440},{"year":2020,"count":62737},{"year":2024,"count":64816}]},
+    {"code":"1102403000","name":"City of Digos","level":"City","cityClass":"CC","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":169393},{"year":2020,"count":188376},{"year":2024,"count":192063}]},
+    {"code":"1102404000","name":"Hagonoy","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":53309},{"year":2020,"count":56919},{"year":2024,"count":58689}]},
+    {"code":"1102406000","name":"Kiblawan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":48897},{"year":2020,"count":49381},{"year":2024,"count":53757}]},
+    {"code":"1102407000","name":"Magsaysay","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":53876},{"year":2020,"count":56263},{"year":2024,"count":57936}]},
+    {"code":"1102408000","name":"Malalag","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":38731},{"year":2020,"count":40158},{"year":2024,"count":40280}]},
+    {"code":"1102410000","name":"Matanao","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":56755},{"year":2020,"count":60493},{"year":2024,"count":62773}]},
+    {"code":"1102411000","name":"Padada","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":26587},{"year":2020,"count":29878},{"year":2024,"count":29888}]},
+    {"code":"1102412000","name":"Santa Cruz","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":90987},{"year":2020,"count":101125},{"year":2024,"count":104793}]},
+    {"code":"1102414000","name":"Sulop","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":33613},{"year":2020,"count":35151},{"year":2024,"count":40134}]}
+  ]
+}

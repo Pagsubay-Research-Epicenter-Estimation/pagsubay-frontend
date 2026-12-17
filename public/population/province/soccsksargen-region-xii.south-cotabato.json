@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1206300000",
+  "name": "South Cotabato",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":915289,"remark":"excluding CITY OF GENERAL SANTOS"},{"year":2020,"count":975476,"remark":"excluding CITY OF GENERAL SANTOS"},{"year":2024,"count":1010009}],
+  "parents": [{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "note": "Doesn't count City of General Santos: PSA counts highly urbanized cities on their own.",
+  "places": [
+    {"code":"1206302000","name":"Banga","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":83989},{"year":2020,"count":89164},{"year":2024,"count":91536}]},
+    {"code":"1206306000","name":"City of Koronadal","level":"City","cityClass":"CC","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":174942},{"year":2020,"count":195398},{"year":2024,"count":201844}]},
+    {"code":"1206311000","name":"Norala","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":46642},{"year":2020,"count":46682},{"year":2024,"count":48499}]},
+    {"code":"1206312000","name":"Polomolok","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":152589},{"year":2020,"count":172605},{"year":2024,"count":176671}]},
+    {"code":"1206313000","name":"Surallah","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":84539},{"year":2020,"count":89340},{"year":2024,"count":91412}]},
+    {"code":"1206314000","name":"Tampakan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":39525},{"year":2020,"count":41018},{"year":2024,"count":42304}]},
+    {"code":"1206315000","name":"Tantangan","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":43245},{"year":2020,"count":45744},{"year":2024,"count":48570}]},
+    {"code":"1206316000","name":"T'Boli","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":91453},{"year":2020,"count":101049},{"year":2024,"count":105296}]},
+    {"code":"1206317000","name":"Tupi","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":69976},{"year":2020,"count":73459},{"year":2024,"count":78599}]},
+    {"code":"1206318000","name":"Santo Niño","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":40947},{"year":2020,"count":39796},{"year":2024,"count":41026}]},
+    {"code":"1206319000","name":"Lake Sebu","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":87442},{"year":2020,"count":81221},{"year":2024,"count":84252}]}
+  ]
+}

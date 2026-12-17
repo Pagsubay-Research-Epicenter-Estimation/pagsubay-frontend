@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0203134000",
+  "name": "Santa Maria",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":25382},{"year":2020,"count":25758},{"year":2024,"count":25919}],
+  "parents": [{"code":"0203100000","name":"Isabela"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0203134001","name":"Bangad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2760},{"year":2020,"count":2932},{"year":2024,"count":2967}]},
+    {"code":"0203134002","name":"Buenavista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":784},{"year":2020,"count":853},{"year":2024,"count":857}]},
+    {"code":"0203134003","name":"Calamagui North","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1443},{"year":2020,"count":1629},{"year":2024,"count":1640}]},
+    {"code":"0203134004","name":"Calamagui East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":934},{"year":2020,"count":1033},{"year":2024,"count":1062}]},
+    {"code":"0203134005","name":"Calamagui West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":935},{"year":2020,"count":926},{"year":2024,"count":912}]},
+    {"code":"0203134007","name":"Divisoria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":963},{"year":2020,"count":963},{"year":2024,"count":964}]},
+    {"code":"0203134008","name":"Lingaling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1108},{"year":2020,"count":1140},{"year":2024,"count":1210}]},
+    {"code":"0203134009","name":"Mozzozzin Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1721},{"year":2020,"count":1925},{"year":2024,"count":1937}]},
+    {"code":"0203134010","name":"Mozzozzin North","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1201},{"year":2020,"count":1058},{"year":2024,"count":1011}]},
+    {"code":"0203134011","name":"Naganacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2018},{"year":2020,"count":1758},{"year":2024,"count":1664}]},
+    {"code":"0203134012","name":"Poblacion 1","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1586},{"year":2020,"count":1576},{"year":2024,"count":1532}]},
+    {"code":"0203134013","name":"Poblacion 2","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":598},{"year":2020,"count":550},{"year":2024,"count":525}]},
+    {"code":"0203134014","name":"Poblacion 3","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2144},{"year":2020,"count":2187},{"year":2024,"count":2203}]},
+    {"code":"0203134015","name":"Quinagabian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1262},{"year":2020,"count":1179},{"year":2024,"count":1177}]},
+    {"code":"0203134016","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1371},{"year":2020,"count":1507},{"year":2024,"count":1541}]},
+    {"code":"0203134017","name":"San Isidro East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1160},{"year":2020,"count":1163},{"year":2024,"count":1166}]},
+    {"code":"0203134018","name":"San Isidro West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1072},{"year":2020,"count":1035},{"year":2024,"count":1155}]},
+    {"code":"0203134019","name":"San Rafael West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":763},{"year":2020,"count":793},{"year":2024,"count":807}]},
+    {"code":"0203134020","name":"San Rafael East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":623},{"year":2020,"count":623},{"year":2024,"count":634}]},
+    {"code":"0203134021","name":"Villabuena","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":936},{"year":2020,"count":928},{"year":2024,"count":955}]}
+  ]
+}

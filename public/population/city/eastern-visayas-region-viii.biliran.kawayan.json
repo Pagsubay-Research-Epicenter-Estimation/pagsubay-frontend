@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0807806000",
+  "name": "Kawayan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":20291},{"year":2020,"count":20455},{"year":2024,"count":21422}],
+  "parents": [{"code":"0807800000","name":"Biliran"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0807806001","name":"Baganito","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":536},{"year":2020,"count":520},{"year":2024,"count":547}]},
+    {"code":"0807806002","name":"Balacson","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":868},{"year":2020,"count":888},{"year":2024,"count":1008}]},
+    {"code":"0807806003","name":"Bilwang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":663},{"year":2020,"count":694},{"year":2024,"count":745}]},
+    {"code":"0807806004","name":"Bulalacao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":842},{"year":2020,"count":864},{"year":2024,"count":974}]},
+    {"code":"0807806005","name":"Burabod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":615},{"year":2020,"count":627},{"year":2024,"count":662}]},
+    {"code":"0807806006","name":"Inasuyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1129},{"year":2020,"count":1162},{"year":2024,"count":1145}]},
+    {"code":"0807806007","name":"Kansanok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":688},{"year":2020,"count":683},{"year":2024,"count":743}]},
+    {"code":"0807806008","name":"Mada-o","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1132},{"year":2020,"count":1129},{"year":2024,"count":1165}]},
+    {"code":"0807806009","name":"Mapuyo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1731},{"year":2020,"count":1802},{"year":2024,"count":1863}]},
+    {"code":"0807806010","name":"Masagaosao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":787},{"year":2020,"count":793},{"year":2024,"count":869}]},
+    {"code":"0807806011","name":"Masagongsong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":526},{"year":2020,"count":524},{"year":2024,"count":572}]},
+    {"code":"0807806012","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1206},{"year":2020,"count":1154},{"year":2024,"count":1160}]},
+    {"code":"0807806013","name":"Tabunan North","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":177},{"year":2020,"count":184},{"year":2024,"count":204}]},
+    {"code":"0807806014","name":"Tubig Guinoo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":785},{"year":2020,"count":825},{"year":2024,"count":832}]},
+    {"code":"0807806015","name":"Tucdao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1917},{"year":2020,"count":1802},{"year":2024,"count":1810}]},
+    {"code":"0807806016","name":"Ungale","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2240},{"year":2020,"count":2230},{"year":2024,"count":2281}]},
+    {"code":"0807806017","name":"Balite","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1019},{"year":2020,"count":1110},{"year":2024,"count":1089}]},
+    {"code":"0807806018","name":"Buyo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":937},{"year":2020,"count":1022},{"year":2024,"count":1078}]},
+    {"code":"0807806019","name":"Villa Cornejo","level":"Bgy","urbanRural":"Rural","oldName":"Looc","population":[{"year":2015,"count":1132},{"year":2020,"count":1098},{"year":2024,"count":1227}]},
+    {"code":"0807806020","name":"San Lorenzo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1361},{"year":2020,"count":1344},{"year":2024,"count":1448}]}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606710000",
+  "name": "General Luna",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":16771},{"year":2020,"count":22853},{"year":2024,"count":25208}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606710001","name":"Anajawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":428},{"year":2020,"count":477},{"year":2024,"count":513}]},
+    {"code":"1606710002","name":"Cabitoonan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":381},{"year":2020,"count":490},{"year":2024,"count":548}]},
+    {"code":"1606710003","name":"Catangnan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1130},{"year":2020,"count":1854},{"year":2024,"count":2328}]},
+    {"code":"1606710004","name":"Consuelo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1598},{"year":2020,"count":2086},{"year":2024,"count":2411}]},
+    {"code":"1606710005","name":"Corazon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":412},{"year":2020,"count":473},{"year":2024,"count":575}]},
+    {"code":"1606710006","name":"Daku","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":335},{"year":2020,"count":507},{"year":2024,"count":604}]},
+    {"code":"1606710007","name":"Poblacion I","level":"Bgy","urbanRural":"Urban","oldName":"Purok I","population":[{"year":2015,"count":1792},{"year":2020,"count":2471},{"year":2024,"count":2557}]},
+    {"code":"1606710008","name":"Poblacion II","level":"Bgy","urbanRural":"Rural","oldName":"Purok II","population":[{"year":2015,"count":958},{"year":2020,"count":793},{"year":2024,"count":1223}]},
+    {"code":"1606710009","name":"Poblacion III","level":"Bgy","urbanRural":"Urban","oldName":"Purok III","population":[{"year":2015,"count":877},{"year":2020,"count":1087},{"year":2024,"count":1090}]},
+    {"code":"1606710010","name":"Poblacion IV","level":"Bgy","urbanRural":"Rural","oldName":"Purok IV","population":[{"year":2015,"count":725},{"year":2020,"count":790},{"year":2024,"count":547}]},
+    {"code":"1606710011","name":"Poblacion V","level":"Bgy","urbanRural":"Urban","oldName":"Purok V","population":[{"year":2015,"count":2128},{"year":2020,"count":3827},{"year":2024,"count":4135}]},
+    {"code":"1606710012","name":"La Januza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":320},{"year":2020,"count":371},{"year":2024,"count":321}]},
+    {"code":"1606710013","name":"Libertad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":946},{"year":2020,"count":1174},{"year":2024,"count":1298}]},
+    {"code":"1606710014","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":651},{"year":2020,"count":737},{"year":2024,"count":773}]},
+    {"code":"1606710015","name":"Malinao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":975},{"year":2020,"count":1606},{"year":2024,"count":1988}]},
+    {"code":"1606710017","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":661},{"year":2020,"count":842},{"year":2024,"count":960}]},
+    {"code":"1606710018","name":"Santa Fe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1024},{"year":2020,"count":1512},{"year":2024,"count":1613}]},
+    {"code":"1606710019","name":"Suyangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":868},{"year":2020,"count":923},{"year":2024,"count":783}]},
+    {"code":"1606710020","name":"Tawin-tawin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":562},{"year":2020,"count":833},{"year":2024,"count":941}]}
+  ]
+}

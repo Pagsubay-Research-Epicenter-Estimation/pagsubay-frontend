@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701227000",
+  "name": "Lila",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":12257},{"year":2020,"count":12240},{"year":2024,"count":11450}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701227001","name":"Banban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":967},{"year":2020,"count":983},{"year":2024,"count":967}]},
+    {"code":"0701227002","name":"Bonkokan Ilaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":660},{"year":2020,"count":631},{"year":2024,"count":596}]},
+    {"code":"0701227003","name":"Bonkokan Ubos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":788},{"year":2020,"count":866},{"year":2024,"count":808}]},
+    {"code":"0701227004","name":"Calvario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":959},{"year":2020,"count":974},{"year":2024,"count":881}]},
+    {"code":"0701227005","name":"Candulang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":384},{"year":2020,"count":399},{"year":2024,"count":425}]},
+    {"code":"0701227006","name":"Catugasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":408},{"year":2020,"count":396},{"year":2024,"count":388}]},
+    {"code":"0701227007","name":"Cayupo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":223},{"year":2020,"count":212},{"year":2024,"count":225}]},
+    {"code":"0701227008","name":"Cogon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":480},{"year":2020,"count":451},{"year":2024,"count":532}]},
+    {"code":"0701227009","name":"Jambawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":605},{"year":2020,"count":496},{"year":2024,"count":547}]},
+    {"code":"0701227010","name":"La Fortuna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":700},{"year":2020,"count":705},{"year":2024,"count":620}]},
+    {"code":"0701227011","name":"Lomanoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":591},{"year":2020,"count":633},{"year":2024,"count":539}]},
+    {"code":"0701227012","name":"Macalingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":568},{"year":2020,"count":590},{"year":2024,"count":580}]},
+    {"code":"0701227013","name":"Malinao East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":842},{"year":2020,"count":936},{"year":2024,"count":854}]},
+    {"code":"0701227014","name":"Malinao West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":230},{"year":2020,"count":175},{"year":2024,"count":139}]},
+    {"code":"0701227015","name":"Nagsulay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1070},{"year":2020,"count":1147},{"year":2024,"count":1056}]},
+    {"code":"0701227016","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1195},{"year":2020,"count":1146},{"year":2024,"count":1059}]},
+    {"code":"0701227017","name":"Taug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":642},{"year":2020,"count":694},{"year":2024,"count":643}]},
+    {"code":"0701227018","name":"Tiguis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":945},{"year":2020,"count":806},{"year":2024,"count":591}]}
+  ]
+}

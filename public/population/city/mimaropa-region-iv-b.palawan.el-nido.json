@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705312000",
+  "name": "El Nido",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "oldName": "Bacuit",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":41606},{"year":2020,"count":50494},{"year":2024,"count":51367}],
+  "parents": [{"code":"1705300000","name":"Palawan"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705312001","name":"Bagong Bayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1207},{"year":2020,"count":1362},{"year":2024,"count":1498}]},
+    {"code":"1705312002","name":"Buena Suerte Pob.","level":"Bgy","urbanRural":"Urban","oldName":"Barangay 2","population":[{"year":2015,"count":2643},{"year":2020,"count":2455},{"year":2024,"count":2426}]},
+    {"code":"1705312003","name":"Barotuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2279},{"year":2020,"count":2449},{"year":2024,"count":2664}]},
+    {"code":"1705312004","name":"Bebeladan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2171},{"year":2020,"count":2232},{"year":2024,"count":2141}]},
+    {"code":"1705312005","name":"Corong-corong Pob.","level":"Bgy","urbanRural":"Urban","oldName":"Barangay 4","population":[{"year":2015,"count":2804},{"year":2020,"count":3634},{"year":2024,"count":3532}]},
+    {"code":"1705312006","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1381},{"year":2020,"count":1698},{"year":2024,"count":1646}]},
+    {"code":"1705312007","name":"Manlag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2200},{"year":2020,"count":2825},{"year":2024,"count":2779}]},
+    {"code":"1705312008","name":"Masagana Pob.","level":"Bgy","urbanRural":"Urban","oldName":"Barangay 3","population":[{"year":2015,"count":1851},{"year":2020,"count":2262},{"year":2024,"count":2153}]},
+    {"code":"1705312009","name":"New Ibajay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3003},{"year":2020,"count":3510},{"year":2024,"count":3571}]},
+    {"code":"1705312010","name":"Pasadeña","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2001},{"year":2020,"count":3098},{"year":2024,"count":3104}]},
+    {"code":"1705312011","name":"Maligaya Pob.","level":"Bgy","urbanRural":"Urban","oldName":"Barangay 1","population":[{"year":2015,"count":1492},{"year":2020,"count":1431},{"year":2024,"count":1380}]},
+    {"code":"1705312012","name":"San Fernando","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2249},{"year":2020,"count":2543},{"year":2024,"count":2553}]},
+    {"code":"1705312013","name":"Sibaltan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1653},{"year":2020,"count":2007},{"year":2024,"count":2047}]},
+    {"code":"1705312014","name":"Teneguiban","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4449},{"year":2020,"count":5125},{"year":2024,"count":5304}]},
+    {"code":"1705312015","name":"Villa Libertad","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3289},{"year":2020,"count":5333},{"year":2024,"count":5380}]},
+    {"code":"1705312016","name":"Villa Paz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1118},{"year":2020,"count":1389},{"year":2024,"count":1419}]},
+    {"code":"1705312017","name":"Bucana","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4498},{"year":2020,"count":5706},{"year":2024,"count":6083}]},
+    {"code":"1705312018","name":"Aberawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1318},{"year":2020,"count":1435},{"year":2024,"count":1687}]}
+  ]
+}

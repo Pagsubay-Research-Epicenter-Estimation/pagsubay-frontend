@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1380700000",
+  "name": "City of Marikina",
+  "level": "City",
+  "cityClass": "HUC",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":450741},{"year":2020,"count":456059},{"year":2024,"count":471323}],
+  "parents": [{"code":"1300000000","name":"National Capital Region (NCR)"}],
+  "places": [
+    {"code":"1380700001","name":"Barangka","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":18504},{"year":2020,"count":16639},{"year":2024,"count":16144}]},
+    {"code":"1380700002","name":"Calumpang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":14857},{"year":2020,"count":15602},{"year":2024,"count":15914}]},
+    {"code":"1380700003","name":"Concepcion Uno","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":42564},{"year":2020,"count":44683},{"year":2024,"count":46629}]},
+    {"code":"1380700004","name":"Jesus De La Peña","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10175},{"year":2020,"count":10201},{"year":2024,"count":10224}]},
+    {"code":"1380700005","name":"Malanday","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":55442},{"year":2020,"count":53886},{"year":2024,"count":54134}]},
+    {"code":"1380700006","name":"Nangka","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":43828},{"year":2020,"count":43368},{"year":2024,"count":43661}]},
+    {"code":"1380700007","name":"Parang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":41661},{"year":2020,"count":40240},{"year":2024,"count":41259}]},
+    {"code":"1380700008","name":"San Roque","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":17945},{"year":2020,"count":16949},{"year":2024,"count":17268}]},
+    {"code":"1380700009","name":"Santa Elena","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":6928},{"year":2020,"count":7403},{"year":2024,"count":7599}]},
+    {"code":"1380700010","name":"Santo Niño","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":30759},{"year":2020,"count":28849},{"year":2024,"count":30271}]},
+    {"code":"1380700011","name":"Tañong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8270},{"year":2020,"count":8902},{"year":2024,"count":9415}]},
+    {"code":"1380700012","name":"Concepcion Dos","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":25637},{"year":2020,"count":24023},{"year":2024,"count":25268}]},
+    {"code":"1380700013","name":"Marikina Heights","level":"Bgy","urbanRural":"Urban","oldName":"Concepcion","population":[{"year":2015,"count":38795},{"year":2020,"count":42761},{"year":2024,"count":45968}]},
+    {"code":"1380700014","name":"Industrial Valley","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":15995},{"year":2020,"count":16461},{"year":2024,"count":16678}]},
+    {"code":"1380700015","name":"Fortune","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":36142},{"year":2020,"count":38624},{"year":2024,"count":40941}]},
+    {"code":"1380700016","name":"Tumana","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":43239},{"year":2020,"count":47468},{"year":2024,"count":49950}]}
+  ]
+}

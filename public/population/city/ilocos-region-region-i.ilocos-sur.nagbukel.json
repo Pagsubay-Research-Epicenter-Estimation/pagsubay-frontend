@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102913000",
+  "name": "Nagbukel",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":5259},{"year":2020,"count":5465},{"year":2024,"count":5370}],
+  "parents": [{"code":"0102900000","name":"Ilocos Sur"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102913001","name":"Balaweg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":558},{"year":2020,"count":610},{"year":2024,"count":592}]},
+    {"code":"0102913002","name":"Bandril","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":426},{"year":2020,"count":478},{"year":2024,"count":459}]},
+    {"code":"0102913003","name":"Bantugo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":688},{"year":2020,"count":691},{"year":2024,"count":659}]},
+    {"code":"0102913004","name":"Cadacad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":237},{"year":2020,"count":230},{"year":2024,"count":212}]},
+    {"code":"0102913005","name":"Casilagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":308},{"year":2020,"count":330},{"year":2024,"count":329}]},
+    {"code":"0102913006","name":"Cosocos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":187},{"year":2020,"count":217},{"year":2024,"count":234}]},
+    {"code":"0102913007","name":"Lapting","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":399},{"year":2020,"count":422},{"year":2024,"count":424}]},
+    {"code":"0102913008","name":"Mapisi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":367},{"year":2020,"count":362},{"year":2024,"count":346}]},
+    {"code":"0102913009","name":"Mission","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":385},{"year":2020,"count":419},{"year":2024,"count":453}]},
+    {"code":"0102913010","name":"Poblacion East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":517},{"year":2020,"count":517},{"year":2024,"count":504}]},
+    {"code":"0102913011","name":"Poblacion West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":546},{"year":2020,"count":578},{"year":2024,"count":562}]},
+    {"code":"0102913012","name":"Taleb","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":641},{"year":2020,"count":611},{"year":2024,"count":596}]}
+  ]
+}

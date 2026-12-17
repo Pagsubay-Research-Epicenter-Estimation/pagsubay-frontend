@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0500511000",
+  "name": "Manito",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":24707},{"year":2020,"count":26162},{"year":2024,"count":26425}],
+  "parents": [{"code":"0500500000","name":"Albay"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0500511001","name":"Balabagon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":507},{"year":2020,"count":545},{"year":2024,"count":735}]},
+    {"code":"0500511002","name":"Balasbas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1581},{"year":2020,"count":1748},{"year":2024,"count":1528}]},
+    {"code":"0500511003","name":"Bamban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1010},{"year":2020,"count":1069},{"year":2024,"count":1349}]},
+    {"code":"0500511004","name":"Buyo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4038},{"year":2020,"count":4088},{"year":2024,"count":4132}]},
+    {"code":"0500511005","name":"Cabacongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":945},{"year":2020,"count":966},{"year":2024,"count":1246}]},
+    {"code":"0500511006","name":"Cabit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1093},{"year":2020,"count":1190},{"year":2024,"count":1279}]},
+    {"code":"0500511007","name":"Cawayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1805},{"year":2020,"count":1867},{"year":2024,"count":1523}]},
+    {"code":"0500511008","name":"Cawit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1013},{"year":2020,"count":1139},{"year":2024,"count":613}]},
+    {"code":"0500511009","name":"Holugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1199},{"year":2020,"count":1249},{"year":2024,"count":1168}]},
+    {"code":"0500511010","name":"It-Ba","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3588},{"year":2020,"count":3737},{"year":2024,"count":3819}]},
+    {"code":"0500511011","name":"Malobago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":958},{"year":2020,"count":819},{"year":2024,"count":772}]},
+    {"code":"0500511012","name":"Manumbalay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":998},{"year":2020,"count":1046},{"year":2024,"count":1053}]},
+    {"code":"0500511013","name":"Nagotgot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2510},{"year":2020,"count":2625},{"year":2024,"count":2352}]},
+    {"code":"0500511015","name":"Pawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2297},{"year":2020,"count":2848},{"year":2024,"count":3595}]},
+    {"code":"0500511018","name":"Tinapian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1165},{"year":2020,"count":1226},{"year":2024,"count":1261}]}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1108605000",
+  "name": "Sarangani",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":24039},{"year":2020,"count":22515},{"year":2024,"count":22041}],
+  "parents": [{"code":"1108600000","name":"Davao Occidental"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1108605001","name":"Batuganding","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2200},{"year":2020,"count":2209},{"year":2024,"count":2217}]},
+    {"code":"1108605002","name":"Konel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2140},{"year":2020,"count":2142},{"year":2024,"count":2046}]},
+    {"code":"1108605003","name":"Lipol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2173},{"year":2020,"count":1625},{"year":2024,"count":1885}]},
+    {"code":"1108605004","name":"Mabila","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":5147},{"year":2020,"count":5253},{"year":2024,"count":5117}]},
+    {"code":"1108605005","name":"Patuco","level":"Bgy","urbanRural":"Rural","oldName":"Sarangani Norte","population":[{"year":2015,"count":2942},{"year":2020,"count":2781},{"year":2024,"count":2647}]},
+    {"code":"1108605006","name":"Laker","level":"Bgy","urbanRural":"Rural","oldName":"Sarangani Sur","population":[{"year":2015,"count":1797},{"year":2020,"count":1524},{"year":2024,"count":1422}]},
+    {"code":"1108605007","name":"Tinina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1861},{"year":2020,"count":1439},{"year":2024,"count":1310}]},
+    {"code":"1108605008","name":"Camahual","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1262},{"year":2020,"count":1205},{"year":2024,"count":1195}]},
+    {"code":"1108605009","name":"Camalig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1166},{"year":2020,"count":1160},{"year":2024,"count":1073}]},
+    {"code":"1108605010","name":"Gomtago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":797},{"year":2020,"count":895},{"year":2024,"count":1072}]},
+    {"code":"1108605011","name":"Tagen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1563},{"year":2020,"count":1397},{"year":2024,"count":1266}]},
+    {"code":"1108605012","name":"Tucal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":991},{"year":2020,"count":885},{"year":2024,"count":791}]}
+  ]
+}

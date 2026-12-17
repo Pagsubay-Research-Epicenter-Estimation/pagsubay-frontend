@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702216000",
+  "name": "Catmon",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":30471},{"year":2020,"count":33745},{"year":2024,"count":34608}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702216001","name":"Agsuwao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1008},{"year":2020,"count":1127},{"year":2024,"count":1157}]},
+    {"code":"0702216002","name":"Amancion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":207},{"year":2020,"count":191},{"year":2024,"count":208}]},
+    {"code":"0702216003","name":"Anapog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":324},{"year":2020,"count":281},{"year":2024,"count":279}]},
+    {"code":"0702216004","name":"Bactas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":867},{"year":2020,"count":967},{"year":2024,"count":988}]},
+    {"code":"0702216005","name":"Bongyas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":300},{"year":2020,"count":384},{"year":2024,"count":320}]},
+    {"code":"0702216006","name":"Basak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1286},{"year":2020,"count":1430},{"year":2024,"count":1448}]},
+    {"code":"0702216007","name":"Binongkalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1587},{"year":2020,"count":1814},{"year":2024,"count":1920}]},
+    {"code":"0702216008","name":"Cabungaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1413},{"year":2020,"count":1574},{"year":2024,"count":1526}]},
+    {"code":"0702216009","name":"Cambangkaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":758},{"year":2020,"count":888},{"year":2024,"count":910}]},
+    {"code":"0702216010","name":"Can-ibuang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":398},{"year":2020,"count":489},{"year":2024,"count":477}]},
+    {"code":"0702216011","name":"Catmondaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3086},{"year":2020,"count":3347},{"year":2024,"count":3532}]},
+    {"code":"0702216012","name":"Duyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":684},{"year":2020,"count":700},{"year":2024,"count":1478}]},
+    {"code":"0702216013","name":"Ginabucan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":809},{"year":2020,"count":941},{"year":2024,"count":978}]},
+    {"code":"0702216014","name":"Macaas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3394},{"year":2020,"count":3532},{"year":2024,"count":3783}]},
+    {"code":"0702216015","name":"Panalipan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3544},{"year":2020,"count":4077},{"year":2024,"count":4279}]},
+    {"code":"0702216016","name":"Tabili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":764},{"year":2020,"count":840},{"year":2024,"count":900}]},
+    {"code":"0702216017","name":"Tinabyonan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":775},{"year":2020,"count":805},{"year":2024,"count":832}]},
+    {"code":"0702216018","name":"San Jose Pob.","level":"Bgy","urbanRural":"Rural","oldName":"Catadman","population":[{"year":2015,"count":3250},{"year":2020,"count":3761},{"year":2024,"count":3016}]},
+    {"code":"0702216019","name":"Corazon","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":2994},{"year":2020,"count":3215},{"year":2024,"count":2342}]},
+    {"code":"0702216020","name":"Flores","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3023},{"year":2020,"count":3382},{"year":2024,"count":4235}]}
+  ]
+}

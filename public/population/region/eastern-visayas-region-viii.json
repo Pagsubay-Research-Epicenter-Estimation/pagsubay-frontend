@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "0800000000",
+  "name": "Region VIII (Eastern Visayas)",
+  "level": "Reg",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":4440150},{"year":2020,"count":4547150},{"year":2024,"count":4625929}],
+  "parents": [],
+  "places": [
+    {"code":"0802600000","name":"Eastern Samar","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":467160},{"year":2020,"count":477168},{"year":2024,"count":472683}]},
+    {"code":"0803700000","name":"Leyte","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":1724679,"remark":"excluding CITY OF TACLOBAN"},{"year":2020,"count":1776847,"remark":"excluding CITY OF TACLOBAN"},{"year":2024,"count":1823458}]},
+    {"code":"0804800000","name":"Northern Samar","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":632379},{"year":2020,"count":639186},{"year":2024,"count":645789}]},
+    {"code":"0806000000","name":"Samar","level":"Prov","incomeClass":"1st","oldName":"Western Samar","population":[{"year":2015,"count":780481},{"year":2020,"count":793183},{"year":2024,"count":806179}]},
+    {"code":"0806400000","name":"Southern Leyte","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":421750},{"year":2020,"count":429573},{"year":2024,"count":434372}]},
+    {"code":"0807800000","name":"Biliran","level":"Prov","incomeClass":"2nd","population":[{"year":2015,"count":171612},{"year":2020,"count":179312},{"year":2024,"count":184095}]},
+    {"code":"0831600000","name":"City of Tacloban","level":"City","cityClass":"HUC","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":242089},{"year":2020,"count":251881},{"year":2024,"count":259353}]}
+  ]
+}

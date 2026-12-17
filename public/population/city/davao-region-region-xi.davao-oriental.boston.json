@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102503000",
+  "name": "Boston",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":13535},{"year":2020,"count":14618},{"year":2024,"count":15074}],
+  "parents": [{"code":"1102500000","name":"Davao Oriental"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102503001","name":"Cabasagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1693},{"year":2020,"count":1937},{"year":2024,"count":1967}]},
+    {"code":"1102503002","name":"Caatihan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1194},{"year":2020,"count":1616},{"year":2024,"count":1640}]},
+    {"code":"1102503003","name":"Cawayanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":915},{"year":2020,"count":733},{"year":2024,"count":911}]},
+    {"code":"1102503004","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3573},{"year":2020,"count":3645},{"year":2024,"count":3709}]},
+    {"code":"1102503005","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1930},{"year":2020,"count":2179},{"year":2024,"count":2193}]},
+    {"code":"1102503006","name":"Sibajay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1569},{"year":2020,"count":1645},{"year":2024,"count":1655}]},
+    {"code":"1102503007","name":"Carmen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1632},{"year":2020,"count":1697},{"year":2024,"count":1754}]},
+    {"code":"1102503008","name":"Simulao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1029},{"year":2020,"count":1166},{"year":2024,"count":1245}]}
+  ]
+}

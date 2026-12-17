@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0307109000",
+  "name": "San Antonio",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":34661},{"year":2020,"count":37450},{"year":2024,"count":38617}],
+  "parents": [{"code":"0307100000","name":"Zambales"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0307109001","name":"Angeles","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1854},{"year":2020,"count":2136},{"year":2024,"count":2152}]},
+    {"code":"0307109002","name":"Antipolo","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1765},{"year":2020,"count":1940},{"year":2024,"count":2156}]},
+    {"code":"0307109003","name":"Burgos","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":5215},{"year":2020,"count":5898},{"year":2024,"count":5981}]},
+    {"code":"0307109004","name":"West Dirita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3147},{"year":2020,"count":3845},{"year":2024,"count":4023}]},
+    {"code":"0307109005","name":"East Dirita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3573},{"year":2020,"count":3852},{"year":2024,"count":4189}]},
+    {"code":"0307109006","name":"Luna","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2792},{"year":2020,"count":2675},{"year":2024,"count":2781}]},
+    {"code":"0307109007","name":"Pundaquit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2878},{"year":2020,"count":3476},{"year":2024,"count":3698}]},
+    {"code":"0307109008","name":"San Esteban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1525},{"year":2020,"count":1671},{"year":2024,"count":1844}]},
+    {"code":"0307109009","name":"San Gregorio","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":931},{"year":2020,"count":1013},{"year":2024,"count":1023}]},
+    {"code":"0307109010","name":"San Juan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1645},{"year":2020,"count":1634},{"year":2024,"count":1669}]},
+    {"code":"0307109011","name":"San Miguel","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4322},{"year":2020,"count":4079},{"year":2024,"count":4000}]},
+    {"code":"0307109012","name":"San Nicolas","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2933},{"year":2020,"count":3223},{"year":2024,"count":3231}]},
+    {"code":"0307109013","name":"Santiago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1513},{"year":2020,"count":1552},{"year":2024,"count":1463}]},
+    {"code":"0307109014","name":"Rizal","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":568},{"year":2020,"count":456},{"year":2024,"count":407}]}
+  ]
+}

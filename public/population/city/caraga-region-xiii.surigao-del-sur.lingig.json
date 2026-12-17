@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606812000",
+  "name": "Lingig",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":31485},{"year":2020,"count":35142},{"year":2024,"count":35203}],
+  "parents": [{"code":"1606800000","name":"Surigao del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606812001","name":"Anibongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":766},{"year":2020,"count":793},{"year":2024,"count":758}]},
+    {"code":"1606812002","name":"Barcelona","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3497},{"year":2020,"count":3931},{"year":2024,"count":4024}]},
+    {"code":"1606812003","name":"Bongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":807},{"year":2020,"count":784},{"year":2024,"count":877}]},
+    {"code":"1606812004","name":"Bogak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1528},{"year":2020,"count":1664},{"year":2024,"count":1650}]},
+    {"code":"1606812005","name":"Handamayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":502},{"year":2020,"count":426},{"year":2024,"count":413}]},
+    {"code":"1606812006","name":"Mahayahay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2016},{"year":2020,"count":2569},{"year":2024,"count":2322}]},
+    {"code":"1606812007","name":"Mandus","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1834},{"year":2020,"count":1940},{"year":2024,"count":1911}]},
+    {"code":"1606812008","name":"Mansa-ilao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":481},{"year":2020,"count":524},{"year":2024,"count":459}]},
+    {"code":"1606812009","name":"Pagtila-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2118},{"year":2020,"count":2281},{"year":2024,"count":2156}]},
+    {"code":"1606812010","name":"Palo Alto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":839},{"year":2020,"count":945},{"year":2024,"count":921}]},
+    {"code":"1606812011","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6778},{"year":2020,"count":7705},{"year":2024,"count":7804}]},
+    {"code":"1606812012","name":"Rajah Cabungso-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2251},{"year":2020,"count":2511},{"year":2024,"count":2754}]},
+    {"code":"1606812013","name":"Sabang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2208},{"year":2020,"count":2247},{"year":2024,"count":2926}]},
+    {"code":"1606812014","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":449},{"year":2020,"count":453},{"year":2024,"count":328}]},
+    {"code":"1606812015","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1356},{"year":2020,"count":1456},{"year":2024,"count":1396}]},
+    {"code":"1606812016","name":"Tagpoporan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1598},{"year":2020,"count":2168},{"year":2024,"count":1920}]},
+    {"code":"1606812017","name":"Union","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1381},{"year":2020,"count":1374},{"year":2024,"count":1311}]},
+    {"code":"1606812018","name":"Valencia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1076},{"year":2020,"count":1371},{"year":2024,"count":1273}]}
+  ]
+}

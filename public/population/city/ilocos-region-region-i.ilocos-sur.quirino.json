@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102915000",
+  "name": "Quirino",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "oldName": "Angkaki",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":8573},{"year":2020,"count":9306},{"year":2024,"count":9460}],
+  "parents": [{"code":"0102900000","name":"Ilocos Sur"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102915001","name":"Banoen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":636},{"year":2020,"count":673},{"year":2024,"count":644}]},
+    {"code":"0102915002","name":"Cayus","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":721},{"year":2020,"count":860},{"year":2024,"count":933}]},
+    {"code":"0102915003","name":"Patungcaleo","level":"Bgy","urbanRural":"Rural","oldName":"Lamag","population":[{"year":2015,"count":1117},{"year":2020,"count":1194},{"year":2024,"count":1253}]},
+    {"code":"0102915004","name":"Malideg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":782},{"year":2020,"count":865},{"year":2024,"count":824}]},
+    {"code":"0102915005","name":"Namitpit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1266},{"year":2020,"count":1269},{"year":2024,"count":1257}]},
+    {"code":"0102915006","name":"Patiacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":953},{"year":2020,"count":888},{"year":2024,"count":876}]},
+    {"code":"0102915007","name":"Legleg","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1865},{"year":2020,"count":2098},{"year":2024,"count":2144}]},
+    {"code":"0102915008","name":"Suagayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":680},{"year":2020,"count":767},{"year":2024,"count":811}]},
+    {"code":"0102915009","name":"Lamag","level":"Bgy","urbanRural":"Rural","oldName":"Tubtuba","population":[{"year":2015,"count":553},{"year":2020,"count":692},{"year":2024,"count":718}]}
+  ]
+}

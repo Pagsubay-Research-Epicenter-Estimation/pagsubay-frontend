@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701238000",
+  "name": "San Miguel",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":24135},{"year":2020,"count":25356},{"year":2024,"count":26124}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701238001","name":"Bayongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2281},{"year":2020,"count":2537},{"year":2024,"count":2605}]},
+    {"code":"0701238003","name":"Bugang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1287},{"year":2020,"count":1185},{"year":2024,"count":1265}]},
+    {"code":"0701238004","name":"Cabangahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":671},{"year":2020,"count":769},{"year":2024,"count":724}]},
+    {"code":"0701238005","name":"Kagawasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1242},{"year":2020,"count":1291},{"year":2024,"count":1319}]},
+    {"code":"0701238006","name":"Camanaga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1648},{"year":2020,"count":1871},{"year":2024,"count":1448}]},
+    {"code":"0701238007","name":"Cambangay Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1635},{"year":2020,"count":1686},{"year":2024,"count":1922}]},
+    {"code":"0701238008","name":"Capayas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1032},{"year":2020,"count":900},{"year":2024,"count":944}]},
+    {"code":"0701238009","name":"Corazon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2037},{"year":2020,"count":2190},{"year":2024,"count":2359}]},
+    {"code":"0701238010","name":"Garcia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":619},{"year":2020,"count":702},{"year":2024,"count":836}]},
+    {"code":"0701238011","name":"Hagbuyo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1254},{"year":2020,"count":1311},{"year":2024,"count":1405}]},
+    {"code":"0701238012","name":"Caluasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":550},{"year":2020,"count":565},{"year":2024,"count":688}]},
+    {"code":"0701238013","name":"Mahayag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2411},{"year":2020,"count":2474},{"year":2024,"count":2398}]},
+    {"code":"0701238014","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2459},{"year":2020,"count":2351},{"year":2024,"count":2635}]},
+    {"code":"0701238015","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1649},{"year":2020,"count":1793},{"year":2024,"count":1866}]},
+    {"code":"0701238016","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":823},{"year":2020,"count":861},{"year":2024,"count":824}]},
+    {"code":"0701238017","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":750},{"year":2020,"count":1056},{"year":2024,"count":990}]},
+    {"code":"0701238018","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":721},{"year":2020,"count":636},{"year":2024,"count":741}]},
+    {"code":"0701238019","name":"Tomoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1066},{"year":2020,"count":1178},{"year":2024,"count":1155}]}
+  ]
+}

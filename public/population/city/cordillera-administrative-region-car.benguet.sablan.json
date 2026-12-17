@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1401112000",
+  "name": "Sablan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":11457},{"year":2020,"count":11588},{"year":2024,"count":12436}],
+  "parents": [{"code":"1401100000","name":"Benguet"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1401112002","name":"Bagong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":705},{"year":2020,"count":719},{"year":2024,"count":801}]},
+    {"code":"1401112003","name":"Balluay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":536},{"year":2020,"count":667},{"year":2024,"count":599}]},
+    {"code":"1401112004","name":"Banangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1808},{"year":2020,"count":1994},{"year":2024,"count":2332}]},
+    {"code":"1401112005","name":"Banengbeng","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1072},{"year":2020,"count":889},{"year":2024,"count":1159}]},
+    {"code":"1401112006","name":"Bayabas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2467},{"year":2020,"count":2465},{"year":2024,"count":2647}]},
+    {"code":"1401112007","name":"Kamog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1468},{"year":2020,"count":1488},{"year":2024,"count":1529}]},
+    {"code":"1401112010","name":"Pappa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":593},{"year":2020,"count":624},{"year":2024,"count":664}]},
+    {"code":"1401112011","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2808},{"year":2020,"count":2742},{"year":2024,"count":2705}]}
+  ]
+}

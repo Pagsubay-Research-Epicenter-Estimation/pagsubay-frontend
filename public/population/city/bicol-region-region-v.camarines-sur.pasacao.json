@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0501727000",
+  "name": "Pasacao",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":49035},{"year":2020,"count":53461},{"year":2024,"count":50708}],
+  "parents": [{"code":"0501700000","name":"Camarines Sur"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0501727001","name":"Antipolo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":847},{"year":2020,"count":953},{"year":2024,"count":997}]},
+    {"code":"0501727002","name":"Bagong Silang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":572},{"year":2020,"count":550},{"year":2024,"count":524}]},
+    {"code":"0501727003","name":"Bahay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1705},{"year":2020,"count":1905},{"year":2024,"count":1560}]},
+    {"code":"0501727004","name":"Balogo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4712},{"year":2020,"count":5785},{"year":2024,"count":6007}]},
+    {"code":"0501727005","name":"Caranan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8841},{"year":2020,"count":10460},{"year":2024,"count":9724}]},
+    {"code":"0501727006","name":"Cuco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1536},{"year":2020,"count":2004},{"year":2024,"count":1786}]},
+    {"code":"0501727007","name":"Dalupaon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4161},{"year":2020,"count":3977},{"year":2024,"count":3389}]},
+    {"code":"0501727008","name":"Macad","level":"Bgy","urbanRural":"Rural","oldName":"Hebrio Lourdes","population":[{"year":2015,"count":1831},{"year":2020,"count":1823},{"year":2024,"count":1828}]},
+    {"code":"0501727009","name":"Hubo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":616},{"year":2020,"count":780},{"year":2024,"count":734}]},
+    {"code":"0501727010","name":"Itulan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1474},{"year":2020,"count":1226},{"year":2024,"count":1535}]},
+    {"code":"0501727011","name":"Odicon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2674},{"year":2020,"count":3043},{"year":2024,"count":3266}]},
+    {"code":"0501727012","name":"Quitang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2268},{"year":2020,"count":2991},{"year":2024,"count":2544}]},
+    {"code":"0501727013","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1072},{"year":2020,"count":995},{"year":2024,"count":753}]},
+    {"code":"0501727014","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":754},{"year":2020,"count":613},{"year":2024,"count":583}]},
+    {"code":"0501727015","name":"San Cirilo","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":5503},{"year":2020,"count":5331},{"year":2024,"count":5045}]},
+    {"code":"0501727016","name":"Santa Rosa Del Norte","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3710},{"year":2020,"count":4136},{"year":2024,"count":4159}]},
+    {"code":"0501727017","name":"Santa Rosa Del Sur","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3565},{"year":2020,"count":3527},{"year":2024,"count":3226}]},
+    {"code":"0501727019","name":"Tilnac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":805},{"year":2020,"count":927},{"year":2024,"count":775}]},
+    {"code":"0501727020","name":"Tinalmud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2389},{"year":2020,"count":2435},{"year":2024,"count":2273}]}
+  ]
+}

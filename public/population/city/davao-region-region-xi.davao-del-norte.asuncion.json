@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102301000",
+  "name": "Asuncion",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "oldName": "Saug",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":59322},{"year":2020,"count":61893},{"year":2024,"count":62929}],
+  "parents": [{"code":"1102300000","name":"Davao del Norte"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102301004","name":"Binancian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2230},{"year":2020,"count":2327},{"year":2024,"count":2637}]},
+    {"code":"1102301006","name":"Buan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1230},{"year":2020,"count":1328},{"year":2024,"count":1391}]},
+    {"code":"1102301007","name":"Buclad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2479},{"year":2020,"count":2925},{"year":2024,"count":2611}]},
+    {"code":"1102301008","name":"Cabaywa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3343},{"year":2020,"count":3478},{"year":2024,"count":3486}]},
+    {"code":"1102301009","name":"Camansa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1481},{"year":2020,"count":1554},{"year":2024,"count":1527}]},
+    {"code":"1102301010","name":"Camoning","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3158},{"year":2020,"count":3233},{"year":2024,"count":3244}]},
+    {"code":"1102301011","name":"Canatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2645},{"year":2020,"count":2803},{"year":2024,"count":2719}]},
+    {"code":"1102301012","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2861},{"year":2020,"count":3000},{"year":2024,"count":3116}]},
+    {"code":"1102301013","name":"Doña Andrea","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3595},{"year":2020,"count":3846},{"year":2024,"count":3851}]},
+    {"code":"1102301026","name":"Magatos","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6769},{"year":2020,"count":7017},{"year":2024,"count":7258}]},
+    {"code":"1102301028","name":"Napungas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2230},{"year":2020,"count":2027},{"year":2024,"count":2021}]},
+    {"code":"1102301029","name":"New Bantayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2376},{"year":2020,"count":2422},{"year":2024,"count":2441}]},
+    {"code":"1102301030","name":"New Santiago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1615},{"year":2020,"count":1422},{"year":2024,"count":1412}]},
+    {"code":"1102301031","name":"Pamacaun","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2216},{"year":2020,"count":2137},{"year":2024,"count":2166}]},
+    {"code":"1102301032","name":"Cambanogoy","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":9857},{"year":2020,"count":10253},{"year":2024,"count":10721}]},
+    {"code":"1102301034","name":"Sagayen","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4565},{"year":2020,"count":5048},{"year":2024,"count":5256}]},
+    {"code":"1102301036","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2194},{"year":2020,"count":2361},{"year":2024,"count":2699}]},
+    {"code":"1102301037","name":"Santa Filomena","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":760},{"year":2020,"count":731},{"year":2024,"count":729}]},
+    {"code":"1102301039","name":"Sonlon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2253},{"year":2020,"count":2405},{"year":2024,"count":2419}]},
+    {"code":"1102301040","name":"New Loon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1465},{"year":2020,"count":1576},{"year":2024,"count":1225}]}
+  ]
+}

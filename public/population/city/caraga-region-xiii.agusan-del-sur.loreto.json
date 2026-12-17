@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600305000",
+  "name": "Loreto",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":42501},{"year":2020,"count":43880},{"year":2024,"count":43761}],
+  "parents": [{"code":"1600300000","name":"Agusan del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1600305001","name":"Binucayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2781},{"year":2020,"count":3138},{"year":2024,"count":2583}]},
+    {"code":"1600305002","name":"Johnson","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1433},{"year":2020,"count":1691},{"year":2024,"count":1625}]},
+    {"code":"1600305003","name":"Magaud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3314},{"year":2020,"count":3552},{"year":2024,"count":3159}]},
+    {"code":"1600305004","name":"Nueva Gracia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2270},{"year":2020,"count":2561},{"year":2024,"count":2734}]},
+    {"code":"1600305005","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6384},{"year":2020,"count":7107},{"year":2024,"count":7936}]},
+    {"code":"1600305006","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1601},{"year":2020,"count":1634},{"year":2024,"count":1479}]},
+    {"code":"1600305007","name":"San Mariano","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2411},{"year":2020,"count":2501},{"year":2024,"count":2571}]},
+    {"code":"1600305008","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2163},{"year":2020,"count":2335},{"year":2024,"count":2431}]},
+    {"code":"1600305009","name":"Santa Teresa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2325},{"year":2020,"count":2244},{"year":2024,"count":2180}]},
+    {"code":"1600305010","name":"Santo Tomas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3859},{"year":2020,"count":4363},{"year":2024,"count":4142}]},
+    {"code":"1600305011","name":"Violanta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1439},{"year":2020,"count":1572},{"year":2024,"count":1538}]},
+    {"code":"1600305012","name":"Waloe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2358},{"year":2020,"count":2426},{"year":2024,"count":2434}]},
+    {"code":"1600305013","name":"Kasapa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1738},{"year":2020,"count":1975},{"year":2024,"count":2445}]},
+    {"code":"1600305014","name":"Katipunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":525},{"year":2020,"count":633},{"year":2024,"count":584}]},
+    {"code":"1600305015","name":"Kauswagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2445},{"year":2020,"count":2153},{"year":2024,"count":2443}]},
+    {"code":"1600305016","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1088},{"year":2020,"count":1321},{"year":2024,"count":1448}]},
+    {"code":"1600305017","name":"Sabud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4367},{"year":2020,"count":2674},{"year":2024,"count":2029}]}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701239000",
+  "name": "Sevilla",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":10661},{"year":2020,"count":11376},{"year":2024,"count":11425}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701239001","name":"Bayawahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":886},{"year":2020,"count":1000},{"year":2024,"count":998}]},
+    {"code":"0701239002","name":"Cabancalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":716},{"year":2020,"count":821},{"year":2024,"count":818}]},
+    {"code":"0701239003","name":"Calinga-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":636},{"year":2020,"count":650},{"year":2024,"count":629}]},
+    {"code":"0701239004","name":"Calinginan Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":734},{"year":2020,"count":810},{"year":2024,"count":820}]},
+    {"code":"0701239005","name":"Calinginan Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":593},{"year":2020,"count":646},{"year":2024,"count":628}]},
+    {"code":"0701239006","name":"Cambagui","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1082},{"year":2020,"count":1081},{"year":2024,"count":1157}]},
+    {"code":"0701239008","name":"Ewon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":804},{"year":2020,"count":845},{"year":2024,"count":824}]},
+    {"code":"0701239009","name":"Guinob-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":683},{"year":2020,"count":683},{"year":2024,"count":687}]},
+    {"code":"0701239010","name":"Lagtangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":712},{"year":2020,"count":785},{"year":2024,"count":817}]},
+    {"code":"0701239011","name":"Licolico","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":871},{"year":2020,"count":997},{"year":2024,"count":1010}]},
+    {"code":"0701239012","name":"Lobgob","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":797},{"year":2020,"count":812},{"year":2024,"count":825}]},
+    {"code":"0701239013","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1244},{"year":2020,"count":1241},{"year":2024,"count":1247}]},
+    {"code":"0701239014","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":903},{"year":2020,"count":1005},{"year":2024,"count":965}]}
+  ]
+}

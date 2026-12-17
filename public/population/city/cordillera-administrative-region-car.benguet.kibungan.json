@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "1401109000",
+  "name": "Kibungan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":17292},{"year":2020,"count":17051},{"year":2024,"count":16884}],
+  "parents": [{"code":"1401100000","name":"Benguet"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1401109001","name":"Badeo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":894},{"year":2020,"count":867},{"year":2024,"count":682}]},
+    {"code":"1401109002","name":"Lubo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1230},{"year":2020,"count":1399},{"year":2024,"count":1485}]},
+    {"code":"1401109003","name":"Madaymen","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5738},{"year":2020,"count":5549},{"year":2024,"count":5587}]},
+    {"code":"1401109004","name":"Palina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1363},{"year":2020,"count":1442},{"year":2024,"count":1541}]},
+    {"code":"1401109005","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2504},{"year":2020,"count":2427},{"year":2024,"count":2563}]},
+    {"code":"1401109006","name":"Sagpat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3502},{"year":2020,"count":3711},{"year":2024,"count":3451}]},
+    {"code":"1401109007","name":"Tacadang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2061},{"year":2020,"count":1656},{"year":2024,"count":1575}]}
+  ]
+}

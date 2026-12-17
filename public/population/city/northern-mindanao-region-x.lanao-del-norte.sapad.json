@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1003519000",
+  "name": "Sapad",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":21309},{"year":2020,"count":22974},{"year":2024,"count":24826}],
+  "parents": [{"code":"1003500000","name":"Lanao del Norte"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1003519001","name":"Baning","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1278},{"year":2020,"count":1416},{"year":2024,"count":1516}]},
+    {"code":"1003519002","name":"Buriasan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4873},{"year":2020,"count":5318},{"year":2024,"count":5716}]},
+    {"code":"1003519004","name":"Dansalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1528},{"year":2020,"count":1455},{"year":2024,"count":1414}]},
+    {"code":"1003519005","name":"Gamal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":519},{"year":2020,"count":563},{"year":2024,"count":612}]},
+    {"code":"1003519006","name":"Inudaran I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":573},{"year":2020,"count":694},{"year":2024,"count":724}]},
+    {"code":"1003519007","name":"Inudaran II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":715},{"year":2020,"count":900},{"year":2024,"count":963}]},
+    {"code":"1003519008","name":"Karkum","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1093},{"year":2020,"count":1211},{"year":2024,"count":1295}]},
+    {"code":"1003519009","name":"Katipunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1255},{"year":2020,"count":1450},{"year":2024,"count":1521}]},
+    {"code":"1003519010","name":"Mabugnao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":541},{"year":2020,"count":600},{"year":2024,"count":672}]},
+    {"code":"1003519011","name":"Maito Salug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":620},{"year":2020,"count":643},{"year":2024,"count":687}]},
+    {"code":"1003519012","name":"Mala Salug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1191},{"year":2020,"count":1323},{"year":2024,"count":1486}]},
+    {"code":"1003519013","name":"Mama-anon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":587},{"year":2020,"count":715},{"year":2024,"count":905}]},
+    {"code":"1003519014","name":"Mapurog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":803},{"year":2020,"count":930},{"year":2024,"count":1046}]},
+    {"code":"1003519016","name":"Pancilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1005},{"year":2020,"count":1049},{"year":2024,"count":1233}]},
+    {"code":"1003519017","name":"Panoloon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2425},{"year":2020,"count":2221},{"year":2024,"count":2365}]},
+    {"code":"1003519018","name":"Pili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1116},{"year":2020,"count":1243},{"year":2024,"count":1398}]},
+    {"code":"1003519019","name":"Sapad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1187},{"year":2020,"count":1243},{"year":2024,"count":1273}]}
+  ]
+}

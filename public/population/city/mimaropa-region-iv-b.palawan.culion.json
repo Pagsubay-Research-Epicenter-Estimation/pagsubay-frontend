@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705322000",
+  "name": "Culion",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":20139},{"year":2020,"count":23213},{"year":2024,"count":23985}],
+  "parents": [{"code":"1705300000","name":"Palawan"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705322001","name":"Balala","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":671},{"year":2020,"count":659},{"year":2024,"count":649}]},
+    {"code":"1705322002","name":"Baldat","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":723},{"year":2020,"count":1030},{"year":2024,"count":1113}]},
+    {"code":"1705322003","name":"Binudac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2167},{"year":2020,"count":2494},{"year":2024,"count":2583}]},
+    {"code":"1705322004","name":"Culango","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":346},{"year":2020,"count":392},{"year":2024,"count":409}]},
+    {"code":"1705322005","name":"Galoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1956},{"year":2020,"count":2264},{"year":2024,"count":2296}]},
+    {"code":"1705322006","name":"Jardin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1319},{"year":2020,"count":1373},{"year":2024,"count":1480}]},
+    {"code":"1705322007","name":"Libis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1312},{"year":2020,"count":1479},{"year":2024,"count":1439}]},
+    {"code":"1705322008","name":"Luac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1688},{"year":2020,"count":2002},{"year":2024,"count":2078}]},
+    {"code":"1705322009","name":"Malaking Patag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1688},{"year":2020,"count":1766},{"year":2024,"count":1940}]},
+    {"code":"1705322010","name":"Osmeña","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3693},{"year":2020,"count":4002},{"year":2024,"count":4154}]},
+    {"code":"1705322011","name":"Tiza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1125},{"year":2020,"count":1181},{"year":2024,"count":1156}]},
+    {"code":"1705322012","name":"Burabod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":829},{"year":2020,"count":961},{"year":2024,"count":999}]},
+    {"code":"1705322013","name":"Halsey","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":823},{"year":2020,"count":971},{"year":2024,"count":1002}]},
+    {"code":"1705322014","name":"Carabao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1799},{"year":2020,"count":2639},{"year":2024,"count":2687}]}
+  ]
+}

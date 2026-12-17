@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1001307000",
+  "name": "Kalilangan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":41601},{"year":2020,"count":43711},{"year":2024,"count":44108}],
+  "parents": [{"code":"1001300000","name":"Bukidnon"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1001307001","name":"Bangbang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1365},{"year":2020,"count":1430},{"year":2024,"count":1481}]},
+    {"code":"1001307002","name":"Barorawon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1128},{"year":2020,"count":1116},{"year":2024,"count":1404}]},
+    {"code":"1001307003","name":"Canituan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1289},{"year":2020,"count":1120},{"year":2024,"count":1247}]},
+    {"code":"1001307004","name":"Kibaning","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":941},{"year":2020,"count":1097},{"year":2024,"count":984}]},
+    {"code":"1001307005","name":"Kinura","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2398},{"year":2020,"count":2629},{"year":2024,"count":2939}]},
+    {"code":"1001307006","name":"Lampanusan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3181},{"year":2020,"count":3430},{"year":2024,"count":3359}]},
+    {"code":"1001307007","name":"Macaopao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2996},{"year":2020,"count":3226},{"year":2024,"count":2918}]},
+    {"code":"1001307008","name":"Malinao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5728},{"year":2020,"count":8357},{"year":2024,"count":8092}]},
+    {"code":"1001307009","name":"Pamotolon","level":"Bgy","urbanRural":"Rural","oldName":"Pamotdon","population":[{"year":2015,"count":1579},{"year":2020,"count":1663},{"year":2024,"count":1648}]},
+    {"code":"1001307010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7284},{"year":2020,"count":6852},{"year":2024,"count":6942}]},
+    {"code":"1001307012","name":"Public","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2338},{"year":2020,"count":2318},{"year":2024,"count":3102}]},
+    {"code":"1001307013","name":"Ninoy Aquino","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3908},{"year":2020,"count":4473},{"year":2024,"count":3970}]},
+    {"code":"1001307014","name":"San Vicente Ferrer","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3007},{"year":2020,"count":1673},{"year":2024,"count":1663}]},
+    {"code":"1001307015","name":"West Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4459},{"year":2020,"count":4327},{"year":2024,"count":4359}]}
+  ]
+}

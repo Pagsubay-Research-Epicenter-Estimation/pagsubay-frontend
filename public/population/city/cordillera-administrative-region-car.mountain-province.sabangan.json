@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1404407000",
+  "name": "Sabangan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":9315},{"year":2020,"count":9621},{"year":2024,"count":8556}],
+  "parents": [{"code":"1404400000","name":"Mountain Province"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1404407001","name":"Bao-angan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":369},{"year":2020,"count":394},{"year":2024,"count":363}]},
+    {"code":"1404407002","name":"Bun-ayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":837},{"year":2020,"count":817},{"year":2024,"count":682}]},
+    {"code":"1404407003","name":"Busa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":369},{"year":2020,"count":379},{"year":2024,"count":349}]},
+    {"code":"1404407004","name":"Camatagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":812},{"year":2020,"count":856},{"year":2024,"count":731}]},
+    {"code":"1404407005","name":"Capinitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":614},{"year":2020,"count":624},{"year":2024,"count":622}]},
+    {"code":"1404407006","name":"Data","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":818},{"year":2020,"count":837},{"year":2024,"count":695}]},
+    {"code":"1404407007","name":"Gayang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":439},{"year":2020,"count":434},{"year":2024,"count":382}]},
+    {"code":"1404407008","name":"Lagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":487},{"year":2020,"count":461},{"year":2024,"count":422}]},
+    {"code":"1404407009","name":"Losad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":619},{"year":2020,"count":640},{"year":2024,"count":612}]},
+    {"code":"1404407010","name":"Namatec","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":737},{"year":2020,"count":810},{"year":2024,"count":558}]},
+    {"code":"1404407011","name":"Napua","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":647},{"year":2020,"count":698},{"year":2024,"count":764}]},
+    {"code":"1404407012","name":"Pingad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":334},{"year":2020,"count":375},{"year":2024,"count":289}]},
+    {"code":"1404407013","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1080},{"year":2020,"count":1065},{"year":2024,"count":888}]},
+    {"code":"1404407014","name":"Supang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":558},{"year":2020,"count":587},{"year":2024,"count":607}]},
+    {"code":"1404407015","name":"Tambingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":595},{"year":2020,"count":644},{"year":2024,"count":592}]}
+  ]
+}

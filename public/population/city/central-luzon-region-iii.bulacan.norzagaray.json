@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0301413000",
+  "name": "Norzagaray",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":111348},{"year":2020,"count":136064},{"year":2024,"count":140697}],
+  "parents": [{"code":"0301400000","name":"Bulacan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0301413003","name":"Bangkal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1419},{"year":2020,"count":907},{"year":2024,"count":1238}]},
+    {"code":"0301413004","name":"Baraka","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":523},{"year":2020,"count":548},{"year":2024,"count":613}]},
+    {"code":"0301413006","name":"Bigte","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12118},{"year":2020,"count":15119},{"year":2024,"count":16491}]},
+    {"code":"0301413007","name":"Bitungol","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10177},{"year":2020,"count":18427},{"year":2024,"count":22304}]},
+    {"code":"0301413015","name":"Matictic","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12025},{"year":2020,"count":13553},{"year":2024,"count":13932}]},
+    {"code":"0301413016","name":"Minuyan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10038},{"year":2020,"count":11186},{"year":2024,"count":10948}]},
+    {"code":"0301413020","name":"Partida","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5422},{"year":2020,"count":6827},{"year":2024,"count":6913}]},
+    {"code":"0301413021","name":"Pinagtulayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1996},{"year":2020,"count":1799},{"year":2024,"count":1729}]},
+    {"code":"0301413022","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":16262},{"year":2020,"count":15265},{"year":2024,"count":12949}]},
+    {"code":"0301413024","name":"San Mateo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8630},{"year":2020,"count":12145},{"year":2024,"count":13071}]},
+    {"code":"0301413031","name":"Tigbe","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":16058},{"year":2020,"count":23678},{"year":2024,"count":23698}]},
+    {"code":"0301413032","name":"San Lorenzo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1990},{"year":2020,"count":2402},{"year":2024,"count":2515}]},
+    {"code":"0301413033","name":"Friendship Village Resources","level":"Bgy","urbanRural":"Urban","oldName":"FVR","population":[{"year":2015,"count":14690},{"year":2020,"count":14208},{"year":2024,"count":14296}]}
+  ]
+}

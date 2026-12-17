@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1001315000",
+  "name": "Maramag",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":102089},{"year":2020,"count":108293},{"year":2024,"count":109864}],
+  "parents": [{"code":"1001300000","name":"Bukidnon"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1001315001","name":"Anahawon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3016},{"year":2020,"count":2854},{"year":2024,"count":2902}]},
+    {"code":"1001315002","name":"Base Camp","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7569},{"year":2020,"count":8743},{"year":2024,"count":8790}]},
+    {"code":"1001315003","name":"Bayabason","level":"Bgy","urbanRural":"Rural","oldName":"Spring","population":[{"year":2015,"count":2737},{"year":2020,"count":2994},{"year":2024,"count":3075}]},
+    {"code":"1001315004","name":"Camp I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4852},{"year":2020,"count":5773},{"year":2024,"count":5951}]},
+    {"code":"1001315005","name":"Colambugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1916},{"year":2020,"count":2274},{"year":2024,"count":2362}]},
+    {"code":"1001315006","name":"Dagumba-an","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7638},{"year":2020,"count":8720},{"year":2024,"count":8753}]},
+    {"code":"1001315007","name":"Danggawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1680},{"year":2020,"count":1897},{"year":2024,"count":2001}]},
+    {"code":"1001315008","name":"Dologon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":14093},{"year":2020,"count":13828},{"year":2024,"count":14058}]},
+    {"code":"1001315009","name":"Kisanday","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2599},{"year":2020,"count":2770},{"year":2024,"count":2780}]},
+    {"code":"1001315010","name":"Kuya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4819},{"year":2020,"count":4770},{"year":2024,"count":4902}]},
+    {"code":"1001315011","name":"La Roxas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2430},{"year":2020,"count":2384},{"year":2024,"count":2581}]},
+    {"code":"1001315012","name":"Panadtalan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4774},{"year":2020,"count":5366},{"year":2024,"count":6111}]},
+    {"code":"1001315013","name":"Panalsalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2344},{"year":2020,"count":2450},{"year":2024,"count":2633}]},
+    {"code":"1001315014","name":"North Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":14799},{"year":2020,"count":14357},{"year":2024,"count":12839}]},
+    {"code":"1001315015","name":"South Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12165},{"year":2020,"count":13190},{"year":2024,"count":13429}]},
+    {"code":"1001315016","name":"San Miguel","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6518},{"year":2020,"count":7190},{"year":2024,"count":7210}]},
+    {"code":"1001315017","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3126},{"year":2020,"count":3604},{"year":2024,"count":3868}]},
+    {"code":"1001315018","name":"Tubigon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2201},{"year":2020,"count":2480},{"year":2024,"count":2613}]},
+    {"code":"1001315019","name":"Bagongsilang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1045},{"year":2020,"count":1024},{"year":2024,"count":1235}]},
+    {"code":"1001315020","name":"Kiharong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1768},{"year":2020,"count":1625},{"year":2024,"count":1771}]}
+  ]
+}

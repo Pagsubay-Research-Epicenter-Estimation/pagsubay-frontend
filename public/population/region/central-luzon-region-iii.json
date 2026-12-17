@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "0300000000",
+  "name": "Region III (Central Luzon)",
+  "level": "Reg",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":11218177},{"year":2020,"count":12422172},{"year":2024,"count":12989074}],
+  "parents": [],
+  "places": [
+    {"code":"0300800000","name":"Bataan","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":760650},{"year":2020,"count":853373},{"year":2024,"count":891440}]},
+    {"code":"0301400000","name":"Bulacan","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":3292071},{"year":2020,"count":3708890},{"year":2024,"count":3876806}]},
+    {"code":"0304900000","name":"Nueva Ecija","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":2151461},{"year":2020,"count":2310134},{"year":2024,"count":2395816}]},
+    {"code":"0305400000","name":"Pampanga","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":2198110,"remark":"excluding CITY OF ANGELES"},{"year":2020,"count":2437709,"remark":"excluding CITY OF ANGELES"},{"year":2024,"count":2586446}]},
+    {"code":"0306900000","name":"Tarlac","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":1366027},{"year":2020,"count":1503456},{"year":2024,"count":1568162}]},
+    {"code":"0307100000","name":"Zambales","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":590848,"remark":"excluding CITY OF OLONGAPO"},{"year":2020,"count":649615,"remark":"excluding CITY OF OLONGAPO"},{"year":2024,"count":681225}]},
+    {"code":"0307700000","name":"Aurora","level":"Prov","incomeClass":"2nd","population":[{"year":2015,"count":214336},{"year":2020,"count":235750},{"year":2024,"count":240824}]},
+    {"code":"0330100000","name":"City of Angeles","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":411634},{"year":2020,"count":462928},{"year":2024,"count":483452}]},
+    {"code":"0331400000","name":"City of Olongapo","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":233040},{"year":2020,"count":260317},{"year":2024,"count":264903}]}
+  ]
+}

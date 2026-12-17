@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908708000",
+  "name": "Northern Kabuntalan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":25232},{"year":2020,"count":26277},{"year":2024,"count":30332}],
+  "parents": [{"code":"1908700000","name":"Maguindanao del Norte"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908708001","name":"Balong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1557},{"year":2020,"count":1578},{"year":2024,"count":2015}]},
+    {"code":"1908708002","name":"Damatog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1831},{"year":2020,"count":1930},{"year":2024,"count":2477}]},
+    {"code":"1908708003","name":"Gayonga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3019},{"year":2020,"count":3170},{"year":2024,"count":3707}]},
+    {"code":"1908708004","name":"Guiawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1658},{"year":2020,"count":1791},{"year":2024,"count":1915}]},
+    {"code":"1908708005","name":"Indatuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1982},{"year":2020,"count":2054},{"year":2024,"count":2545}]},
+    {"code":"1908708006","name":"Kapimpilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1470},{"year":2020,"count":1556},{"year":2024,"count":1957}]},
+    {"code":"1908708007","name":"Libungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1249},{"year":2020,"count":1396},{"year":2024,"count":1529}]},
+    {"code":"1908708008","name":"Montay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2092},{"year":2020,"count":2178},{"year":2024,"count":2634}]},
+    {"code":"1908708009","name":"Paulino Labio","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4693},{"year":2020,"count":4739},{"year":2024,"count":5585}]},
+    {"code":"1908708010","name":"Sabaken","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2548},{"year":2020,"count":2610},{"year":2024,"count":3023}]},
+    {"code":"1908708011","name":"Tumaguinting","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3133},{"year":2020,"count":3275},{"year":2024,"count":2945}]}
+  ]
+}

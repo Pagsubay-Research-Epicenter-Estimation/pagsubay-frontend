@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0401020000",
+  "name": "Padre Garcia",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":48302},{"year":2020,"count":51853},{"year":2024,"count":53526}],
+  "parents": [{"code":"0401000000","name":"Batangas"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0401020001","name":"Banaba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3322},{"year":2020,"count":3835},{"year":2024,"count":2750}]},
+    {"code":"0401020002","name":"Banaybanay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2312},{"year":2020,"count":2340},{"year":2024,"count":3443}]},
+    {"code":"0401020014","name":"Bawi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3639},{"year":2020,"count":3925},{"year":2024,"count":4001}]},
+    {"code":"0401020015","name":"Bukal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2330},{"year":2020,"count":2846},{"year":2024,"count":2776}]},
+    {"code":"0401020016","name":"Castillo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1791},{"year":2020,"count":1834},{"year":2024,"count":1994}]},
+    {"code":"0401020017","name":"Cawongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3544},{"year":2020,"count":4250},{"year":2024,"count":4495}]},
+    {"code":"0401020018","name":"Manggas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1176},{"year":2020,"count":1295},{"year":2024,"count":1314}]},
+    {"code":"0401020019","name":"Maugat East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":806},{"year":2020,"count":882},{"year":2024,"count":859}]},
+    {"code":"0401020020","name":"Maugat West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2059},{"year":2020,"count":2332},{"year":2024,"count":2404}]},
+    {"code":"0401020021","name":"Pansol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4660},{"year":2020,"count":4720},{"year":2024,"count":4881}]},
+    {"code":"0401020022","name":"Payapa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3071},{"year":2020,"count":3500},{"year":2024,"count":3837}]},
+    {"code":"0401020023","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3536},{"year":2020,"count":3361},{"year":2024,"count":3343}]},
+    {"code":"0401020024","name":"Quilo-quilo North","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2955},{"year":2020,"count":2928},{"year":2024,"count":3024}]},
+    {"code":"0401020025","name":"Quilo-quilo South","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3283},{"year":2020,"count":3650},{"year":2024,"count":3663}]},
+    {"code":"0401020026","name":"San Felipe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4022},{"year":2020,"count":3588},{"year":2024,"count":3755}]},
+    {"code":"0401020027","name":"San Miguel","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3133},{"year":2020,"count":3396},{"year":2024,"count":3810}]},
+    {"code":"0401020028","name":"Tamak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":772},{"year":2020,"count":1036},{"year":2024,"count":1096}]},
+    {"code":"0401020029","name":"Tangob","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1891},{"year":2020,"count":2135},{"year":2024,"count":2081}]}
+  ]
+}

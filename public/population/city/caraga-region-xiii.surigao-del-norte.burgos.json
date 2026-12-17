@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606704000",
+  "name": "Burgos",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":4034},{"year":2020,"count":4185},{"year":2024,"count":4399}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606704001","name":"Baybay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":915},{"year":2020,"count":1007},{"year":2024,"count":1062}]},
+    {"code":"1606704002","name":"Bitaug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":319},{"year":2020,"count":343},{"year":2024,"count":393}]},
+    {"code":"1606704003","name":"Poblacion 1","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":888},{"year":2020,"count":965},{"year":2024,"count":1006}]},
+    {"code":"1606704004","name":"Poblacion 2","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1250},{"year":2020,"count":1143},{"year":2024,"count":1217}]},
+    {"code":"1606704005","name":"San Mateo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":374},{"year":2020,"count":433},{"year":2024,"count":417}]},
+    {"code":"1606704006","name":"Matin-ao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":288},{"year":2020,"count":294},{"year":2024,"count":304}]}
+  ]
+}

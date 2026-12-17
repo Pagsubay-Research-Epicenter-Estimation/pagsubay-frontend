@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705202000",
+  "name": "Bansud",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":40992},{"year":2020,"count":42671},{"year":2024,"count":44396}],
+  "parents": [{"code":"1705200000","name":"Oriental Mindoro"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705202001","name":"Alcadesma","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2184},{"year":2020,"count":1884},{"year":2024,"count":1956}]},
+    {"code":"1705202003","name":"Bato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":842},{"year":2020,"count":874},{"year":2024,"count":895}]},
+    {"code":"1705202004","name":"Conrazon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4105},{"year":2020,"count":4533},{"year":2024,"count":5148}]},
+    {"code":"1705202005","name":"Malo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1875},{"year":2020,"count":1932},{"year":2024,"count":2092}]},
+    {"code":"1705202006","name":"Manihala","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1063},{"year":2020,"count":1006},{"year":2024,"count":1061}]},
+    {"code":"1705202007","name":"Pag-Asa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3193},{"year":2020,"count":3535},{"year":2024,"count":4048}]},
+    {"code":"1705202008","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6891},{"year":2020,"count":6828},{"year":2024,"count":6773}]},
+    {"code":"1705202009","name":"Proper Bansud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3337},{"year":2020,"count":4057},{"year":2024,"count":4351}]},
+    {"code":"1705202010","name":"Rosacara","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2280},{"year":2020,"count":2516},{"year":2024,"count":2542}]},
+    {"code":"1705202011","name":"Salcedo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5135},{"year":2020,"count":5868},{"year":2024,"count":5913}]},
+    {"code":"1705202012","name":"Sumagui","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3014},{"year":2020,"count":2722},{"year":2024,"count":2649}]},
+    {"code":"1705202013","name":"Proper Tiguisan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2347},{"year":2020,"count":2282},{"year":2024,"count":2340}]},
+    {"code":"1705202014","name":"Villa Pag-Asa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4726},{"year":2020,"count":4634},{"year":2024,"count":4628}]}
+  ]
+}

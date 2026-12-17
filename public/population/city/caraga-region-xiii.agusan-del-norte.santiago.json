@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600210000",
+  "name": "Santiago",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":24200},{"year":2020,"count":28657},{"year":2024,"count":33877}],
+  "parents": [{"code":"1600200000","name":"Agusan del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1600210002","name":"Curva","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2155},{"year":2020,"count":2828},{"year":2024,"count":3538}]},
+    {"code":"1600210003","name":"Jagupit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2538},{"year":2020,"count":3179},{"year":2024,"count":4212}]},
+    {"code":"1600210005","name":"La Paz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1630},{"year":2020,"count":1888},{"year":2024,"count":2636}]},
+    {"code":"1600210007","name":"Poblacion I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5418},{"year":2020,"count":6374},{"year":2024,"count":6653}]},
+    {"code":"1600210008","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2450},{"year":2020,"count":2972},{"year":2024,"count":3758}]},
+    {"code":"1600210009","name":"Tagbuyacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2202},{"year":2020,"count":2525},{"year":2024,"count":4101}]},
+    {"code":"1600210010","name":"Estanislao Morgado","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1817},{"year":2020,"count":2027},{"year":2024,"count":2022}]},
+    {"code":"1600210011","name":"Poblacion II","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4214},{"year":2020,"count":4785},{"year":2024,"count":5800}]},
+    {"code":"1600210012","name":"Pangaylan-IP","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1776},{"year":2020,"count":2079},{"year":2024,"count":1157}]}
+  ]
+}

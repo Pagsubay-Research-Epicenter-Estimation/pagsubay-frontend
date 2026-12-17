@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "1408100000",
+  "name": "Apayao",
+  "level": "Prov",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":119184},{"year":2020,"count":124366},{"year":2024,"count":126587}],
+  "parents": [{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1408101000","name":"Calanasan","level":"Mun","incomeClass":"1st","oldName":"Bayag","population":[{"year":2015,"count":12604},{"year":2020,"count":12550},{"year":2024,"count":12176}]},
+    {"code":"1408102000","name":"Conner","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":26051},{"year":2020,"count":27552},{"year":2024,"count":28360}]},
+    {"code":"1408103000","name":"Flora","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":17391},{"year":2020,"count":17944},{"year":2024,"count":18271}]},
+    {"code":"1408104000","name":"Kabugao","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":15537},{"year":2020,"count":16215},{"year":2024,"count":16425}]},
+    {"code":"1408105000","name":"Luna","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":19063},{"year":2020,"count":21297},{"year":2024,"count":21630}]},
+    {"code":"1408106000","name":"Pudtol","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":14925},{"year":2020,"count":15491},{"year":2024,"count":15676}]},
+    {"code":"1408107000","name":"Santa Marcela","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":13613},{"year":2020,"count":13317},{"year":2024,"count":14049}]}
+  ]
+}

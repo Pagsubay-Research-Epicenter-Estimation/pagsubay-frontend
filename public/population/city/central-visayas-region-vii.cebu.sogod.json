@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702247000",
+  "name": "Sogod",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":35108},{"year":2020,"count":39447},{"year":2024,"count":40746}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702247001","name":"Ampongol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":979},{"year":2020,"count":967},{"year":2024,"count":811}]},
+    {"code":"0702247002","name":"Bagakay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":728},{"year":2020,"count":916},{"year":2024,"count":959}]},
+    {"code":"0702247003","name":"Bagatayam","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2396},{"year":2020,"count":2838},{"year":2024,"count":2945}]},
+    {"code":"0702247004","name":"Bawo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2679},{"year":2020,"count":2820},{"year":2024,"count":2997}]},
+    {"code":"0702247005","name":"Cabalawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2829},{"year":2020,"count":2995},{"year":2024,"count":2681}]},
+    {"code":"0702247006","name":"Cabangahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1031},{"year":2020,"count":1104},{"year":2024,"count":1221}]},
+    {"code":"0702247007","name":"Calumboyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2896},{"year":2020,"count":3286},{"year":2024,"count":3529}]},
+    {"code":"0702247009","name":"Dakit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":840},{"year":2020,"count":1226},{"year":2024,"count":1431}]},
+    {"code":"0702247010","name":"Damolog","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3433},{"year":2020,"count":3899},{"year":2024,"count":3966}]},
+    {"code":"0702247011","name":"Ibabao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2444},{"year":2020,"count":2814},{"year":2024,"count":2942}]},
+    {"code":"0702247012","name":"Liki","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1911},{"year":2020,"count":2090},{"year":2024,"count":2241}]},
+    {"code":"0702247013","name":"Lubo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1000},{"year":2020,"count":1105},{"year":2024,"count":1098}]},
+    {"code":"0702247014","name":"Mohon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1158},{"year":2020,"count":1305},{"year":2024,"count":1413}]},
+    {"code":"0702247015","name":"Nahus-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1068},{"year":2020,"count":1181},{"year":2024,"count":1392}]},
+    {"code":"0702247016","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3472},{"year":2020,"count":3557},{"year":2024,"count":3833}]},
+    {"code":"0702247017","name":"Tabunok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3539},{"year":2020,"count":4064},{"year":2024,"count":4104}]},
+    {"code":"0702247018","name":"Takay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1119},{"year":2020,"count":1323},{"year":2024,"count":1323}]},
+    {"code":"0702247019","name":"Pansoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1586},{"year":2020,"count":1957},{"year":2024,"count":1860}]}
+  ]
+}

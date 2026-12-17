@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102907000",
+  "name": "Caoayan",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":19861},{"year":2020,"count":19574},{"year":2024,"count":19715}],
+  "parents": [{"code":"0102900000","name":"Ilocos Sur"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102907001","name":"Anonang Mayor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1061},{"year":2020,"count":958},{"year":2024,"count":1042}]},
+    {"code":"0102907002","name":"Anonang Menor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":876},{"year":2020,"count":1099},{"year":2024,"count":1286}]},
+    {"code":"0102907003","name":"Baggoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":749},{"year":2020,"count":775},{"year":2024,"count":727}]},
+    {"code":"0102907004","name":"Callaguip","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":994},{"year":2020,"count":942},{"year":2024,"count":1051}]},
+    {"code":"0102907005","name":"Caparacadan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":376},{"year":2020,"count":335},{"year":2024,"count":373}]},
+    {"code":"0102907006","name":"Fuerte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2711},{"year":2020,"count":2675},{"year":2024,"count":2514}]},
+    {"code":"0102907007","name":"Manangat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1038},{"year":2020,"count":978},{"year":2024,"count":1068}]},
+    {"code":"0102907008","name":"Naguilian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1432},{"year":2020,"count":1238},{"year":2024,"count":1199}]},
+    {"code":"0102907009","name":"Nansuagao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":770},{"year":2020,"count":863},{"year":2024,"count":832}]},
+    {"code":"0102907010","name":"Pandan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1291},{"year":2020,"count":1229},{"year":2024,"count":1203}]},
+    {"code":"0102907011","name":"Pantay-Quitiquit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":422},{"year":2020,"count":432},{"year":2024,"count":452}]},
+    {"code":"0102907012","name":"Don Dimas Querubin","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1005},{"year":2020,"count":1155},{"year":2024,"count":1111}]},
+    {"code":"0102907013","name":"Puro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1227},{"year":2020,"count":1106},{"year":2024,"count":1088}]},
+    {"code":"0102907014","name":"Pantay Tamurong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2020},{"year":2020,"count":1914},{"year":2024,"count":2000}]},
+    {"code":"0102907015","name":"Villamar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1585},{"year":2020,"count":1771},{"year":2024,"count":1832}]},
+    {"code":"0102907016","name":"Don Alejandro Quirolgico","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1268},{"year":2020,"count":1163},{"year":2024,"count":1035}]},
+    {"code":"0102907017","name":"Don Lorenzo Querubin","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1036},{"year":2020,"count":941},{"year":2024,"count":902}]}
+  ]
+}

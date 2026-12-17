@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908810000",
+  "name": "Datu Unsay",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":11813},{"year":2020,"count":12890},{"year":2024,"count":17186}],
+  "parents": [{"code":"1908800000","name":"Maguindanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908810001","name":"Bulayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":655},{"year":2020,"count":691},{"year":2024,"count":767}]},
+    {"code":"1908810002","name":"Iganagampong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2547},{"year":2020,"count":2639},{"year":2024,"count":3300}]},
+    {"code":"1908810003","name":"Macalag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":678},{"year":2020,"count":682},{"year":2024,"count":770}]},
+    {"code":"1908810004","name":"Maitumaig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2186},{"year":2020,"count":2375},{"year":2024,"count":2943}]},
+    {"code":"1908810005","name":"Malangog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1378},{"year":2020,"count":1455},{"year":2024,"count":1956}]},
+    {"code":"1908810006","name":"Meta","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3071},{"year":2020,"count":3391},{"year":2024,"count":5662}]},
+    {"code":"1908810007","name":"Panangeti","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":781},{"year":2020,"count":958},{"year":2024,"count":1051}]},
+    {"code":"1908810008","name":"Tuntungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":517},{"year":2020,"count":699},{"year":2024,"count":737}]}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "1402701000",
+  "name": "Banaue",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":21837},{"year":2020,"count":20652},{"year":2024,"count":20143}],
+  "parents": [{"code":"1402700000","name":"Ifugao"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1402701001","name":"Amganad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1858},{"year":2020,"count":1722},{"year":2024,"count":1738}]},
+    {"code":"1402701002","name":"Anaba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":629},{"year":2020,"count":692},{"year":2024,"count":658}]},
+    {"code":"1402701003","name":"Bangaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":788},{"year":2020,"count":735},{"year":2024,"count":777}]},
+    {"code":"1402701004","name":"Batad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":869},{"year":2020,"count":825},{"year":2024,"count":813}]},
+    {"code":"1402701005","name":"Bocos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2850},{"year":2020,"count":2606},{"year":2024,"count":2556}]},
+    {"code":"1402701007","name":"Banao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":523},{"year":2020,"count":514},{"year":2024,"count":458}]},
+    {"code":"1402701009","name":"Cambulo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1257},{"year":2020,"count":1150},{"year":2024,"count":1142}]},
+    {"code":"1402701010","name":"Ducligan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1016},{"year":2020,"count":875},{"year":2024,"count":797}]},
+    {"code":"1402701011","name":"Gohang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":831},{"year":2020,"count":853},{"year":2024,"count":782}]},
+    {"code":"1402701013","name":"Kinakin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1004},{"year":2020,"count":933},{"year":2024,"count":1015}]},
+    {"code":"1402701016","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2743},{"year":2020,"count":2671},{"year":2024,"count":2474}]},
+    {"code":"1402701017","name":"Poitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1695},{"year":2020,"count":1575},{"year":2024,"count":1496}]},
+    {"code":"1402701018","name":"San Fernando","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":484},{"year":2020,"count":420},{"year":2024,"count":458}]},
+    {"code":"1402701021","name":"Balawis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":929},{"year":2020,"count":767},{"year":2024,"count":775}]},
+    {"code":"1402701022","name":"Ohaj","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":876},{"year":2020,"count":837},{"year":2024,"count":842}]},
+    {"code":"1402701023","name":"Tam-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1434},{"year":2020,"count":1473},{"year":2024,"count":1284}]},
+    {"code":"1402701024","name":"View Point","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1590},{"year":2020,"count":1528},{"year":2024,"count":1640}]},
+    {"code":"1402701025","name":"Pula","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":461},{"year":2020,"count":476},{"year":2024,"count":438}]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1208004000",
+  "name": "Maasim",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":59468},{"year":2020,"count":64940},{"year":2024,"count":67907}],
+  "parents": [{"code":"1208000000","name":"Sarangani"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1208004001","name":"Amsipit","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4367},{"year":2020,"count":5137},{"year":2024,"count":5005}]},
+    {"code":"1208004002","name":"Bales","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1056},{"year":2020,"count":1445},{"year":2024,"count":2169}]},
+    {"code":"1208004003","name":"Colon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5470},{"year":2020,"count":5732},{"year":2024,"count":5972}]},
+    {"code":"1208004004","name":"Daliao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3515},{"year":2020,"count":3563},{"year":2024,"count":3606}]},
+    {"code":"1208004005","name":"Kabatiol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2983},{"year":2020,"count":3237},{"year":2024,"count":3503}]},
+    {"code":"1208004006","name":"Kablacan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6755},{"year":2020,"count":8305},{"year":2024,"count":8733}]},
+    {"code":"1208004007","name":"Kamanga","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4005},{"year":2020,"count":4223},{"year":2024,"count":4598}]},
+    {"code":"1208004008","name":"Kanalo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1626},{"year":2020,"count":2001},{"year":2024,"count":2088}]},
+    {"code":"1208004009","name":"Lumasal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4591},{"year":2020,"count":4852},{"year":2024,"count":4980}]},
+    {"code":"1208004010","name":"Lumatil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2501},{"year":2020,"count":2857},{"year":2024,"count":2953}]},
+    {"code":"1208004011","name":"Malbang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3621},{"year":2020,"count":3988},{"year":2024,"count":3878}]},
+    {"code":"1208004012","name":"Nomoh","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2954},{"year":2020,"count":3226},{"year":2024,"count":3554}]},
+    {"code":"1208004013","name":"Pananag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1686},{"year":2020,"count":1727},{"year":2024,"count":1891}]},
+    {"code":"1208004014","name":"Poblacion","level":"Bgy","urbanRural":"Urban","oldName":"Maasim","population":[{"year":2015,"count":7943},{"year":2020,"count":7538},{"year":2024,"count":7773}]},
+    {"code":"1208004015","name":"Seven Hills","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":515},{"year":2020,"count":515},{"year":2024,"count":506}]},
+    {"code":"1208004016","name":"Tinoto","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5880},{"year":2020,"count":6594},{"year":2024,"count":6698}]}
+  ]
+}

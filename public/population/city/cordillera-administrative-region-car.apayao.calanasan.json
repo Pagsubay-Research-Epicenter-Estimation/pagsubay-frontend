@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1408101000",
+  "name": "Calanasan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "oldName": "Bayag",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":12604},{"year":2020,"count":12550},{"year":2024,"count":12176}],
+  "parents": [{"code":"1408100000","name":"Apayao"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1408101001","name":"Butao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":832},{"year":2020,"count":792},{"year":2024,"count":609}]},
+    {"code":"1408101002","name":"Cadaclan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":629},{"year":2020,"count":940},{"year":2024,"count":527}]},
+    {"code":"1408101003","name":"Langnao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":229},{"year":2020,"count":230},{"year":2024,"count":197}]},
+    {"code":"1408101004","name":"Lubong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":494},{"year":2020,"count":510},{"year":2024,"count":558}]},
+    {"code":"1408101005","name":"Naguilian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":332},{"year":2020,"count":381},{"year":2024,"count":339}]},
+    {"code":"1408101006","name":"Namaltugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":918},{"year":2020,"count":941},{"year":2024,"count":860}]},
+    {"code":"1408101007","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2008},{"year":2020,"count":2073},{"year":2024,"count":2302}]},
+    {"code":"1408101008","name":"Sabangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":454},{"year":2020,"count":432},{"year":2024,"count":462}]},
+    {"code":"1408101009","name":"Santa Filomena","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1002},{"year":2020,"count":896},{"year":2024,"count":841}]},
+    {"code":"1408101010","name":"Tubongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":441},{"year":2020,"count":391},{"year":2024,"count":330}]},
+    {"code":"1408101011","name":"Tanglagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2018},{"year":2020,"count":1991},{"year":2024,"count":2153}]},
+    {"code":"1408101012","name":"Tubang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":456},{"year":2020,"count":468},{"year":2024,"count":451}]},
+    {"code":"1408101013","name":"Don Roque Ablan Sr.","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":239},{"year":2020,"count":223},{"year":2024,"count":126}]},
+    {"code":"1408101014","name":"Eleazar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":139},{"year":2020,"count":145},{"year":2024,"count":149}]},
+    {"code":"1408101015","name":"Eva Puzon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1254},{"year":2020,"count":1063},{"year":2024,"count":1059}]},
+    {"code":"1408101016","name":"Kabugawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":519},{"year":2020,"count":450},{"year":2024,"count":540}]},
+    {"code":"1408101017","name":"Macalino","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":348},{"year":2020,"count":371},{"year":2024,"count":390}]},
+    {"code":"1408101018","name":"Santa Elena","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":292},{"year":2020,"count":253},{"year":2024,"count":283}]}
+  ]
+}

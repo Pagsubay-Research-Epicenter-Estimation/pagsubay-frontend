@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0301402000",
+  "name": "Balagtas",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "oldName": "Bigaa",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":73929},{"year":2020,"count":77018},{"year":2024,"count":80221}],
+  "parents": [{"code":"0301400000","name":"Bulacan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0301402002","name":"Borol 2nd","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7243},{"year":2020,"count":8360},{"year":2024,"count":8653}]},
+    {"code":"0301402003","name":"Borol 1st","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10190},{"year":2020,"count":10780},{"year":2024,"count":11055}]},
+    {"code":"0301402004","name":"Dalig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1949},{"year":2020,"count":2081},{"year":2024,"count":2247}]},
+    {"code":"0301402005","name":"Longos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2779},{"year":2020,"count":2711},{"year":2024,"count":2852}]},
+    {"code":"0301402007","name":"Panginay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12578},{"year":2020,"count":13992},{"year":2024,"count":14719}]},
+    {"code":"0301402008","name":"Pulong Gubat","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7701},{"year":2020,"count":7759},{"year":2024,"count":8424}]},
+    {"code":"0301402009","name":"San Juan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10158},{"year":2020,"count":9415},{"year":2024,"count":9490}]},
+    {"code":"0301402010","name":"Santol","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":16346},{"year":2020,"count":17050},{"year":2024,"count":17692}]},
+    {"code":"0301402011","name":"Wawa","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4985},{"year":2020,"count":4870},{"year":2024,"count":5089}]}
+  ]
+}

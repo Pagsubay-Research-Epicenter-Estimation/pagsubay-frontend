@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0403414000",
+  "name": "Mabitac",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":20530},{"year":2020,"count":21275},{"year":2024,"count":21748}],
+  "parents": [{"code":"0403400000","name":"Laguna"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0403414001","name":"Amuyong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":654},{"year":2020,"count":636},{"year":2024,"count":742}]},
+    {"code":"0403414002","name":"Lambac","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":975},{"year":2020,"count":1064},{"year":2024,"count":881}]},
+    {"code":"0403414003","name":"Lucong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1118},{"year":2020,"count":1181},{"year":2024,"count":1272}]},
+    {"code":"0403414004","name":"Matalatala","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3818},{"year":2020,"count":4352},{"year":2024,"count":4551}]},
+    {"code":"0403414005","name":"Nanguma","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2562},{"year":2020,"count":2508},{"year":2024,"count":2490}]},
+    {"code":"0403414006","name":"Numero","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":548},{"year":2020,"count":580},{"year":2024,"count":606}]},
+    {"code":"0403414007","name":"Paagahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4035},{"year":2020,"count":4043},{"year":2024,"count":4050}]},
+    {"code":"0403414008","name":"Bayanihan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":520},{"year":2020,"count":538},{"year":2024,"count":580}]},
+    {"code":"0403414009","name":"Libis ng Nayon","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":921},{"year":2020,"count":1106},{"year":2024,"count":1178}]},
+    {"code":"0403414010","name":"Maligaya","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":403},{"year":2020,"count":330},{"year":2024,"count":402}]},
+    {"code":"0403414011","name":"Masikap","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":508},{"year":2020,"count":454},{"year":2024,"count":475}]},
+    {"code":"0403414012","name":"Pag-Asa","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1172},{"year":2020,"count":946},{"year":2024,"count":962}]},
+    {"code":"0403414013","name":"Sinagtala","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":790},{"year":2020,"count":883},{"year":2024,"count":1041}]},
+    {"code":"0403414014","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1445},{"year":2020,"count":1548},{"year":2024,"count":1494}]},
+    {"code":"0403414015","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1061},{"year":2020,"count":1106},{"year":2024,"count":1024}]}
+  ]
+}

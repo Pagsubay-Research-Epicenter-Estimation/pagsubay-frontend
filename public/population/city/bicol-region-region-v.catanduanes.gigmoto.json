@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0502005000",
+  "name": "Gigmoto",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":8368},{"year":2020,"count":8712},{"year":2024,"count":8348}],
+  "parents": [{"code":"0502000000","name":"Catanduanes"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0502005001","name":"Biong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":880},{"year":2020,"count":991},{"year":2024,"count":980}]},
+    {"code":"0502005002","name":"Dororian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1312},{"year":2020,"count":1445},{"year":2024,"count":1319}]},
+    {"code":"0502005003","name":"Poblacion District I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":774},{"year":2020,"count":778},{"year":2024,"count":761}]},
+    {"code":"0502005004","name":"Poblacion District II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1763},{"year":2020,"count":1775},{"year":2024,"count":1632}]},
+    {"code":"0502005005","name":"Poblacion District III","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":873},{"year":2020,"count":776},{"year":2024,"count":766}]},
+    {"code":"0502005006","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":493},{"year":2020,"count":559},{"year":2024,"count":548}]},
+    {"code":"0502005007","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":528},{"year":2020,"count":608},{"year":2024,"count":616}]},
+    {"code":"0502005008","name":"Sicmil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":981},{"year":2020,"count":1081},{"year":2024,"count":1040}]},
+    {"code":"0502005009","name":"Sioron","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":764},{"year":2020,"count":699},{"year":2024,"count":686}]}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0305419000",
+  "name": "Santa Ana",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":55178},{"year":2020,"count":61537},{"year":2024,"count":63431}],
+  "parents": [{"code":"0305400000","name":"Pampanga"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0305419001","name":"San Agustin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3251},{"year":2020,"count":3308},{"year":2024,"count":3378}]},
+    {"code":"0305419002","name":"San Bartolome","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1795},{"year":2020,"count":2774},{"year":2024,"count":2987}]},
+    {"code":"0305419003","name":"San Isidro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5938},{"year":2020,"count":5485},{"year":2024,"count":5648}]},
+    {"code":"0305419004","name":"San Joaquin","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4240},{"year":2020,"count":3143},{"year":2024,"count":3383}]},
+    {"code":"0305419005","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1733},{"year":2020,"count":2110},{"year":2024,"count":2346}]},
+    {"code":"0305419006","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2491},{"year":2020,"count":2823},{"year":2024,"count":2949}]},
+    {"code":"0305419007","name":"San Nicolas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5147},{"year":2020,"count":8651},{"year":2024,"count":7277}]},
+    {"code":"0305419008","name":"San Pablo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4859},{"year":2020,"count":4949},{"year":2024,"count":5363}]},
+    {"code":"0305419009","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1910},{"year":2020,"count":2279},{"year":2024,"count":2360}]},
+    {"code":"0305419010","name":"San Roque","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3800},{"year":2020,"count":4065},{"year":2024,"count":4313}]},
+    {"code":"0305419011","name":"Santa Lucia","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7393},{"year":2020,"count":7872},{"year":2024,"count":8481}]},
+    {"code":"0305419012","name":"Santa Maria","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6764},{"year":2020,"count":8143},{"year":2024,"count":8659}]},
+    {"code":"0305419013","name":"Santiago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4237},{"year":2020,"count":3995},{"year":2024,"count":4164}]},
+    {"code":"0305419014","name":"Santo Rosario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1620},{"year":2020,"count":1940},{"year":2024,"count":2123}]}
+  ]
+}

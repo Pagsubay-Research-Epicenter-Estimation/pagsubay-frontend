@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1300000000",
+  "name": "National Capital Region (NCR)",
+  "level": "Reg",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":12877253},{"year":2020,"count":13484462},{"year":2024,"count":14001751}],
+  "parents": [],
+  "note": "PSA has no Metro Manila province. These are the figures for the National Capital Region, which covers the same area.",
+  "places": [
+    {"code":"1380100000","name":"City of Caloocan","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":1583978},{"year":2020,"count":1661584},{"year":2024,"count":1712945}]},
+    {"code":"1380200000","name":"City of Las Piñas","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":588894},{"year":2020,"count":606293},{"year":2024,"count":615549}]},
+    {"code":"1380300000","name":"City of Makati","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":582602},{"year":2020,"count":629616},{"year":2024,"count":309770}]},
+    {"code":"1380400000","name":"City of Malabon","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":365525},{"year":2020,"count":380522},{"year":2024,"count":389929}]},
+    {"code":"1380500000","name":"City of Mandaluyong","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":386276},{"year":2020,"count":425758},{"year":2024,"count":465902}]},
+    {"code":"1380600000","name":"City of Manila","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":1780148},{"year":2020,"count":1846513},{"year":2024,"count":1902590}]},
+    {"code":"1380700000","name":"City of Marikina","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":450741},{"year":2020,"count":456059},{"year":2024,"count":471323}]},
+    {"code":"1380800000","name":"City of Muntinlupa","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":504509},{"year":2020,"count":543445},{"year":2024,"count":552225}]},
+    {"code":"1380900000","name":"City of Navotas","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":249463},{"year":2020,"count":247543},{"year":2024,"count":252878}]},
+    {"code":"1381000000","name":"City of Parañaque","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":665822},{"year":2020,"count":689992},{"year":2024,"count":703245}]},
+    {"code":"1381100000","name":"Pasay City","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":416522},{"year":2020,"count":440656},{"year":2024,"count":453186}]},
+    {"code":"1381200000","name":"City of Pasig","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":755300},{"year":2020,"count":803159},{"year":2024,"count":853050}]},
+    {"code":"1381300000","name":"Quezon City","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":2936116},{"year":2020,"count":2960048},{"year":2024,"count":3084270}]},
+    {"code":"1381400000","name":"City of San Juan","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":122180},{"year":2020,"count":126347},{"year":2024,"count":134312}]},
+    {"code":"1381500000","name":"City of Taguig","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":804915},{"year":2020,"count":886722},{"year":2024,"count":1308085}]},
+    {"code":"1381600000","name":"City of Valenzuela","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":620422},{"year":2020,"count":714978},{"year":2024,"count":725173}]},
+    {"code":"1381701000","name":"Pateros","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":63840},{"year":2020,"count":65227},{"year":2024,"count":67319}]}
+  ]
+}

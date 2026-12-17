@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0504108000",
+  "name": "Dimasalang",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":26192},{"year":2020,"count":24909},{"year":2024,"count":25054}],
+  "parents": [{"code":"0504100000","name":"Masbate"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0504108001","name":"Balantay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1655},{"year":2020,"count":1454},{"year":2024,"count":1457}]},
+    {"code":"0504108002","name":"Balocawe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2607},{"year":2020,"count":2587},{"year":2024,"count":2556}]},
+    {"code":"0504108003","name":"Banahao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1552},{"year":2020,"count":1486},{"year":2024,"count":1465}]},
+    {"code":"0504108004","name":"Buenaflor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1170},{"year":2020,"count":1060},{"year":2024,"count":1111}]},
+    {"code":"0504108005","name":"Buracan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1079},{"year":2020,"count":1098},{"year":2024,"count":1011}]},
+    {"code":"0504108006","name":"Cabanoyoan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":743},{"year":2020,"count":632},{"year":2024,"count":566}]},
+    {"code":"0504108007","name":"Cabrera","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":415},{"year":2020,"count":408},{"year":2024,"count":499}]},
+    {"code":"0504108008","name":"Cadulan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1096},{"year":2020,"count":922},{"year":2024,"count":893}]},
+    {"code":"0504108009","name":"Calabad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":501},{"year":2020,"count":574},{"year":2024,"count":531}]},
+    {"code":"0504108010","name":"Canomay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2925},{"year":2020,"count":2944},{"year":2024,"count":2857}]},
+    {"code":"0504108011","name":"Divisoria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":844},{"year":2020,"count":543},{"year":2024,"count":504}]},
+    {"code":"0504108012","name":"Gaid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1558},{"year":2020,"count":1647},{"year":2024,"count":1648}]},
+    {"code":"0504108013","name":"Gregorio Alino","level":"Bgy","urbanRural":"Rural","oldName":"Pia-ong","population":[{"year":2015,"count":1614},{"year":2020,"count":1458},{"year":2024,"count":1547}]},
+    {"code":"0504108014","name":"Magcaraguit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1602},{"year":2020,"count":1282},{"year":2024,"count":1406}]},
+    {"code":"0504108015","name":"Mambog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":488},{"year":2020,"count":453},{"year":2024,"count":522}]},
+    {"code":"0504108016","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2627},{"year":2020,"count":2562},{"year":2024,"count":2533}]},
+    {"code":"0504108017","name":"Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":942},{"year":2020,"count":874},{"year":2024,"count":884}]},
+    {"code":"0504108018","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":423},{"year":2020,"count":460},{"year":2024,"count":500}]},
+    {"code":"0504108019","name":"Suba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1285},{"year":2020,"count":1397},{"year":2024,"count":1426}]},
+    {"code":"0504108020","name":"T.R. Yangco","level":"Bgy","urbanRural":"Rural","oldName":"Yanco","population":[{"year":2015,"count":1066},{"year":2020,"count":1068},{"year":2024,"count":1138}]}
+  ]
+}

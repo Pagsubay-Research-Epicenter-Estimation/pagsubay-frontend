@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705903000",
+  "name": "Cajidiocan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":21861},{"year":2020,"count":23259},{"year":2024,"count":23488}],
+  "parents": [{"code":"1705900000","name":"Romblon"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705903001","name":"Alibagon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":605},{"year":2020,"count":712},{"year":2024,"count":825}]},
+    {"code":"1705903002","name":"Cambajao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2446},{"year":2020,"count":2466},{"year":2024,"count":2445}]},
+    {"code":"1705903003","name":"Cambalo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2038},{"year":2020,"count":2217},{"year":2024,"count":2095}]},
+    {"code":"1705903004","name":"Cambijang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1708},{"year":2020,"count":1744},{"year":2024,"count":1870}]},
+    {"code":"1705903005","name":"Cantagda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1383},{"year":2020,"count":1420},{"year":2024,"count":1328}]},
+    {"code":"1705903006","name":"Danao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2876},{"year":2020,"count":3111},{"year":2024,"count":3199}]},
+    {"code":"1705903007","name":"Gutivan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1192},{"year":2020,"count":1232},{"year":2024,"count":1280}]},
+    {"code":"1705903008","name":"Lico","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":695},{"year":2020,"count":718},{"year":2024,"count":678}]},
+    {"code":"1705903009","name":"Lumbang Este","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":694},{"year":2020,"count":769},{"year":2024,"count":813}]},
+    {"code":"1705903010","name":"Lumbang Weste","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1521},{"year":2020,"count":1656},{"year":2024,"count":1706}]},
+    {"code":"1705903011","name":"Marigondon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1635},{"year":2020,"count":1801},{"year":2024,"count":1668}]},
+    {"code":"1705903012","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1724},{"year":2020,"count":1838},{"year":2024,"count":1796}]},
+    {"code":"1705903013","name":"Sugod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1978},{"year":2020,"count":2038},{"year":2024,"count":2299}]},
+    {"code":"1705903014","name":"Taguilos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1366},{"year":2020,"count":1537},{"year":2024,"count":1486}]}
+  ]
+}

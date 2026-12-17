@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102813000",
+  "name": "Marcos",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":17777},{"year":2020,"count":18010},{"year":2024,"count":18105}],
+  "parents": [{"code":"0102800000","name":"Ilocos Norte"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102813001","name":"Pacifico","level":"Bgy","urbanRural":"Rural","oldName":"Agunit","population":[{"year":2015,"count":1755},{"year":2020,"count":1843},{"year":2024,"count":1882}]},
+    {"code":"0102813003","name":"Imelda","level":"Bgy","urbanRural":"Rural","oldName":"Capariaan","population":[{"year":2015,"count":865},{"year":2020,"count":874},{"year":2024,"count":969}]},
+    {"code":"0102813004","name":"Elizabeth","level":"Bgy","urbanRural":"Rural","oldName":"Culao","population":[{"year":2015,"count":1288},{"year":2020,"count":1307},{"year":2024,"count":1018}]},
+    {"code":"0102813005","name":"Daquioag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1726},{"year":2020,"count":1768},{"year":2024,"count":1841}]},
+    {"code":"0102813006","name":"Escoda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2068},{"year":2020,"count":2064},{"year":2024,"count":2149}]},
+    {"code":"0102813007","name":"Ferdinand","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":945},{"year":2020,"count":965},{"year":2024,"count":1025}]},
+    {"code":"0102813008","name":"Fortuna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1127},{"year":2020,"count":1111},{"year":2024,"count":1144}]},
+    {"code":"0102813009","name":"Lydia","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2270},{"year":2020,"count":2264},{"year":2024,"count":2293}]},
+    {"code":"0102813010","name":"Mabuti","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1122},{"year":2020,"count":1121},{"year":2024,"count":1164}]},
+    {"code":"0102813011","name":"Valdez","level":"Bgy","urbanRural":"Rural","oldName":"Biding","population":[{"year":2015,"count":1096},{"year":2020,"count":1083},{"year":2024,"count":1112}]},
+    {"code":"0102813012","name":"Tabucbuc","level":"Bgy","urbanRural":"Rural","oldName":"Ragas","population":[{"year":2015,"count":1716},{"year":2020,"count":1692},{"year":2024,"count":1738}]},
+    {"code":"0102813013","name":"Santiago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1410},{"year":2020,"count":1510},{"year":2024,"count":1599}]},
+    {"code":"0102813014","name":"Cacafean","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":389},{"year":2020,"count":408},{"year":2024,"count":171}]}
+  ]
+}

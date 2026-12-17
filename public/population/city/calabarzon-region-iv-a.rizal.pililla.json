@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405810000",
+  "name": "Pililla",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":64812},{"year":2020,"count":71535},{"year":2024,"count":72503}],
+  "parents": [{"code":"0405800000","name":"Rizal"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405810001","name":"Bagumbayan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":11101},{"year":2020,"count":13468},{"year":2024,"count":13483}]},
+    {"code":"0405810003","name":"Halayhayin","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8090},{"year":2020,"count":9210},{"year":2024,"count":9806}]},
+    {"code":"0405810004","name":"Hulo","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":9966},{"year":2020,"count":11243},{"year":2024,"count":12126}]},
+    {"code":"0405810005","name":"Imatong","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":931},{"year":2020,"count":957},{"year":2024,"count":794}]},
+    {"code":"0405810006","name":"Malaya","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7748},{"year":2020,"count":7550},{"year":2024,"count":7546}]},
+    {"code":"0405810007","name":"Niogan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4938},{"year":2020,"count":5816},{"year":2024,"count":5850}]},
+    {"code":"0405810008","name":"Quisao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":15826},{"year":2020,"count":17302},{"year":2024,"count":17361}]},
+    {"code":"0405810009","name":"Wawa","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":4535},{"year":2020,"count":4366},{"year":2024,"count":3950}]},
+    {"code":"0405810010","name":"Takungan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1677},{"year":2020,"count":1623},{"year":2024,"count":1587}]}
+  ]
+}

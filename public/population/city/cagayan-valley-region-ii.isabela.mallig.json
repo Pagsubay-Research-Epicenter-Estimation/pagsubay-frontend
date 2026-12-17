@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0203119000",
+  "name": "Mallig",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":30459},{"year":2020,"count":32208},{"year":2024,"count":32509}],
+  "parents": [{"code":"0203100000","name":"Isabela"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0203119001","name":"San Pedro","level":"Bgy","urbanRural":"Rural","oldName":"Barucbuc Sur","population":[{"year":2015,"count":1388},{"year":2020,"count":1508},{"year":2024,"count":1523}]},
+    {"code":"0203119002","name":"Binmonton","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1737},{"year":2020,"count":1882},{"year":2024,"count":1975}]},
+    {"code":"0203119003","name":"Casili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1277},{"year":2020,"count":1272},{"year":2024,"count":1268}]},
+    {"code":"0203119004","name":"Centro I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2015},{"year":2020,"count":2120},{"year":2024,"count":2112}]},
+    {"code":"0203119005","name":"Holy Friday","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1727},{"year":2020,"count":2023},{"year":2024,"count":2032}]},
+    {"code":"0203119006","name":"Maligaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2336},{"year":2020,"count":2406},{"year":2024,"count":2421}]},
+    {"code":"0203119007","name":"Manano","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1947},{"year":2020,"count":2222},{"year":2024,"count":2263}]},
+    {"code":"0203119008","name":"Olango","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2129},{"year":2020,"count":2439},{"year":2024,"count":2492}]},
+    {"code":"0203119009","name":"Centro II","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1280},{"year":2020,"count":1117},{"year":2024,"count":1076}]},
+    {"code":"0203119010","name":"Rang-ayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1616},{"year":2020,"count":1942},{"year":2024,"count":1942}]},
+    {"code":"0203119011","name":"San Jose Norte I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2244},{"year":2020,"count":2317},{"year":2024,"count":2468}]},
+    {"code":"0203119012","name":"San Jose Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1911},{"year":2020,"count":1910},{"year":2024,"count":1915}]},
+    {"code":"0203119013","name":"Siempre Viva Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1972},{"year":2020,"count":1946},{"year":2024,"count":1922}]},
+    {"code":"0203119014","name":"Trinidad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":449},{"year":2020,"count":620},{"year":2024,"count":648}]},
+    {"code":"0203119015","name":"Victoria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1049},{"year":2020,"count":1069},{"year":2024,"count":1054}]},
+    {"code":"0203119016","name":"San Jose Norte II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2301},{"year":2020,"count":2336},{"year":2024,"count":2338}]},
+    {"code":"0203119017","name":"San Ramon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":806},{"year":2020,"count":894},{"year":2024,"count":951}]},
+    {"code":"0203119018","name":"Siempre Viva Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2275},{"year":2020,"count":2185},{"year":2024,"count":2109}]}
+  ]
+}

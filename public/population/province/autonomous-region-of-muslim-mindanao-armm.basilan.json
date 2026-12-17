@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1900700000",
+  "name": "Basilan",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":346579,"remark":"excluding CITY OF ISABELA"},{"year":2020,"count":426207,"remark":"excluding CITY OF ISABELA"},{"year":2024,"count":541947}],
+  "parents": [{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "note": "PSA's figures leave out Isabela City, which it lists under Region IX.",
+  "places": [
+    {"code":"1900702000","name":"City of Lamitan","level":"City","cityClass":"CC","incomeClass":"3rd","status":"Capital","population":[{"year":2015,"count":74782},{"year":2020,"count":100150},{"year":2024,"count":116652}]},
+    {"code":"1900703000","name":"Lantawan","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":24594},{"year":2020,"count":31040},{"year":2024,"count":48777}]},
+    {"code":"1900704000","name":"Maluso","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":40646},{"year":2020,"count":45730},{"year":2024,"count":66817}]},
+    {"code":"1900705000","name":"Sumisip","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":41730},{"year":2020,"count":47345},{"year":2024,"count":55778}]},
+    {"code":"1900706000","name":"Tipo-Tipo","level":"Mun","incomeClass":"4th*","population":[{"year":2015,"count":19163},{"year":2020,"count":25531},{"year":2024,"count":32734}]},
+    {"code":"1900707000","name":"Tuburan","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":20207},{"year":2020,"count":24742},{"year":2024,"count":30027}]},
+    {"code":"1900708000","name":"Akbar","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":17531},{"year":2020,"count":23098},{"year":2024,"count":27911}]},
+    {"code":"1900709000","name":"Al-Barka","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":20905},{"year":2020,"count":23736},{"year":2024,"count":30318}]},
+    {"code":"1900710000","name":"Hadji Mohammad Ajul","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":19307},{"year":2020,"count":24625},{"year":2024,"count":32806}]},
+    {"code":"1900711000","name":"Ungkaya Pukan","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":18441},{"year":2020,"count":24016},{"year":2024,"count":31041}]},
+    {"code":"1900712000","name":"Hadji Muhtamad","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":25085},{"year":2020,"count":26867},{"year":2024,"count":30122}]},
+    {"code":"1900713000","name":"Tabuan-Lasa","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":24188},{"year":2020,"count":29327},{"year":2024,"count":38964}]}
+  ]
+}

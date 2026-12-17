@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0603026000",
+  "name": "Leganes",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":32480},{"year":2020,"count":34725},{"year":2024,"count":36542}],
+  "parents": [{"code":"0603000000","name":"Iloilo"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0603026001","name":"M.V. Hechanova","level":"Bgy","urbanRural":"Rural","oldName":"Balagon","population":[{"year":2015,"count":709},{"year":2020,"count":955},{"year":2024,"count":1036}]},
+    {"code":"0603026002","name":"Bigke","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":745},{"year":2020,"count":714},{"year":2024,"count":974}]},
+    {"code":"0603026003","name":"Buntatala","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1640},{"year":2020,"count":2061},{"year":2024,"count":2010}]},
+    {"code":"0603026004","name":"Cagamutan Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2572},{"year":2020,"count":2517},{"year":2024,"count":2470}]},
+    {"code":"0603026005","name":"Cagamutan Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2187},{"year":2020,"count":1992},{"year":2024,"count":2030}]},
+    {"code":"0603026007","name":"Calaboa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1499},{"year":2020,"count":1597},{"year":2024,"count":1769}]},
+    {"code":"0603026008","name":"Camangay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":552},{"year":2020,"count":788},{"year":2024,"count":877}]},
+    {"code":"0603026009","name":"Cari Mayor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1547},{"year":2020,"count":1690},{"year":2024,"count":1759}]},
+    {"code":"0603026010","name":"Cari Minor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":933},{"year":2020,"count":1176},{"year":2024,"count":1084}]},
+    {"code":"0603026011","name":"Gua-an","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1231},{"year":2020,"count":1280},{"year":2024,"count":1325}]},
+    {"code":"0603026012","name":"Guihaman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2283},{"year":2020,"count":2290},{"year":2024,"count":2363}]},
+    {"code":"0603026013","name":"Guinobatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2545},{"year":2020,"count":2399},{"year":2024,"count":3104}]},
+    {"code":"0603026014","name":"Guintas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1498},{"year":2020,"count":2164},{"year":2024,"count":2627}]},
+    {"code":"0603026015","name":"Lapayon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2410},{"year":2020,"count":2700},{"year":2024,"count":2594}]},
+    {"code":"0603026016","name":"Nabitasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3044},{"year":2020,"count":3233},{"year":2024,"count":3408}]},
+    {"code":"0603026017","name":"Napnud","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2036},{"year":2020,"count":2030},{"year":2024,"count":1882}]},
+    {"code":"0603026019","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3278},{"year":2020,"count":3385},{"year":2024,"count":3482}]},
+    {"code":"0603026020","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1771},{"year":2020,"count":1754},{"year":2024,"count":1748}]}
+  ]
+}

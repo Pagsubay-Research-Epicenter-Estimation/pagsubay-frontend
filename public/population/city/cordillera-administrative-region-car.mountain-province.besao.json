@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1404403000",
+  "name": "Besao",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":7040},{"year":2020,"count":6873},{"year":2024,"count":6315}],
+  "parents": [{"code":"1404400000","name":"Mountain Province"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1404403001","name":"Agawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":400},{"year":2020,"count":356},{"year":2024,"count":332}]},
+    {"code":"1404403002","name":"Ambaguio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":256},{"year":2020,"count":189},{"year":2024,"count":189}]},
+    {"code":"1404403003","name":"Banguitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":669},{"year":2020,"count":631},{"year":2024,"count":599}]},
+    {"code":"1404403004","name":"Besao East","level":"Bgy","urbanRural":"Rural","oldName":"Besao Proper","population":[{"year":2015,"count":319},{"year":2020,"count":289},{"year":2024,"count":297}]},
+    {"code":"1404403005","name":"Besao West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":387},{"year":2020,"count":376},{"year":2024,"count":398}]},
+    {"code":"1404403006","name":"Catengan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":566},{"year":2020,"count":580},{"year":2024,"count":440}]},
+    {"code":"1404403007","name":"Gueday","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":683},{"year":2020,"count":622},{"year":2024,"count":527}]},
+    {"code":"1404403009","name":"Lacmaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":211},{"year":2020,"count":184},{"year":2024,"count":184}]},
+    {"code":"1404403010","name":"Laylaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":801},{"year":2020,"count":873},{"year":2024,"count":760}]},
+    {"code":"1404403011","name":"Padangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":465},{"year":2020,"count":424},{"year":2024,"count":413}]},
+    {"code":"1404403012","name":"Payeo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":417},{"year":2020,"count":408},{"year":2024,"count":403}]},
+    {"code":"1404403013","name":"Suquib","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":314},{"year":2020,"count":293},{"year":2024,"count":311}]},
+    {"code":"1404403014","name":"Tamboan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":762},{"year":2020,"count":797},{"year":2024,"count":640}]},
+    {"code":"1404403015","name":"Kin-iway","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":790},{"year":2020,"count":851},{"year":2024,"count":822}]}
+  ]
+}

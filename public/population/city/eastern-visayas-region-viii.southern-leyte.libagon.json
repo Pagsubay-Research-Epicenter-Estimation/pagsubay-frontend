@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0806405000",
+  "name": "Libagon",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":15169},{"year":2020,"count":15244},{"year":2024,"count":16146}],
+  "parents": [{"code":"0806400000","name":"Southern Leyte"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0806405001","name":"Biasong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":613},{"year":2020,"count":546},{"year":2024,"count":572}]},
+    {"code":"0806405002","name":"Bogasong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":920},{"year":2020,"count":1065},{"year":2024,"count":1109}]},
+    {"code":"0806405003","name":"Cawayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":925},{"year":2020,"count":947},{"year":2024,"count":1044}]},
+    {"code":"0806405004","name":"Gakat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1292},{"year":2020,"count":1218},{"year":2024,"count":1244}]},
+    {"code":"0806405005","name":"Jubas","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":706},{"year":2020,"count":605},{"year":2024,"count":666}]},
+    {"code":"0806405006","name":"Magkasag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":881},{"year":2020,"count":896},{"year":2024,"count":949}]},
+    {"code":"0806405007","name":"Mayuga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1174},{"year":2020,"count":1209},{"year":2024,"count":1310}]},
+    {"code":"0806405008","name":"Nahaong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1836},{"year":2020,"count":1936},{"year":2024,"count":2182}]},
+    {"code":"0806405009","name":"Nahulid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1720},{"year":2020,"count":1725},{"year":2024,"count":1754}]},
+    {"code":"0806405010","name":"Otikon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1095},{"year":2020,"count":1224},{"year":2024,"count":1301}]},
+    {"code":"0806405011","name":"Pangi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":639},{"year":2020,"count":545},{"year":2024,"count":639}]},
+    {"code":"0806405012","name":"Punta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":262},{"year":2020,"count":246},{"year":2024,"count":287}]},
+    {"code":"0806405013","name":"Talisay","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1169},{"year":2020,"count":1106},{"year":2024,"count":1247}]},
+    {"code":"0806405014","name":"Tigbao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1937},{"year":2020,"count":1976},{"year":2024,"count":1842}]}
+  ]
+}

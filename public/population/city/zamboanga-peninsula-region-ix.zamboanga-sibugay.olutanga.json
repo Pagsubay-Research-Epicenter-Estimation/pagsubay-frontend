@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0908310000",
+  "name": "Olutanga",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":33671},{"year":2020,"count":38438},{"year":2024,"count":34124}],
+  "parents": [{"code":"0908300000","name":"Zamboanga Sibugay"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0908310002","name":"Bateria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1161},{"year":2020,"count":1478},{"year":2024,"count":754}]},
+    {"code":"0908310003","name":"Kahayagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1110},{"year":2020,"count":1213},{"year":2024,"count":1131}]},
+    {"code":"0908310005","name":"Calais","level":"Bgy","urbanRural":"Rural","oldName":"Kalines","population":[{"year":2015,"count":2295},{"year":2020,"count":2886},{"year":2024,"count":2116}]},
+    {"code":"0908310006","name":"Esperanza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1089},{"year":2020,"count":923},{"year":2024,"count":798}]},
+    {"code":"0908310007","name":"Fama","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1622},{"year":2020,"count":1763},{"year":2024,"count":1387}]},
+    {"code":"0908310009","name":"Galas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2166},{"year":2020,"count":2017},{"year":2024,"count":1539}]},
+    {"code":"0908310010","name":"Gandaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1285},{"year":2020,"count":1379},{"year":2024,"count":1357}]},
+    {"code":"0908310012","name":"Looc Sapi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1108},{"year":2020,"count":1141},{"year":2024,"count":1460}]},
+    {"code":"0908310014","name":"Matim","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":822},{"year":2020,"count":1050},{"year":2024,"count":849}]},
+    {"code":"0908310015","name":"Noque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":911},{"year":2020,"count":1007},{"year":2024,"count":840}]},
+    {"code":"0908310016","name":"Solar","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":7429},{"year":2020,"count":9263},{"year":2024,"count":8849}]},
+    {"code":"0908310017","name":"Pulo Laum","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1218},{"year":2020,"count":1154},{"year":2024,"count":1166}]},
+    {"code":"0908310018","name":"Pulo Mabao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2916},{"year":2020,"count":3422},{"year":2024,"count":3583}]},
+    {"code":"0908310019","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":818},{"year":2020,"count":856},{"year":2024,"count":858}]},
+    {"code":"0908310020","name":"Santa Maria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1356},{"year":2020,"count":1346},{"year":2024,"count":1189}]},
+    {"code":"0908310024","name":"Tambanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2233},{"year":2020,"count":2444},{"year":2024,"count":1923}]},
+    {"code":"0908310025","name":"Villacorte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1765},{"year":2020,"count":2137},{"year":2024,"count":1670}]},
+    {"code":"0908310026","name":"Villagonzalo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1162},{"year":2020,"count":1590},{"year":2024,"count":1603}]},
+    {"code":"0908310027","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1205},{"year":2020,"count":1369},{"year":2024,"count":1052}]}
+  ]
+}

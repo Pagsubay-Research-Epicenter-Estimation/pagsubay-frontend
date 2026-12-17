@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1907005000",
+  "name": "Sitangkai",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":33334},{"year":2020,"count":37319},{"year":2024,"count":42172}],
+  "parents": [{"code":"1907000000","name":"Tawi-Tawi"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1907005001","name":"South Larap","level":"Bgy","urbanRural":"Rural","oldName":"Larap","population":[{"year":2015,"count":1766},{"year":2020,"count":1986},{"year":2024,"count":2235}]},
+    {"code":"1907005004","name":"Sitangkai Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3285},{"year":2020,"count":3734},{"year":2024,"count":4229}]},
+    {"code":"1907005010","name":"Tongmageng","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2194},{"year":2020,"count":2407},{"year":2024,"count":2710}]},
+    {"code":"1907005012","name":"Tongusong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2979},{"year":2020,"count":3298},{"year":2024,"count":3711}]},
+    {"code":"1907005016","name":"Datu Baguinda Putih","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2099},{"year":2020,"count":3104},{"year":2024,"count":3643}]},
+    {"code":"1907005021","name":"Imam Sapie","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4214},{"year":2020,"count":4580},{"year":2024,"count":5153}]},
+    {"code":"1907005022","name":"North Larap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2540},{"year":2020,"count":2897},{"year":2024,"count":3260}]},
+    {"code":"1907005023","name":"Panglima Alari","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8055},{"year":2020,"count":8417},{"year":2024,"count":9470}]},
+    {"code":"1907005025","name":"Sipangkot","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6202},{"year":2020,"count":6896},{"year":2024,"count":7761}]}
+  ]
+}

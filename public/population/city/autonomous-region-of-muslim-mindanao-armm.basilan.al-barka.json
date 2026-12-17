@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1900709000",
+  "name": "Al-Barka",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":20905},{"year":2020,"count":23736},{"year":2024,"count":30318}],
+  "parents": [{"code":"1900700000","name":"Basilan"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1900709001","name":"Apil-apil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":895},{"year":2020,"count":1233},{"year":2024,"count":1559}]},
+    {"code":"1900709002","name":"Bato-bato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1036},{"year":2020,"count":1214},{"year":2024,"count":1673}]},
+    {"code":"1900709003","name":"Bohe-Piang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1115},{"year":2020,"count":1312},{"year":2024,"count":2105}]},
+    {"code":"1900709004","name":"Bucalao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1923},{"year":2020,"count":2137},{"year":2024,"count":2368}]},
+    {"code":"1900709005","name":"Cambug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1353},{"year":2020,"count":1527},{"year":2024,"count":1810}]},
+    {"code":"1900709006","name":"Danapah","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1290},{"year":2020,"count":1419},{"year":2024,"count":1652}]},
+    {"code":"1900709007","name":"Guinanta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2111},{"year":2020,"count":1292},{"year":2024,"count":2466}]},
+    {"code":"1900709008","name":"Kailih","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1520},{"year":2020,"count":1866},{"year":2024,"count":1985}]},
+    {"code":"1900709009","name":"Kinukutan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1142},{"year":2020,"count":1381},{"year":2024,"count":2128}]},
+    {"code":"1900709010","name":"Kuhon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1071},{"year":2020,"count":1287},{"year":2024,"count":2002}]},
+    {"code":"1900709011","name":"Kuhon Lennuh","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1226},{"year":2020,"count":1438},{"year":2024,"count":1872}]},
+    {"code":"1900709012","name":"Linuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1042},{"year":2020,"count":1410},{"year":2024,"count":1433}]},
+    {"code":"1900709013","name":"Lookbisaya","level":"Bgy","urbanRural":"Rural","oldName":"Kaulungan Island","population":[{"year":2015,"count":1564},{"year":2020,"count":1568},{"year":2024,"count":1644}]},
+    {"code":"1900709014","name":"Macalang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":688},{"year":2020,"count":1208},{"year":2024,"count":1637}]},
+    {"code":"1900709015","name":"Magcawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2094},{"year":2020,"count":2349},{"year":2024,"count":2576}]},
+    {"code":"1900709016","name":"Sangkahan","level":"Bgy","urbanRural":"Rural","oldName":"Kaulungan Island","population":[{"year":2015,"count":835},{"year":2020,"count":1095},{"year":2024,"count":1408}]}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702245000",
+  "name": "Santander",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":17857},{"year":2020,"count":18527},{"year":2024,"count":18669}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702245001","name":"Bunlan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2171},{"year":2020,"count":2296},{"year":2024,"count":2256}]},
+    {"code":"0702245002","name":"Cabutongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1050},{"year":2020,"count":1310},{"year":2024,"count":1292}]},
+    {"code":"0702245003","name":"Candamiang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1023},{"year":2020,"count":1151},{"year":2024,"count":1110}]},
+    {"code":"0702245004","name":"Liloan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2219},{"year":2020,"count":2330},{"year":2024,"count":2390}]},
+    {"code":"0702245005","name":"Lip-tong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1436},{"year":2020,"count":1337},{"year":2024,"count":1416}]},
+    {"code":"0702245006","name":"Looc","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2053},{"year":2020,"count":2190},{"year":2024,"count":2289}]},
+    {"code":"0702245007","name":"Pasil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1665},{"year":2020,"count":1603},{"year":2024,"count":1699}]},
+    {"code":"0702245008","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2791},{"year":2020,"count":2902},{"year":2024,"count":2852}]},
+    {"code":"0702245009","name":"Talisay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2562},{"year":2020,"count":2533},{"year":2024,"count":2525}]},
+    {"code":"0702245010","name":"Canlumacad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":887},{"year":2020,"count":875},{"year":2024,"count":840}]}
+  ]
+}

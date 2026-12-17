@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0300802000",
+  "name": "Bagac",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":26936},{"year":2020,"count":31365},{"year":2024,"count":32799}],
+  "parents": [{"code":"0300800000","name":"Bataan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0300802001","name":"Bagumbayan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1978},{"year":2020,"count":2135},{"year":2024,"count":2283}]},
+    {"code":"0300802002","name":"Banawang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2784},{"year":2020,"count":3460},{"year":2024,"count":3718}]},
+    {"code":"0300802003","name":"Binuangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":613},{"year":2020,"count":752},{"year":2024,"count":732}]},
+    {"code":"0300802004","name":"Binukawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2356},{"year":2020,"count":2814},{"year":2024,"count":2857}]},
+    {"code":"0300802006","name":"Ibaba","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1689},{"year":2020,"count":1920},{"year":2024,"count":1974}]},
+    {"code":"0300802007","name":"Ibis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1660},{"year":2020,"count":1884},{"year":2024,"count":1989}]},
+    {"code":"0300802008","name":"Pag-asa","level":"Bgy","urbanRural":"Urban","oldName":"Wawa-Sibacan","population":[{"year":2015,"count":3271},{"year":2020,"count":3729},{"year":2024,"count":3849}]},
+    {"code":"0300802009","name":"Parang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3248},{"year":2020,"count":3480},{"year":2024,"count":3636}]},
+    {"code":"0300802010","name":"Paysawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":731},{"year":2020,"count":862},{"year":2024,"count":911}]},
+    {"code":"0300802012","name":"Quinawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":574},{"year":2020,"count":710},{"year":2024,"count":731}]},
+    {"code":"0300802013","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1445},{"year":2020,"count":1511},{"year":2024,"count":1657}]},
+    {"code":"0300802014","name":"Saysain","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2859},{"year":2020,"count":3468},{"year":2024,"count":3695}]},
+    {"code":"0300802015","name":"Tabing-Ilog","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1281},{"year":2020,"count":1321},{"year":2024,"count":1357}]},
+    {"code":"0300802016","name":"Atilano L. Ricardo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2447},{"year":2020,"count":3319},{"year":2024,"count":3410}]}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0906615000",
+  "name": "Tongkil",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2024,"count":39202}],
+  "parents": [{"code":"0906600000","name":"Sulu"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0906615001","name":"Bakkaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1724}]},
+    {"code":"0906615002","name":"Bangalaw","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1960}]},
+    {"code":"0906615003","name":"Danao","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1836}]},
+    {"code":"0906615004","name":"Dungon","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":7106}]},
+    {"code":"0906615005","name":"Kahikukuk","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2149}]},
+    {"code":"0906615006","name":"Luuk","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":2099}]},
+    {"code":"0906615007","name":"North Paarol","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2148}]},
+    {"code":"0906615009","name":"Sigumbal","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3277}]},
+    {"code":"0906615010","name":"South Paarol","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3333}]},
+    {"code":"0906615011","name":"Tabialan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4208}]},
+    {"code":"0906615012","name":"Tainga-Bakkao","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2586}]},
+    {"code":"0906615013","name":"Tambun-bun","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2125}]},
+    {"code":"0906615014","name":"Tinutungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2146}]},
+    {"code":"0906615015","name":"Tattalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2505}]}
+  ]
+}

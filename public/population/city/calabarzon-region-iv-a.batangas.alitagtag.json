@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0401002000",
+  "name": "Alitagtag",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":25300},{"year":2020,"count":26819},{"year":2024,"count":28033}],
+  "parents": [{"code":"0401000000","name":"Batangas"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0401002001","name":"Balagbag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":726},{"year":2020,"count":861},{"year":2024,"count":876}]},
+    {"code":"0401002002","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":539},{"year":2020,"count":618},{"year":2024,"count":643}]},
+    {"code":"0401002003","name":"Concordia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":892},{"year":2020,"count":932},{"year":2024,"count":1099}]},
+    {"code":"0401002004","name":"Dalipit East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":958},{"year":2020,"count":1192},{"year":2024,"count":1290}]},
+    {"code":"0401002005","name":"Dalipit West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":939},{"year":2020,"count":931},{"year":2024,"count":1012}]},
+    {"code":"0401002006","name":"Dominador East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1116},{"year":2020,"count":1417},{"year":2024,"count":1702}]},
+    {"code":"0401002007","name":"Dominador West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1070},{"year":2020,"count":1131},{"year":2024,"count":1151}]},
+    {"code":"0401002008","name":"Munlawin Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":659},{"year":2020,"count":785},{"year":2024,"count":637}]},
+    {"code":"0401002009","name":"Munlawin Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1243},{"year":2020,"count":1394},{"year":2024,"count":1567}]},
+    {"code":"0401002011","name":"Muzon Primero","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2283},{"year":2020,"count":2524},{"year":2024,"count":2667}]},
+    {"code":"0401002012","name":"Muzon Segundo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2288},{"year":2020,"count":2294},{"year":2024,"count":2544}]},
+    {"code":"0401002013","name":"Pinagkurusan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1433},{"year":2020,"count":1148},{"year":2024,"count":1416}]},
+    {"code":"0401002014","name":"Ping-As","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1442},{"year":2020,"count":1595},{"year":2024,"count":1474}]},
+    {"code":"0401002015","name":"Poblacion East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1322},{"year":2020,"count":1456},{"year":2024,"count":1573}]},
+    {"code":"0401002016","name":"Poblacion West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2445},{"year":2020,"count":2595},{"year":2024,"count":2428}]},
+    {"code":"0401002018","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2418},{"year":2020,"count":2441},{"year":2024,"count":2461}]},
+    {"code":"0401002019","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1377},{"year":2020,"count":1351},{"year":2024,"count":1358}]},
+    {"code":"0401002020","name":"Tadlac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1313},{"year":2020,"count":1393},{"year":2024,"count":1362}]},
+    {"code":"0401002021","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":837},{"year":2020,"count":761},{"year":2024,"count":773}]}
+  ]
+}

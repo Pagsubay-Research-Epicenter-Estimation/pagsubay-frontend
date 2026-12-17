@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0906600000",
+  "name": "Sulu",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2024,"count":1146097}],
+  "parents": [{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "note": "PSA now lists Sulu under Region IX (Zamboanga Peninsula), not BARMM.",
+  "places": [
+    {"code":"0906601000","name":"Indanan","level":"Mun","incomeClass":"1st","population":[{"year":2024,"count":105384}]},
+    {"code":"0906602000","name":"Jolo","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2024,"count":152067}]},
+    {"code":"0906603000","name":"Kalingalan Caluang","level":"Mun","incomeClass":"3rd","population":[{"year":2024,"count":42845}]},
+    {"code":"0906604000","name":"Luuk","level":"Mun","incomeClass":"3rd","population":[{"year":2024,"count":44741}]},
+    {"code":"0906605000","name":"Maimbung","level":"Mun","incomeClass":"2nd","population":[{"year":2024,"count":85681}]},
+    {"code":"0906606000","name":"Hadji Panglima Tahil","level":"Mun","incomeClass":"5th","oldName":"Marunggas","population":[{"year":2024,"count":8441}]},
+    {"code":"0906607000","name":"Old Panamao","level":"Mun","incomeClass":"2nd","population":[{"year":2024,"count":53903}]},
+    {"code":"0906608000","name":"Pangutaran","level":"Mun","incomeClass":"2nd","population":[{"year":2024,"count":41575}]},
+    {"code":"0906609000","name":"Parang","level":"Mun","incomeClass":"1st","population":[{"year":2024,"count":83092}]},
+    {"code":"0906610000","name":"Pata","level":"Mun","incomeClass":"4th","population":[{"year":2024,"count":27974}]},
+    {"code":"0906611000","name":"Patikul","level":"Mun","incomeClass":"1st","population":[{"year":2024,"count":92600}]},
+    {"code":"0906612000","name":"Siasi","level":"Mun","incomeClass":"1st","population":[{"year":2024,"count":100076}]},
+    {"code":"0906613000","name":"Talipao","level":"Mun","incomeClass":"1st","population":[{"year":2024,"count":107901}]},
+    {"code":"0906614000","name":"Tapul","level":"Mun","incomeClass":"4th","population":[{"year":2024,"count":21830}]},
+    {"code":"0906615000","name":"Tongkil","level":"Mun","incomeClass":"2nd","population":[{"year":2024,"count":39202}]},
+    {"code":"0906616000","name":"Panglima Estino","level":"Mun","incomeClass":"3rd","oldName":"New Panamao","population":[{"year":2024,"count":37157}]},
+    {"code":"0906617000","name":"Lugus","level":"Mun","incomeClass":"4th","population":[{"year":2024,"count":35412}]},
+    {"code":"0906618000","name":"Pandami","level":"Mun","incomeClass":"3rd","population":[{"year":2024,"count":35369}]},
+    {"code":"0906619000","name":"Omar","level":"Mun","incomeClass":"4th","population":[{"year":2024,"count":30847}]}
+  ]
+}

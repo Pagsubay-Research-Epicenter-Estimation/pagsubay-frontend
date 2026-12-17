@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0603042000",
+  "name": "San Rafael",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":16532},{"year":2020,"count":17795},{"year":2024,"count":18293}],
+  "parents": [{"code":"0603000000","name":"Iloilo"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0603042001","name":"Aripdip","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":965},{"year":2020,"count":1076},{"year":2024,"count":1100}]},
+    {"code":"0603042002","name":"Bagacay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1207},{"year":2020,"count":1351},{"year":2024,"count":1308}]},
+    {"code":"0603042003","name":"Calaigang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1411},{"year":2020,"count":1476},{"year":2024,"count":1510}]},
+    {"code":"0603042004","name":"Ilongbukid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1803},{"year":2020,"count":2063},{"year":2024,"count":1983}]},
+    {"code":"0603042005","name":"Poscolon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":999},{"year":2020,"count":1011},{"year":2024,"count":1601}]},
+    {"code":"0603042007","name":"San Andres","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2619},{"year":2020,"count":2792},{"year":2024,"count":2741}]},
+    {"code":"0603042008","name":"San Dionisio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1321},{"year":2020,"count":1484},{"year":2024,"count":1413}]},
+    {"code":"0603042009","name":"San Florentino","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1872},{"year":2020,"count":2082},{"year":2024,"count":2134}]},
+    {"code":"0603042010","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4335},{"year":2020,"count":4460},{"year":2024,"count":4503}]}
+  ]
+}

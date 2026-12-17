@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0906618000",
+  "name": "Pandami",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2024,"count":35369}],
+  "parents": [{"code":"0906600000","name":"Sulu"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0906618001","name":"Baligtang","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2104}]},
+    {"code":"0906618002","name":"Bud Sibaud","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1250}]},
+    {"code":"0906618003","name":"Hambilan","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5219}]},
+    {"code":"0906618004","name":"Kabbon","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1340}]},
+    {"code":"0906618005","name":"Lahi","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1538}]},
+    {"code":"0906618006","name":"Lapak","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2478}]},
+    {"code":"0906618007","name":"Malanta","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1557}]},
+    {"code":"0906618008","name":"Mamanok","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":994}]},
+    {"code":"0906618009","name":"North Manubul","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4712}]},
+    {"code":"0906618010","name":"Parian Dakula","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2284}]},
+    {"code":"0906618011","name":"Sibaud Proper","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1152}]},
+    {"code":"0906618012","name":"Siganggang","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4400}]},
+    {"code":"0906618013","name":"South Manubul","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2140}]},
+    {"code":"0906618014","name":"Suba-suba","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2163}]},
+    {"code":"0906618015","name":"Tenga Manubul","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1108}]},
+    {"code":"0906618016","name":"Laud Sibaud","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":930}]}
+  ]
+}

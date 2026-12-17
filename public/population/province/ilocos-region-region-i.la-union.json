@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0103300000",
+  "name": "La Union",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":786653},{"year":2020,"count":822352},{"year":2024,"count":825072}],
+  "parents": [{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0103301000","name":"Agoo","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":63692},{"year":2020,"count":66028},{"year":2024,"count":65256}]},
+    {"code":"0103302000","name":"Aringay","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":47458},{"year":2020,"count":50380},{"year":2024,"count":50786}]},
+    {"code":"0103303000","name":"Bacnotan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":42078},{"year":2020,"count":44388},{"year":2024,"count":45203}]},
+    {"code":"0103304000","name":"Bagulin","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":13456},{"year":2020,"count":14428},{"year":2024,"count":14434}]},
+    {"code":"0103305000","name":"Balaoan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":39188},{"year":2020,"count":40339},{"year":2024,"count":40440}]},
+    {"code":"0103306000","name":"Bangar","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":35947},{"year":2020,"count":38041},{"year":2024,"count":38190}]},
+    {"code":"0103307000","name":"Bauang","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":75032},{"year":2020,"count":78449},{"year":2024,"count":77670}]},
+    {"code":"0103308000","name":"Burgos","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":8067},{"year":2020,"count":9006},{"year":2024,"count":9121}]},
+    {"code":"0103309000","name":"Caba","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":22039},{"year":2020,"count":23119},{"year":2024,"count":23432}]},
+    {"code":"0103310000","name":"Luna","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":35802},{"year":2020,"count":37318},{"year":2024,"count":38076}]},
+    {"code":"0103311000","name":"Naguilian","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":54221},{"year":2020,"count":52189},{"year":2024,"count":53443}]},
+    {"code":"0103312000","name":"Pugo","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":19690},{"year":2020,"count":19337},{"year":2024,"count":19107}]},
+    {"code":"0103313000","name":"Rosario","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":55458},{"year":2020,"count":60278},{"year":2024,"count":58797}]},
+    {"code":"0103314000","name":"City of San Fernando","level":"City","cityClass":"CC","incomeClass":"2nd","status":"Capital","population":[{"year":2015,"count":121812},{"year":2020,"count":125640},{"year":2024,"count":124809}]},
+    {"code":"0103315000","name":"San Gabriel","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":18172},{"year":2020,"count":18943},{"year":2024,"count":18579}]},
+    {"code":"0103316000","name":"San Juan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":37188},{"year":2020,"count":40507},{"year":2024,"count":41319}]},
+    {"code":"0103317000","name":"Santo Tomas","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":39092},{"year":2020,"count":40846},{"year":2024,"count":42777}]},
+    {"code":"0103318000","name":"Santol","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":12476},{"year":2020,"count":14166},{"year":2024,"count":14877}]},
+    {"code":"0103319000","name":"Sudipen","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":17056},{"year":2020,"count":17187},{"year":2024,"count":16888}]},
+    {"code":"0103320000","name":"Tubao","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":28729},{"year":2020,"count":31763},{"year":2024,"count":31868}]}
+  ]
+}

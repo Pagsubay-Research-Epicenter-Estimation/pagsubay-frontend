@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1408107000",
+  "name": "Santa Marcela",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":13613},{"year":2020,"count":13317},{"year":2024,"count":14049}],
+  "parents": [{"code":"1408100000","name":"Apayao"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1408107001","name":"Barocboc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1448},{"year":2020,"count":1472},{"year":2024,"count":1524}]},
+    {"code":"1408107002","name":"Consuelo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1037},{"year":2020,"count":900},{"year":2024,"count":974}]},
+    {"code":"1408107003","name":"Imelda","level":"Bgy","urbanRural":"Rural","oldName":"Sipa Annex","population":[{"year":2015,"count":978},{"year":2020,"count":927},{"year":2024,"count":982}]},
+    {"code":"1408107004","name":"Malekkeg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1141},{"year":2020,"count":1169},{"year":2024,"count":1185}]},
+    {"code":"1408107005","name":"Marcela","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1296},{"year":2020,"count":1368},{"year":2024,"count":1456}]},
+    {"code":"1408107006","name":"Nueva","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":803},{"year":2020,"count":788},{"year":2024,"count":862}]},
+    {"code":"1408107007","name":"Panay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":969},{"year":2020,"count":903},{"year":2024,"count":1016}]},
+    {"code":"1408107008","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":822},{"year":2020,"count":811},{"year":2024,"count":877}]},
+    {"code":"1408107011","name":"Sipa Proper","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1237},{"year":2020,"count":1060},{"year":2024,"count":1148}]},
+    {"code":"1408107012","name":"Emiliana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":785},{"year":2020,"count":838},{"year":2024,"count":870}]},
+    {"code":"1408107013","name":"San Carlos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1390},{"year":2020,"count":1498},{"year":2024,"count":1491}]},
+    {"code":"1408107014","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":638},{"year":2020,"count":596},{"year":2024,"count":593}]},
+    {"code":"1408107015","name":"San Mariano","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1069},{"year":2020,"count":987},{"year":2024,"count":1071}]}
+  ]
+}

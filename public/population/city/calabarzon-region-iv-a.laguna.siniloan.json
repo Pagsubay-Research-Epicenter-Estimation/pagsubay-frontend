@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0403429000",
+  "name": "Siniloan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":38067},{"year":2020,"count":39460},{"year":2024,"count":42533}],
+  "parents": [{"code":"0403400000","name":"Laguna"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0403429001","name":"Acevida","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1323},{"year":2020,"count":1294},{"year":2024,"count":1479}]},
+    {"code":"0403429002","name":"Bagong Pag-Asa","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":496},{"year":2020,"count":636},{"year":2024,"count":678}]},
+    {"code":"0403429003","name":"Bagumbarangay","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":166},{"year":2020,"count":118},{"year":2024,"count":110}]},
+    {"code":"0403429005","name":"Buhay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1129},{"year":2020,"count":1110},{"year":2024,"count":1378}]},
+    {"code":"0403429006","name":"Gen. Luna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1780},{"year":2020,"count":1294},{"year":2024,"count":1742}]},
+    {"code":"0403429007","name":"Halayhayin","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4555},{"year":2020,"count":4847},{"year":2024,"count":5024}]},
+    {"code":"0403429008","name":"Mendiola","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5555},{"year":2020,"count":5978},{"year":2024,"count":6007}]},
+    {"code":"0403429009","name":"Kapatalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2528},{"year":2020,"count":1630},{"year":2024,"count":3255}]},
+    {"code":"0403429010","name":"Laguio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":628},{"year":2020,"count":797},{"year":2024,"count":887}]},
+    {"code":"0403429011","name":"Liyang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":698},{"year":2020,"count":601},{"year":2024,"count":964}]},
+    {"code":"0403429012","name":"Llavac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1774},{"year":2020,"count":1428},{"year":2024,"count":1389}]},
+    {"code":"0403429013","name":"Pandeno","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3676},{"year":2020,"count":3474},{"year":2024,"count":3506}]},
+    {"code":"0403429015","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1896},{"year":2020,"count":2375},{"year":2024,"count":2455}]},
+    {"code":"0403429016","name":"Macatad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2812},{"year":2020,"count":3034},{"year":2024,"count":3199}]},
+    {"code":"0403429017","name":"Mayatba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":346},{"year":2020,"count":405},{"year":2024,"count":403}]},
+    {"code":"0403429019","name":"P. Burgos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2884},{"year":2020,"count":4805},{"year":2024,"count":4544}]},
+    {"code":"0403429020","name":"G. Redor","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":617},{"year":2020,"count":239},{"year":2024,"count":275}]},
+    {"code":"0403429021","name":"Salubungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1751},{"year":2020,"count":1947},{"year":2024,"count":1758}]},
+    {"code":"0403429022","name":"Wawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3074},{"year":2020,"count":3030},{"year":2024,"count":3024}]},
+    {"code":"0403429023","name":"J. Rizal","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":379},{"year":2020,"count":418},{"year":2024,"count":456}]}
+  ]
+}

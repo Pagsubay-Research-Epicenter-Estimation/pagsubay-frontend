@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804620000",
+  "name": "Sibulan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":69092}],
+  "parents": [{"code":"1804600000","name":"Negros Oriental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804620001","name":"Agan-an","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":3846}]},
+    {"code":"1804620002","name":"Ajong","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3703}]},
+    {"code":"1804620003","name":"Balugo","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2609}]},
+    {"code":"1804620004","name":"Bolocboloc","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":9323}]},
+    {"code":"1804620005","name":"Calabnugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2138}]},
+    {"code":"1804620006","name":"Cangmating","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":7600}]},
+    {"code":"1804620007","name":"Enrique Villanueva","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":723}]},
+    {"code":"1804620008","name":"Looc","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5505}]},
+    {"code":"1804620009","name":"Magatas","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":7865}]},
+    {"code":"1804620010","name":"Maningcao","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2352}]},
+    {"code":"1804620011","name":"Maslog","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":6148}]},
+    {"code":"1804620012","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5536}]},
+    {"code":"1804620013","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3100}]},
+    {"code":"1804620014","name":"Tubigon","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1127}]},
+    {"code":"1804620015","name":"Tubtubon","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":7517}]}
+  ]
+}

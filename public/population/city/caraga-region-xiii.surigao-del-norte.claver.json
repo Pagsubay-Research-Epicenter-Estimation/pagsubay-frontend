@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606706000",
+  "name": "Claver",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":32773},{"year":2020,"count":36033},{"year":2024,"count":39882}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606706001","name":"Cabugo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2542},{"year":2020,"count":2505},{"year":2024,"count":2631}]},
+    {"code":"1606706002","name":"Cagdianao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4140},{"year":2020,"count":4190},{"year":2024,"count":4768}]},
+    {"code":"1606706003","name":"Daywan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2587},{"year":2020,"count":3047},{"year":2024,"count":3226}]},
+    {"code":"1606706004","name":"Hayanggabon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2373},{"year":2020,"count":2790},{"year":2024,"count":3563}]},
+    {"code":"1606706005","name":"Ladgaron","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":2946},{"year":2020,"count":3483},{"year":2024,"count":3838}]},
+    {"code":"1606706006","name":"Lapinigan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":824},{"year":2020,"count":874},{"year":2024,"count":1108}]},
+    {"code":"1606706007","name":"Magallanes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":747},{"year":2020,"count":847},{"year":2024,"count":1065}]},
+    {"code":"1606706008","name":"Panatao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1767},{"year":2020,"count":1828},{"year":2024,"count":1832}]},
+    {"code":"1606706009","name":"Tayaga","level":"Bgy","urbanRural":"Urban","oldName":"Pob. East","population":[{"year":2015,"count":3307},{"year":2020,"count":3511},{"year":2024,"count":3812}]},
+    {"code":"1606706010","name":"Bagakay","level":"Bgy","urbanRural":"Urban","oldName":"Pob. West","population":[{"year":2015,"count":2331},{"year":2020,"count":2118},{"year":2024,"count":2138}]},
+    {"code":"1606706011","name":"Sapa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":987},{"year":2020,"count":1058},{"year":2024,"count":1169}]},
+    {"code":"1606706012","name":"Taganito","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4702},{"year":2020,"count":5982},{"year":2024,"count":6060}]},
+    {"code":"1606706013","name":"Urbiztondo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2939},{"year":2020,"count":3158},{"year":2024,"count":3810}]},
+    {"code":"1606706014","name":"Wangke","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":581},{"year":2020,"count":642},{"year":2024,"count":862}]}
+  ]
+}

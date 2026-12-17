@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702228000",
+  "name": "Madridejos",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":36429},{"year":2020,"count":42039},{"year":2024,"count":42828}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702228001","name":"Bunakan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1888},{"year":2020,"count":2139},{"year":2024,"count":1948}]},
+    {"code":"0702228002","name":"Kangwayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1083},{"year":2020,"count":1365},{"year":2024,"count":1348}]},
+    {"code":"0702228003","name":"Kaongkod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3454},{"year":2020,"count":4028},{"year":2024,"count":3930}]},
+    {"code":"0702228004","name":"Kodia","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2077},{"year":2020,"count":2370},{"year":2024,"count":3862}]},
+    {"code":"0702228005","name":"Maalat","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2212},{"year":2020,"count":2864},{"year":2024,"count":3052}]},
+    {"code":"0702228006","name":"Malbago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2593},{"year":2020,"count":3166},{"year":2024,"count":2943}]},
+    {"code":"0702228007","name":"Mancilang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4934},{"year":2020,"count":5299},{"year":2024,"count":5044}]},
+    {"code":"0702228008","name":"Pili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2449},{"year":2020,"count":2885},{"year":2024,"count":2933}]},
+    {"code":"0702228009","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3509},{"year":2020,"count":3597},{"year":2024,"count":3555}]},
+    {"code":"0702228010","name":"San Agustin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2399},{"year":2020,"count":3027},{"year":2024,"count":3187}]},
+    {"code":"0702228011","name":"Tabagak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1919},{"year":2020,"count":2196},{"year":2024,"count":2157}]},
+    {"code":"0702228012","name":"Talangnan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3294},{"year":2020,"count":3666},{"year":2024,"count":3611}]},
+    {"code":"0702228013","name":"Tarong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2879},{"year":2020,"count":3100},{"year":2024,"count":2928}]},
+    {"code":"0702228014","name":"Tugas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1739},{"year":2020,"count":2337},{"year":2024,"count":2330}]}
+  ]
+}

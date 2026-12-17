@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1402702000",
+  "name": "Hungduan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":9400},{"year":2020,"count":8866},{"year":2024,"count":8970}],
+  "parents": [{"code":"1402700000","name":"Ifugao"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1402702001","name":"Abatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":883},{"year":2020,"count":857},{"year":2024,"count":877}]},
+    {"code":"1402702004","name":"Bangbang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":670},{"year":2020,"count":600},{"year":2024,"count":653}]},
+    {"code":"1402702010","name":"Maggok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":630},{"year":2020,"count":520},{"year":2024,"count":558}]},
+    {"code":"1402702011","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1584},{"year":2020,"count":1645},{"year":2024,"count":1502}]},
+    {"code":"1402702018","name":"Bokiawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1132},{"year":2020,"count":1073},{"year":2024,"count":1118}]},
+    {"code":"1402702019","name":"Hapao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1960},{"year":2020,"count":2011},{"year":2024,"count":1985}]},
+    {"code":"1402702020","name":"Lubo-ong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":843},{"year":2020,"count":913},{"year":2024,"count":830}]},
+    {"code":"1402702021","name":"Nungulunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":717},{"year":2020,"count":496},{"year":2024,"count":602}]},
+    {"code":"1402702022","name":"Ba-ang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":981},{"year":2020,"count":751},{"year":2024,"count":845}]}
+  ]
+}

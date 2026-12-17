@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405631000",
+  "name": "Panukulan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":13546},{"year":2020,"count":16376},{"year":2024,"count":17118}],
+  "parents": [{"code":"0405600000","name":"Quezon"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405631001","name":"Balungay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1014},{"year":2020,"count":1030},{"year":2024,"count":1105}]},
+    {"code":"0405631002","name":"Bato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":504},{"year":2020,"count":519},{"year":2024,"count":613}]},
+    {"code":"0405631003","name":"Bonbon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1546},{"year":2020,"count":1613},{"year":2024,"count":1601}]},
+    {"code":"0405631004","name":"Calasumanga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1651},{"year":2020,"count":2038},{"year":2024,"count":1965}]},
+    {"code":"0405631005","name":"Kinalagti","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":652},{"year":2020,"count":715},{"year":2024,"count":736}]},
+    {"code":"0405631006","name":"Libo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1312},{"year":2020,"count":1250},{"year":2024,"count":1255}]},
+    {"code":"0405631007","name":"Lipata","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":521},{"year":2020,"count":566},{"year":2024,"count":664}]},
+    {"code":"0405631008","name":"Matangkap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1053},{"year":2020,"count":919},{"year":2024,"count":970}]},
+    {"code":"0405631009","name":"Milawid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":816},{"year":2020,"count":830},{"year":2024,"count":861}]},
+    {"code":"0405631010","name":"Pagitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":691},{"year":2020,"count":544},{"year":2024,"count":790}]},
+    {"code":"0405631011","name":"Pandan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":644},{"year":2020,"count":610},{"year":2024,"count":626}]},
+    {"code":"0405631012","name":"San Juan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3142},{"year":2020,"count":2898},{"year":2024,"count":2983}]},
+    {"code":"0405631013","name":"Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2906},{"year":2020,"count":2844},{"year":2024,"count":2949}]}
+  ]
+}

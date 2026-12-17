@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606815000",
+  "name": "San Agustin",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":22779},{"year":2020,"count":22855},{"year":2024,"count":23612}],
+  "parents": [{"code":"1606800000","name":"Surigao del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606815001","name":"Bretania","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":966},{"year":2020,"count":1215},{"year":2024,"count":1295}]},
+    {"code":"1606815002","name":"Buatong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1837},{"year":2020,"count":1659},{"year":2024,"count":1798}]},
+    {"code":"1606815003","name":"Buhisan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1290},{"year":2020,"count":1625},{"year":2024,"count":1372}]},
+    {"code":"1606815004","name":"Gata","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2627},{"year":2020,"count":2606},{"year":2024,"count":3375}]},
+    {"code":"1606815005","name":"Hornasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3329},{"year":2020,"count":3169},{"year":2024,"count":3004}]},
+    {"code":"1606815006","name":"Janipaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1032},{"year":2020,"count":947},{"year":2024,"count":1079}]},
+    {"code":"1606815007","name":"Kauswagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1805},{"year":2020,"count":1968},{"year":2024,"count":1958}]},
+    {"code":"1606815008","name":"Oteiza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1873},{"year":2020,"count":1794},{"year":2024,"count":1869}]},
+    {"code":"1606815009","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1151},{"year":2020,"count":962},{"year":2024,"count":805}]},
+    {"code":"1606815010","name":"Pong-on","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":744},{"year":2020,"count":825},{"year":2024,"count":858}]},
+    {"code":"1606815011","name":"Pongtod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1462},{"year":2020,"count":1557},{"year":2024,"count":1789}]},
+    {"code":"1606815012","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2493},{"year":2020,"count":2476},{"year":2024,"count":2608}]},
+    {"code":"1606815013","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2170},{"year":2020,"count":2052},{"year":2024,"count":1802}]}
+  ]
+}

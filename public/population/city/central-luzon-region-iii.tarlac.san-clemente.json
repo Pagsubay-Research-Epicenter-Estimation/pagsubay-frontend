@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "0306913000",
+  "name": "San Clemente",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":12657},{"year":2020,"count":13181},{"year":2024,"count":13781}],
+  "parents": [{"code":"0306900000","name":"Tarlac"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0306913001","name":"Balloc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1621},{"year":2020,"count":1785},{"year":2024,"count":1817}]},
+    {"code":"0306913002","name":"Bamban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1204},{"year":2020,"count":1261},{"year":2024,"count":1388}]},
+    {"code":"0306913004","name":"Casipo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":321},{"year":2020,"count":315},{"year":2024,"count":339}]},
+    {"code":"0306913005","name":"Catagudingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":737},{"year":2020,"count":690},{"year":2024,"count":692}]},
+    {"code":"0306913006","name":"Daldalayap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":682},{"year":2020,"count":761},{"year":2024,"count":788}]},
+    {"code":"0306913007","name":"Doclong 1","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":791},{"year":2020,"count":804},{"year":2024,"count":809}]},
+    {"code":"0306913008","name":"Doclong 2","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":673},{"year":2020,"count":764},{"year":2024,"count":793}]},
+    {"code":"0306913010","name":"Maasin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1761},{"year":2020,"count":1771},{"year":2024,"count":1888}]},
+    {"code":"0306913011","name":"Nagsabaran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1040},{"year":2020,"count":1102},{"year":2024,"count":1118}]},
+    {"code":"0306913013","name":"Pit-ao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1238},{"year":2020,"count":1285},{"year":2024,"count":1415}]},
+    {"code":"0306913014","name":"Poblacion Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":986},{"year":2020,"count":1022},{"year":2024,"count":1059}]},
+    {"code":"0306913015","name":"Poblacion Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1603},{"year":2020,"count":1621},{"year":2024,"count":1675}]}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702218000",
+  "name": "Compostela",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":47898},{"year":2020,"count":55874},{"year":2024,"count":58178}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702218001","name":"Bagalnga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2283},{"year":2020,"count":3127},{"year":2024,"count":2929}]},
+    {"code":"0702218002","name":"Basak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1773},{"year":2020,"count":2059},{"year":2024,"count":1903}]},
+    {"code":"0702218003","name":"Buluang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1365},{"year":2020,"count":1609},{"year":2024,"count":1658}]},
+    {"code":"0702218004","name":"Cabadiangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2284},{"year":2020,"count":2158},{"year":2024,"count":2506}]},
+    {"code":"0702218005","name":"Cambayog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1283},{"year":2020,"count":1361},{"year":2024,"count":1243}]},
+    {"code":"0702218006","name":"Canamucan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4345},{"year":2020,"count":4976},{"year":2024,"count":5253}]},
+    {"code":"0702218007","name":"Cogon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7357},{"year":2020,"count":7975},{"year":2024,"count":8535}]},
+    {"code":"0702218008","name":"Dapdap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1212},{"year":2020,"count":1498},{"year":2024,"count":1503}]},
+    {"code":"0702218009","name":"Estaca","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6327},{"year":2020,"count":7231},{"year":2024,"count":7447}]},
+    {"code":"0702218010","name":"Lupa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":873},{"year":2020,"count":1053},{"year":2024,"count":871}]},
+    {"code":"0702218011","name":"Magay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2391},{"year":2020,"count":3792},{"year":2024,"count":3472}]},
+    {"code":"0702218012","name":"Mulao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1600},{"year":2020,"count":1692},{"year":2024,"count":1683}]},
+    {"code":"0702218013","name":"Panangban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1104},{"year":2020,"count":1073},{"year":2024,"count":1182}]},
+    {"code":"0702218014","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10372},{"year":2020,"count":12573},{"year":2024,"count":13283}]},
+    {"code":"0702218015","name":"Tag-ube","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1250},{"year":2020,"count":1523},{"year":2024,"count":1657}]},
+    {"code":"0702218016","name":"Tamiao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1533},{"year":2020,"count":1476},{"year":2024,"count":2127}]},
+    {"code":"0702218017","name":"Tubigan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":546},{"year":2020,"count":698},{"year":2024,"count":926}]}
+  ]
+}

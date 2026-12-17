@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102932000",
+  "name": "Suyo",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":11446},{"year":2020,"count":10766},{"year":2024,"count":11051}],
+  "parents": [{"code":"0102900000","name":"Ilocos Sur"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102932001","name":"Baringcucurong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1601},{"year":2020,"count":1416},{"year":2024,"count":1453}]},
+    {"code":"0102932002","name":"Cabugao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1301},{"year":2020,"count":1135},{"year":2024,"count":1033}]},
+    {"code":"0102932003","name":"Man-atong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1856},{"year":2020,"count":1755},{"year":2024,"count":1909}]},
+    {"code":"0102932004","name":"Patoc-ao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":700},{"year":2020,"count":621},{"year":2024,"count":441}]},
+    {"code":"0102932005","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Kimpusa","population":[{"year":2015,"count":1931},{"year":2020,"count":1942},{"year":2024,"count":1942}]},
+    {"code":"0102932007","name":"Suyo Proper","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1848},{"year":2020,"count":1736},{"year":2024,"count":1786}]},
+    {"code":"0102932008","name":"Urzadan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":837},{"year":2020,"count":795},{"year":2024,"count":818}]},
+    {"code":"0102932009","name":"Uso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1372},{"year":2020,"count":1366},{"year":2024,"count":1669}]}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908803000",
+  "name": "Datu Abdullah Sangki",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":23878},{"year":2020,"count":30117},{"year":2024,"count":35274}],
+  "parents": [{"code":"1908800000","name":"Maguindanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908803001","name":"Banaba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2714},{"year":2020,"count":3860},{"year":2024,"count":4118}]},
+    {"code":"1908803002","name":"Dimampao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2022},{"year":2020,"count":2269},{"year":2024,"count":2768}]},
+    {"code":"1908803003","name":"Guinibon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2012},{"year":2020,"count":2578},{"year":2024,"count":3204}]},
+    {"code":"1908803004","name":"Kaya-kaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2993},{"year":2020,"count":3590},{"year":2024,"count":4449}]},
+    {"code":"1908803005","name":"Maganoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2022},{"year":2020,"count":2589},{"year":2024,"count":2914}]},
+    {"code":"1908803006","name":"Mao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1795},{"year":2020,"count":1948},{"year":2024,"count":2280}]},
+    {"code":"1908803007","name":"Maranding","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2059},{"year":2020,"count":2184},{"year":2024,"count":2361}]},
+    {"code":"1908803008","name":"Sugadol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3003},{"year":2020,"count":3188},{"year":2024,"count":3924}]},
+    {"code":"1908803009","name":"Talisawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2242},{"year":2020,"count":3948},{"year":2024,"count":4460}]},
+    {"code":"1908803010","name":"Tukanolocong","level":"Bgy","urbanRural":"Rural","oldName":"Tukanologong","population":[{"year":2015,"count":3016},{"year":2020,"count":3963},{"year":2024,"count":4796}]}
+  ]
+}

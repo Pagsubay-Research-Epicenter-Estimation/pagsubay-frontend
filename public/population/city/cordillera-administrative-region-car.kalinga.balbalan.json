@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1403201000",
+  "name": "Balbalan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":12195},{"year":2020,"count":12914},{"year":2024,"count":13332}],
+  "parents": [{"code":"1403200000","name":"Kalinga"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1403201001","name":"Ababa-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":444},{"year":2020,"count":445},{"year":2024,"count":438}]},
+    {"code":"1403201002","name":"Balantoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1508},{"year":2020,"count":1655},{"year":2024,"count":1702}]},
+    {"code":"1403201003","name":"Balbalan Proper","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":974},{"year":2020,"count":1103},{"year":2024,"count":1112}]},
+    {"code":"1403201004","name":"Balbalasang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":997},{"year":2020,"count":819},{"year":2024,"count":954}]},
+    {"code":"1403201005","name":"Buaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":816},{"year":2020,"count":1040},{"year":2024,"count":1080}]},
+    {"code":"1403201006","name":"Dao-angan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":616},{"year":2020,"count":603},{"year":2024,"count":650}]},
+    {"code":"1403201007","name":"Gawa-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":997},{"year":2020,"count":1067},{"year":2024,"count":1080}]},
+    {"code":"1403201009","name":"Mabaca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":611},{"year":2020,"count":616},{"year":2024,"count":658}]},
+    {"code":"1403201010","name":"Maling","level":"Bgy","urbanRural":"Rural","oldName":"Kabugao","population":[{"year":2015,"count":402},{"year":2020,"count":465},{"year":2024,"count":500}]},
+    {"code":"1403201011","name":"Pantikian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1109},{"year":2020,"count":1179},{"year":2024,"count":1180}]},
+    {"code":"1403201012","name":"Poswoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1073},{"year":2020,"count":1036},{"year":2024,"count":947}]},
+    {"code":"1403201013","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Salegseg","population":[{"year":2015,"count":1296},{"year":2020,"count":1397},{"year":2024,"count":1398}]},
+    {"code":"1403201015","name":"Talalang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":495},{"year":2020,"count":603},{"year":2024,"count":596}]},
+    {"code":"1403201016","name":"Tawang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":857},{"year":2020,"count":886},{"year":2024,"count":1037}]}
+  ]
+}

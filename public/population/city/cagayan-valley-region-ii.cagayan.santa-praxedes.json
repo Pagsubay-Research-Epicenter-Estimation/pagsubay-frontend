@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0201524000",
+  "name": "Santa Praxedes",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":4154},{"year":2020,"count":4434},{"year":2024,"count":4643}],
+  "parents": [{"code":"0201500000","name":"Cagayan"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0201524001","name":"Cadongdongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":563},{"year":2020,"count":587},{"year":2024,"count":634}]},
+    {"code":"0201524002","name":"Capacuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":530},{"year":2020,"count":550},{"year":2024,"count":598}]},
+    {"code":"0201524003","name":"Centro I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":921},{"year":2020,"count":939},{"year":2024,"count":962}]},
+    {"code":"0201524004","name":"Centro II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":810},{"year":2020,"count":913},{"year":2024,"count":919}]},
+    {"code":"0201524005","name":"Macatel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":128},{"year":2020,"count":147},{"year":2024,"count":156}]},
+    {"code":"0201524008","name":"Portabaga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":264},{"year":2020,"count":265},{"year":2024,"count":297}]},
+    {"code":"0201524009","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":488},{"year":2020,"count":520},{"year":2024,"count":549}]},
+    {"code":"0201524010","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":189},{"year":2020,"count":179},{"year":2024,"count":193}]},
+    {"code":"0201524011","name":"Salungsong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":157},{"year":2020,"count":185},{"year":2024,"count":189}]},
+    {"code":"0201524012","name":"Sicul","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":104},{"year":2020,"count":149},{"year":2024,"count":146}]}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405641000",
+  "name": "San Antonio",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":33467},{"year":2020,"count":35891},{"year":2024,"count":36451}],
+  "parents": [{"code":"0405600000","name":"Quezon"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405641001","name":"Arawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1705},{"year":2020,"count":1606},{"year":2024,"count":1973}]},
+    {"code":"0405641002","name":"Bagong Niing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1630},{"year":2020,"count":1861},{"year":2024,"count":1950}]},
+    {"code":"0405641003","name":"Balat Atis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":965},{"year":2020,"count":1093},{"year":2024,"count":1162}]},
+    {"code":"0405641004","name":"Briones","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1763},{"year":2020,"count":1852},{"year":2024,"count":1769}]},
+    {"code":"0405641005","name":"Bulihan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1984},{"year":2020,"count":2069},{"year":2024,"count":2192}]},
+    {"code":"0405641006","name":"Buliran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1917},{"year":2020,"count":1847},{"year":2024,"count":2000}]},
+    {"code":"0405641007","name":"Callejon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1919},{"year":2020,"count":2054},{"year":2024,"count":2091}]},
+    {"code":"0405641008","name":"Corazon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":880},{"year":2020,"count":1172},{"year":2024,"count":1271}]},
+    {"code":"0405641009","name":"Manuel del Valle, Sr.","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":871},{"year":2020,"count":1049},{"year":2024,"count":844}]},
+    {"code":"0405641010","name":"Loob","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1886},{"year":2020,"count":2077},{"year":2024,"count":1881}]},
+    {"code":"0405641011","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1028},{"year":2020,"count":932},{"year":2024,"count":947}]},
+    {"code":"0405641012","name":"Matipunso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2025},{"year":2020,"count":2121},{"year":2024,"count":2210}]},
+    {"code":"0405641013","name":"Niing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1547},{"year":2020,"count":1439},{"year":2024,"count":1458}]},
+    {"code":"0405641014","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2164},{"year":2020,"count":2248},{"year":2024,"count":2191}]},
+    {"code":"0405641015","name":"Pulo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2398},{"year":2020,"count":2618},{"year":2024,"count":2524}]},
+    {"code":"0405641016","name":"Pury","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1972},{"year":2020,"count":2138},{"year":2024,"count":2053}]},
+    {"code":"0405641017","name":"Sampaga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1502},{"year":2020,"count":1629},{"year":2024,"count":1824}]},
+    {"code":"0405641018","name":"Sampaguita","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2009},{"year":2020,"count":2216},{"year":2024,"count":2455}]},
+    {"code":"0405641019","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1700},{"year":2020,"count":1996},{"year":2024,"count":2054}]},
+    {"code":"0405641020","name":"Sinturisan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1602},{"year":2020,"count":1874},{"year":2024,"count":1602}]}
+  ]
+}

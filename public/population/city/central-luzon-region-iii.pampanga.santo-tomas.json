@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "0305421000",
+  "name": "Sto. Tomas",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":40475},{"year":2020,"count":42846},{"year":2024,"count":44376}],
+  "parents": [{"code":"0305400000","name":"Pampanga"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0305421002","name":"Moras De La Paz","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5494},{"year":2020,"count":5488},{"year":2024,"count":5629}]},
+    {"code":"0305421004","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3398},{"year":2020,"count":3133},{"year":2024,"count":3377}]},
+    {"code":"0305421005","name":"San Bartolome","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2863},{"year":2020,"count":3456},{"year":2024,"count":3334}]},
+    {"code":"0305421006","name":"San Matias","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12399},{"year":2020,"count":13769},{"year":2024,"count":14922}]},
+    {"code":"0305421007","name":"San Vicente","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11005},{"year":2020,"count":10048},{"year":2024,"count":10262}]},
+    {"code":"0305421008","name":"Santo Rosario","level":"Bgy","urbanRural":"Rural","oldName":"Pau","population":[{"year":2015,"count":2170},{"year":2020,"count":2642},{"year":2024,"count":2445}]},
+    {"code":"0305421009","name":"Sapa","level":"Bgy","urbanRural":"Rural","oldName":"Santo Ni�o","population":[{"year":2015,"count":3146},{"year":2020,"count":4310},{"year":2024,"count":4407}]}
+  ]
+}

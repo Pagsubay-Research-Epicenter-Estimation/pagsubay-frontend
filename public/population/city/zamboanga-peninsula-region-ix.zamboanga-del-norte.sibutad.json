@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907217000",
+  "name": "Sibutad",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":17645},{"year":2020,"count":17453},{"year":2024,"count":18199}],
+  "parents": [{"code":"0907200000","name":"Zamboanga del Norte"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907217001","name":"Bagacay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":895},{"year":2020,"count":941},{"year":2024,"count":1077}]},
+    {"code":"0907217002","name":"Calilic","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":532},{"year":2020,"count":560},{"year":2024,"count":580}]},
+    {"code":"0907217003","name":"Calube","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1051},{"year":2020,"count":1264},{"year":2024,"count":1244}]},
+    {"code":"0907217004","name":"Kanim","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":988},{"year":2020,"count":954},{"year":2024,"count":991}]},
+    {"code":"0907217005","name":"Delapa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":629},{"year":2020,"count":517},{"year":2024,"count":571}]},
+    {"code":"0907217006","name":"Libay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2410},{"year":2020,"count":2591},{"year":2024,"count":2806}]},
+    {"code":"0907217007","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1321},{"year":2020,"count":1283},{"year":2024,"count":1134}]},
+    {"code":"0907217008","name":"Marapong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":876},{"year":2020,"count":898},{"year":2024,"count":840}]},
+    {"code":"0907217009","name":"Minlasag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":836},{"year":2020,"count":830},{"year":2024,"count":764}]},
+    {"code":"0907217010","name":"Oyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":614},{"year":2020,"count":724},{"year":2024,"count":687}]},
+    {"code":"0907217011","name":"Panganuran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":298},{"year":2020,"count":342},{"year":2024,"count":354}]},
+    {"code":"0907217012","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Sibutad","population":[{"year":2015,"count":3293},{"year":2020,"count":2713},{"year":2024,"count":3408}]},
+    {"code":"0907217013","name":"Sawang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1331},{"year":2020,"count":1467},{"year":2024,"count":1468}]},
+    {"code":"0907217014","name":"Sibuloc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":648},{"year":2020,"count":560},{"year":2024,"count":492}]},
+    {"code":"0907217015","name":"Sinipay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":531},{"year":2020,"count":471},{"year":2024,"count":479}]},
+    {"code":"0907217016","name":"Sipaloc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1392},{"year":2020,"count":1338},{"year":2024,"count":1304}]}
+  ]
+}

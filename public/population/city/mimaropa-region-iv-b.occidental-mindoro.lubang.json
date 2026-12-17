@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705104000",
+  "name": "Lubang",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":18803},{"year":2020,"count":17437},{"year":2024,"count":18761}],
+  "parents": [{"code":"1705100000","name":"Occidental Mindoro"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705104001","name":"Binakas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1162},{"year":2020,"count":1096},{"year":2024,"count":1163}]},
+    {"code":"1705104002","name":"Cabra","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1762},{"year":2020,"count":1231},{"year":2024,"count":1510}]},
+    {"code":"1705104003","name":"Maligaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":701},{"year":2020,"count":558},{"year":2024,"count":802}]},
+    {"code":"1705104004","name":"Maliig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2349},{"year":2020,"count":2314},{"year":2024,"count":2492}]},
+    {"code":"1705104005","name":"Tagbac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3004},{"year":2020,"count":2550},{"year":2024,"count":3070}]},
+    {"code":"1705104006","name":"Tangal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2521},{"year":2020,"count":2956},{"year":2024,"count":3132}]},
+    {"code":"1705104007","name":"Tilik","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2008},{"year":2020,"count":1737},{"year":2024,"count":1740}]},
+    {"code":"1705104008","name":"Vigo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1926},{"year":2020,"count":1859},{"year":2024,"count":1795}]},
+    {"code":"1705104009","name":"Sorville","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":121},{"year":2020,"count":118},{"year":2024,"count":93}]},
+    {"code":"1705104010","name":"Araw At Bituin","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":447},{"year":2020,"count":400},{"year":2024,"count":499}]},
+    {"code":"1705104011","name":"Bagong Sikat","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":358},{"year":2020,"count":339},{"year":2024,"count":280}]},
+    {"code":"1705104012","name":"Banaag ng Pag-asa","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":335},{"year":2020,"count":354},{"year":2024,"count":326}]},
+    {"code":"1705104013","name":"Likas Ng Silangan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":455},{"year":2020,"count":333},{"year":2024,"count":314}]},
+    {"code":"1705104014","name":"Maginhawa","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":900},{"year":2020,"count":833},{"year":2024,"count":773}]},
+    {"code":"1705104015","name":"Ninikat Ng Pag-Asa","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":392},{"year":2020,"count":415},{"year":2024,"count":453}]},
+    {"code":"1705104016","name":"Paraiso","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":362},{"year":2020,"count":344},{"year":2024,"count":319}]}
+  ]
+}

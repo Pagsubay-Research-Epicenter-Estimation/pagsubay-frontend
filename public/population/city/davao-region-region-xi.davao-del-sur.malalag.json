@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102408000",
+  "name": "Malalag",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":38731},{"year":2020,"count":40158},{"year":2024,"count":40280}],
+  "parents": [{"code":"1102400000","name":"Davao del Sur"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102408002","name":"Baybay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4113},{"year":2020,"count":4359},{"year":2024,"count":4310}]},
+    {"code":"1102408004","name":"Bolton","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2626},{"year":2020,"count":2610},{"year":2024,"count":2928}]},
+    {"code":"1102408005","name":"Bulacan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4833},{"year":2020,"count":4923},{"year":2024,"count":5025}]},
+    {"code":"1102408006","name":"Caputian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1889},{"year":2020,"count":1978},{"year":2024,"count":1909}]},
+    {"code":"1102408007","name":"Ibo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1812},{"year":2020,"count":1707},{"year":2024,"count":1684}]},
+    {"code":"1102408009","name":"Kiblagon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1439},{"year":2020,"count":1584},{"year":2024,"count":1217}]},
+    {"code":"1102408010","name":"Lapu-Lapu","level":"Bgy","urbanRural":"Rural","oldName":"Lapla","population":[{"year":2015,"count":572},{"year":2020,"count":494},{"year":2024,"count":480}]},
+    {"code":"1102408011","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1921},{"year":2020,"count":2051},{"year":2024,"count":1994}]},
+    {"code":"1102408014","name":"New Baclayon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3892},{"year":2020,"count":4118},{"year":2024,"count":4205}]},
+    {"code":"1102408015","name":"Pitu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2000},{"year":2020,"count":1984},{"year":2024,"count":1991}]},
+    {"code":"1102408016","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6208},{"year":2020,"count":6476},{"year":2024,"count":6519}]},
+    {"code":"1102408018","name":"Tagansule","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2060},{"year":2020,"count":2062},{"year":2024,"count":2064}]},
+    {"code":"1102408019","name":"Bagumbayan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2773},{"year":2020,"count":2783},{"year":2024,"count":2916}]},
+    {"code":"1102408020","name":"Rizal","level":"Bgy","urbanRural":"Rural","oldName":"Parame","population":[{"year":2015,"count":1288},{"year":2020,"count":1426},{"year":2024,"count":1411}]},
+    {"code":"1102408021","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1305},{"year":2020,"count":1603},{"year":2024,"count":1627}]}
+  ]
+}

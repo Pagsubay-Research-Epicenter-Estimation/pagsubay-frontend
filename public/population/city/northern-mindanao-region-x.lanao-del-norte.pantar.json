@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "1003523000",
+  "name": "Pantar",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":21773},{"year":2020,"count":26599},{"year":2024,"count":27300}],
+  "parents": [{"code":"1003500000","name":"Lanao del Norte"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1003523001","name":"Bangcal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":963},{"year":2020,"count":1046},{"year":2024,"count":872}]},
+    {"code":"1003523003","name":"Bubong Madaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":499},{"year":2020,"count":544},{"year":2024,"count":587}]},
+    {"code":"1003523005","name":"Bowi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":787},{"year":2020,"count":976},{"year":2024,"count":840}]},
+    {"code":"1003523006","name":"Cabasaran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1008},{"year":2020,"count":1388},{"year":2024,"count":1479}]},
+    {"code":"1003523007","name":"Cadayonan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":780},{"year":2020,"count":888},{"year":2024,"count":964}]},
+    {"code":"1003523008","name":"Campong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":693},{"year":2020,"count":2150},{"year":2024,"count":2405}]},
+    {"code":"1003523010","name":"Dibarosan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":725},{"year":2020,"count":851},{"year":2024,"count":662}]},
+    {"code":"1003523012","name":"Kalanganan East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3015},{"year":2020,"count":3554},{"year":2024,"count":3436}]},
+    {"code":"1003523013","name":"Kalanganan Lower","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1423},{"year":2020,"count":1574},{"year":2024,"count":1764}]},
+    {"code":"1003523014","name":"Kalilangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":482},{"year":2020,"count":525},{"year":2024,"count":577}]},
+    {"code":"1003523016","name":"Pantao-Marug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":652},{"year":2020,"count":744},{"year":2024,"count":844}]},
+    {"code":"1003523017","name":"Pantao-Ranao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":878},{"year":2020,"count":1155},{"year":2024,"count":1281}]},
+    {"code":"1003523018","name":"Pantar East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1461},{"year":2020,"count":1358},{"year":2024,"count":1525}]},
+    {"code":"1003523019","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1207},{"year":2020,"count":1591},{"year":2024,"count":1692}]},
+    {"code":"1003523021","name":"Pitubo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":673},{"year":2020,"count":729},{"year":2024,"count":701}]},
+    {"code":"1003523022","name":"Poona-Punod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1040},{"year":2020,"count":1144},{"year":2024,"count":1179}]},
+    {"code":"1003523023","name":"Punod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1078},{"year":2020,"count":1083},{"year":2024,"count":1179}]},
+    {"code":"1003523026","name":"Sundiga-Punod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":878},{"year":2020,"count":1228},{"year":2024,"count":970}]},
+    {"code":"1003523029","name":"Tawanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":788},{"year":2020,"count":910},{"year":2024,"count":937}]},
+    {"code":"1003523030","name":"West Pantar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":873},{"year":2020,"count":1020},{"year":2024,"count":990}]},
+    {"code":"1003523031","name":"Lumba-Punod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1870},{"year":2020,"count":2141},{"year":2024,"count":2416}]}
+  ]
+}

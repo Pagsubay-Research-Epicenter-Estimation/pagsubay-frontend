@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0301405000",
+  "name": "Bulacan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":76565},{"year":2020,"count":81232},{"year":2024,"count":83101}],
+  "parents": [{"code":"0301400000","name":"Bulacan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0301405001","name":"Bagumbayan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3701},{"year":2020,"count":4297},{"year":2024,"count":4439}]},
+    {"code":"0301405002","name":"Balubad","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3357},{"year":2020,"count":3738},{"year":2024,"count":3858}]},
+    {"code":"0301405003","name":"Bambang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":13604},{"year":2020,"count":14257},{"year":2024,"count":14244}]},
+    {"code":"0301405004","name":"Matungao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11646},{"year":2020,"count":12950},{"year":2024,"count":13759}]},
+    {"code":"0301405005","name":"Maysantol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2768},{"year":2020,"count":2955},{"year":2024,"count":2970}]},
+    {"code":"0301405006","name":"Perez","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2381},{"year":2020,"count":2047},{"year":2024,"count":2005}]},
+    {"code":"0301405007","name":"Pitpitan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4516},{"year":2020,"count":5077},{"year":2024,"count":5216}]},
+    {"code":"0301405009","name":"San Francisco","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6145},{"year":2020,"count":7486},{"year":2024,"count":8297}]},
+    {"code":"0301405010","name":"San Jose","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3372},{"year":2020,"count":3570},{"year":2024,"count":3606}]},
+    {"code":"0301405012","name":"San Nicolas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5804},{"year":2020,"count":6279},{"year":2024,"count":7094}]},
+    {"code":"0301405013","name":"Santa Ana","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8122},{"year":2020,"count":7998},{"year":2024,"count":7517}]},
+    {"code":"0301405014","name":"Santa Ines","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2508},{"year":2020,"count":2399},{"year":2024,"count":2432}]},
+    {"code":"0301405015","name":"Taliptip","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":5490},{"year":2020,"count":5005},{"year":2024,"count":4472}]},
+    {"code":"0301405016","name":"Tibig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3151},{"year":2020,"count":3174},{"year":2024,"count":3192}]}
+  ]
+}

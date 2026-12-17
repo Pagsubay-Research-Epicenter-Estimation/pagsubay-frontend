@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0301416000",
+  "name": "Paombong",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":53294},{"year":2020,"count":55696},{"year":2024,"count":58453}],
+  "parents": [{"code":"0301400000","name":"Bulacan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0301416001","name":"Binakod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1582},{"year":2020,"count":1886},{"year":2024,"count":2316}]},
+    {"code":"0301416002","name":"Kapitangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4262},{"year":2020,"count":4708},{"year":2024,"count":4788}]},
+    {"code":"0301416003","name":"Malumot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1439},{"year":2020,"count":1423},{"year":2024,"count":1409}]},
+    {"code":"0301416004","name":"Masukol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1545},{"year":2020,"count":1389},{"year":2024,"count":1444}]},
+    {"code":"0301416006","name":"Pinalagdan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3163},{"year":2020,"count":3253},{"year":2024,"count":3334}]},
+    {"code":"0301416007","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1194},{"year":2020,"count":1462},{"year":2024,"count":1546}]},
+    {"code":"0301416009","name":"San Isidro I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3641},{"year":2020,"count":3427},{"year":2024,"count":3516}]},
+    {"code":"0301416010","name":"San Isidro II","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11177},{"year":2020,"count":12011},{"year":2024,"count":12271}]},
+    {"code":"0301416011","name":"San Jose","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5211},{"year":2020,"count":5209},{"year":2024,"count":6462}]},
+    {"code":"0301416012","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4847},{"year":2020,"count":4810},{"year":2024,"count":4888}]},
+    {"code":"0301416013","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2811},{"year":2020,"count":3176},{"year":2024,"count":3280}]},
+    {"code":"0301416014","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1611},{"year":2020,"count":1386},{"year":2024,"count":1550}]},
+    {"code":"0301416015","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3640},{"year":2020,"count":3574},{"year":2024,"count":3625}]},
+    {"code":"0301416016","name":"Santo Rosario","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7171},{"year":2020,"count":7982},{"year":2024,"count":8024}]}
+  ]
+}

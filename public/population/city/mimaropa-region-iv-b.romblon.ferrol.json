@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705916000",
+  "name": "Ferrol",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":6964},{"year":2020,"count":8005},{"year":2024,"count":7826}],
+  "parents": [{"code":"1705900000","name":"Romblon"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705916001","name":"Agnonoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":614},{"year":2020,"count":605},{"year":2024,"count":655}]},
+    {"code":"1705916002","name":"Bunsoran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":894},{"year":2020,"count":1059},{"year":2024,"count":1123}]},
+    {"code":"1705916003","name":"Claro M. Recto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":660},{"year":2020,"count":738},{"year":2024,"count":449}]},
+    {"code":"1705916004","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Ferrol","population":[{"year":2015,"count":1852},{"year":2020,"count":2056},{"year":2024,"count":2088}]},
+    {"code":"1705916005","name":"Hinaguman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1125},{"year":2020,"count":1451},{"year":2024,"count":1224}]},
+    {"code":"1705916006","name":"Tubigon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1819},{"year":2020,"count":2096},{"year":2024,"count":2287}]}
+  ]
+}

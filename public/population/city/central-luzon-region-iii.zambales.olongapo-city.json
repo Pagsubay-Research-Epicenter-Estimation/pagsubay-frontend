@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0331400000",
+  "name": "City of Olongapo",
+  "level": "City",
+  "cityClass": "HUC",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":233040},{"year":2020,"count":260317},{"year":2024,"count":264903}],
+  "parents": [{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0331400001","name":"Asinan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3445},{"year":2020,"count":3485},{"year":2024,"count":3520}]},
+    {"code":"0331400002","name":"Banicain","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6851},{"year":2020,"count":7563},{"year":2024,"count":7613}]},
+    {"code":"0331400003","name":"Barretto","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":19340},{"year":2020,"count":21794},{"year":2024,"count":22252}]},
+    {"code":"0331400005","name":"East Bajac-bajac","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":17165},{"year":2020,"count":19387},{"year":2024,"count":19559}]},
+    {"code":"0331400006","name":"East Tapinac","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9253},{"year":2020,"count":9952},{"year":2024,"count":9965}]},
+    {"code":"0331400008","name":"Gordon Heights","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":27874},{"year":2020,"count":30729},{"year":2024,"count":31190}]},
+    {"code":"0331400011","name":"Kalaklan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":13137},{"year":2020,"count":14703},{"year":2024,"count":14886}]},
+    {"code":"0331400012","name":"New Kalalake","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9808},{"year":2020,"count":10296},{"year":2024,"count":10511}]},
+    {"code":"0331400013","name":"Mabayuan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10622},{"year":2020,"count":12436},{"year":2024,"count":12721}]},
+    {"code":"0331400014","name":"New Cabalan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":27714},{"year":2020,"count":33349},{"year":2024,"count":33782}]},
+    {"code":"0331400015","name":"New Ilalim","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1518},{"year":2020,"count":1561},{"year":2024,"count":1649}]},
+    {"code":"0331400016","name":"New Kababae","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2404},{"year":2020,"count":2422},{"year":2024,"count":2438}]},
+    {"code":"0331400017","name":"Pag-asa","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6070},{"year":2020,"count":6593},{"year":2024,"count":6736}]},
+    {"code":"0331400018","name":"Santa Rita","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":43632},{"year":2020,"count":47034},{"year":2024,"count":47142}]},
+    {"code":"0331400019","name":"West Bajac-bajac","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8007},{"year":2020,"count":8433},{"year":2024,"count":8825}]},
+    {"code":"0331400020","name":"West Tapinac","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6926},{"year":2020,"count":7179},{"year":2024,"count":7409}]},
+    {"code":"0331400021","name":"Old Cabalan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":19274},{"year":2020,"count":23401},{"year":2024,"count":24705}]}
+  ]
+}

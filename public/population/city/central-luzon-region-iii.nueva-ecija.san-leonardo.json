@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0304927000",
+  "name": "San Leonardo",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":65299},{"year":2020,"count":68536},{"year":2024,"count":69180}],
+  "parents": [{"code":"0304900000","name":"Nueva Ecija"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0304927002","name":"Bonifacio District","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3175},{"year":2020,"count":3294},{"year":2024,"count":4582}]},
+    {"code":"0304927003","name":"Burgos District","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2423},{"year":2020,"count":2172},{"year":2024,"count":2164}]},
+    {"code":"0304927004","name":"Castellano","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4981},{"year":2020,"count":5548},{"year":2024,"count":5615}]},
+    {"code":"0304927005","name":"Diversion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1534},{"year":2020,"count":1501},{"year":2024,"count":1515}]},
+    {"code":"0304927006","name":"Magpapalayoc","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5828},{"year":2020,"count":5867},{"year":2024,"count":5901}]},
+    {"code":"0304927007","name":"Mallorca","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9159},{"year":2020,"count":9152},{"year":2024,"count":7540}]},
+    {"code":"0304927008","name":"Mambangnan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8125},{"year":2020,"count":8597},{"year":2024,"count":8649}]},
+    {"code":"0304927009","name":"Nieves","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5426},{"year":2020,"count":5763},{"year":2024,"count":5841}]},
+    {"code":"0304927010","name":"San Bartolome","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2224},{"year":2020,"count":2270},{"year":2024,"count":2574}]},
+    {"code":"0304927011","name":"Rizal District","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2428},{"year":2020,"count":2391},{"year":2024,"count":2581}]},
+    {"code":"0304927012","name":"San Anton","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5496},{"year":2020,"count":6993},{"year":2024,"count":7011}]},
+    {"code":"0304927013","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3373},{"year":2020,"count":3292},{"year":2024,"count":3123}]},
+    {"code":"0304927014","name":"Tabuating","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4542},{"year":2020,"count":4638},{"year":2024,"count":4724}]},
+    {"code":"0304927015","name":"Tagumpay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":982},{"year":2020,"count":1188},{"year":2024,"count":1171}]},
+    {"code":"0304927016","name":"Tambo Adorable","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5603},{"year":2020,"count":5870},{"year":2024,"count":6189}]}
+  ]
+}

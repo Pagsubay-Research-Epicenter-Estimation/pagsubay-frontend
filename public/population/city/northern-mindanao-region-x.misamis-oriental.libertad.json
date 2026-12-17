@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004315000",
+  "name": "Libertad",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":12354},{"year":2020,"count":12948},{"year":2024,"count":13461}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004315001","name":"Dulong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1678},{"year":2020,"count":1598},{"year":2024,"count":1671}]},
+    {"code":"1004315002","name":"Gimaylan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2082},{"year":2020,"count":2311},{"year":2024,"count":2498}]},
+    {"code":"1004315003","name":"Kimalok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":420},{"year":2020,"count":417},{"year":2024,"count":418}]},
+    {"code":"1004315004","name":"Lubluban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":857},{"year":2020,"count":909},{"year":2024,"count":1018}]},
+    {"code":"1004315005","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5196},{"year":2020,"count":5252},{"year":2024,"count":5361}]},
+    {"code":"1004315006","name":"Retablo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":484},{"year":2020,"count":537},{"year":2024,"count":640}]},
+    {"code":"1004315007","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":279},{"year":2020,"count":312},{"year":2024,"count":318}]},
+    {"code":"1004315008","name":"Tangcub","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":853},{"year":2020,"count":1041},{"year":2024,"count":1062}]},
+    {"code":"1004315009","name":"Taytayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":505},{"year":2020,"count":571},{"year":2024,"count":475}]}
+  ]
+}

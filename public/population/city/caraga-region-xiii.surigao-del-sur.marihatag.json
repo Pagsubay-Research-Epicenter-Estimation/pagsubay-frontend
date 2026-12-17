@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606814000",
+  "name": "Marihatag",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":18518},{"year":2020,"count":19441},{"year":2024,"count":19730}],
+  "parents": [{"code":"1606800000","name":"Surigao del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606814001","name":"Alegria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":774},{"year":2020,"count":958},{"year":2024,"count":920}]},
+    {"code":"1606814002","name":"Amontay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":956},{"year":2020,"count":890},{"year":2024,"count":860}]},
+    {"code":"1606814003","name":"Antipolo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1568},{"year":2020,"count":1715},{"year":2024,"count":1727}]},
+    {"code":"1606814004","name":"Arorogan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1354},{"year":2020,"count":1484},{"year":2024,"count":1654}]},
+    {"code":"1606814005","name":"Bayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2180},{"year":2020,"count":2241},{"year":2024,"count":2264}]},
+    {"code":"1606814006","name":"Mahaba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1415},{"year":2020,"count":1167},{"year":2024,"count":1151}]},
+    {"code":"1606814007","name":"Mararag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2252},{"year":2020,"count":2391},{"year":2024,"count":2388}]},
+    {"code":"1606814008","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3710},{"year":2020,"count":4180},{"year":2024,"count":4207}]},
+    {"code":"1606814009","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":149},{"year":2020,"count":221},{"year":2024,"count":284}]},
+    {"code":"1606814010","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2018},{"year":2020,"count":2057},{"year":2024,"count":2143}]},
+    {"code":"1606814011","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":916},{"year":2020,"count":975},{"year":2024,"count":910}]},
+    {"code":"1606814012","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1226},{"year":2020,"count":1162},{"year":2024,"count":1222}]}
+  ]
+}

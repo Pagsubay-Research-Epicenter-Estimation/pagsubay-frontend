@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1900710000",
+  "name": "Hadji Mohammad Ajul",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":19307},{"year":2020,"count":24625},{"year":2024,"count":32806}],
+  "parents": [{"code":"1900700000","name":"Basilan"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1900710001","name":"Basakan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1037},{"year":2020,"count":1641},{"year":2024,"count":2785}]},
+    {"code":"1900710002","name":"Buton","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2927},{"year":2020,"count":4521},{"year":2024,"count":5660}]},
+    {"code":"1900710003","name":"Candiis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1813},{"year":2020,"count":2271},{"year":2024,"count":3279}]},
+    {"code":"1900710004","name":"Langil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1599},{"year":2020,"count":1212},{"year":2024,"count":2222}]},
+    {"code":"1900710005","name":"Langong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1165},{"year":2020,"count":1032},{"year":2024,"count":1548}]},
+    {"code":"1900710006","name":"Languyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1156},{"year":2020,"count":1842},{"year":2024,"count":2904}]},
+    {"code":"1900710007","name":"Pintasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1395},{"year":2020,"count":2047},{"year":2024,"count":2273}]},
+    {"code":"1900710008","name":"Seronggon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1596},{"year":2020,"count":1396},{"year":2024,"count":3226}]},
+    {"code":"1900710009","name":"Sibago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1789},{"year":2020,"count":2029},{"year":2024,"count":2541}]},
+    {"code":"1900710010","name":"Sulutan Matangal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1548},{"year":2020,"count":1805},{"year":2024,"count":2373}]},
+    {"code":"1900710011","name":"Tuburan Proper","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3282},{"year":2020,"count":4829},{"year":2024,"count":3995}]}
+  ]
+}

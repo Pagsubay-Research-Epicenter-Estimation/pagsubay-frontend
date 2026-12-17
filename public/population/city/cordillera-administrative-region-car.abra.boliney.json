@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400102000",
+  "name": "Boliney",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":3573},{"year":2020,"count":4551},{"year":2024,"count":3778}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400102001","name":"Amti","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":337},{"year":2020,"count":459},{"year":2024,"count":363}]},
+    {"code":"1400102002","name":"Bao-yan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":502},{"year":2020,"count":617},{"year":2024,"count":492}]},
+    {"code":"1400102003","name":"Danac East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":424},{"year":2020,"count":538},{"year":2024,"count":466}]},
+    {"code":"1400102004","name":"Dao-angan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":326},{"year":2020,"count":446},{"year":2024,"count":314}]},
+    {"code":"1400102005","name":"Dumagas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":435},{"year":2020,"count":514},{"year":2024,"count":462}]},
+    {"code":"1400102006","name":"Kilong-Olao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":226},{"year":2020,"count":277},{"year":2024,"count":238}]},
+    {"code":"1400102007","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Boliney","population":[{"year":2015,"count":779},{"year":2020,"count":1019},{"year":2024,"count":863}]},
+    {"code":"1400102008","name":"Danac West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":544},{"year":2020,"count":681},{"year":2024,"count":580}]}
+  ]
+}

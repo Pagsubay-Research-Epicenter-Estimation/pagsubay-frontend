@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701202000",
+  "name": "Alicia",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":23517},{"year":2020,"count":24374},{"year":2024,"count":24663}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701202001","name":"Cabatang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":861},{"year":2020,"count":893},{"year":2024,"count":850}]},
+    {"code":"0701202002","name":"Cagongcagong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":440},{"year":2020,"count":501},{"year":2024,"count":476}]},
+    {"code":"0701202003","name":"Cambaol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1216},{"year":2020,"count":1139},{"year":2024,"count":1285}]},
+    {"code":"0701202004","name":"Cayacay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1897},{"year":2020,"count":1990},{"year":2024,"count":1836}]},
+    {"code":"0701202005","name":"Del Monte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":834},{"year":2020,"count":856},{"year":2024,"count":886}]},
+    {"code":"0701202006","name":"Katipunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2317},{"year":2020,"count":2725},{"year":2024,"count":2724}]},
+    {"code":"0701202007","name":"La Hacienda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3758},{"year":2020,"count":3796},{"year":2024,"count":3712}]},
+    {"code":"0701202008","name":"Mahayag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":681},{"year":2020,"count":792},{"year":2024,"count":798}]},
+    {"code":"0701202009","name":"Napo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1295},{"year":2020,"count":1273},{"year":2024,"count":1224}]},
+    {"code":"0701202010","name":"Pagahat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":747},{"year":2020,"count":610},{"year":2024,"count":822}]},
+    {"code":"0701202011","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Calingganay","population":[{"year":2015,"count":4214},{"year":2020,"count":4456},{"year":2024,"count":4325}]},
+    {"code":"0701202012","name":"Progreso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1031},{"year":2020,"count":1140},{"year":2024,"count":1042}]},
+    {"code":"0701202013","name":"Putlongcam","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1698},{"year":2020,"count":1678},{"year":2024,"count":2037}]},
+    {"code":"0701202014","name":"Sudlon","level":"Bgy","urbanRural":"Rural","oldName":"Omhor","population":[{"year":2015,"count":656},{"year":2020,"count":598},{"year":2024,"count":654}]},
+    {"code":"0701202015","name":"Untaga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1872},{"year":2020,"count":1927},{"year":2024,"count":1992}]}
+  ]
+}

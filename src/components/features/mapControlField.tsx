@@ -19,7 +19,7 @@ export function MapControlFrame({
   return (
     <div
       className={cn(
-        "h-10 rounded-md bg-white shadow-lg ring-1 ring-pagsubay-slate-200",
+        "h-10 rounded-md bg-white shadow-lg",
         className,
       )}
     >

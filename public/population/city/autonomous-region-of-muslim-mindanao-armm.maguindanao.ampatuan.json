@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908801000",
+  "name": "Ampatuan",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":24801},{"year":2020,"count":28941},{"year":2024,"count":31560}],
+  "parents": [{"code":"1908800000","name":"Maguindanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908801001","name":"Dicalongan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":4243},{"year":2020,"count":4531},{"year":2024,"count":4752}]},
+    {"code":"1908801002","name":"Kakal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1537},{"year":2020,"count":1694},{"year":2024,"count":1728}]},
+    {"code":"1908801003","name":"Kamasi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2738},{"year":2020,"count":2992},{"year":2024,"count":3059}]},
+    {"code":"1908801004","name":"Kapinpilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1915},{"year":2020,"count":2310},{"year":2024,"count":2506}]},
+    {"code":"1908801005","name":"Kauran","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5001},{"year":2020,"count":6517},{"year":2024,"count":7790}]},
+    {"code":"1908801006","name":"Malatimon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1361},{"year":2020,"count":1526},{"year":2024,"count":1656}]},
+    {"code":"1908801007","name":"Matagabong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":881},{"year":2020,"count":1098},{"year":2024,"count":1198}]},
+    {"code":"1908801008","name":"Saniag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1158},{"year":2020,"count":1308},{"year":2024,"count":1461}]},
+    {"code":"1908801009","name":"Tomicor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1076},{"year":2020,"count":1283},{"year":2024,"count":1387}]},
+    {"code":"1908801010","name":"Tubak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":902},{"year":2020,"count":1247},{"year":2024,"count":1382}]},
+    {"code":"1908801011","name":"Salman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3989},{"year":2020,"count":4435},{"year":2024,"count":4641}]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907208000",
+  "name": "Mutia",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":12675},{"year":2020,"count":11726},{"year":2024,"count":12197}],
+  "parents": [{"code":"0907200000","name":"Zamboanga del Norte"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907208001","name":"Alvenda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":891},{"year":2020,"count":750},{"year":2024,"count":693}]},
+    {"code":"0907208002","name":"Buenasuerte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1254},{"year":2020,"count":1358},{"year":2024,"count":1213}]},
+    {"code":"0907208003","name":"Diland","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":540},{"year":2020,"count":426},{"year":2024,"count":644}]},
+    {"code":"0907208004","name":"Diolen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":506},{"year":2020,"count":382},{"year":2024,"count":412}]},
+    {"code":"0907208005","name":"Head Tipan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":455},{"year":2020,"count":370},{"year":2024,"count":337}]},
+    {"code":"0907208006","name":"New Casul","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":349},{"year":2020,"count":316},{"year":2024,"count":263}]},
+    {"code":"0907208007","name":"Newland","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":719},{"year":2020,"count":675},{"year":2024,"count":627}]},
+    {"code":"0907208008","name":"New Siquijor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":936},{"year":2020,"count":771},{"year":2024,"count":822}]},
+    {"code":"0907208009","name":"Paso Rio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":392},{"year":2020,"count":325},{"year":2024,"count":352}]},
+    {"code":"0907208010","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1884},{"year":2020,"count":1618},{"year":2024,"count":1906}]},
+    {"code":"0907208011","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":570},{"year":2020,"count":628},{"year":2024,"count":657}]},
+    {"code":"0907208012","name":"Tinglan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":620},{"year":2020,"count":728},{"year":2024,"count":725}]},
+    {"code":"0907208013","name":"Totongon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":571},{"year":2020,"count":489},{"year":2024,"count":531}]},
+    {"code":"0907208014","name":"Tubac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":566},{"year":2020,"count":387},{"year":2024,"count":492}]},
+    {"code":"0907208015","name":"Unidos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":710},{"year":2020,"count":645},{"year":2024,"count":675}]},
+    {"code":"0907208016","name":"Santo Tomas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1712},{"year":2020,"count":1858},{"year":2024,"count":1848}]}
+  ]
+}

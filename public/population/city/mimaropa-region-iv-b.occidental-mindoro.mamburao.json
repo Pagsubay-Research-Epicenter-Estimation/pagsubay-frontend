@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705106000",
+  "name": "Mamburao",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "status": "Capital",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":42975},{"year":2020,"count":47705},{"year":2024,"count":44554}],
+  "parents": [{"code":"1705100000","name":"Occidental Mindoro"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705106001","name":"Balansay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6958},{"year":2020,"count":7327},{"year":2024,"count":6720}]},
+    {"code":"1705106002","name":"Fatima","level":"Bgy","urbanRural":"Rural","oldName":"Tii","population":[{"year":2015,"count":2080},{"year":2020,"count":2665},{"year":2024,"count":2308}]},
+    {"code":"1705106003","name":"Payompon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10706},{"year":2020,"count":12043},{"year":2024,"count":10651}]},
+    {"code":"1705106004","name":"San Luis","level":"Bgy","urbanRural":"Rural","oldName":"Ligang","population":[{"year":2015,"count":1267},{"year":2020,"count":2433},{"year":2024,"count":2598}]},
+    {"code":"1705106005","name":"Talabaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2556},{"year":2020,"count":2766},{"year":2024,"count":2777}]},
+    {"code":"1705106006","name":"Tangkalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2677},{"year":2020,"count":2421},{"year":2024,"count":2198}]},
+    {"code":"1705106007","name":"Tayamaan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8764},{"year":2020,"count":10129},{"year":2024,"count":10480}]},
+    {"code":"1705106008","name":"Poblacion 1","level":"Bgy","urbanRural":"Rural","oldName":"Barangay 1","population":[{"year":2015,"count":251},{"year":2020,"count":284},{"year":2024,"count":163}]},
+    {"code":"1705106009","name":"Poblacion 2","level":"Bgy","urbanRural":"Rural","oldName":"Barangay 2","population":[{"year":2015,"count":2221},{"year":2020,"count":2084},{"year":2024,"count":1421}]},
+    {"code":"1705106010","name":"Poblacion 3","level":"Bgy","urbanRural":"Rural","oldName":"Barangay 3","population":[{"year":2015,"count":218},{"year":2020,"count":280},{"year":2024,"count":240}]},
+    {"code":"1705106011","name":"Poblacion 4","level":"Bgy","urbanRural":"Rural","oldName":"Barangay 4","population":[{"year":2015,"count":866},{"year":2020,"count":732},{"year":2024,"count":842}]},
+    {"code":"1705106012","name":"Poblacion 5","level":"Bgy","urbanRural":"Rural","oldName":"Barangay 5","population":[{"year":2015,"count":434},{"year":2020,"count":518},{"year":2024,"count":473}]},
+    {"code":"1705106013","name":"Poblacion 6","level":"Bgy","urbanRural":"Rural","oldName":"Barangay 6","population":[{"year":2015,"count":567},{"year":2020,"count":542},{"year":2024,"count":443}]},
+    {"code":"1705106014","name":"Poblacion 7","level":"Bgy","urbanRural":"Urban","oldName":"Barangay 7","population":[{"year":2015,"count":2197},{"year":2020,"count":2283},{"year":2024,"count":2287}]},
+    {"code":"1705106015","name":"Poblacion 8","level":"Bgy","urbanRural":"Rural","oldName":"Barangay 8","population":[{"year":2015,"count":1213},{"year":2020,"count":1198},{"year":2024,"count":953}]}
+  ]
+}

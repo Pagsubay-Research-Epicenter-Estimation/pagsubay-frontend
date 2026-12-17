@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405807000",
+  "name": "Jala-Jala",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":32254},{"year":2020,"count":34017},{"year":2024,"count":34901}],
+  "parents": [{"code":"0405800000","name":"Rizal"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405807001","name":"Bagumbong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3470},{"year":2020,"count":3381},{"year":2024,"count":3533}]},
+    {"code":"0405807002","name":"Bayugo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4830},{"year":2020,"count":5366},{"year":2024,"count":5414}]},
+    {"code":"0405807004","name":"Second District","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2201},{"year":2020,"count":2235},{"year":2024,"count":2468}]},
+    {"code":"0405807005","name":"Third District","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3091},{"year":2020,"count":3115},{"year":2024,"count":3221}]},
+    {"code":"0405807007","name":"Lubo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1668},{"year":2020,"count":1940},{"year":2024,"count":1981}]},
+    {"code":"0405807008","name":"Pagkalinawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2084},{"year":2020,"count":2121},{"year":2024,"count":2156}]},
+    {"code":"0405807009","name":"Palaypalay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2325},{"year":2020,"count":2366},{"year":2024,"count":2370}]},
+    {"code":"0405807010","name":"Punta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3120},{"year":2020,"count":3038},{"year":2024,"count":3027}]},
+    {"code":"0405807014","name":"Sipsipin","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4926},{"year":2020,"count":5537},{"year":2024,"count":5760}]},
+    {"code":"0405807015","name":"Special District","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4196},{"year":2020,"count":4513},{"year":2024,"count":4527}]},
+    {"code":"0405807016","name":"Paalaman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":343},{"year":2020,"count":405},{"year":2024,"count":444}]}
+  ]
+}

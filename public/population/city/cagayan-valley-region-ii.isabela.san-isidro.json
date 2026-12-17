@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0203129000",
+  "name": "San Isidro",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":24861},{"year":2020,"count":27044},{"year":2024,"count":27326}],
+  "parents": [{"code":"0203100000","name":"Isabela"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0203129001","name":"Camarag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1672},{"year":2020,"count":1623},{"year":2024,"count":1629}]},
+    {"code":"0203129002","name":"Cebu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2753},{"year":2020,"count":2888},{"year":2024,"count":3011}]},
+    {"code":"0203129003","name":"Gomez","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2517},{"year":2020,"count":3045},{"year":2024,"count":3224}]},
+    {"code":"0203129004","name":"Gud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1607},{"year":2020,"count":1720},{"year":2024,"count":1730}]},
+    {"code":"0203129005","name":"Nagbukel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1790},{"year":2020,"count":1970},{"year":2024,"count":1976}]},
+    {"code":"0203129006","name":"Patanad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":732},{"year":2020,"count":741},{"year":2024,"count":785}]},
+    {"code":"0203129007","name":"Quezon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3499},{"year":2020,"count":3863},{"year":2024,"count":3819}]},
+    {"code":"0203129009","name":"Ramos East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1563},{"year":2020,"count":1829},{"year":2024,"count":1826}]},
+    {"code":"0203129010","name":"Ramos West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1891},{"year":2020,"count":2123},{"year":2024,"count":2131}]},
+    {"code":"0203129012","name":"Rizal East","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1948},{"year":2020,"count":1854},{"year":2024,"count":1831}]},
+    {"code":"0203129013","name":"Rizal West","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":973},{"year":2020,"count":1072},{"year":2024,"count":1096}]},
+    {"code":"0203129014","name":"Victoria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1785},{"year":2020,"count":1916},{"year":2024,"count":1910}]},
+    {"code":"0203129015","name":"Villaflor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2131},{"year":2020,"count":2400},{"year":2024,"count":2358}]}
+  ]
+}

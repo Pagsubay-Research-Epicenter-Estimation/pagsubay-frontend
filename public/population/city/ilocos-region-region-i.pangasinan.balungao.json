@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0105507000",
+  "name": "Balungao",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":31106},{"year":2020,"count":30004},{"year":2024,"count":30678}],
+  "parents": [{"code":"0105500000","name":"Pangasinan"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0105507001","name":"Angayan Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1272},{"year":2020,"count":1290},{"year":2024,"count":1307}]},
+    {"code":"0105507002","name":"Angayan Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":707},{"year":2020,"count":640},{"year":2024,"count":764}]},
+    {"code":"0105507003","name":"Capulaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1198},{"year":2020,"count":1127},{"year":2024,"count":1129}]},
+    {"code":"0105507004","name":"Esmeralda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3160},{"year":2020,"count":3183},{"year":2024,"count":3149}]},
+    {"code":"0105507005","name":"Kita-kita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1746},{"year":2020,"count":1734},{"year":2024,"count":1834}]},
+    {"code":"0105507006","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":992},{"year":2020,"count":879},{"year":2024,"count":837}]},
+    {"code":"0105507007","name":"Mauban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1139},{"year":2020,"count":1066},{"year":2024,"count":1140}]},
+    {"code":"0105507008","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2197},{"year":2020,"count":1912},{"year":2024,"count":1902}]},
+    {"code":"0105507009","name":"Pugaro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2553},{"year":2020,"count":2632},{"year":2024,"count":2723}]},
+    {"code":"0105507010","name":"Rajal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2009},{"year":2020,"count":1953},{"year":2024,"count":2031}]},
+    {"code":"0105507011","name":"San Andres","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1061},{"year":2020,"count":1005},{"year":2024,"count":1049}]},
+    {"code":"0105507012","name":"San Aurelio 1st","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2074},{"year":2020,"count":2256},{"year":2024,"count":2268}]},
+    {"code":"0105507013","name":"San Aurelio 2nd","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1638},{"year":2020,"count":1449},{"year":2024,"count":1412}]},
+    {"code":"0105507014","name":"San Aurelio 3rd","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":871},{"year":2020,"count":799},{"year":2024,"count":867}]},
+    {"code":"0105507015","name":"San Joaquin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1656},{"year":2020,"count":1581},{"year":2024,"count":1578}]},
+    {"code":"0105507016","name":"San Julian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1124},{"year":2020,"count":1186},{"year":2024,"count":1178}]},
+    {"code":"0105507017","name":"San Leon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2072},{"year":2020,"count":1732},{"year":2024,"count":1822}]},
+    {"code":"0105507018","name":"San Marcelino","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1511},{"year":2020,"count":1544},{"year":2024,"count":1519}]},
+    {"code":"0105507019","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":740},{"year":2020,"count":687},{"year":2024,"count":771}]},
+    {"code":"0105507020","name":"San Raymundo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1386},{"year":2020,"count":1349},{"year":2024,"count":1398}]}
+  ]
+}

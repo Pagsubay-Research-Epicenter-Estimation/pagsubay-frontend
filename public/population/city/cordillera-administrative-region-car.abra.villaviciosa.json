@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400127000",
+  "name": "Villaviciosa",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":5392},{"year":2020,"count":5675},{"year":2024,"count":5674}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400127001","name":"Ap-apaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":512},{"year":2020,"count":542},{"year":2024,"count":525}]},
+    {"code":"1400127002","name":"Bol-lilising","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":301},{"year":2020,"count":283},{"year":2024,"count":272}]},
+    {"code":"1400127003","name":"Cal-lao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":929},{"year":2020,"count":940},{"year":2024,"count":887}]},
+    {"code":"1400127004","name":"Lap-lapog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":765},{"year":2020,"count":916},{"year":2024,"count":904}]},
+    {"code":"1400127005","name":"Lumaba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":504},{"year":2020,"count":558},{"year":2024,"count":606}]},
+    {"code":"1400127006","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":954},{"year":2020,"count":897},{"year":2024,"count":914}]},
+    {"code":"1400127007","name":"Tamac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":595},{"year":2020,"count":678},{"year":2024,"count":740}]},
+    {"code":"1400127008","name":"Tuquib","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":832},{"year":2020,"count":861},{"year":2024,"count":826}]}
+  ]
+}

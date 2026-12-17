@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702239000",
+  "name": "Ronda",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":20360},{"year":2020,"count":21005},{"year":2024,"count":21179}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702239001","name":"Butong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1617},{"year":2020,"count":1641},{"year":2024,"count":2030}]},
+    {"code":"0702239002","name":"Can-abuhon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":930},{"year":2020,"count":915},{"year":2024,"count":838}]},
+    {"code":"0702239003","name":"Canduling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1353},{"year":2020,"count":1364},{"year":2024,"count":1216}]},
+    {"code":"0702239004","name":"Cansalonoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":846},{"year":2020,"count":920},{"year":2024,"count":899}]},
+    {"code":"0702239005","name":"Cansayahon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1947},{"year":2020,"count":2003},{"year":2024,"count":2139}]},
+    {"code":"0702239006","name":"Ilaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1630},{"year":2020,"count":1618},{"year":2024,"count":1663}]},
+    {"code":"0702239007","name":"Langin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1262},{"year":2020,"count":1255},{"year":2024,"count":1433}]},
+    {"code":"0702239008","name":"Libo-o","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1198},{"year":2020,"count":1452},{"year":2024,"count":1772}]},
+    {"code":"0702239009","name":"Malalay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1165},{"year":2020,"count":1011},{"year":2024,"count":1084}]},
+    {"code":"0702239010","name":"Palanas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1739},{"year":2020,"count":1703},{"year":2024,"count":1767}]},
+    {"code":"0702239011","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1992},{"year":2020,"count":2059},{"year":2024,"count":1448}]},
+    {"code":"0702239012","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3224},{"year":2020,"count":3573},{"year":2024,"count":3359}]},
+    {"code":"0702239013","name":"Tupas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":592},{"year":2020,"count":630},{"year":2024,"count":915}]},
+    {"code":"0702239014","name":"Vive","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":865},{"year":2020,"count":861},{"year":2024,"count":616}]}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1204716000",
+  "name": "Banisilan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":43677},{"year":2020,"count":46995},{"year":2024,"count":48013}],
+  "parents": [{"code":"1204700000","name":"Cotabato"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1204716001","name":"Banisilan Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4884},{"year":2020,"count":5554},{"year":2024,"count":6238}]},
+    {"code":"1204716002","name":"Busaon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2191},{"year":2020,"count":2517},{"year":2024,"count":2455}]},
+    {"code":"1204716003","name":"Capayangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1304},{"year":2020,"count":1434},{"year":2024,"count":1332}]},
+    {"code":"1204716004","name":"Carugmanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1124},{"year":2020,"count":1089},{"year":2024,"count":918}]},
+    {"code":"1204716005","name":"Gastay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2243},{"year":2020,"count":2199},{"year":2024,"count":2174}]},
+    {"code":"1204716006","name":"Kalawaig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":709},{"year":2020,"count":716},{"year":2024,"count":700}]},
+    {"code":"1204716007","name":"Kiaring","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2407},{"year":2020,"count":2176},{"year":2024,"count":2754}]},
+    {"code":"1204716008","name":"Malagap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2850},{"year":2020,"count":3053},{"year":2024,"count":2779}]},
+    {"code":"1204716009","name":"Malinao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4268},{"year":2020,"count":4650},{"year":2024,"count":4483}]},
+    {"code":"1204716010","name":"Miguel Macasarte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1154},{"year":2020,"count":1087},{"year":2024,"count":1177}]},
+    {"code":"1204716011","name":"Pantar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1265},{"year":2020,"count":1439},{"year":2024,"count":1893}]},
+    {"code":"1204716012","name":"Paradise","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2037},{"year":2020,"count":2295},{"year":2024,"count":2308}]},
+    {"code":"1204716013","name":"Pinamulaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1958},{"year":2020,"count":1894},{"year":2024,"count":1984}]},
+    {"code":"1204716014","name":"Poblacion II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2947},{"year":2020,"count":3360},{"year":2024,"count":3252}]},
+    {"code":"1204716015","name":"Puting-bato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1384},{"year":2020,"count":1231},{"year":2024,"count":1530}]},
+    {"code":"1204716016","name":"Solama","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4306},{"year":2020,"count":4794},{"year":2024,"count":4279}]},
+    {"code":"1204716017","name":"Thailand","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1846},{"year":2020,"count":1991},{"year":2024,"count":1859}]},
+    {"code":"1204716018","name":"Tinimbacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1547},{"year":2020,"count":1852},{"year":2024,"count":1942}]},
+    {"code":"1204716019","name":"Tumbao-Camalig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":860},{"year":2020,"count":836},{"year":2024,"count":934}]},
+    {"code":"1204716020","name":"Wadya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2393},{"year":2020,"count":2828},{"year":2024,"count":3022}]}
+  ]
+}

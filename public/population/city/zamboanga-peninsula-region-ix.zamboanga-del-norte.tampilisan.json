@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907221000",
+  "name": "Tampilisan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":24307},{"year":2020,"count":24680},{"year":2024,"count":24653}],
+  "parents": [{"code":"0907200000","name":"Zamboanga del Norte"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907221001","name":"Cabong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":778},{"year":2020,"count":539},{"year":2024,"count":594}]},
+    {"code":"0907221002","name":"Galingon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1590},{"year":2020,"count":1637},{"year":2024,"count":1576}]},
+    {"code":"0907221003","name":"Lawaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1242},{"year":2020,"count":1199},{"year":2024,"count":1126}]},
+    {"code":"0907221004","name":"Molos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1273},{"year":2020,"count":1350},{"year":2024,"count":1376}]},
+    {"code":"0907221005","name":"New Dapitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1417},{"year":2020,"count":1537},{"year":2024,"count":1428}]},
+    {"code":"0907221006","name":"Situbo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1494},{"year":2020,"count":1616},{"year":2024,"count":1399}]},
+    {"code":"0907221007","name":"Poblacion","level":"Bgy","urbanRural":"Urban","oldName":"Tampilisan","population":[{"year":2015,"count":4366},{"year":2020,"count":4835},{"year":2024,"count":4855}]},
+    {"code":"0907221008","name":"Balacbaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":891},{"year":2020,"count":791},{"year":2024,"count":762}]},
+    {"code":"0907221009","name":"Banbanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1019},{"year":2020,"count":769},{"year":2024,"count":796}]},
+    {"code":"0907221010","name":"Barili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":709},{"year":2020,"count":874},{"year":2024,"count":1001}]},
+    {"code":"0907221011","name":"Camul","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1367},{"year":2020,"count":1630},{"year":2024,"count":1531}]},
+    {"code":"0907221012","name":"Farmington","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1315},{"year":2020,"count":1246},{"year":2024,"count":1382}]},
+    {"code":"0907221013","name":"Lumbayao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1045},{"year":2020,"count":1236},{"year":2024,"count":1241}]},
+    {"code":"0907221014","name":"Malila-t","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":755},{"year":2020,"count":661},{"year":2024,"count":788}]},
+    {"code":"0907221015","name":"Sandayong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":592},{"year":2020,"count":634},{"year":2024,"count":570}]},
+    {"code":"0907221016","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1246},{"year":2020,"count":1256},{"year":2024,"count":1243}]},
+    {"code":"0907221017","name":"Tilubog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":391},{"year":2020,"count":444},{"year":2024,"count":461}]},
+    {"code":"0907221018","name":"Tininggaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":429},{"year":2020,"count":483},{"year":2024,"count":561}]},
+    {"code":"0907221019","name":"Tubod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":768},{"year":2020,"count":683},{"year":2024,"count":619}]},
+    {"code":"0907221020","name":"Znac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1620},{"year":2020,"count":1260},{"year":2024,"count":1344}]}
+  ]
+}

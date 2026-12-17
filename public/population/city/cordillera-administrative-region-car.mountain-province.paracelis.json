@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1404406000",
+  "name": "Paracelis",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":28121},{"year":2020,"count":31168},{"year":2024,"count":30143}],
+  "parents": [{"code":"1404400000","name":"Mountain Province"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1404406001","name":"Anonat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2444},{"year":2020,"count":2711},{"year":2024,"count":2585}]},
+    {"code":"1404406002","name":"Bacarri","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2750},{"year":2020,"count":3156},{"year":2024,"count":3144}]},
+    {"code":"1404406003","name":"Bananao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2156},{"year":2020,"count":2261},{"year":2024,"count":2283}]},
+    {"code":"1404406004","name":"Bantay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":5051},{"year":2020,"count":5298},{"year":2024,"count":4967}]},
+    {"code":"1404406005","name":"Butigue","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2959},{"year":2020,"count":3402},{"year":2024,"count":3033}]},
+    {"code":"1404406006","name":"Bunot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1596},{"year":2020,"count":1779},{"year":2024,"count":1975}]},
+    {"code":"1404406007","name":"Buringal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2440},{"year":2020,"count":2747},{"year":2024,"count":2981}]},
+    {"code":"1404406008","name":"Palitud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2742},{"year":2020,"count":3028},{"year":2024,"count":2716}]},
+    {"code":"1404406009","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5983},{"year":2020,"count":6786},{"year":2024,"count":6459}]}
+  ]
+}

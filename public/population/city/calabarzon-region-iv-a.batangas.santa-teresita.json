@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0401027000",
+  "name": "Santa Teresita",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":21127},{"year":2020,"count":21559},{"year":2024,"count":21742}],
+  "parents": [{"code":"0401000000","name":"Batangas"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0401027001","name":"Antipolo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":768},{"year":2020,"count":661},{"year":2024,"count":686}]},
+    {"code":"0401027002","name":"Bihis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1584},{"year":2020,"count":1551},{"year":2024,"count":1499}]},
+    {"code":"0401027003","name":"Burol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":667},{"year":2020,"count":651},{"year":2024,"count":697}]},
+    {"code":"0401027004","name":"Calayaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2060},{"year":2020,"count":2320},{"year":2024,"count":2242}]},
+    {"code":"0401027005","name":"Calumala","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1346},{"year":2020,"count":1388},{"year":2024,"count":1462}]},
+    {"code":"0401027006","name":"Cuta East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1185},{"year":2020,"count":1197},{"year":2024,"count":1447}]},
+    {"code":"0401027007","name":"Cutang Cawayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":733},{"year":2020,"count":827},{"year":2024,"count":682}]},
+    {"code":"0401027008","name":"Irukan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":637},{"year":2020,"count":785},{"year":2024,"count":825}]},
+    {"code":"0401027009","name":"Pacifico","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1945},{"year":2020,"count":1788},{"year":2024,"count":1663}]},
+    {"code":"0401027010","name":"Poblacion I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1662},{"year":2020,"count":1729},{"year":2024,"count":1841}]},
+    {"code":"0401027012","name":"Saimsim","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2730},{"year":2020,"count":2242},{"year":2024,"count":2768}]},
+    {"code":"0401027013","name":"Sampa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1295},{"year":2020,"count":1554},{"year":2024,"count":1200}]},
+    {"code":"0401027014","name":"Sinipian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":898},{"year":2020,"count":788},{"year":2024,"count":867}]},
+    {"code":"0401027015","name":"Tambo Ibaba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":976},{"year":2020,"count":1186},{"year":2024,"count":1223}]},
+    {"code":"0401027016","name":"Tambo Ilaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":920},{"year":2020,"count":1091},{"year":2024,"count":779}]},
+    {"code":"0401027017","name":"Poblacion II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1180},{"year":2020,"count":1225},{"year":2024,"count":1295}]},
+    {"code":"0401027018","name":"Poblacion III","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":541},{"year":2020,"count":576},{"year":2024,"count":566}]}
+  ]
+}

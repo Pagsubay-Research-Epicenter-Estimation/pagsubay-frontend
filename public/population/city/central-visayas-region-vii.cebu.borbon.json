@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702213000",
+  "name": "Borbon",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":35526},{"year":2020,"count":38187},{"year":2024,"count":40097}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702213001","name":"Bagacay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":576},{"year":2020,"count":656},{"year":2024,"count":756}]},
+    {"code":"0702213002","name":"Bili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":768},{"year":2020,"count":815},{"year":2024,"count":957}]},
+    {"code":"0702213003","name":"Bingay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1220},{"year":2020,"count":1251},{"year":2024,"count":1391}]},
+    {"code":"0702213004","name":"Bongdo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1389},{"year":2020,"count":1640},{"year":2024,"count":1715}]},
+    {"code":"0702213005","name":"Bongdo Gua","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":893},{"year":2020,"count":1112},{"year":2024,"count":1002}]},
+    {"code":"0702213006","name":"Bongoyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1652},{"year":2020,"count":1675},{"year":2024,"count":1788}]},
+    {"code":"0702213007","name":"Cadaruhan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4274},{"year":2020,"count":4780},{"year":2024,"count":4884}]},
+    {"code":"0702213008","name":"Cajel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1401},{"year":2020,"count":1543},{"year":2024,"count":1603}]},
+    {"code":"0702213009","name":"Campusong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2344},{"year":2020,"count":2360},{"year":2024,"count":2370}]},
+    {"code":"0702213010","name":"Clavera","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1410},{"year":2020,"count":1889},{"year":2024,"count":1597}]},
+    {"code":"0702213011","name":"Don Gregorio Antigua","level":"Bgy","urbanRural":"Rural","oldName":"Taytayan","population":[{"year":2015,"count":3631},{"year":2020,"count":3981},{"year":2024,"count":4258}]},
+    {"code":"0702213012","name":"Laaw","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1544},{"year":2020,"count":1536},{"year":2024,"count":1609}]},
+    {"code":"0702213013","name":"Lugo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3093},{"year":2020,"count":3048},{"year":2024,"count":3326}]},
+    {"code":"0702213014","name":"Managase","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1395},{"year":2020,"count":1509},{"year":2024,"count":1624}]},
+    {"code":"0702213015","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5090},{"year":2020,"count":5286},{"year":2024,"count":5682}]},
+    {"code":"0702213016","name":"Sagay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1255},{"year":2020,"count":1466},{"year":2024,"count":1507}]},
+    {"code":"0702213017","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":749},{"year":2020,"count":739},{"year":2024,"count":941}]},
+    {"code":"0702213018","name":"Tabunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1705},{"year":2020,"count":1846},{"year":2024,"count":1993}]},
+    {"code":"0702213019","name":"Tagnucan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1137},{"year":2020,"count":1055},{"year":2024,"count":1094}]}
+  ]
+}

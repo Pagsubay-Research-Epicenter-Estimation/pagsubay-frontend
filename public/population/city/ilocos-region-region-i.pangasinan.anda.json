@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0105505000",
+  "name": "Anda",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":39504},{"year":2020,"count":41548},{"year":2024,"count":42688}],
+  "parents": [{"code":"0105500000","name":"Pangasinan"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0105505002","name":"Awile","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1658},{"year":2020,"count":1654},{"year":2024,"count":1663}]},
+    {"code":"0105505003","name":"Awag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2226},{"year":2020,"count":2287},{"year":2024,"count":2393}]},
+    {"code":"0105505004","name":"Batiarao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1665},{"year":2020,"count":1825},{"year":2024,"count":1796}]},
+    {"code":"0105505005","name":"Cabungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3178},{"year":2020,"count":3249},{"year":2024,"count":3282}]},
+    {"code":"0105505006","name":"Carot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3440},{"year":2020,"count":3175},{"year":2024,"count":3292}]},
+    {"code":"0105505007","name":"Dolaoan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2164},{"year":2020,"count":2373},{"year":2024,"count":2423}]},
+    {"code":"0105505008","name":"Imbo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1626},{"year":2020,"count":1655},{"year":2024,"count":1606}]},
+    {"code":"0105505009","name":"Macaleeng","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1710},{"year":2020,"count":1720},{"year":2024,"count":1910}]},
+    {"code":"0105505010","name":"Macandocandong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1040},{"year":2020,"count":1140},{"year":2024,"count":1125}]},
+    {"code":"0105505011","name":"Mal-ong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2877},{"year":2020,"count":3222},{"year":2024,"count":3322}]},
+    {"code":"0105505012","name":"Namagbagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1726},{"year":2020,"count":1998},{"year":2024,"count":2015}]},
+    {"code":"0105505014","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3450},{"year":2020,"count":3793},{"year":2024,"count":4060}]},
+    {"code":"0105505015","name":"Roxas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1786},{"year":2020,"count":1893},{"year":2024,"count":1905}]},
+    {"code":"0105505016","name":"Sablig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2377},{"year":2020,"count":2496},{"year":2024,"count":2501}]},
+    {"code":"0105505018","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2216},{"year":2020,"count":2383},{"year":2024,"count":2384}]},
+    {"code":"0105505019","name":"Siapar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1594},{"year":2020,"count":1579},{"year":2024,"count":1345}]},
+    {"code":"0105505020","name":"Tondol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2935},{"year":2020,"count":3190},{"year":2024,"count":3532}]},
+    {"code":"0105505021","name":"Toritori","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1836},{"year":2020,"count":1916},{"year":2024,"count":2134}]}
+  ]
+}

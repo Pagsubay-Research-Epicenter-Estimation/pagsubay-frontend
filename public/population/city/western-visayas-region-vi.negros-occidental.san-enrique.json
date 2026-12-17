@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804525000",
+  "name": "San Enrique",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":24424}],
+  "parents": [{"code":"1804500000","name":"Negros Occidental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804525001","name":"Bagonawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1545}]},
+    {"code":"1804525002","name":"Baliwagan","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":2892}]},
+    {"code":"1804525003","name":"Batuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1199}]},
+    {"code":"1804525004","name":"Guintorilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1435}]},
+    {"code":"1804525005","name":"Nayon","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1186}]},
+    {"code":"1804525006","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":7519}]},
+    {"code":"1804525007","name":"Sibucao","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":2725}]},
+    {"code":"1804525008","name":"Tabao Baybay","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2657}]},
+    {"code":"1804525009","name":"Tabao Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2326}]},
+    {"code":"1804525010","name":"Tibsoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":940}]}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908802000",
+  "name": "Buluan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "status": "Capital",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":50008},{"year":2020,"count":57406},{"year":2024,"count":60931}],
+  "parents": [{"code":"1908800000","name":"Maguindanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908802001","name":"Digal","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7690},{"year":2020,"count":7965},{"year":2024,"count":8842}]},
+    {"code":"1908802002","name":"Lower Siling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1488},{"year":2020,"count":1592},{"year":2024,"count":1839}]},
+    {"code":"1908802003","name":"Maslabeng","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8940},{"year":2020,"count":10341},{"year":2024,"count":10351}]},
+    {"code":"1908802004","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":25370},{"year":2020,"count":29702},{"year":2024,"count":30849}]},
+    {"code":"1908802005","name":"Popol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1904},{"year":2020,"count":2393},{"year":2024,"count":2881}]},
+    {"code":"1908802006","name":"Talitay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2408},{"year":2020,"count":2832},{"year":2024,"count":2986}]},
+    {"code":"1908802007","name":"Upper Siling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2208},{"year":2020,"count":2581},{"year":2024,"count":3183}]}
+  ]
+}

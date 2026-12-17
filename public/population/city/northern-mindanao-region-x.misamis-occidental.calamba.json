@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004204000",
+  "name": "Calamba",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":21676},{"year":2020,"count":23227},{"year":2024,"count":23808}],
+  "parents": [{"code":"1004200000","name":"Misamis Occidental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004204001","name":"Bonifacio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":588},{"year":2020,"count":674},{"year":2024,"count":663}]},
+    {"code":"1004204002","name":"Bunawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1513},{"year":2020,"count":1734},{"year":2024,"count":1921}]},
+    {"code":"1004204003","name":"Calaran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1266},{"year":2020,"count":1629},{"year":2024,"count":1604}]},
+    {"code":"1004204004","name":"Dapacan Alto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1040},{"year":2020,"count":1068},{"year":2024,"count":1190}]},
+    {"code":"1004204005","name":"Dapacan Bajo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":617},{"year":2020,"count":639},{"year":2024,"count":702}]},
+    {"code":"1004204006","name":"Langub","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1192},{"year":2020,"count":1319},{"year":2024,"count":1517}]},
+    {"code":"1004204007","name":"Libertad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":319},{"year":2020,"count":423},{"year":2024,"count":411}]},
+    {"code":"1004204008","name":"Magcamiguing","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1194},{"year":2020,"count":1376},{"year":2024,"count":1361}]},
+    {"code":"1004204009","name":"Mamalad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":578},{"year":2020,"count":547},{"year":2024,"count":576}]},
+    {"code":"1004204010","name":"Mauswagon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":572},{"year":2020,"count":599},{"year":2024,"count":681}]},
+    {"code":"1004204011","name":"Northern Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1681},{"year":2020,"count":1684},{"year":2024,"count":1662}]},
+    {"code":"1004204012","name":"Salvador","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":583},{"year":2020,"count":604},{"year":2024,"count":626}]},
+    {"code":"1004204013","name":"San Isidro","level":"Bgy","urbanRural":"Rural","oldName":"San Isidro-San Pedro","population":[{"year":2015,"count":456},{"year":2020,"count":501},{"year":2024,"count":494}]},
+    {"code":"1004204014","name":"Siloy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":748},{"year":2020,"count":773},{"year":2024,"count":838}]},
+    {"code":"1004204015","name":"Singalat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":240},{"year":2020,"count":226},{"year":2024,"count":227}]},
+    {"code":"1004204016","name":"Solinog","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2053},{"year":2020,"count":1881},{"year":2024,"count":1680}]},
+    {"code":"1004204017","name":"Southwestern Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2546},{"year":2020,"count":2381},{"year":2024,"count":2463}]},
+    {"code":"1004204018","name":"Sulipat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":860},{"year":2020,"count":990},{"year":2024,"count":1075}]},
+    {"code":"1004204019","name":"Don Bernardo Nery Pob.","level":"Bgy","urbanRural":"Urban","oldName":"Tres de Mayo","population":[{"year":2015,"count":3630},{"year":2020,"count":4179},{"year":2024,"count":4117}]}
+  ]
+}

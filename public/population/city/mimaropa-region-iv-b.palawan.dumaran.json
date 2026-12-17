@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705311000",
+  "name": "Dumaran",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":23734},{"year":2020,"count":23528},{"year":2024,"count":23795}],
+  "parents": [{"code":"1705300000","name":"Palawan"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705311001","name":"Bacao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1719},{"year":2020,"count":1650},{"year":2024,"count":1615}]},
+    {"code":"1705311002","name":"Bohol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1551},{"year":2020,"count":1426},{"year":2024,"count":1344}]},
+    {"code":"1705311003","name":"Calasag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":305},{"year":2020,"count":307},{"year":2024,"count":296}]},
+    {"code":"1705311004","name":"Capayas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1410},{"year":2020,"count":1413},{"year":2024,"count":1488}]},
+    {"code":"1705311005","name":"Catep","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":852},{"year":2020,"count":874},{"year":2024,"count":771}]},
+    {"code":"1705311006","name":"Culasian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":924},{"year":2020,"count":948},{"year":2024,"count":1044}]},
+    {"code":"1705311007","name":"Danleg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1974},{"year":2020,"count":2062},{"year":2024,"count":2063}]},
+    {"code":"1705311008","name":"Dumaran","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2024},{"year":2020,"count":2027},{"year":2024,"count":2162}]},
+    {"code":"1705311009","name":"Itangil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1920},{"year":2020,"count":1945},{"year":2024,"count":2218}]},
+    {"code":"1705311010","name":"Ilian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1657},{"year":2020,"count":1607},{"year":2024,"count":1713}]},
+    {"code":"1705311011","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1644},{"year":2020,"count":1661},{"year":2024,"count":1813}]},
+    {"code":"1705311012","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":858},{"year":2020,"count":705},{"year":2024,"count":641}]},
+    {"code":"1705311013","name":"Santa Teresita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3234},{"year":2020,"count":3185},{"year":2024,"count":2995}]},
+    {"code":"1705311014","name":"Santo Tomas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1157},{"year":2020,"count":1049},{"year":2024,"count":950}]},
+    {"code":"1705311015","name":"Tanatanaon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1614},{"year":2020,"count":1743},{"year":2024,"count":1766}]},
+    {"code":"1705311016","name":"Santa Maria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":891},{"year":2020,"count":926},{"year":2024,"count":916}]}
+  ]
+}

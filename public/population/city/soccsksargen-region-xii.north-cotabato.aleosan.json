@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1204717000",
+  "name": "Aleosan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":39405},{"year":2020,"count":41944},{"year":2024,"count":38023}],
+  "parents": [{"code":"1204700000","name":"Cotabato"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1204717001","name":"Bagolibas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1562},{"year":2020,"count":1402},{"year":2024,"count":1421}]},
+    {"code":"1204717002","name":"Cawilihan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1292},{"year":2020,"count":1362},{"year":2024,"count":1390}]},
+    {"code":"1204717003","name":"Dualing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2998},{"year":2020,"count":3412},{"year":2024,"count":3608}]},
+    {"code":"1204717005","name":"Katalicanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1307},{"year":2020,"count":1309},{"year":2024,"count":1367}]},
+    {"code":"1204717006","name":"Lawili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1868},{"year":2020,"count":2185},{"year":2024,"count":2316}]},
+    {"code":"1204717007","name":"Lower Mingading","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1373},{"year":2020,"count":1476},{"year":2024,"count":1583}]},
+    {"code":"1204717008","name":"Luanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1349},{"year":2020,"count":1548},{"year":2024,"count":1582}]},
+    {"code":"1204717009","name":"Malapang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1311},{"year":2020,"count":1435},{"year":2024,"count":1382}]},
+    {"code":"1204717010","name":"New Leon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2049},{"year":2020,"count":2294},{"year":2024,"count":2231}]},
+    {"code":"1204717011","name":"New Panay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2934},{"year":2020,"count":2673},{"year":2024,"count":2859}]},
+    {"code":"1204717012","name":"Pagangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2907},{"year":2020,"count":3326},{"year":2024,"count":3805}]},
+    {"code":"1204717013","name":"Palacat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1101},{"year":2020,"count":990},{"year":2024,"count":942}]},
+    {"code":"1204717014","name":"Pentil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1392},{"year":2020,"count":1027},{"year":2024,"count":984}]},
+    {"code":"1204717015","name":"San Mateo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4739},{"year":2020,"count":5632},{"year":2024,"count":5431}]},
+    {"code":"1204717016","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1175},{"year":2020,"count":1500},{"year":2024,"count":1803}]},
+    {"code":"1204717018","name":"Tomado","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2780},{"year":2020,"count":2934},{"year":2024,"count":2849}]},
+    {"code":"1204717019","name":"Upper Mingading","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2208},{"year":2020,"count":2387},{"year":2024,"count":2470}]}
+  ]
+}

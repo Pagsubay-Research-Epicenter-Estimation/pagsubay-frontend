@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "0501713000",
+  "name": "Gainza",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":11262},{"year":2020,"count":11584},{"year":2024,"count":11652}],
+  "parents": [{"code":"0501700000","name":"Camarines Sur"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0501713001","name":"Cagbunga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1789},{"year":2020,"count":1876},{"year":2024,"count":1922}]},
+    {"code":"0501713002","name":"Dahilig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1289},{"year":2020,"count":1289},{"year":2024,"count":1326}]},
+    {"code":"0501713004","name":"Loob","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1378},{"year":2020,"count":1254},{"year":2024,"count":2118}]},
+    {"code":"0501713005","name":"Malbong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1609},{"year":2020,"count":1823},{"year":2024,"count":904}]},
+    {"code":"0501713006","name":"Namuat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":528},{"year":2020,"count":530},{"year":2024,"count":441}]},
+    {"code":"0501713007","name":"Sampaloc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2098},{"year":2020,"count":2252},{"year":2024,"count":2307}]},
+    {"code":"0501713008","name":"District I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1346},{"year":2020,"count":1323},{"year":2024,"count":1433}]},
+    {"code":"0501713009","name":"District II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1225},{"year":2020,"count":1237},{"year":2024,"count":1201}]}
+  ]
+}

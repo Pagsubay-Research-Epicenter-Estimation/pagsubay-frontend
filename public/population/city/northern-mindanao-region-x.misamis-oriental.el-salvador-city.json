@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004307000",
+  "name": "City of El Salvador",
+  "level": "City",
+  "cityClass": "CC",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":50204},{"year":2020,"count":58771},{"year":2024,"count":62126}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004307001","name":"Amoros","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4096},{"year":2020,"count":4896},{"year":2024,"count":5409}]},
+    {"code":"1004307002","name":"Bolisong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1509},{"year":2020,"count":1846},{"year":2024,"count":1847}]},
+    {"code":"1004307003","name":"Bolobolo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4191},{"year":2020,"count":4602},{"year":2024,"count":4887}]},
+    {"code":"1004307004","name":"Calongonan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1459},{"year":2020,"count":1625},{"year":2024,"count":1906}]},
+    {"code":"1004307006","name":"Cogon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2705},{"year":2020,"count":3599},{"year":2024,"count":4289}]},
+    {"code":"1004307007","name":"Himaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1797},{"year":2020,"count":2027},{"year":2024,"count":2308}]},
+    {"code":"1004307008","name":"Hinigdaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1749},{"year":2020,"count":2089},{"year":2024,"count":2142}]},
+    {"code":"1004307010","name":"Kalabaylabay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1194},{"year":2020,"count":1870},{"year":2024,"count":1969}]},
+    {"code":"1004307011","name":"Molugan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10547},{"year":2020,"count":12843},{"year":2024,"count":13081}]},
+    {"code":"1004307012","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8372},{"year":2020,"count":8671},{"year":2024,"count":8424}]},
+    {"code":"1004307013","name":"Kibonbon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1723},{"year":2020,"count":1745},{"year":2024,"count":2130}]},
+    {"code":"1004307014","name":"Sambulawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1763},{"year":2020,"count":1914},{"year":2024,"count":1916}]},
+    {"code":"1004307015","name":"Sinaloc","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4033},{"year":2020,"count":4954},{"year":2024,"count":4993}]},
+    {"code":"1004307016","name":"Taytay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3718},{"year":2020,"count":4310},{"year":2024,"count":4676}]},
+    {"code":"1004307018","name":"Ulaliman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1348},{"year":2020,"count":1780},{"year":2024,"count":2149}]}
+  ]
+}

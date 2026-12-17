@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "0305402000",
+  "name": "Apalit",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":107965},{"year":2020,"count":117160},{"year":2024,"count":121057}],
+  "parents": [{"code":"0305400000","name":"Pampanga"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0305402001","name":"Balucuc","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10104},{"year":2020,"count":10867},{"year":2024,"count":11532}]},
+    {"code":"0305402003","name":"Calantipe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3883},{"year":2020,"count":3998},{"year":2024,"count":4566}]},
+    {"code":"0305402004","name":"Cansinala","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7329},{"year":2020,"count":7856},{"year":2024,"count":8054}]},
+    {"code":"0305402005","name":"Capalangan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7121},{"year":2020,"count":7394},{"year":2024,"count":7318}]},
+    {"code":"0305402007","name":"Colgante","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7090},{"year":2020,"count":8307},{"year":2024,"count":8546}]},
+    {"code":"0305402009","name":"Paligui","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2701},{"year":2020,"count":3925},{"year":2024,"count":3790}]},
+    {"code":"0305402010","name":"Sampaloc","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11891},{"year":2020,"count":13408},{"year":2024,"count":13379}]},
+    {"code":"0305402011","name":"San Juan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":8932},{"year":2020,"count":8861},{"year":2024,"count":9082}]},
+    {"code":"0305402012","name":"San Vicente","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":22580},{"year":2020,"count":23686},{"year":2024,"count":25295}]},
+    {"code":"0305402013","name":"Sucad","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7246},{"year":2020,"count":7775},{"year":2024,"count":8201}]},
+    {"code":"0305402014","name":"Sulipan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9269},{"year":2020,"count":11693},{"year":2024,"count":10645}]},
+    {"code":"0305402015","name":"Tabuyuc","level":"Bgy","urbanRural":"Urban","oldName":"Santo Rosario","population":[{"year":2015,"count":9819},{"year":2020,"count":9390},{"year":2024,"count":10649}]}
+  ]
+}

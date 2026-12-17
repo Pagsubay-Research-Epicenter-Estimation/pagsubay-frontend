@@ -175,7 +175,7 @@ export default function RegistrationClient({
       <div className="flex h-[min(92vh,780px)] w-[min(92vw,1280px)] overflow-hidden rounded-4xl bg-white shadow-xl">
         <div className="relative hidden h-full w-1/2 lg:block">
           <Image
-            src="/loginPage_background.png"
+            src="/images/loginPage_background.png"
             alt="Login Image"
             fill
             className="object-cover"

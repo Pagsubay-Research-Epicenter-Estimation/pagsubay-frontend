@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004200000",
+  "name": "Misamis Occidental",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":602126},{"year":2020,"count":617333},{"year":2024,"count":621993}],
+  "parents": [{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004201000","name":"Aloran","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":27625},{"year":2020,"count":27934},{"year":2024,"count":28095}]},
+    {"code":"1004202000","name":"Baliangao","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":17092},{"year":2020,"count":18433},{"year":2024,"count":18500}]},
+    {"code":"1004203000","name":"Bonifacio","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":32345},{"year":2020,"count":34558},{"year":2024,"count":34942}]},
+    {"code":"1004204000","name":"Calamba","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":21676},{"year":2020,"count":23227},{"year":2024,"count":23808}]},
+    {"code":"1004205000","name":"Clarin","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":37548},{"year":2020,"count":39356},{"year":2024,"count":39867}]},
+    {"code":"1004206000","name":"Concepcion","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":10937},{"year":2020,"count":9324},{"year":2024,"count":6608}]},
+    {"code":"1004207000","name":"Jimenez","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":27654},{"year":2020,"count":28909},{"year":2024,"count":29265}]},
+    {"code":"1004208000","name":"Lopez Jaena","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":25055},{"year":2020,"count":25507},{"year":2024,"count":25806}]},
+    {"code":"1004209000","name":"City of Oroquieta","level":"City","cityClass":"CC","incomeClass":"3rd","status":"Capital","population":[{"year":2015,"count":70757},{"year":2020,"count":72301},{"year":2024,"count":71373}]},
+    {"code":"1004210000","name":"City of Ozamiz","level":"City","cityClass":"CC","incomeClass":"2nd","population":[{"year":2015,"count":141828},{"year":2020,"count":140334},{"year":2024,"count":143620}]},
+    {"code":"1004211000","name":"Panaon","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":10209},{"year":2020,"count":10797},{"year":2024,"count":10891}]},
+    {"code":"1004212000","name":"Plaridel","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":38900},{"year":2020,"count":39840},{"year":2024,"count":40321}]},
+    {"code":"1004213000","name":"Sapang Dalaga","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":19983},{"year":2020,"count":20490},{"year":2024,"count":21006}]},
+    {"code":"1004214000","name":"Sinacaban","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":18391},{"year":2020,"count":19671},{"year":2024,"count":20176}]},
+    {"code":"1004215000","name":"City of Tangub","level":"City","cityClass":"CC","incomeClass":"3rd","population":[{"year":2015,"count":63011},{"year":2020,"count":68389},{"year":2024,"count":68419}]},
+    {"code":"1004216000","name":"Tudela","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":28932},{"year":2020,"count":28599},{"year":2024,"count":29082}]},
+    {"code":"1004217000","name":"Don Victoriano","level":"Mun","incomeClass":"3rd","oldName":"Don Mariano Marcos","population":[{"year":2015,"count":10183},{"year":2020,"count":9664},{"year":2024,"count":10214}]}
+  ]
+}

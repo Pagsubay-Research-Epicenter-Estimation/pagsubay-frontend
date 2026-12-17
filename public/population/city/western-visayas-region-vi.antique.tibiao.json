@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0600617000",
+  "name": "Tibiao",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":26748},{"year":2020,"count":28703},{"year":2024,"count":29608}],
+  "parents": [{"code":"0600600000","name":"Antique"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0600617001","name":"Alegre","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":280},{"year":2020,"count":297},{"year":2024,"count":304}]},
+    {"code":"0600617002","name":"Amar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1025},{"year":2020,"count":1101},{"year":2024,"count":1124}]},
+    {"code":"0600617003","name":"Bandoja","level":"Bgy","urbanRural":"Rural","oldName":"Lupa-an","population":[{"year":2015,"count":618},{"year":2020,"count":745},{"year":2024,"count":791}]},
+    {"code":"0600617004","name":"Castillo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":182},{"year":2020,"count":190},{"year":2024,"count":203}]},
+    {"code":"0600617005","name":"Esparagoza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":414},{"year":2020,"count":455},{"year":2024,"count":498}]},
+    {"code":"0600617006","name":"Importante","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1322},{"year":2020,"count":1540},{"year":2024,"count":1588}]},
+    {"code":"0600617007","name":"La Paz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1316},{"year":2020,"count":1436},{"year":2024,"count":1442}]},
+    {"code":"0600617008","name":"Malabor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3602},{"year":2020,"count":3802},{"year":2024,"count":3813}]},
+    {"code":"0600617009","name":"Martinez","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1896},{"year":2020,"count":2064},{"year":2024,"count":2204}]},
+    {"code":"0600617010","name":"Natividad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":921},{"year":2020,"count":930},{"year":2024,"count":975}]},
+    {"code":"0600617011","name":"Pitac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1228},{"year":2020,"count":1230},{"year":2024,"count":1240}]},
+    {"code":"0600617012","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3850},{"year":2020,"count":3923},{"year":2024,"count":4032}]},
+    {"code":"0600617013","name":"Salazar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":585},{"year":2020,"count":717},{"year":2024,"count":723}]},
+    {"code":"0600617014","name":"San Francisco Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1690},{"year":2020,"count":1783},{"year":2024,"count":1792}]},
+    {"code":"0600617015","name":"San Francisco Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1776},{"year":2020,"count":1859},{"year":2024,"count":1988}]},
+    {"code":"0600617016","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1126},{"year":2020,"count":1206},{"year":2024,"count":1223}]},
+    {"code":"0600617017","name":"Sta. Ana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":598},{"year":2020,"count":631},{"year":2024,"count":690}]},
+    {"code":"0600617018","name":"Sta. Justa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1365},{"year":2020,"count":1510},{"year":2024,"count":1577}]},
+    {"code":"0600617019","name":"Sto. Rosario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1061},{"year":2020,"count":1091},{"year":2024,"count":1186}]},
+    {"code":"0600617020","name":"Tigbaboy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":379},{"year":2020,"count":397},{"year":2024,"count":405}]},
+    {"code":"0600617021","name":"Tuno","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1514},{"year":2020,"count":1796},{"year":2024,"count":1810}]}
+  ]
+}

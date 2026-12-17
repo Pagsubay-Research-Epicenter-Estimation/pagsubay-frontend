@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1001305000",
+  "name": "Impasug-ong",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":47859},{"year":2020,"count":53863},{"year":2024,"count":55901}],
+  "parents": [{"code":"1001300000","name":"Bukidnon"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1001305001","name":"Bontongon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":800},{"year":2020,"count":889},{"year":2024,"count":925}]},
+    {"code":"1001305002","name":"Bulonay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1525},{"year":2020,"count":1815},{"year":2024,"count":1924}]},
+    {"code":"1001305003","name":"Capitan Bayong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3122},{"year":2020,"count":3751},{"year":2024,"count":4178}]},
+    {"code":"1001305004","name":"Cawayan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2080},{"year":2020,"count":2315},{"year":2024,"count":1966}]},
+    {"code":"1001305005","name":"Dumalaguing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2800},{"year":2020,"count":2991},{"year":2024,"count":2894}]},
+    {"code":"1001305006","name":"Guihean","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2128},{"year":2020,"count":2559},{"year":2024,"count":2530}]},
+    {"code":"1001305007","name":"Hagpa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2859},{"year":2020,"count":2995},{"year":2024,"count":3206}]},
+    {"code":"1001305008","name":"Impalutao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6183},{"year":2020,"count":7081},{"year":2024,"count":7187}]},
+    {"code":"1001305010","name":"Kalabugao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5084},{"year":2020,"count":5482},{"year":2024,"count":5755}]},
+    {"code":"1001305011","name":"Kibenton","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4242},{"year":2020,"count":4977},{"year":2024,"count":5382}]},
+    {"code":"1001305012","name":"La Fortuna","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4360},{"year":2020,"count":4812},{"year":2024,"count":4994}]},
+    {"code":"1001305013","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11279},{"year":2020,"count":12693},{"year":2024,"count":13623}]},
+    {"code":"1001305015","name":"Sayawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1397},{"year":2020,"count":1503},{"year":2024,"count":1337}]}
+  ]
+}

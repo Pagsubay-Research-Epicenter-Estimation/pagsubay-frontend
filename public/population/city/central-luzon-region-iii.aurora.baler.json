@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0307701000",
+  "name": "Baler",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "status": "Capital",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":39562},{"year":2020,"count":43785},{"year":2024,"count":44684}],
+  "parents": [{"code":"0307700000","name":"Aurora"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0307701001","name":"Barangay I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":587},{"year":2020,"count":514},{"year":2024,"count":387}]},
+    {"code":"0307701002","name":"Barangay II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":312},{"year":2020,"count":346},{"year":2024,"count":354}]},
+    {"code":"0307701003","name":"Barangay III","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":357},{"year":2020,"count":375},{"year":2024,"count":328}]},
+    {"code":"0307701004","name":"Barangay IV","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":363},{"year":2020,"count":324},{"year":2024,"count":302}]},
+    {"code":"0307701005","name":"Barangay V","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1718},{"year":2020,"count":1647},{"year":2024,"count":1474}]},
+    {"code":"0307701006","name":"Buhangin","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5310},{"year":2020,"count":5985},{"year":2024,"count":6065}]},
+    {"code":"0307701007","name":"Calabuanan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3895},{"year":2020,"count":5536},{"year":2024,"count":5907}]},
+    {"code":"0307701008","name":"Obligacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1215},{"year":2020,"count":1392},{"year":2024,"count":1534}]},
+    {"code":"0307701009","name":"Pingit","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5913},{"year":2020,"count":6563},{"year":2024,"count":7004}]},
+    {"code":"0307701010","name":"Reserva","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4580},{"year":2020,"count":5158},{"year":2024,"count":5426}]},
+    {"code":"0307701011","name":"Sabang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4833},{"year":2020,"count":4423},{"year":2024,"count":4477}]},
+    {"code":"0307701012","name":"Suclayin","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6341},{"year":2020,"count":6573},{"year":2024,"count":6274}]},
+    {"code":"0307701013","name":"Zabali","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4138},{"year":2020,"count":4949},{"year":2024,"count":5152}]}
+  ]
+}

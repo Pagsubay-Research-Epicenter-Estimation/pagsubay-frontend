@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1208003000",
+  "name": "Kiamba",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":61058},{"year":2020,"count":65774},{"year":2024,"count":68745}],
+  "parents": [{"code":"1208000000","name":"Sarangani"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1208003001","name":"Badtasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2777},{"year":2020,"count":2993},{"year":2024,"count":2954}]},
+    {"code":"1208003002","name":"Datu Dani","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2324},{"year":2020,"count":2640},{"year":2024,"count":2793}]},
+    {"code":"1208003003","name":"Gasi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1743},{"year":2020,"count":1789},{"year":2024,"count":1917}]},
+    {"code":"1208003004","name":"Kapate","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2070},{"year":2020,"count":2163},{"year":2024,"count":2291}]},
+    {"code":"1208003005","name":"Katubao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4686},{"year":2020,"count":5606},{"year":2024,"count":5963}]},
+    {"code":"1208003006","name":"Kayupo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3986},{"year":2020,"count":4778},{"year":2024,"count":5042}]},
+    {"code":"1208003007","name":"Kling","level":"Bgy","urbanRural":"Urban","oldName":"Lumit","population":[{"year":2015,"count":853},{"year":2020,"count":591},{"year":2024,"count":609}]},
+    {"code":"1208003008","name":"Lagundi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2094},{"year":2020,"count":2474},{"year":2024,"count":2696}]},
+    {"code":"1208003009","name":"Lebe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":929},{"year":2020,"count":1025},{"year":2024,"count":1102}]},
+    {"code":"1208003010","name":"Lomuyon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4823},{"year":2020,"count":5555},{"year":2024,"count":5760}]},
+    {"code":"1208003011","name":"Luma","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1352},{"year":2020,"count":1486},{"year":2024,"count":1465}]},
+    {"code":"1208003012","name":"Maligang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2258},{"year":2020,"count":2485},{"year":2024,"count":2640}]},
+    {"code":"1208003013","name":"Nalus","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4897},{"year":2020,"count":5038},{"year":2024,"count":5191}]},
+    {"code":"1208003014","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12726},{"year":2020,"count":12714},{"year":2024,"count":12981}]},
+    {"code":"1208003015","name":"Salakit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2063},{"year":2020,"count":2156},{"year":2024,"count":2310}]},
+    {"code":"1208003016","name":"Suli","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2671},{"year":2020,"count":2690},{"year":2024,"count":2850}]},
+    {"code":"1208003017","name":"Tablao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1281},{"year":2020,"count":1398},{"year":2024,"count":1364}]},
+    {"code":"1208003018","name":"Tamadang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1908},{"year":2020,"count":1868},{"year":2024,"count":2090}]},
+    {"code":"1208003019","name":"Tambilil","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5617},{"year":2020,"count":6325},{"year":2024,"count":6727}]}
+  ]
+}

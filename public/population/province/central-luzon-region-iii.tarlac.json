@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0306900000",
+  "name": "Tarlac",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":1366027},{"year":2020,"count":1503456},{"year":2024,"count":1568162}],
+  "parents": [{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0306901000","name":"Anao","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":11528},{"year":2020,"count":12208},{"year":2024,"count":12865}]},
+    {"code":"0306902000","name":"Bamban","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":69466},{"year":2020,"count":78260},{"year":2024,"count":81012}]},
+    {"code":"0306903000","name":"Camiling","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":83248},{"year":2020,"count":87319},{"year":2024,"count":91400}]},
+    {"code":"0306904000","name":"Capas","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":140202},{"year":2020,"count":156056},{"year":2024,"count":162724}]},
+    {"code":"0306905000","name":"Concepcion","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":154188},{"year":2020,"count":169953},{"year":2024,"count":178549}]},
+    {"code":"0306906000","name":"Gerona","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":87531},{"year":2020,"count":94485},{"year":2024,"count":97937}]},
+    {"code":"0306907000","name":"La Paz","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":64017},{"year":2020,"count":68952},{"year":2024,"count":71978}]},
+    {"code":"0306908000","name":"Mayantoc","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":32232},{"year":2020,"count":32597},{"year":2024,"count":34091}]},
+    {"code":"0306909000","name":"Moncada","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":57787},{"year":2020,"count":62819},{"year":2024,"count":66925}]},
+    {"code":"0306910000","name":"Paniqui","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":92606},{"year":2020,"count":103003},{"year":2024,"count":106190}]},
+    {"code":"0306911000","name":"Pura","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":23712},{"year":2020,"count":25781},{"year":2024,"count":27017}]},
+    {"code":"0306912000","name":"Ramos","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":21350},{"year":2020,"count":22879},{"year":2024,"count":23808}]},
+    {"code":"0306913000","name":"San Clemente","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":12657},{"year":2020,"count":13181},{"year":2024,"count":13781}]},
+    {"code":"0306914000","name":"San Manuel","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":25504},{"year":2020,"count":28387},{"year":2024,"count":29693}]},
+    {"code":"0306915000","name":"Santa Ignacia","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":47538},{"year":2020,"count":51626},{"year":2024,"count":53620}]},
+    {"code":"0306916000","name":"City of Tarlac","level":"City","cityClass":"CC","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":342493},{"year":2020,"count":385398},{"year":2024,"count":401892}]},
+    {"code":"0306917000","name":"Victoria","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":63715},{"year":2020,"count":69370},{"year":2024,"count":71495}]},
+    {"code":"0306918000","name":"San Jose","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":36253},{"year":2020,"count":41182},{"year":2024,"count":43185}]}
+  ]
+}

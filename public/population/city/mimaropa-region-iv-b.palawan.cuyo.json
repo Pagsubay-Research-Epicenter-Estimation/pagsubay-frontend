@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705310000",
+  "name": "Cuyo",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":22360},{"year":2020,"count":23489},{"year":2024,"count":24702}],
+  "parents": [{"code":"1705300000","name":"Palawan"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705310001","name":"Balading","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":759},{"year":2020,"count":806},{"year":2024,"count":850}]},
+    {"code":"1705310002","name":"Bangcal","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1441},{"year":2020,"count":1449},{"year":2024,"count":1598}]},
+    {"code":"1705310003","name":"Cabigsing","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2064},{"year":2020,"count":2062},{"year":2024,"count":2142}]},
+    {"code":"1705310004","name":"Caburian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":431},{"year":2020,"count":463},{"year":2024,"count":473}]},
+    {"code":"1705310005","name":"Caponayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1211},{"year":2020,"count":1315},{"year":2024,"count":1344}]},
+    {"code":"1705310006","name":"Catadman","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1219},{"year":2020,"count":1144},{"year":2024,"count":1228}]},
+    {"code":"1705310007","name":"Funda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":536},{"year":2020,"count":634},{"year":2024,"count":615}]},
+    {"code":"1705310008","name":"Lagaoriao","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":720},{"year":2020,"count":807},{"year":2024,"count":866}]},
+    {"code":"1705310009","name":"Lubid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":825},{"year":2020,"count":898},{"year":2024,"count":873}]},
+    {"code":"1705310010","name":"Manamoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2631},{"year":2020,"count":2904},{"year":2024,"count":3384}]},
+    {"code":"1705310011","name":"Maringian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1419},{"year":2020,"count":1347},{"year":2024,"count":1469}]},
+    {"code":"1705310012","name":"Lungsod","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1034},{"year":2020,"count":1141},{"year":2024,"count":1148}]},
+    {"code":"1705310014","name":"Pawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1542},{"year":2020,"count":1577},{"year":2024,"count":1542}]},
+    {"code":"1705310015","name":"San Carlos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1412},{"year":2020,"count":1406},{"year":2024,"count":1401}]},
+    {"code":"1705310016","name":"Suba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4037},{"year":2020,"count":4444},{"year":2024,"count":4633}]},
+    {"code":"1705310017","name":"Tenga-tenga","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":679},{"year":2020,"count":637},{"year":2024,"count":642}]},
+    {"code":"1705310018","name":"Tocadan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":400},{"year":2020,"count":455},{"year":2024,"count":494}]}
+  ]
+}

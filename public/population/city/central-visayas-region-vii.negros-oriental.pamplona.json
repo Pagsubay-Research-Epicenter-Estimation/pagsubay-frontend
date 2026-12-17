@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804616000",
+  "name": "Pamplona",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":41209}],
+  "parents": [{"code":"1804600000","name":"Negros Oriental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804616001","name":"Abante","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1073}]},
+    {"code":"1804616002","name":"Balayong","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2266}]},
+    {"code":"1804616003","name":"Banawe","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1712}]},
+    {"code":"1804616004","name":"Datagon","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3366}]},
+    {"code":"1804616005","name":"Fatima","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1499}]},
+    {"code":"1804616007","name":"Inawasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1358}]},
+    {"code":"1804616008","name":"Magsusunog","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1717}]},
+    {"code":"1804616009","name":"Malalangsi","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":3345}]},
+    {"code":"1804616010","name":"Mamburao","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2168}]},
+    {"code":"1804616011","name":"Mangoto","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":954}]},
+    {"code":"1804616012","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":7468}]},
+    {"code":"1804616013","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3758}]},
+    {"code":"1804616014","name":"Santa Agueda","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3341}]},
+    {"code":"1804616015","name":"Simborio","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2228}]},
+    {"code":"1804616016","name":"Yupisan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1892}]},
+    {"code":"1804616017","name":"Calicanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3064}]}
+  ]
+}

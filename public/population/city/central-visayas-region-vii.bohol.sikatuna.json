@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701241000",
+  "name": "Sikatuna",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":6726},{"year":2020,"count":6906},{"year":2024,"count":7031}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701241001","name":"Abucay Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":516},{"year":2020,"count":440},{"year":2024,"count":493}]},
+    {"code":"0701241002","name":"Abucay Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":666},{"year":2020,"count":642},{"year":2024,"count":628}]},
+    {"code":"0701241003","name":"Badiang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":599},{"year":2020,"count":628},{"year":2024,"count":641}]},
+    {"code":"0701241004","name":"Bahaybahay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":430},{"year":2020,"count":442},{"year":2024,"count":381}]},
+    {"code":"0701241005","name":"Cambuac Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":688},{"year":2020,"count":782},{"year":2024,"count":739}]},
+    {"code":"0701241006","name":"Cambuac Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1174},{"year":2020,"count":1268},{"year":2024,"count":1269}]},
+    {"code":"0701241007","name":"Canagong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":635},{"year":2020,"count":763},{"year":2024,"count":787}]},
+    {"code":"0701241008","name":"Libjo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":480},{"year":2020,"count":551},{"year":2024,"count":600}]},
+    {"code":"0701241009","name":"Poblacion I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1141},{"year":2020,"count":1068},{"year":2024,"count":1102}]},
+    {"code":"0701241010","name":"Poblacion II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":397},{"year":2020,"count":322},{"year":2024,"count":391}]}
+  ]
+}

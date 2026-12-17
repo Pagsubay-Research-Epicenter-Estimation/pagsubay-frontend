@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0504109000",
+  "name": "Esperanza",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":18568},{"year":2020,"count":17534},{"year":2024,"count":18021}],
+  "parents": [{"code":"0504100000","name":"Masbate"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0504109001","name":"Agoho","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1263},{"year":2020,"count":1127},{"year":2024,"count":1141}]},
+    {"code":"0504109002","name":"Almero","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":599},{"year":2020,"count":543},{"year":2024,"count":679}]},
+    {"code":"0504109003","name":"Baras","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1221},{"year":2020,"count":1192},{"year":2024,"count":1061}]},
+    {"code":"0504109004","name":"Domorog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1454},{"year":2020,"count":1148},{"year":2024,"count":1257}]},
+    {"code":"0504109005","name":"Guadalupe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":952},{"year":2020,"count":910},{"year":2024,"count":694}]},
+    {"code":"0504109006","name":"Iligan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":998},{"year":2020,"count":920},{"year":2024,"count":1099}]},
+    {"code":"0504109007","name":"Labangtaytay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":906},{"year":2020,"count":895},{"year":2024,"count":909}]},
+    {"code":"0504109008","name":"Labrador","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":494},{"year":2020,"count":493},{"year":2024,"count":423}]},
+    {"code":"0504109009","name":"Libertad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":577},{"year":2020,"count":437},{"year":2024,"count":521}]},
+    {"code":"0504109010","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":717},{"year":2020,"count":727},{"year":2024,"count":685}]},
+    {"code":"0504109011","name":"Masbaranon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1521},{"year":2020,"count":1570},{"year":2024,"count":1565}]},
+    {"code":"0504109012","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1203},{"year":2020,"count":1099},{"year":2024,"count":1087}]},
+    {"code":"0504109013","name":"Potingbato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1048},{"year":2020,"count":951},{"year":2024,"count":998}]},
+    {"code":"0504109014","name":"Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":234},{"year":2020,"count":236},{"year":2024,"count":362}]},
+    {"code":"0504109015","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":701},{"year":2020,"count":670},{"year":2024,"count":600}]},
+    {"code":"0504109016","name":"Santiago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":821},{"year":2020,"count":679},{"year":2024,"count":850}]},
+    {"code":"0504109017","name":"Sorosimbajan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1392},{"year":2020,"count":1241},{"year":2024,"count":1311}]},
+    {"code":"0504109018","name":"Tawad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":794},{"year":2020,"count":946},{"year":2024,"count":868}]},
+    {"code":"0504109019","name":"Tunga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":847},{"year":2020,"count":880},{"year":2024,"count":958}]},
+    {"code":"0504109020","name":"Villa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":826},{"year":2020,"count":870},{"year":2024,"count":953}]}
+  ]
+}

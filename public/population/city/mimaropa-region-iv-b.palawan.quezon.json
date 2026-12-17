@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705317000",
+  "name": "Quezon",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":60980},{"year":2020,"count":65283},{"year":2024,"count":68532}],
+  "parents": [{"code":"1705300000","name":"Palawan"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705317001","name":"Alfonso XIII","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":15081},{"year":2020,"count":16145},{"year":2024,"count":17140}]},
+    {"code":"1705317002","name":"Aramaywan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3600},{"year":2020,"count":3798},{"year":2024,"count":4016}]},
+    {"code":"1705317003","name":"Berong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3808},{"year":2020,"count":4062},{"year":2024,"count":3249}]},
+    {"code":"1705317005","name":"Calumpang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2343},{"year":2020,"count":2467},{"year":2024,"count":2429}]},
+    {"code":"1705317011","name":"Isugod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4103},{"year":2020,"count":4464},{"year":2024,"count":4569}]},
+    {"code":"1705317012","name":"Quinlogan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3956},{"year":2020,"count":3901},{"year":2024,"count":3894}]},
+    {"code":"1705317014","name":"Maasin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1980},{"year":2020,"count":2501},{"year":2024,"count":2660}]},
+    {"code":"1705317016","name":"Panitian","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6482},{"year":2020,"count":7500},{"year":2024,"count":10272}]},
+    {"code":"1705317017","name":"Pinaglabanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3266},{"year":2020,"count":3310},{"year":2024,"count":3349}]},
+    {"code":"1705317020","name":"Sowangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3116},{"year":2020,"count":3787},{"year":2024,"count":3989}]},
+    {"code":"1705317021","name":"Tabon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4845},{"year":2020,"count":5208},{"year":2024,"count":5553}]},
+    {"code":"1705317023","name":"Calatagbak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1615},{"year":2020,"count":1601},{"year":2024,"count":1324}]},
+    {"code":"1705317024","name":"Malatgao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2914},{"year":2020,"count":2761},{"year":2024,"count":2390}]},
+    {"code":"1705317025","name":"Tagusao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3871},{"year":2020,"count":3778},{"year":2024,"count":3698}]}
+  ]
+}

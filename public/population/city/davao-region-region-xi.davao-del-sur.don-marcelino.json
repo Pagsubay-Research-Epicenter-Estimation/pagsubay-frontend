@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1108601000",
+  "name": "Don Marcelino",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":44554},{"year":2020,"count":45540},{"year":2024,"count":45681}],
+  "parents": [{"code":"1108600000","name":"Davao Occidental"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1108601001","name":"Calian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3854},{"year":2020,"count":3709},{"year":2024,"count":3534}]},
+    {"code":"1108601002","name":"Kiobog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2276},{"year":2020,"count":2015},{"year":2024,"count":1950}]},
+    {"code":"1108601003","name":"North Lamidan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2041},{"year":2020,"count":2036},{"year":2024,"count":2080}]},
+    {"code":"1108601004","name":"Lawa","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3269},{"year":2020,"count":4041},{"year":2024,"count":4245}]},
+    {"code":"1108601005","name":"Nueva Villa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2049},{"year":2020,"count":2079},{"year":2024,"count":2106}]},
+    {"code":"1108601006","name":"Talagutong","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":6898},{"year":2020,"count":6945},{"year":2024,"count":6986}]},
+    {"code":"1108601007","name":"Baluntaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2450},{"year":2020,"count":2416},{"year":2024,"count":2387}]},
+    {"code":"1108601008","name":"Dalupan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3479},{"year":2020,"count":3479},{"year":2024,"count":3134}]},
+    {"code":"1108601009","name":"Kinanga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3860},{"year":2020,"count":4012},{"year":2024,"count":4150}]},
+    {"code":"1108601010","name":"Lanao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1044},{"year":2020,"count":1135},{"year":2024,"count":1145}]},
+    {"code":"1108601011","name":"Lapuan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4944},{"year":2020,"count":5061},{"year":2024,"count":5166}]},
+    {"code":"1108601012","name":"Linadasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1751},{"year":2020,"count":1836},{"year":2024,"count":1914}]},
+    {"code":"1108601013","name":"Mabuhay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2093},{"year":2020,"count":2138},{"year":2024,"count":2178}]},
+    {"code":"1108601014","name":"South Lamidan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1700},{"year":2020,"count":1654},{"year":2024,"count":1595}]},
+    {"code":"1108601015","name":"West Lamidan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2846},{"year":2020,"count":2984},{"year":2024,"count":3111}]}
+  ]
+}

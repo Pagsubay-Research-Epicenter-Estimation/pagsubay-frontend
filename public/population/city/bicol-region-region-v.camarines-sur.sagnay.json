@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0501731000",
+  "name": "Sagñay",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":34546},{"year":2020,"count":36841},{"year":2024,"count":37087}],
+  "parents": [{"code":"0501700000","name":"Camarines Sur"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0501731001","name":"Aniog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":801},{"year":2020,"count":790},{"year":2024,"count":864}]},
+    {"code":"0501731002","name":"Atulayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":745},{"year":2020,"count":841},{"year":2024,"count":897}]},
+    {"code":"0501731003","name":"Bongalon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1443},{"year":2020,"count":1408},{"year":2024,"count":1510}]},
+    {"code":"0501731004","name":"Buracan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2559},{"year":2020,"count":3151},{"year":2024,"count":2941}]},
+    {"code":"0501731005","name":"Catalotoan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1495},{"year":2020,"count":1566},{"year":2024,"count":1525}]},
+    {"code":"0501731006","name":"Del Carmen","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1426},{"year":2020,"count":1535},{"year":2024,"count":1574}]},
+    {"code":"0501731007","name":"Kilantaao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1691},{"year":2020,"count":1811},{"year":2024,"count":1871}]},
+    {"code":"0501731008","name":"Kilomaon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1409},{"year":2020,"count":1402},{"year":2024,"count":1307}]},
+    {"code":"0501731010","name":"Mabca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2191},{"year":2020,"count":2178},{"year":2024,"count":2090}]},
+    {"code":"0501731011","name":"Minadongjol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2137},{"year":2020,"count":2202},{"year":2024,"count":1915}]},
+    {"code":"0501731012","name":"Nato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4033},{"year":2020,"count":4081},{"year":2024,"count":4177}]},
+    {"code":"0501731014","name":"Patitinan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2471},{"year":2020,"count":2705},{"year":2024,"count":2816}]},
+    {"code":"0501731015","name":"San Antonio","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":977},{"year":2020,"count":1272},{"year":2024,"count":800}]},
+    {"code":"0501731017","name":"San Isidro","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1467},{"year":2020,"count":1381},{"year":2024,"count":1520}]},
+    {"code":"0501731018","name":"San Roque","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":766},{"year":2020,"count":850},{"year":2024,"count":812}]},
+    {"code":"0501731019","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1255},{"year":2020,"count":1272},{"year":2024,"count":1358}]},
+    {"code":"0501731020","name":"Sibaguan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2077},{"year":2020,"count":2515},{"year":2024,"count":2305}]},
+    {"code":"0501731022","name":"Tinorongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2633},{"year":2020,"count":2252},{"year":2024,"count":3081}]},
+    {"code":"0501731023","name":"Turague","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2970},{"year":2020,"count":3629},{"year":2024,"count":3724}]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0301401000",
+  "name": "Angat",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":59237},{"year":2020,"count":65617},{"year":2024,"count":67862}],
+  "parents": [{"code":"0301400000","name":"Bulacan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0301401001","name":"Banaban","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2140},{"year":2020,"count":2327},{"year":2024,"count":2408}]},
+    {"code":"0301401002","name":"Baybay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":855},{"year":2020,"count":910},{"year":2024,"count":944}]},
+    {"code":"0301401003","name":"Binagbag","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5182},{"year":2020,"count":5560},{"year":2024,"count":5673}]},
+    {"code":"0301401005","name":"Donacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2603},{"year":2020,"count":2902},{"year":2024,"count":3092}]},
+    {"code":"0301401006","name":"Encanto","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4665},{"year":2020,"count":5116},{"year":2024,"count":5261}]},
+    {"code":"0301401007","name":"Laog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1225},{"year":2020,"count":1787},{"year":2024,"count":1910}]},
+    {"code":"0301401008","name":"Marungko","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4344},{"year":2020,"count":5552},{"year":2024,"count":5636}]},
+    {"code":"0301401009","name":"Niugan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4607},{"year":2020,"count":5256},{"year":2024,"count":5397}]},
+    {"code":"0301401010","name":"Paltok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1447},{"year":2020,"count":1738},{"year":2024,"count":1772}]},
+    {"code":"0301401013","name":"Pulong Yantok","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4940},{"year":2020,"count":5940},{"year":2024,"count":6240}]},
+    {"code":"0301401014","name":"San Roque","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":5168},{"year":2020,"count":4747},{"year":2024,"count":4843}]},
+    {"code":"0301401015","name":"Santa Cruz","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":5641},{"year":2020,"count":5875},{"year":2024,"count":5979}]},
+    {"code":"0301401016","name":"Santa Lucia","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2475},{"year":2020,"count":2911},{"year":2024,"count":2986}]},
+    {"code":"0301401017","name":"Santo Cristo","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4999},{"year":2020,"count":5132},{"year":2024,"count":5597}]},
+    {"code":"0301401018","name":"Sulucan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5723},{"year":2020,"count":5910},{"year":2024,"count":6050}]},
+    {"code":"0301401019","name":"Taboc","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3223},{"year":2020,"count":3954},{"year":2024,"count":4074}]}
+  ]
+}

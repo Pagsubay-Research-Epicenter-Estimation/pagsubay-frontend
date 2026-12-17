@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705323000",
+  "name": "Dr. Jose P. Rizal",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "oldName": "Marcos",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":50096},{"year":2020,"count":56162},{"year":2024,"count":59040}],
+  "parents": [{"code":"1705300000","name":"Palawan"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705323001","name":"Bunog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2868},{"year":2020,"count":3124},{"year":2024,"count":3165}]},
+    {"code":"1705323002","name":"Campong Ulay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2057},{"year":2020,"count":2711},{"year":2024,"count":3243}]},
+    {"code":"1705323003","name":"Candawaga","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5771},{"year":2020,"count":6330},{"year":2024,"count":7470}]},
+    {"code":"1705323004","name":"Canipaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2374},{"year":2020,"count":2969},{"year":2024,"count":3116}]},
+    {"code":"1705323005","name":"Culasian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2620},{"year":2020,"count":3059},{"year":2024,"count":3504}]},
+    {"code":"1705323006","name":"Iraan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6780},{"year":2020,"count":7232},{"year":2024,"count":7653}]},
+    {"code":"1705323007","name":"Latud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2156},{"year":2020,"count":2610},{"year":2024,"count":2465}]},
+    {"code":"1705323008","name":"Panalingaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4556},{"year":2020,"count":4728},{"year":2024,"count":3999}]},
+    {"code":"1705323009","name":"Punta Baja","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10594},{"year":2020,"count":12185},{"year":2024,"count":13366}]},
+    {"code":"1705323010","name":"Ransang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4983},{"year":2020,"count":5339},{"year":2024,"count":5464}]},
+    {"code":"1705323011","name":"Taburi","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5337},{"year":2020,"count":5875},{"year":2024,"count":5595}]}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0806008000",
+  "name": "Hinabangan",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":13673},{"year":2020,"count":13693},{"year":2024,"count":13791}],
+  "parents": [{"code":"0806000000","name":"Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0806008001","name":"Bagacay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1494},{"year":2020,"count":1356},{"year":2024,"count":1411}]},
+    {"code":"0806008002","name":"Binobucalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":331},{"year":2020,"count":416},{"year":2024,"count":390}]},
+    {"code":"0806008003","name":"Bucalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":297},{"year":2020,"count":279},{"year":2024,"count":258}]},
+    {"code":"0806008004","name":"Cabalagnan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":330},{"year":2020,"count":397},{"year":2024,"count":284}]},
+    {"code":"0806008005","name":"Canano","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":221},{"year":2020,"count":282},{"year":2024,"count":294}]},
+    {"code":"0806008006","name":"Consolabao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1149},{"year":2020,"count":1052},{"year":2024,"count":1094}]},
+    {"code":"0806008007","name":"Concord","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":719},{"year":2020,"count":780},{"year":2024,"count":787}]},
+    {"code":"0806008008","name":"Dalosdoson","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":303},{"year":2020,"count":328},{"year":2024,"count":351}]},
+    {"code":"0806008009","name":"Lim-ao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":332},{"year":2020,"count":302},{"year":2024,"count":297}]},
+    {"code":"0806008010","name":"Osmeña","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":481},{"year":2020,"count":486},{"year":2024,"count":511}]},
+    {"code":"0806008012","name":"Poblacion 1","level":"Bgy","urbanRural":"Rural","oldName":"Barangay 1","population":[{"year":2015,"count":256},{"year":2020,"count":248},{"year":2024,"count":207}]},
+    {"code":"0806008013","name":"Poblacion 2","level":"Bgy","urbanRural":"Rural","oldName":"Barangay 2","population":[{"year":2015,"count":493},{"year":2020,"count":502},{"year":2024,"count":441}]},
+    {"code":"0806008014","name":"Rawis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2140},{"year":2020,"count":2074},{"year":2024,"count":2276}]},
+    {"code":"0806008015","name":"San Rafael","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":680},{"year":2020,"count":576},{"year":2024,"count":685}]},
+    {"code":"0806008016","name":"Tabay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":367},{"year":2020,"count":356},{"year":2024,"count":320}]},
+    {"code":"0806008017","name":"Yabon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":377},{"year":2020,"count":427},{"year":2024,"count":439}]},
+    {"code":"0806008018","name":"Cabang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":343},{"year":2020,"count":344},{"year":2024,"count":247}]},
+    {"code":"0806008019","name":"Malihao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1250},{"year":2020,"count":1420},{"year":2024,"count":1432}]},
+    {"code":"0806008020","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":816},{"year":2020,"count":789},{"year":2024,"count":800}]},
+    {"code":"0806008021","name":"Fatima","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":255},{"year":2020,"count":224},{"year":2024,"count":245}]},
+    {"code":"0806008022","name":"Mugdo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1039},{"year":2020,"count":1055},{"year":2024,"count":1022}]}
+  ]
+}

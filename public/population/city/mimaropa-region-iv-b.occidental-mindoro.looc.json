@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705103000",
+  "name": "Looc",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":10117},{"year":2020,"count":7802},{"year":2024,"count":9426}],
+  "parents": [{"code":"1705100000","name":"Occidental Mindoro"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705103001","name":"Agkawayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1554},{"year":2020,"count":1045},{"year":2024,"count":1243}]},
+    {"code":"1705103002","name":"Ambil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2035},{"year":2020,"count":1725},{"year":2024,"count":1927}]},
+    {"code":"1705103003","name":"Balikyas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":760},{"year":2020,"count":477},{"year":2024,"count":522}]},
+    {"code":"1705103004","name":"Bonbon","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1089},{"year":2020,"count":1002},{"year":2024,"count":1247}]},
+    {"code":"1705103005","name":"Bulacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":819},{"year":2020,"count":587},{"year":2024,"count":727}]},
+    {"code":"1705103006","name":"Burol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":902},{"year":2020,"count":826},{"year":2024,"count":838}]},
+    {"code":"1705103007","name":"Guitna","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":612},{"year":2020,"count":412},{"year":2024,"count":645}]},
+    {"code":"1705103008","name":"Kanluran","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":615},{"year":2020,"count":468},{"year":2024,"count":563}]},
+    {"code":"1705103009","name":"Talaotao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1731},{"year":2020,"count":1260},{"year":2024,"count":1714}]}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "0900000000",
+  "name": "Region IX (Zamboanga Peninsula)",
+  "level": "Reg",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":3629783},{"year":2020,"count":3875576},{"year":2024,"count":5089934}],
+  "parents": [],
+  "note": "PSA's figures include Isabela City and Sulu, which the map shows as part of ARMM.",
+  "places": [
+    {"code":"0906600000","name":"Sulu","level":"Prov","incomeClass":"1st","population":[{"year":2024,"count":1146097}]},
+    {"code":"0907200000","name":"Zamboanga del Norte","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":1011393},{"year":2020,"count":1047455},{"year":2024,"count":1067067}]},
+    {"code":"0907300000","name":"Zamboanga del Sur","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":1010674,"remark":"excluding CITY OF ZAMBOANGA"},{"year":2020,"count":1050668,"remark":"excluding CITY OF ZAMBOANGA"},{"year":2024,"count":1045126}]},
+    {"code":"0908300000","name":"Zamboanga Sibugay","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":633129},{"year":2020,"count":669840},{"year":2024,"count":661498}]},
+    {"code":"0931700000","name":"City of Zamboanga","level":"City","cityClass":"HUC","incomeClass":"1st","population":[{"year":2015,"count":861799},{"year":2020,"count":977234},{"year":2024,"count":1018849}]},
+    {"code":"0990101000","name":"City of Isabela","level":"City","cityClass":"CC","incomeClass":"3rd","population":[{"year":2015,"count":112788},{"year":2020,"count":130379},{"year":2024,"count":151297}]}
+  ]
+}

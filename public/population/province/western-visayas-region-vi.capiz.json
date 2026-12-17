@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0601900000",
+  "name": "Capiz",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":761384},{"year":2020,"count":804952},{"year":2024,"count":835098}],
+  "parents": [{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0601901000","name":"Cuartero","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":27408},{"year":2020,"count":27993},{"year":2024,"count":28650}]},
+    {"code":"0601902000","name":"Dao","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":32496},{"year":2020,"count":33842},{"year":2024,"count":34555}]},
+    {"code":"0601903000","name":"Dumalag","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":29466},{"year":2020,"count":30098},{"year":2024,"count":30872}]},
+    {"code":"0601904000","name":"Dumarao","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":46157},{"year":2020,"count":49506},{"year":2024,"count":51633}]},
+    {"code":"0601905000","name":"Ivisan","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":29055},{"year":2020,"count":31278},{"year":2024,"count":32853}]},
+    {"code":"0601906000","name":"Jamindan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":36677},{"year":2020,"count":38670},{"year":2024,"count":40472}]},
+    {"code":"0601907000","name":"Ma-Ayon","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":38416},{"year":2020,"count":41226},{"year":2024,"count":42997}]},
+    {"code":"0601908000","name":"Mambusao","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":39644},{"year":2020,"count":40690},{"year":2024,"count":41768}]},
+    {"code":"0601909000","name":"Panay","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":46114},{"year":2020,"count":48890},{"year":2024,"count":50946}]},
+    {"code":"0601910000","name":"Panitan","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":40289},{"year":2020,"count":42565},{"year":2024,"count":44246}]},
+    {"code":"0601911000","name":"Pilar","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":45287},{"year":2020,"count":47100},{"year":2024,"count":48789}]},
+    {"code":"0601912000","name":"Pontevedra","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":46428},{"year":2020,"count":49725},{"year":2024,"count":51956}]},
+    {"code":"0601913000","name":"President Roxas","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":29676},{"year":2020,"count":31269},{"year":2024,"count":32436}]},
+    {"code":"0601914000","name":"City of Roxas","level":"City","cityClass":"CC","incomeClass":"2nd","status":"Capital","population":[{"year":2015,"count":167003},{"year":2020,"count":179292},{"year":2024,"count":185236}]},
+    {"code":"0601915000","name":"Sapi-An","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":25821},{"year":2020,"count":26697},{"year":2024,"count":27377}]},
+    {"code":"0601916000","name":"Sigma","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":30134},{"year":2020,"count":31688},{"year":2024,"count":32628}]},
+    {"code":"0601917000","name":"Tapaz","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":51313},{"year":2020,"count":54423},{"year":2024,"count":57684}]}
+  ]
+}

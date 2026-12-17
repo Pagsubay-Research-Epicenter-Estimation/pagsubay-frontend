@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0504100000",
+  "name": "Masbate",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":892393},{"year":2020,"count":908920},{"year":2024,"count":910813}],
+  "parents": [{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0504101000","name":"Aroroy","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":86168},{"year":2020,"count":88351},{"year":2024,"count":89154}]},
+    {"code":"0504102000","name":"Baleno","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":26096},{"year":2020,"count":28855},{"year":2024,"count":28787}]},
+    {"code":"0504103000","name":"Balud","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":38124},{"year":2020,"count":40155},{"year":2024,"count":40236}]},
+    {"code":"0504104000","name":"Batuan","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":15086},{"year":2020,"count":14610},{"year":2024,"count":15614}]},
+    {"code":"0504105000","name":"Cataingan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":50327},{"year":2020,"count":50623},{"year":2024,"count":51165}]},
+    {"code":"0504106000","name":"Cawayan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":67033},{"year":2020,"count":69265},{"year":2024,"count":68510}]},
+    {"code":"0504107000","name":"Claveria","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":43693},{"year":2020,"count":42142},{"year":2024,"count":40733}]},
+    {"code":"0504108000","name":"Dimasalang","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":26192},{"year":2020,"count":24909},{"year":2024,"count":25054}]},
+    {"code":"0504109000","name":"Esperanza","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":18568},{"year":2020,"count":17534},{"year":2024,"count":18021}]},
+    {"code":"0504110000","name":"Mandaon","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":41262},{"year":2020,"count":44122},{"year":2024,"count":44177}]},
+    {"code":"0504111000","name":"City of Masbate","level":"City","cityClass":"CC","incomeClass":"3rd","status":"Capital","population":[{"year":2015,"count":95389},{"year":2020,"count":104522},{"year":2024,"count":104011}]},
+    {"code":"0504112000","name":"Milagros","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":57473},{"year":2020,"count":57538},{"year":2024,"count":57362}]},
+    {"code":"0504113000","name":"Mobo","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":38813},{"year":2020,"count":40823},{"year":2024,"count":41199}]},
+    {"code":"0504114000","name":"Monreal","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":26614},{"year":2020,"count":25164},{"year":2024,"count":25843}]},
+    {"code":"0504115000","name":"Palanas","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":26222},{"year":2020,"count":27322},{"year":2024,"count":28133}]},
+    {"code":"0504116000","name":"Pio V. Corpus","level":"Mun","incomeClass":"4th","oldName":"Limbuhan","population":[{"year":2015,"count":23236},{"year":2020,"count":23744},{"year":2024,"count":23641}]},
+    {"code":"0504117000","name":"Placer","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":55826},{"year":2020,"count":56340},{"year":2024,"count":56658}]},
+    {"code":"0504118000","name":"San Fernando","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":23057},{"year":2020,"count":21600},{"year":2024,"count":22006}]},
+    {"code":"0504119000","name":"San Jacinto","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":30372},{"year":2020,"count":29686},{"year":2024,"count":29458}]},
+    {"code":"0504120000","name":"San Pascual","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":46674},{"year":2020,"count":44449},{"year":2024,"count":44641}]},
+    {"code":"0504121000","name":"Uson","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":56168},{"year":2020,"count":57166},{"year":2024,"count":56410}]}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "1608500000",
+  "name": "Dinagat Islands",
+  "level": "Prov",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":127152},{"year":2020,"count":128117},{"year":2024,"count":120533}],
+  "parents": [{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1608501000","name":"Basilisa","level":"Mun","incomeClass":"3rd","oldName":"Rizal","population":[{"year":2015,"count":36880},{"year":2020,"count":36911},{"year":2024,"count":27238}]},
+    {"code":"1608502000","name":"Cagdianao","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":16808},{"year":2020,"count":18350},{"year":2024,"count":18679}]},
+    {"code":"1608503000","name":"Dinagat","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":10632},{"year":2020,"count":10621},{"year":2024,"count":10820}]},
+    {"code":"1608504000","name":"Libjo","level":"Mun","incomeClass":"3rd","oldName":"Albor","population":[{"year":2015,"count":17760},{"year":2020,"count":18051},{"year":2024,"count":18157}]},
+    {"code":"1608505000","name":"Loreto","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":9309},{"year":2020,"count":9690},{"year":2024,"count":9940}]},
+    {"code":"1608506000","name":"San Jose","level":"Mun","incomeClass":"4th","status":"Capital","population":[{"year":2015,"count":27487},{"year":2020,"count":26375},{"year":2024,"count":26735}]},
+    {"code":"1608507000","name":"Tubajon","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":8276},{"year":2020,"count":8119},{"year":2024,"count":8964}]}
+  ]
+}

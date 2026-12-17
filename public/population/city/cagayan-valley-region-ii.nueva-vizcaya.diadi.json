@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0205006000",
+  "name": "Diadi",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":18122},{"year":2020,"count":19236},{"year":2024,"count":20438}],
+  "parents": [{"code":"0205000000","name":"Nueva Vizcaya"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0205006001","name":"Arwas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":814},{"year":2020,"count":932},{"year":2024,"count":1017}]},
+    {"code":"0205006002","name":"Balete","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1314},{"year":2020,"count":1338},{"year":2024,"count":1503}]},
+    {"code":"0205006003","name":"Bugnay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1334},{"year":2020,"count":1563},{"year":2024,"count":1596}]},
+    {"code":"0205006004","name":"Decabacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":703},{"year":2020,"count":774},{"year":2024,"count":820}]},
+    {"code":"0205006005","name":"Duruarog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":924},{"year":2020,"count":951},{"year":2024,"count":987}]},
+    {"code":"0205006006","name":"Escoting","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":983},{"year":2020,"count":991},{"year":2024,"count":1085}]},
+    {"code":"0205006007","name":"Nagsabaran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1276},{"year":2020,"count":1244},{"year":2024,"count":1315}]},
+    {"code":"0205006008","name":"Namamparan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1321},{"year":2020,"count":1283},{"year":2024,"count":1496}]},
+    {"code":"0205006009","name":"Pinya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":665},{"year":2020,"count":703},{"year":2024,"count":727}]},
+    {"code":"0205006010","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3320},{"year":2020,"count":3542},{"year":2024,"count":3602}]},
+    {"code":"0205006011","name":"Ampakleng","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":759},{"year":2020,"count":855},{"year":2024,"count":881}]},
+    {"code":"0205006012","name":"Butao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1076},{"year":2020,"count":1186},{"year":2024,"count":1214}]},
+    {"code":"0205006013","name":"Langka","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":259},{"year":2020,"count":309},{"year":2024,"count":358}]},
+    {"code":"0205006014","name":"Lurad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":526},{"year":2020,"count":602},{"year":2024,"count":645}]},
+    {"code":"0205006015","name":"Rosario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":313},{"year":2020,"count":324},{"year":2024,"count":342}]},
+    {"code":"0205006016","name":"San Luis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":580},{"year":2020,"count":626},{"year":2024,"count":634}]},
+    {"code":"0205006017","name":"San Pablo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":829},{"year":2020,"count":825},{"year":2024,"count":845}]},
+    {"code":"0205006018","name":"Villa Aurora","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":457},{"year":2020,"count":529},{"year":2024,"count":574}]},
+    {"code":"0205006019","name":"Villa Florentino","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":669},{"year":2020,"count":659},{"year":2024,"count":797}]}
+  ]
+}

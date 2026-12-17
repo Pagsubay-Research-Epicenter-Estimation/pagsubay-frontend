@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1402711000",
+  "name": "Asipulo",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":15261},{"year":2020,"count":15963},{"year":2024,"count":16088}],
+  "parents": [{"code":"1402700000","name":"Ifugao"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1402711001","name":"Amduntog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2130},{"year":2020,"count":1583},{"year":2024,"count":1512}]},
+    {"code":"1402711002","name":"Antipolo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1391},{"year":2020,"count":1469},{"year":2024,"count":1360}]},
+    {"code":"1402711003","name":"Camandag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4230},{"year":2020,"count":4193},{"year":2024,"count":4534}]},
+    {"code":"1402711004","name":"Cawayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1314},{"year":2020,"count":1542},{"year":2024,"count":1444}]},
+    {"code":"1402711005","name":"Hallap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1115},{"year":2020,"count":1193},{"year":2024,"count":1238}]},
+    {"code":"1402711006","name":"Namal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1963},{"year":2020,"count":1821},{"year":2024,"count":1777}]},
+    {"code":"1402711007","name":"Nungawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":559},{"year":2020,"count":627},{"year":2024,"count":656}]},
+    {"code":"1402711008","name":"Panubtuban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1149},{"year":2020,"count":1245},{"year":2024,"count":1308}]},
+    {"code":"1402711009","name":"Pula","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1410},{"year":2020,"count":1519},{"year":2024,"count":1533}]},
+    {"code":"1402711010","name":"Liwon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":null},{"year":2020,"count":771},{"year":2024,"count":726}]}
+  ]
+}

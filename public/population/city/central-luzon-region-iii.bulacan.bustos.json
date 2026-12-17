@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0301406000",
+  "name": "Bustos",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":67039},{"year":2020,"count":77199},{"year":2024,"count":80565}],
+  "parents": [{"code":"0301400000","name":"Bulacan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0301406001","name":"Bonga Mayor","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3792},{"year":2020,"count":6494},{"year":2024,"count":6631}]},
+    {"code":"0301406002","name":"Bonga Menor","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4619},{"year":2020,"count":5301},{"year":2024,"count":5553}]},
+    {"code":"0301406003","name":"Buisan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1869},{"year":2020,"count":1876},{"year":2024,"count":1947}]},
+    {"code":"0301406004","name":"Camachilihan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2552},{"year":2020,"count":2542},{"year":2024,"count":2631}]},
+    {"code":"0301406005","name":"Cambaog","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6242},{"year":2020,"count":6600},{"year":2024,"count":6931}]},
+    {"code":"0301406006","name":"Catacte","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7990},{"year":2020,"count":8401},{"year":2024,"count":8779}]},
+    {"code":"0301406007","name":"Liciada","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5017},{"year":2020,"count":6138},{"year":2024,"count":6442}]},
+    {"code":"0301406008","name":"Malamig","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5633},{"year":2020,"count":7658},{"year":2024,"count":8396}]},
+    {"code":"0301406009","name":"Malawak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2789},{"year":2020,"count":2950},{"year":2024,"count":3099}]},
+    {"code":"0301406010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7153},{"year":2020,"count":8262},{"year":2024,"count":8426}]},
+    {"code":"0301406011","name":"San Pedro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6994},{"year":2020,"count":8113},{"year":2024,"count":8131}]},
+    {"code":"0301406012","name":"Talampas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3325},{"year":2020,"count":3637},{"year":2024,"count":3935}]},
+    {"code":"0301406013","name":"Tanawan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2862},{"year":2020,"count":2731},{"year":2024,"count":2899}]},
+    {"code":"0301406014","name":"Tibagan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6202},{"year":2020,"count":6496},{"year":2024,"count":6765}]}
+  ]
+}

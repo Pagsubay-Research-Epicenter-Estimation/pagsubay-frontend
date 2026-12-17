@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0402122000",
+  "name": "City of Trece Martires",
+  "level": "City",
+  "cityClass": "CC",
+  "incomeClass": "2nd",
+  "status": "Capital",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":155713},{"year":2020,"count":210503},{"year":2024,"count":227892}],
+  "parents": [{"code":"0402100000","name":"Cavite"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0402122002","name":"Cabezas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6301},{"year":2020,"count":7363},{"year":2024,"count":6965}]},
+    {"code":"0402122003","name":"Cabuco","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":21164},{"year":2020,"count":38621},{"year":2024,"count":46074}]},
+    {"code":"0402122004","name":"De Ocampo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9797},{"year":2020,"count":12628},{"year":2024,"count":9474}]},
+    {"code":"0402122005","name":"Lallana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1412},{"year":2020,"count":4135},{"year":2024,"count":4849}]},
+    {"code":"0402122006","name":"San Agustin","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":9101},{"year":2020,"count":9307},{"year":2024,"count":11202}]},
+    {"code":"0402122008","name":"Osorio","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9938},{"year":2020,"count":11032},{"year":2024,"count":10555}]},
+    {"code":"0402122009","name":"Conchu","level":"Bgy","urbanRural":"Urban","oldName":"Lagundian","population":[{"year":2015,"count":6752},{"year":2020,"count":9341},{"year":2024,"count":14375}]},
+    {"code":"0402122010","name":"Perez","level":"Bgy","urbanRural":"Urban","oldName":"Lucbanan","population":[{"year":2015,"count":24426},{"year":2020,"count":42606},{"year":2024,"count":47664}]},
+    {"code":"0402122011","name":"Aguado","level":"Bgy","urbanRural":"Urban","oldName":"Piscal Mundo","population":[{"year":2015,"count":15614},{"year":2020,"count":20011},{"year":2024,"count":20624}]},
+    {"code":"0402122012","name":"Gregorio","level":"Bgy","urbanRural":"Rural","oldName":"Aliang","population":[{"year":2015,"count":4568},{"year":2020,"count":5166},{"year":2024,"count":4256}]},
+    {"code":"0402122013","name":"Inocencio","level":"Bgy","urbanRural":"Urban","oldName":"B. Pook","population":[{"year":2015,"count":28106},{"year":2020,"count":28471},{"year":2024,"count":29263}]},
+    {"code":"0402122014","name":"Lapidario","level":"Bgy","urbanRural":"Urban","oldName":"Bayog","population":[{"year":2015,"count":12133},{"year":2020,"count":12817},{"year":2024,"count":13150}]},
+    {"code":"0402122015","name":"Luciano","level":"Bgy","urbanRural":"Urban","oldName":"Bitangan","population":[{"year":2015,"count":6401},{"year":2020,"count":9005},{"year":2024,"count":9441}]}
+  ]
+}

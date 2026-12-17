@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400110000",
+  "name": "Lagangilang",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":14255},{"year":2020,"count":14914},{"year":2024,"count":14577}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400110001","name":"Aguet","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":268},{"year":2020,"count":246},{"year":2024,"count":231}]},
+    {"code":"1400110002","name":"Bacooc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":369},{"year":2020,"count":440},{"year":2024,"count":426}]},
+    {"code":"1400110003","name":"Balais","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":448},{"year":2020,"count":460},{"year":2024,"count":427}]},
+    {"code":"1400110004","name":"Cayapa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":899},{"year":2020,"count":896},{"year":2024,"count":773}]},
+    {"code":"1400110005","name":"Dalaguisen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":835},{"year":2020,"count":829},{"year":2024,"count":896}]},
+    {"code":"1400110006","name":"Laang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":753},{"year":2020,"count":652},{"year":2024,"count":518}]},
+    {"code":"1400110007","name":"Lagben","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":452},{"year":2020,"count":377},{"year":2024,"count":363}]},
+    {"code":"1400110008","name":"Laguiben","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":947},{"year":2020,"count":1191},{"year":2024,"count":1234}]},
+    {"code":"1400110009","name":"Nagtipulan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1258},{"year":2020,"count":1488},{"year":2024,"count":1408}]},
+    {"code":"1400110010","name":"Nagtupacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1177},{"year":2020,"count":1184},{"year":2024,"count":1199}]},
+    {"code":"1400110011","name":"Paganao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":376},{"year":2020,"count":343},{"year":2024,"count":340}]},
+    {"code":"1400110012","name":"Pawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":358},{"year":2020,"count":396},{"year":2024,"count":361}]},
+    {"code":"1400110013","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1488},{"year":2020,"count":1369},{"year":2024,"count":1132}]},
+    {"code":"1400110014","name":"Presentar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":783},{"year":2020,"count":842},{"year":2024,"count":749}]},
+    {"code":"1400110015","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1501},{"year":2020,"count":1668},{"year":2024,"count":1662}]},
+    {"code":"1400110016","name":"Tagodtod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1863},{"year":2020,"count":2074},{"year":2024,"count":2420}]},
+    {"code":"1400110017","name":"Taping","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":480},{"year":2020,"count":459},{"year":2024,"count":438}]}
+  ]
+}

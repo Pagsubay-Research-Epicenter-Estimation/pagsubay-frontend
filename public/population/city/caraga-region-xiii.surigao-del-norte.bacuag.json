@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606702000",
+  "name": "Bacuag",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":14486},{"year":2020,"count":14881},{"year":2024,"count":17076}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606702001","name":"Cabugao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1275},{"year":2020,"count":1428},{"year":2024,"count":1539}]},
+    {"code":"1606702002","name":"Cambuayon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":688},{"year":2020,"count":728},{"year":2024,"count":790}]},
+    {"code":"1606702003","name":"Campo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2099},{"year":2020,"count":2104},{"year":2024,"count":2775}]},
+    {"code":"1606702004","name":"Dugsangon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1271},{"year":2020,"count":1311},{"year":2024,"count":1267}]},
+    {"code":"1606702005","name":"Pautao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1200},{"year":2020,"count":1252},{"year":2024,"count":2182}]},
+    {"code":"1606702006","name":"Payapag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1545},{"year":2020,"count":1612},{"year":2024,"count":1725}]},
+    {"code":"1606702007","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5475},{"year":2020,"count":5552},{"year":2024,"count":5883}]},
+    {"code":"1606702008","name":"Pungtod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":480},{"year":2020,"count":498},{"year":2024,"count":481}]},
+    {"code":"1606702009","name":"Santo Rosario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":453},{"year":2020,"count":396},{"year":2024,"count":434}]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102815000",
+  "name": "Pagudpud",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":23770},{"year":2020,"count":25098},{"year":2024,"count":25565}],
+  "parents": [{"code":"0102800000","name":"Ilocos Norte"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102815001","name":"Aggasi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":667},{"year":2020,"count":725},{"year":2024,"count":778}]},
+    {"code":"0102815003","name":"Baduang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1103},{"year":2020,"count":1131},{"year":2024,"count":1239}]},
+    {"code":"0102815004","name":"Balaoi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1934},{"year":2020,"count":1980},{"year":2024,"count":2217}]},
+    {"code":"0102815005","name":"Burayoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1509},{"year":2020,"count":1461},{"year":2024,"count":1389}]},
+    {"code":"0102815006","name":"Caunayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1382},{"year":2020,"count":1529},{"year":2024,"count":1640}]},
+    {"code":"0102815007","name":"Dampig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1015},{"year":2020,"count":1025},{"year":2024,"count":965}]},
+    {"code":"0102815008","name":"Ligaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":997},{"year":2020,"count":1057},{"year":2024,"count":1079}]},
+    {"code":"0102815010","name":"Pancian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2205},{"year":2020,"count":2398},{"year":2024,"count":2414}]},
+    {"code":"0102815011","name":"Pasaleng","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1727},{"year":2020,"count":1793},{"year":2024,"count":1773}]},
+    {"code":"0102815012","name":"Poblacion 1","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2536},{"year":2020,"count":2669},{"year":2024,"count":2591}]},
+    {"code":"0102815013","name":"Poblacion 2","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2942},{"year":2020,"count":3258},{"year":2024,"count":3071}]},
+    {"code":"0102815014","name":"Saguigui","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":872},{"year":2020,"count":903},{"year":2024,"count":876}]},
+    {"code":"0102815015","name":"Saud","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1551},{"year":2020,"count":1467},{"year":2024,"count":1591}]},
+    {"code":"0102815016","name":"Subec","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1557},{"year":2020,"count":1832},{"year":2024,"count":1855}]},
+    {"code":"0102815017","name":"Tarrag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":934},{"year":2020,"count":940},{"year":2024,"count":997}]},
+    {"code":"0102815018","name":"Caparispisan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":839},{"year":2020,"count":930},{"year":2024,"count":1090}]}
+  ]
+}

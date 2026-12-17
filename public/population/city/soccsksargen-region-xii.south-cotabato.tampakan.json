@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1206314000",
+  "name": "Tampakan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":39525},{"year":2020,"count":41018},{"year":2024,"count":42304}],
+  "parents": [{"code":"1206300000","name":"South Cotabato"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1206314001","name":"Albagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":731},{"year":2020,"count":652},{"year":2024,"count":760}]},
+    {"code":"1206314002","name":"Kipalbig","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5679},{"year":2020,"count":5739},{"year":2024,"count":6204}]},
+    {"code":"1206314003","name":"Lambayong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2515},{"year":2020,"count":2806},{"year":2024,"count":2990}]},
+    {"code":"1206314004","name":"Liberty","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2166},{"year":2020,"count":2149},{"year":2024,"count":2463}]},
+    {"code":"1206314005","name":"Maltana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4050},{"year":2020,"count":4380},{"year":2024,"count":4044}]},
+    {"code":"1206314006","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7308},{"year":2020,"count":7442},{"year":2024,"count":7757}]},
+    {"code":"1206314007","name":"Tablu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2563},{"year":2020,"count":2110},{"year":2024,"count":2374}]},
+    {"code":"1206314008","name":"Buto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1763},{"year":2020,"count":1962},{"year":2024,"count":2129}]},
+    {"code":"1206314009","name":"Lampitak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2840},{"year":2020,"count":2750},{"year":2024,"count":2911}]},
+    {"code":"1206314010","name":"Palo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1049},{"year":2020,"count":911},{"year":2024,"count":947}]},
+    {"code":"1206314011","name":"Pula-bato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1838},{"year":2020,"count":1930},{"year":2024,"count":2012}]},
+    {"code":"1206314012","name":"Danlag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3194},{"year":2020,"count":3445},{"year":2024,"count":2774}]},
+    {"code":"1206314013","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1507},{"year":2020,"count":1726},{"year":2024,"count":1792}]},
+    {"code":"1206314014","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2322},{"year":2020,"count":3016},{"year":2024,"count":3147}]}
+  ]
+}

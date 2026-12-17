@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1806105000",
+  "name": "San Juan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":17291}],
+  "parents": [{"code":"1806100000","name":"Siquijor"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1806105001","name":"Canasagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":818}]},
+    {"code":"1806105002","name":"Candura","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":516}]},
+    {"code":"1806105003","name":"Cangmunag","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1332}]},
+    {"code":"1806105004","name":"Cansayang","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":582}]},
+    {"code":"1806105005","name":"Catulayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2132}]},
+    {"code":"1806105006","name":"Lala-o","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":943}]},
+    {"code":"1806105007","name":"Maite","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":1204}]},
+    {"code":"1806105008","name":"Napo","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":974}]},
+    {"code":"1806105009","name":"Paliton","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":961}]},
+    {"code":"1806105010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":923}]},
+    {"code":"1806105011","name":"Solangon","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1597}]},
+    {"code":"1806105012","name":"Tag-ibo","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1035}]},
+    {"code":"1806105013","name":"Tambisan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1427}]},
+    {"code":"1806105014","name":"Timbaon","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1624}]},
+    {"code":"1806105015","name":"Tubod","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":1223}]}
+  ]
+}

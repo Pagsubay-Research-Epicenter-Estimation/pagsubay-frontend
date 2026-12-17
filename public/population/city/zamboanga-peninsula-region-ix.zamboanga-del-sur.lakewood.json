@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907333000",
+  "name": "Lakewood",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":20374},{"year":2020,"count":21559},{"year":2024,"count":23599}],
+  "parents": [{"code":"0907300000","name":"Zamboanga del Sur"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907333001","name":"Baking","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1493},{"year":2020,"count":1568},{"year":2024,"count":1597}]},
+    {"code":"0907333002","name":"Bagong Kahayag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1884},{"year":2020,"count":1938},{"year":2024,"count":2143}]},
+    {"code":"0907333003","name":"Biswangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1713},{"year":2020,"count":1924},{"year":2024,"count":2133}]},
+    {"code":"0907333004","name":"Bululawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1265},{"year":2020,"count":1291},{"year":2024,"count":1284}]},
+    {"code":"0907333005","name":"Dagum","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":419},{"year":2020,"count":530},{"year":2024,"count":527}]},
+    {"code":"0907333006","name":"Gasa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":545},{"year":2020,"count":713},{"year":2024,"count":769}]},
+    {"code":"0907333007","name":"Gatub","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1204},{"year":2020,"count":1240},{"year":2024,"count":1214}]},
+    {"code":"0907333008","name":"Poblacion","level":"Bgy","urbanRural":"Urban","oldName":"Lakewood","population":[{"year":2015,"count":5135},{"year":2020,"count":5260},{"year":2024,"count":5953}]},
+    {"code":"0907333009","name":"Lukuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":453},{"year":2020,"count":504},{"year":2024,"count":570}]},
+    {"code":"0907333010","name":"Matalang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":678},{"year":2020,"count":719},{"year":2024,"count":756}]},
+    {"code":"0907333011","name":"Sapang Pinoles","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":693},{"year":2020,"count":724},{"year":2024,"count":725}]},
+    {"code":"0907333012","name":"Sebuguey","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":689},{"year":2020,"count":741},{"year":2024,"count":773}]},
+    {"code":"0907333013","name":"Tiwales","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":584},{"year":2020,"count":612},{"year":2024,"count":542}]},
+    {"code":"0907333014","name":"Tubod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3619},{"year":2020,"count":3795},{"year":2024,"count":4613}]}
+  ]
+}

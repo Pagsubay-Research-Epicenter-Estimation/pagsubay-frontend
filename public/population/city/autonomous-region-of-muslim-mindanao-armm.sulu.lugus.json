@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0906617000",
+  "name": "Lugus",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2024,"count":35412}],
+  "parents": [{"code":"0906600000","name":"Sulu"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0906617001","name":"Alu Bus-Bus","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3277}]},
+    {"code":"0906617002","name":"Alu-Duyong","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4470}]},
+    {"code":"0906617003","name":"Bas Lugus","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1053}]},
+    {"code":"0906617004","name":"Gapas Rugasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3159}]},
+    {"code":"0906617005","name":"Gapas Tubig Tuwak","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":905}]},
+    {"code":"0906617006","name":"Huwit-huwit Proper","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":651}]},
+    {"code":"0906617007","name":"Huwit-huwit Bas Nonok","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":690}]},
+    {"code":"0906617008","name":"Kutah Parang","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":957}]},
+    {"code":"0906617009","name":"Laha","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1536}]},
+    {"code":"0906617010","name":"Larap","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":659}]},
+    {"code":"0906617011","name":"Lugus Proper","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":784}]},
+    {"code":"0906617012","name":"Mangkallay","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1687}]},
+    {"code":"0906617013","name":"Mantan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1095}]},
+    {"code":"0906617014","name":"Pait","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1844}]},
+    {"code":"0906617015","name":"Parian Kayawan","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":9935}]},
+    {"code":"0906617016","name":"Sibul","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1388}]},
+    {"code":"0906617017","name":"Tingkangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1322}]}
+  ]
+}

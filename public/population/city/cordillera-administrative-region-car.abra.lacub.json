@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400109000",
+  "name": "Lacub",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":3403},{"year":2020,"count":3612},{"year":2024,"count":3649}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400109001","name":"Bacag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":226},{"year":2020,"count":277},{"year":2024,"count":258}]},
+    {"code":"1400109002","name":"Buneg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":875},{"year":2020,"count":865},{"year":2024,"count":870}]},
+    {"code":"1400109003","name":"Guinguinabang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":251},{"year":2020,"count":316},{"year":2024,"count":323}]},
+    {"code":"1400109004","name":"Lan-ag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":422},{"year":2020,"count":440},{"year":2024,"count":441}]},
+    {"code":"1400109005","name":"Pacoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":682},{"year":2020,"count":700},{"year":2024,"count":678}]},
+    {"code":"1400109006","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Talampac","population":[{"year":2015,"count":947},{"year":2020,"count":1014},{"year":2024,"count":1079}]}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "1903640000",
+  "name": "Sultan Dumalondong",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":11298},{"year":2020,"count":12500},{"year":2024,"count":12984}],
+  "parents": [{"code":"1903600000","name":"Lanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1903640001","name":"Bacayawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2536},{"year":2020,"count":3110},{"year":2024,"count":3234}]},
+    {"code":"1903640002","name":"Buta","level":"Bgy","urbanRural":"Rural","oldName":"Sumalindao","population":[{"year":2015,"count":1353},{"year":2020,"count":1400},{"year":2024,"count":1456}]},
+    {"code":"1903640003","name":"Dinganun Guilopa","level":"Bgy","urbanRural":"Rural","oldName":"Dingunun","population":[{"year":2015,"count":1646},{"year":2020,"count":1698},{"year":2024,"count":1766}]},
+    {"code":"1903640004","name":"Lumbac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1308},{"year":2020,"count":1365},{"year":2024,"count":1420}]},
+    {"code":"1903640005","name":"Malalis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2335},{"year":2020,"count":2677},{"year":2024,"count":2768}]},
+    {"code":"1903640006","name":"Pagalongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1092},{"year":2020,"count":1120},{"year":2024,"count":1165}]},
+    {"code":"1903640007","name":"Tagoranao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1028},{"year":2020,"count":1130},{"year":2024,"count":1175}]}
+  ]
+}

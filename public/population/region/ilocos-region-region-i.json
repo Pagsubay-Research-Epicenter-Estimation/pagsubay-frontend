@@ -1,0 +1,15 @@
+{
+  "edition": "Q3_2026",
+  "code": "0100000000",
+  "name": "Region I (Ilocos Region)",
+  "level": "Reg",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":5026128},{"year":2020,"count":5301139},{"year":2024,"count":5342453}],
+  "parents": [],
+  "places": [
+    {"code":"0102800000","name":"Ilocos Norte","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":593081},{"year":2020,"count":609588},{"year":2024,"count":618850}]},
+    {"code":"0102900000","name":"Ilocos Sur","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":689668},{"year":2020,"count":706009},{"year":2024,"count":709991}]},
+    {"code":"0103300000","name":"La Union","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":786653},{"year":2020,"count":822352},{"year":2024,"count":825072}]},
+    {"code":"0105500000","name":"Pangasinan","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":2956726},{"year":2020,"count":3163190},{"year":2024,"count":3188540}]}
+  ]
+}

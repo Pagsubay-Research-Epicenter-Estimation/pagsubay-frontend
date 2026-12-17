@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0401011000",
+  "name": "Laurel",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":39444},{"year":2020,"count":43210},{"year":2024,"count":44791}],
+  "parents": [{"code":"0401000000","name":"Batangas"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0401011001","name":"As-Is","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2354},{"year":2020,"count":2622},{"year":2024,"count":2323}]},
+    {"code":"0401011002","name":"Balakilong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4118},{"year":2020,"count":4338},{"year":2024,"count":4462}]},
+    {"code":"0401011004","name":"Berinayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2008},{"year":2020,"count":2280},{"year":2024,"count":2477}]},
+    {"code":"0401011006","name":"Bugaan East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2028},{"year":2020,"count":2153},{"year":2024,"count":2613}]},
+    {"code":"0401011007","name":"Bugaan West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2374},{"year":2020,"count":2715},{"year":2024,"count":2871}]},
+    {"code":"0401011008","name":"Buso-buso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2692},{"year":2020,"count":2720},{"year":2024,"count":2755}]},
+    {"code":"0401011010","name":"Dayap Itaas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":752},{"year":2020,"count":806},{"year":2024,"count":884}]},
+    {"code":"0401011011","name":"Gulod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2746},{"year":2020,"count":3090},{"year":2024,"count":2798}]},
+    {"code":"0401011012","name":"J. Leviste","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2351},{"year":2020,"count":2420},{"year":2024,"count":2646}]},
+    {"code":"0401011013","name":"Molinete","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1480},{"year":2020,"count":1829},{"year":2024,"count":1896}]},
+    {"code":"0401011014","name":"Niyugan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1219},{"year":2020,"count":1481},{"year":2024,"count":1538}]},
+    {"code":"0401011015","name":"Paliparan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":887},{"year":2020,"count":945},{"year":2024,"count":1003}]},
+    {"code":"0401011016","name":"Barangay 1","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":570},{"year":2020,"count":669},{"year":2024,"count":722}]},
+    {"code":"0401011017","name":"Barangay 2","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1438},{"year":2020,"count":1656},{"year":2024,"count":1932}]},
+    {"code":"0401011018","name":"Barangay 3","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":663},{"year":2020,"count":770},{"year":2024,"count":791}]},
+    {"code":"0401011019","name":"Barangay 4","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":610},{"year":2020,"count":648},{"year":2024,"count":607}]},
+    {"code":"0401011020","name":"Barangay 5","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":790},{"year":2020,"count":714},{"year":2024,"count":750}]},
+    {"code":"0401011021","name":"San Gabriel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2559},{"year":2020,"count":2913},{"year":2024,"count":2995}]},
+    {"code":"0401011022","name":"San Gregorio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3433},{"year":2020,"count":3794},{"year":2024,"count":2815}]},
+    {"code":"0401011023","name":"Santa Maria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2217},{"year":2020,"count":2327},{"year":2024,"count":2428}]},
+    {"code":"0401011024","name":"Ticub","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2155},{"year":2020,"count":2320},{"year":2024,"count":3485}]}
+  ]
+}

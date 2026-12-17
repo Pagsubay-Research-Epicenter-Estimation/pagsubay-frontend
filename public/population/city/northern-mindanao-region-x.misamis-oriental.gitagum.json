@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004309000",
+  "name": "Gitagum",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":16373},{"year":2020,"count":17920},{"year":2024,"count":19269}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004309001","name":"Burnay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1315},{"year":2020,"count":1597},{"year":2024,"count":1656}]},
+    {"code":"1004309002","name":"Carlos P. Garcia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":764},{"year":2020,"count":828},{"year":2024,"count":856}]},
+    {"code":"1004309004","name":"Cogon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1470},{"year":2020,"count":1519},{"year":2024,"count":1705}]},
+    {"code":"1004309005","name":"Gregorio Pelaez","level":"Bgy","urbanRural":"Rural","oldName":"Lagutay","population":[{"year":2015,"count":1087},{"year":2020,"count":1124},{"year":2024,"count":1157}]},
+    {"code":"1004309006","name":"Kilangit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":562},{"year":2020,"count":608},{"year":2024,"count":596}]},
+    {"code":"1004309007","name":"Matangad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3386},{"year":2020,"count":4021},{"year":2024,"count":4316}]},
+    {"code":"1004309008","name":"Pangayawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1199},{"year":2020,"count":1205},{"year":2024,"count":1266}]},
+    {"code":"1004309009","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3294},{"year":2020,"count":3091},{"year":2024,"count":3244}]},
+    {"code":"1004309010","name":"Quezon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1166},{"year":2020,"count":1472},{"year":2024,"count":1611}]},
+    {"code":"1004309011","name":"Tala-o","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1197},{"year":2020,"count":1361},{"year":2024,"count":1425}]},
+    {"code":"1004309012","name":"Ulab","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":933},{"year":2020,"count":1094},{"year":2024,"count":1437}]}
+  ]
+}

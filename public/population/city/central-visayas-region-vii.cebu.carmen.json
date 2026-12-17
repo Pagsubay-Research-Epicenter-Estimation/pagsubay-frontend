@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702215000",
+  "name": "Carmen",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":51325},{"year":2020,"count":57897},{"year":2024,"count":60230}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702215001","name":"Baring","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4854},{"year":2020,"count":5605},{"year":2024,"count":5658}]},
+    {"code":"0702215002","name":"Cantipay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1805},{"year":2020,"count":2140},{"year":2024,"count":2238}]},
+    {"code":"0702215003","name":"Cantumog","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1895},{"year":2020,"count":1666},{"year":2024,"count":1885}]},
+    {"code":"0702215004","name":"Cantukong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1445},{"year":2020,"count":1665},{"year":2024,"count":1825}]},
+    {"code":"0702215005","name":"Caurasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1109},{"year":2020,"count":1294},{"year":2024,"count":1294}]},
+    {"code":"0702215006","name":"Corte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2567},{"year":2020,"count":3038},{"year":2024,"count":3062}]},
+    {"code":"0702215007","name":"Dawis Norte","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4155},{"year":2020,"count":4701},{"year":2024,"count":4802}]},
+    {"code":"0702215008","name":"Dawis Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2001},{"year":2020,"count":2646},{"year":2024,"count":2668}]},
+    {"code":"0702215009","name":"Cogon East","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3292},{"year":2020,"count":3316},{"year":2024,"count":3421}]},
+    {"code":"0702215010","name":"Hagnaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2019},{"year":2020,"count":2145},{"year":2024,"count":2097}]},
+    {"code":"0702215011","name":"Ipil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2061},{"year":2020,"count":2525},{"year":2024,"count":2817}]},
+    {"code":"0702215012","name":"Lanipga","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1021},{"year":2020,"count":1194},{"year":2024,"count":1187}]},
+    {"code":"0702215013","name":"Liboron","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":603},{"year":2020,"count":703},{"year":2024,"count":750}]},
+    {"code":"0702215014","name":"Lower Natimao-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1241},{"year":2020,"count":1524},{"year":2024,"count":1360}]},
+    {"code":"0702215015","name":"Luyang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5869},{"year":2020,"count":6590},{"year":2024,"count":6717}]},
+    {"code":"0702215016","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4845},{"year":2020,"count":5446},{"year":2024,"count":5895}]},
+    {"code":"0702215017","name":"Puente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2374},{"year":2020,"count":2818},{"year":2024,"count":2973}]},
+    {"code":"0702215018","name":"Sac-on","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":817},{"year":2020,"count":949},{"year":2024,"count":965}]},
+    {"code":"0702215019","name":"Triumfo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1867},{"year":2020,"count":2448},{"year":2024,"count":2962}]},
+    {"code":"0702215020","name":"Upper Natimao-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2604},{"year":2020,"count":2790},{"year":2024,"count":2895}]},
+    {"code":"0702215021","name":"Cogon West","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2881},{"year":2020,"count":2694},{"year":2024,"count":2759}]}
+  ]
+}

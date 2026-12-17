@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907338000",
+  "name": "Pitogo",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":27057},{"year":2020,"count":27516},{"year":2024,"count":28375}],
+  "parents": [{"code":"0907300000","name":"Zamboanga del Sur"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907338001","name":"Balabawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1166},{"year":2020,"count":1282},{"year":2024,"count":1374}]},
+    {"code":"0907338002","name":"Balong-balong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1367},{"year":2020,"count":1375},{"year":2024,"count":1799}]},
+    {"code":"0907338003","name":"Colojo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":463},{"year":2020,"count":474},{"year":2024,"count":475}]},
+    {"code":"0907338004","name":"Liasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":927},{"year":2020,"count":1062},{"year":2024,"count":1243}]},
+    {"code":"0907338005","name":"Liguac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":920},{"year":2020,"count":788},{"year":2024,"count":778}]},
+    {"code":"0907338006","name":"Limbayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1129},{"year":2020,"count":1213},{"year":2024,"count":1390}]},
+    {"code":"0907338007","name":"Lower Paniki-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1255},{"year":2020,"count":1383},{"year":2024,"count":1446}]},
+    {"code":"0907338008","name":"Matin-ao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":731},{"year":2020,"count":475},{"year":2024,"count":522}]},
+    {"code":"0907338009","name":"Panubigan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3389},{"year":2020,"count":3463},{"year":2024,"count":3568}]},
+    {"code":"0907338010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","oldName":"Pitogo","population":[{"year":2015,"count":7836},{"year":2020,"count":8368},{"year":2024,"count":8906}]},
+    {"code":"0907338011","name":"Punta Flecha","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2311},{"year":2020,"count":1895},{"year":2024,"count":2091}]},
+    {"code":"0907338012","name":"Sugbay Dos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2103},{"year":2020,"count":2169},{"year":2024,"count":1793}]},
+    {"code":"0907338013","name":"Tongao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1060},{"year":2020,"count":1093},{"year":2024,"count":1046}]},
+    {"code":"0907338014","name":"Upper Paniki-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1619},{"year":2020,"count":1670},{"year":2024,"count":1353}]},
+    {"code":"0907338015","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":781},{"year":2020,"count":806},{"year":2024,"count":591}]}
+  ]
+}

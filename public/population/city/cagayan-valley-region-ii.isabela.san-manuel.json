@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0203130000",
+  "name": "San Manuel",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":31896},{"year":2020,"count":34085},{"year":2024,"count":34740}],
+  "parents": [{"code":"0203100000","name":"Isabela"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0203130001","name":"Agliam","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":393},{"year":2020,"count":430},{"year":2024,"count":464}]},
+    {"code":"0203130002","name":"Babanuang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2757},{"year":2020,"count":3027},{"year":2024,"count":3013}]},
+    {"code":"0203130003","name":"Cabaritan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":808},{"year":2020,"count":653},{"year":2024,"count":674}]},
+    {"code":"0203130004","name":"Caraniogan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":877},{"year":2020,"count":972},{"year":2024,"count":1015}]},
+    {"code":"0203130006","name":"Eden","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2143},{"year":2020,"count":2285},{"year":2024,"count":2351}]},
+    {"code":"0203130007","name":"Malalinta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1797},{"year":2020,"count":1836},{"year":2024,"count":1853}]},
+    {"code":"0203130008","name":"Mararigue","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1486},{"year":2020,"count":1791},{"year":2024,"count":1802}]},
+    {"code":"0203130009","name":"Nueva Era","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1952},{"year":2020,"count":2007},{"year":2024,"count":2057}]},
+    {"code":"0203130010","name":"Pisang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":660},{"year":2020,"count":619},{"year":2024,"count":660}]},
+    {"code":"0203130011","name":"District 1","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":2839},{"year":2020,"count":2830},{"year":2024,"count":2992}]},
+    {"code":"0203130012","name":"District 2","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2420},{"year":2020,"count":2524},{"year":2024,"count":2546}]},
+    {"code":"0203130013","name":"District 3","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2710},{"year":2020,"count":3004},{"year":2024,"count":3057}]},
+    {"code":"0203130014","name":"District 4","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2264},{"year":2020,"count":2506},{"year":2024,"count":2585}]},
+    {"code":"0203130015","name":"San Francisco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":585},{"year":2020,"count":625},{"year":2024,"count":646}]},
+    {"code":"0203130016","name":"Sandiat Centro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1704},{"year":2020,"count":1832},{"year":2024,"count":1854}]},
+    {"code":"0203130017","name":"Sandiat East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1247},{"year":2020,"count":1384},{"year":2024,"count":1383}]},
+    {"code":"0203130018","name":"Sandiat West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2165},{"year":2020,"count":2305},{"year":2024,"count":2324}]},
+    {"code":"0203130019","name":"Sta. Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1729},{"year":2020,"count":1660},{"year":2024,"count":1715}]},
+    {"code":"0203130020","name":"Villanueva","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1360},{"year":2020,"count":1795},{"year":2024,"count":1749}]}
+  ]
+}

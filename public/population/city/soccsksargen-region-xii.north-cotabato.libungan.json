@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1204705000",
+  "name": "Libungan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":48768},{"year":2020,"count":56269},{"year":2024,"count":57776}],
+  "parents": [{"code":"1204700000","name":"Cotabato"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1204705001","name":"Abaga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1925},{"year":2020,"count":2325},{"year":2024,"count":2241}]},
+    {"code":"1204705003","name":"Baguer","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3735},{"year":2020,"count":3984},{"year":2024,"count":3865}]},
+    {"code":"1204705004","name":"Barongis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2592},{"year":2020,"count":2921},{"year":2024,"count":2891}]},
+    {"code":"1204705005","name":"Batiocan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1654},{"year":2020,"count":1658},{"year":2024,"count":1842}]},
+    {"code":"1204705006","name":"Cabaruyan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4465},{"year":2020,"count":5453},{"year":2024,"count":6470}]},
+    {"code":"1204705007","name":"Cabpangi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2812},{"year":2020,"count":3184},{"year":2024,"count":3055}]},
+    {"code":"1204705010","name":"Demapaco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1503},{"year":2020,"count":1826},{"year":2024,"count":1873}]},
+    {"code":"1204705011","name":"Grebona","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1232},{"year":2020,"count":1464},{"year":2024,"count":1698}]},
+    {"code":"1204705013","name":"Gumaga","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4540},{"year":2020,"count":4847},{"year":2024,"count":5078}]},
+    {"code":"1204705014","name":"Kapayawi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1728},{"year":2020,"count":1928},{"year":2024,"count":1850}]},
+    {"code":"1204705015","name":"Kiloyao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":952},{"year":2020,"count":1092},{"year":2024,"count":1156}]},
+    {"code":"1204705017","name":"Kitubod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2231},{"year":2020,"count":2564},{"year":2024,"count":2468}]},
+    {"code":"1204705019","name":"Malengen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1375},{"year":2020,"count":1262},{"year":2024,"count":1125}]},
+    {"code":"1204705023","name":"Montay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2696},{"year":2020,"count":3525},{"year":2024,"count":2384}]},
+    {"code":"1204705024","name":"Nica-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1844},{"year":2020,"count":2028},{"year":2024,"count":2439}]},
+    {"code":"1204705025","name":"Palao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1552},{"year":2020,"count":2119},{"year":2024,"count":2423}]},
+    {"code":"1204705029","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6082},{"year":2020,"count":7028},{"year":2024,"count":6939}]},
+    {"code":"1204705032","name":"Sinapangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1856},{"year":2020,"count":1824},{"year":2024,"count":2832}]},
+    {"code":"1204705033","name":"Sinawingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2226},{"year":2020,"count":2671},{"year":2024,"count":2563}]},
+    {"code":"1204705034","name":"Ulamian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1768},{"year":2020,"count":2566},{"year":2024,"count":2584}]}
+  ]
+}

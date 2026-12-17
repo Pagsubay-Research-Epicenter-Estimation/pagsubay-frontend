@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804521000",
+  "name": "Pontevedra",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":54941}],
+  "parents": [{"code":"1804500000","name":"Negros Occidental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804521001","name":"Antipolo","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":6749}]},
+    {"code":"1804521002","name":"Barangay I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":2011}]},
+    {"code":"1804521003","name":"Barangay II","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":1978}]},
+    {"code":"1804521004","name":"Barangay III","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":2718}]},
+    {"code":"1804521006","name":"Buenavista Gibong","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":978}]},
+    {"code":"1804521007","name":"Buenavista Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":980}]},
+    {"code":"1804521008","name":"Burgos","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":882}]},
+    {"code":"1804521009","name":"Cambarus","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2879}]},
+    {"code":"1804521010","name":"Canroma","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3541}]},
+    {"code":"1804521011","name":"Don Salvador Benedicto","level":"Bgy","urbanRural":"Urban","oldName":"Carmen","population":[{"year":2024,"count":6507}]},
+    {"code":"1804521012","name":"General Malvar","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2121}]},
+    {"code":"1804521013","name":"Gomez","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":746}]},
+    {"code":"1804521014","name":"M. H. Del Pilar","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1760}]},
+    {"code":"1804521015","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":740}]},
+    {"code":"1804521016","name":"Miranda","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5534}]},
+    {"code":"1804521017","name":"Pandan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3470}]},
+    {"code":"1804521018","name":"Recreo","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3143}]},
+    {"code":"1804521019","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2605}]},
+    {"code":"1804521020","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4626}]},
+    {"code":"1804521021","name":"Zamora","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":973}]}
+  ]
+}

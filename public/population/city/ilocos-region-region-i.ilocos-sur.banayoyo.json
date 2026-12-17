@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102902000",
+  "name": "Banayoyo",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":7748},{"year":2020,"count":7931},{"year":2024,"count":7953}],
+  "parents": [{"code":"0102900000","name":"Ilocos Sur"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102902001","name":"Bagbagotot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":450},{"year":2020,"count":427},{"year":2024,"count":441}]},
+    {"code":"0102902002","name":"Banbanaal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":629},{"year":2020,"count":644},{"year":2024,"count":649}]},
+    {"code":"0102902004","name":"Bisangol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":206},{"year":2020,"count":196},{"year":2024,"count":207}]},
+    {"code":"0102902005","name":"Cadanglaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":283},{"year":2020,"count":363},{"year":2024,"count":372}]},
+    {"code":"0102902006","name":"Casilagan Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":551},{"year":2020,"count":586},{"year":2024,"count":593}]},
+    {"code":"0102902007","name":"Casilagan Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":429},{"year":2020,"count":439},{"year":2024,"count":402}]},
+    {"code":"0102902008","name":"Elefante","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":572},{"year":2020,"count":618},{"year":2024,"count":565}]},
+    {"code":"0102902009","name":"Guardia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":512},{"year":2020,"count":446},{"year":2024,"count":524}]},
+    {"code":"0102902010","name":"Lintic","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1312},{"year":2020,"count":1328},{"year":2024,"count":1445}]},
+    {"code":"0102902011","name":"Lopez","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":422},{"year":2020,"count":435},{"year":2024,"count":393}]},
+    {"code":"0102902012","name":"Montero","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":119},{"year":2020,"count":114},{"year":2024,"count":110}]},
+    {"code":"0102902013","name":"Naguimba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":960},{"year":2020,"count":1035},{"year":2024,"count":1023}]},
+    {"code":"0102902014","name":"Pila","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":201},{"year":2020,"count":202},{"year":2024,"count":174}]},
+    {"code":"0102902015","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1102},{"year":2020,"count":1098},{"year":2024,"count":1055}]}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "1402707000",
+  "name": "Alfonso Lista",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "oldName": "Potia",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":32119},{"year":2020,"count":34061},{"year":2024,"count":34810}],
+  "parents": [{"code":"1402700000","name":"Ifugao"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1402707001","name":"Bangar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":554},{"year":2020,"count":593},{"year":2024,"count":560}]},
+    {"code":"1402707002","name":"Busilac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1676},{"year":2020,"count":1654},{"year":2024,"count":1940}]},
+    {"code":"1402707003","name":"Calimag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":673},{"year":2020,"count":678},{"year":2024,"count":639}]},
+    {"code":"1402707004","name":"Calupaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":835},{"year":2020,"count":1012},{"year":2024,"count":1049}]},
+    {"code":"1402707005","name":"Caragasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1829},{"year":2020,"count":1958},{"year":2024,"count":1936}]},
+    {"code":"1402707006","name":"Dolowog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":723},{"year":2020,"count":838},{"year":2024,"count":802}]},
+    {"code":"1402707007","name":"Kiling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2283},{"year":2020,"count":2163},{"year":2024,"count":2181}]},
+    {"code":"1402707008","name":"Namnama","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1250},{"year":2020,"count":1472},{"year":2024,"count":1491}]},
+    {"code":"1402707009","name":"Namillangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2218},{"year":2020,"count":2411},{"year":2024,"count":2443}]},
+    {"code":"1402707010","name":"Pinto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3106},{"year":2020,"count":3277},{"year":2024,"count":3338}]},
+    {"code":"1402707011","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1962},{"year":2020,"count":2188},{"year":2024,"count":2287}]},
+    {"code":"1402707013","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1101},{"year":2020,"count":941},{"year":2024,"count":1096}]},
+    {"code":"1402707014","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1068},{"year":2020,"count":1282},{"year":2024,"count":1407}]},
+    {"code":"1402707015","name":"San Marcos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1502},{"year":2020,"count":1311},{"year":2024,"count":1382}]},
+    {"code":"1402707016","name":"San Quintin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1234},{"year":2020,"count":1259},{"year":2024,"count":1241}]},
+    {"code":"1402707017","name":"Santa Maria","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4920},{"year":2020,"count":5414},{"year":2024,"count":5483}]},
+    {"code":"1402707018","name":"Santo Domingo","level":"Bgy","urbanRural":"Rural","oldName":"Cabicalan","population":[{"year":2015,"count":1942},{"year":2020,"count":2206},{"year":2024,"count":2269}]},
+    {"code":"1402707019","name":"Little Tadian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1244},{"year":2020,"count":1238},{"year":2024,"count":1159}]},
+    {"code":"1402707020","name":"Ngileb","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1248},{"year":2020,"count":1460},{"year":2024,"count":1497}]},
+    {"code":"1402707021","name":"Laya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":751},{"year":2020,"count":706},{"year":2024,"count":610}]}
+  ]
+}

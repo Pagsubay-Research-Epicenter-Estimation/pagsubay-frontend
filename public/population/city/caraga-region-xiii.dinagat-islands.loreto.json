@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1608505000",
+  "name": "Loreto",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":9309},{"year":2020,"count":9690},{"year":2024,"count":9940}],
+  "parents": [{"code":"1608500000","name":"Dinagat Islands"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1608505001","name":"Carmen","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1376},{"year":2020,"count":1203},{"year":2024,"count":1315}]},
+    {"code":"1608505002","name":"Esperanza","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1207},{"year":2020,"count":1388},{"year":2024,"count":1377}]},
+    {"code":"1608505003","name":"Ferdinand","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":205},{"year":2020,"count":242},{"year":2024,"count":278}]},
+    {"code":"1608505004","name":"Helene","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":278},{"year":2020,"count":295},{"year":2024,"count":359}]},
+    {"code":"1608505006","name":"Liberty","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":678},{"year":2020,"count":730},{"year":2024,"count":694}]},
+    {"code":"1608505008","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":295},{"year":2020,"count":324},{"year":2024,"count":363}]},
+    {"code":"1608505011","name":"Panamaon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1332},{"year":2020,"count":1423},{"year":2024,"count":1432}]},
+    {"code":"1608505013","name":"San Juan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1524},{"year":2020,"count":1580},{"year":2024,"count":1602}]},
+    {"code":"1608505015","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":689},{"year":2020,"count":798},{"year":2024,"count":759}]},
+    {"code":"1608505017","name":"Santiago","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1725},{"year":2020,"count":1707},{"year":2024,"count":1761}]}
+  ]
+}

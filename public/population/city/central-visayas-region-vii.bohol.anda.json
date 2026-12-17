@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701203000",
+  "name": "Anda",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":16462},{"year":2020,"count":17778},{"year":2024,"count":17835}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701203001","name":"Almaria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":370},{"year":2020,"count":400},{"year":2024,"count":406}]},
+    {"code":"0701203002","name":"Bacong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2323},{"year":2020,"count":2680},{"year":2024,"count":2664}]},
+    {"code":"0701203003","name":"Badiang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1281},{"year":2020,"count":1455},{"year":2024,"count":1395}]},
+    {"code":"0701203004","name":"Buenasuerte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":321},{"year":2020,"count":344},{"year":2024,"count":331}]},
+    {"code":"0701203005","name":"Candabong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2193},{"year":2020,"count":2399},{"year":2024,"count":2526}]},
+    {"code":"0701203006","name":"Casica","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":464},{"year":2020,"count":434},{"year":2024,"count":485}]},
+    {"code":"0701203007","name":"Katipunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":467},{"year":2020,"count":518},{"year":2024,"count":489}]},
+    {"code":"0701203008","name":"Linawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":918},{"year":2020,"count":991},{"year":2024,"count":1007}]},
+    {"code":"0701203009","name":"Lundag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":980},{"year":2020,"count":988},{"year":2024,"count":995}]},
+    {"code":"0701203010","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1312},{"year":2020,"count":1268},{"year":2024,"count":1202}]},
+    {"code":"0701203011","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1073},{"year":2020,"count":1146},{"year":2024,"count":1215}]},
+    {"code":"0701203012","name":"Suba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1102},{"year":2020,"count":1116},{"year":2024,"count":1037}]},
+    {"code":"0701203013","name":"Talisay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":936},{"year":2020,"count":1049},{"year":2024,"count":1068}]},
+    {"code":"0701203014","name":"Tanod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":421},{"year":2020,"count":387},{"year":2024,"count":385}]},
+    {"code":"0701203015","name":"Tawid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":789},{"year":2020,"count":904},{"year":2024,"count":916}]},
+    {"code":"0701203016","name":"Virgen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1512},{"year":2020,"count":1699},{"year":2024,"count":1714}]}
+  ]
+}

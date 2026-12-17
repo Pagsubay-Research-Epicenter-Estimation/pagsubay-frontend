@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0600415000",
+  "name": "New Washington",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":45007},{"year":2020,"count":47955},{"year":2024,"count":49204}],
+  "parents": [{"code":"0600400000","name":"Aklan"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0600415001","name":"Candelaria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1708},{"year":2020,"count":1850},{"year":2024,"count":1916}]},
+    {"code":"0600415002","name":"Cawayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4168},{"year":2020,"count":4181},{"year":2024,"count":4185}]},
+    {"code":"0600415003","name":"Dumaguit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2139},{"year":2020,"count":2207},{"year":2024,"count":2214}]},
+    {"code":"0600415004","name":"Fatima","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1219},{"year":2020,"count":1666},{"year":2024,"count":2296}]},
+    {"code":"0600415005","name":"Guinbaliwan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3031},{"year":2020,"count":2964},{"year":2024,"count":2979}]},
+    {"code":"0600415006","name":"Jalas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1518},{"year":2020,"count":1648},{"year":2024,"count":1653}]},
+    {"code":"0600415007","name":"Jugas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2577},{"year":2020,"count":3219},{"year":2024,"count":3240}]},
+    {"code":"0600415008","name":"Lawa-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1361},{"year":2020,"count":1515},{"year":2024,"count":1537}]},
+    {"code":"0600415009","name":"Mabilo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3552},{"year":2020,"count":4036},{"year":2024,"count":4253}]},
+    {"code":"0600415010","name":"Mataphao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1842},{"year":2020,"count":1567},{"year":2024,"count":1581}]},
+    {"code":"0600415011","name":"Ochando","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3369},{"year":2020,"count":4364},{"year":2024,"count":4377}]},
+    {"code":"0600415012","name":"Pinamuk-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2951},{"year":2020,"count":2890},{"year":2024,"count":2971}]},
+    {"code":"0600415013","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5974},{"year":2020,"count":6103},{"year":2024,"count":6222}]},
+    {"code":"0600415014","name":"Polo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3514},{"year":2020,"count":3640},{"year":2024,"count":3654}]},
+    {"code":"0600415015","name":"Puis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2675},{"year":2020,"count":2661},{"year":2024,"count":2666}]},
+    {"code":"0600415017","name":"Tambak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3409},{"year":2020,"count":3444},{"year":2024,"count":3460}]}
+  ]
+}

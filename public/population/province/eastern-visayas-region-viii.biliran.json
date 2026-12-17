@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "0807800000",
+  "name": "Biliran",
+  "level": "Prov",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":171612},{"year":2020,"count":179312},{"year":2024,"count":184095}],
+  "parents": [{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0807801000","name":"Almeria","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":16951},{"year":2020,"count":17954},{"year":2024,"count":18716}]},
+    {"code":"0807802000","name":"Biliran","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":16882},{"year":2020,"count":17662},{"year":2024,"count":18721}]},
+    {"code":"0807803000","name":"Cabucgayan","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":20788},{"year":2020,"count":21542},{"year":2024,"count":21923}]},
+    {"code":"0807804000","name":"Caibiran","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":22524},{"year":2020,"count":24167},{"year":2024,"count":24444}]},
+    {"code":"0807805000","name":"Culaba","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":12325},{"year":2020,"count":12972},{"year":2024,"count":13563}]},
+    {"code":"0807806000","name":"Kawayan","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":20291},{"year":2020,"count":20455},{"year":2024,"count":21422}]},
+    {"code":"0807807000","name":"Maripipi","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":7159},{"year":2020,"count":6373},{"year":2024,"count":6070}]},
+    {"code":"0807808000","name":"Naval","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":54692},{"year":2020,"count":58187},{"year":2024,"count":59236}]}
+  ]
+}

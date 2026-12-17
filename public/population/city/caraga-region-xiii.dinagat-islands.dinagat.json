@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1608503000",
+  "name": "Dinagat",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":10632},{"year":2020,"count":10621},{"year":2024,"count":10820}],
+  "parents": [{"code":"1608500000","name":"Dinagat Islands"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1608503002","name":"Cab-ilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1190},{"year":2020,"count":1221},{"year":2024,"count":1145}]},
+    {"code":"1608503003","name":"Cabayawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":523},{"year":2020,"count":589},{"year":2024,"count":553}]},
+    {"code":"1608503004","name":"Escolta","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":999},{"year":2020,"count":876},{"year":2024,"count":932}]},
+    {"code":"1608503005","name":"Gomez","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":842},{"year":2020,"count":743},{"year":2024,"count":776}]},
+    {"code":"1608503007","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":801},{"year":2020,"count":789},{"year":2024,"count":899}]},
+    {"code":"1608503009","name":"Mauswagon","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":367},{"year":2020,"count":396},{"year":2024,"count":402}]},
+    {"code":"1608503012","name":"White Beach","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":960},{"year":2020,"count":971},{"year":2024,"count":1019}]},
+    {"code":"1608503014","name":"Bagumbayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1089},{"year":2020,"count":1041},{"year":2024,"count":1052}]},
+    {"code":"1608503016","name":"New Mabuhay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1557},{"year":2020,"count":1566},{"year":2024,"count":1577}]},
+    {"code":"1608503021","name":"Wadas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1059},{"year":2020,"count":1083},{"year":2024,"count":1098}]},
+    {"code":"1608503022","name":"Cayetano","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":561},{"year":2020,"count":666},{"year":2024,"count":679}]},
+    {"code":"1608503023","name":"Justiniana Edera","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":684},{"year":2020,"count":680},{"year":2024,"count":688}]}
+  ]
+}

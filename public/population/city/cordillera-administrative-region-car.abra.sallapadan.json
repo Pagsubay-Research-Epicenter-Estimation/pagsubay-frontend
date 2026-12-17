@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400120000",
+  "name": "Sallapadan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":6622},{"year":2020,"count":6389},{"year":2024,"count":6328}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400120001","name":"Bazar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":581},{"year":2020,"count":514},{"year":2024,"count":492}]},
+    {"code":"1400120002","name":"Bilabila","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":584},{"year":2020,"count":591},{"year":2024,"count":528}]},
+    {"code":"1400120003","name":"Gangal","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":910},{"year":2020,"count":866},{"year":2024,"count":863}]},
+    {"code":"1400120004","name":"Maguyepyep","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1170},{"year":2020,"count":1207},{"year":2024,"count":1253}]},
+    {"code":"1400120005","name":"Naguilian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":781},{"year":2020,"count":719},{"year":2024,"count":646}]},
+    {"code":"1400120006","name":"Saccaang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":787},{"year":2020,"count":861},{"year":2024,"count":804}]},
+    {"code":"1400120007","name":"Sallapadan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":385},{"year":2020,"count":390},{"year":2024,"count":365}]},
+    {"code":"1400120008","name":"Subusob","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":889},{"year":2020,"count":725},{"year":2024,"count":808}]},
+    {"code":"1400120009","name":"Ud-udiao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":535},{"year":2020,"count":516},{"year":2024,"count":569}]}
+  ]
+}

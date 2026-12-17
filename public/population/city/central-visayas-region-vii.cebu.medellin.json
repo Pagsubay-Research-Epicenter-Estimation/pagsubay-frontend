@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702231000",
+  "name": "Medellin",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":55332},{"year":2020,"count":59605},{"year":2024,"count":62163}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702231001","name":"Antipolo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4981},{"year":2020,"count":6532},{"year":2024,"count":8118}]},
+    {"code":"0702231002","name":"Curva","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2241},{"year":2020,"count":2468},{"year":2024,"count":2437}]},
+    {"code":"0702231003","name":"Daanlungsod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3782},{"year":2020,"count":2947},{"year":2024,"count":3271}]},
+    {"code":"0702231004","name":"Dalingding Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":970},{"year":2020,"count":896},{"year":2024,"count":917}]},
+    {"code":"0702231005","name":"Dayhagon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1803},{"year":2020,"count":2019},{"year":2024,"count":2278}]},
+    {"code":"0702231006","name":"Gibitngil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2128},{"year":2020,"count":2216},{"year":2024,"count":2169}]},
+    {"code":"0702231007","name":"Canhabagat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2355},{"year":2020,"count":2373},{"year":2024,"count":2556}]},
+    {"code":"0702231008","name":"Caputatan Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2890},{"year":2020,"count":2932},{"year":2024,"count":3650}]},
+    {"code":"0702231009","name":"Caputatan Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2712},{"year":2020,"count":2772},{"year":2024,"count":2381}]},
+    {"code":"0702231010","name":"Kawit","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7626},{"year":2020,"count":7991},{"year":2024,"count":8118}]},
+    {"code":"0702231011","name":"Lamintak Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2130},{"year":2020,"count":2348},{"year":2024,"count":2538}]},
+    {"code":"0702231012","name":"Luy-a","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1938},{"year":2020,"count":1564},{"year":2024,"count":1420}]},
+    {"code":"0702231013","name":"Panugnawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2290},{"year":2020,"count":2665},{"year":2024,"count":3173}]},
+    {"code":"0702231014","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5500},{"year":2020,"count":6825},{"year":2024,"count":5878}]},
+    {"code":"0702231015","name":"Tindog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3393},{"year":2020,"count":3981},{"year":2024,"count":4402}]},
+    {"code":"0702231016","name":"Don Virgilio Gonzales","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1473},{"year":2020,"count":1547},{"year":2024,"count":1623}]},
+    {"code":"0702231017","name":"Lamintak Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2583},{"year":2020,"count":2904},{"year":2024,"count":3221}]},
+    {"code":"0702231018","name":"Maharuhay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1477},{"year":2020,"count":1679},{"year":2024,"count":1566}]},
+    {"code":"0702231019","name":"Mahawak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3060},{"year":2020,"count":2946},{"year":2024,"count":2447}]}
+  ]
+}

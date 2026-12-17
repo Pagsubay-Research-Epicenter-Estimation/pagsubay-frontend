@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0802615000",
+  "name": "Maydolong",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":14743},{"year":2020,"count":15314},{"year":2024,"count":15456}],
+  "parents": [{"code":"0802600000","name":"Eastern Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0802615002","name":"Camada","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1022},{"year":2020,"count":1146},{"year":2024,"count":1125}]},
+    {"code":"0802615003","name":"Campakerit","level":"Bgy","urbanRural":"Rural","oldName":"Botay","population":[{"year":2015,"count":644},{"year":2020,"count":603},{"year":2024,"count":633}]},
+    {"code":"0802615004","name":"Canloterio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":588},{"year":2020,"count":511},{"year":2024,"count":488}]},
+    {"code":"0802615005","name":"Del Pilar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":416},{"year":2020,"count":434},{"year":2024,"count":510}]},
+    {"code":"0802615006","name":"Guindalitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":435},{"year":2020,"count":533},{"year":2024,"count":552}]},
+    {"code":"0802615007","name":"Lapgap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":323},{"year":2020,"count":379},{"year":2024,"count":409}]},
+    {"code":"0802615008","name":"Malobago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":480},{"year":2020,"count":504},{"year":2024,"count":537}]},
+    {"code":"0802615009","name":"Maybocog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1728},{"year":2020,"count":1896},{"year":2024,"count":1841}]},
+    {"code":"0802615010","name":"Maytigbao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":164},{"year":2020,"count":234},{"year":2024,"count":305}]},
+    {"code":"0802615011","name":"Omawas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1066},{"year":2020,"count":1092},{"year":2024,"count":1056}]},
+    {"code":"0802615012","name":"Patag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":472},{"year":2020,"count":377},{"year":2024,"count":310}]},
+    {"code":"0802615013","name":"Barangay Poblacion 1","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":996},{"year":2020,"count":1017},{"year":2024,"count":966}]},
+    {"code":"0802615014","name":"Barangay Poblacion 2","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":568},{"year":2020,"count":557},{"year":2024,"count":606}]},
+    {"code":"0802615015","name":"Barangay Poblacion 3","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1114},{"year":2020,"count":997},{"year":2024,"count":1053}]},
+    {"code":"0802615016","name":"Barangay Poblacion 4","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1496},{"year":2020,"count":1722},{"year":2024,"count":1904}]},
+    {"code":"0802615017","name":"Barangay Poblacion 5","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":852},{"year":2020,"count":849},{"year":2024,"count":708}]},
+    {"code":"0802615018","name":"Barangay Poblacion 6","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":769},{"year":2020,"count":771},{"year":2024,"count":759}]},
+    {"code":"0802615019","name":"Barangay Poblacion 7","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":882},{"year":2020,"count":929},{"year":2024,"count":888}]},
+    {"code":"0802615020","name":"San Gabriel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":437},{"year":2020,"count":451},{"year":2024,"count":442}]},
+    {"code":"0802615021","name":"Tagaslian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":291},{"year":2020,"count":312},{"year":2024,"count":364}]}
+  ]
+}

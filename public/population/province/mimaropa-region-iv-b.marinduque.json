@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "1704000000",
+  "name": "Marinduque",
+  "level": "Prov",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":234521},{"year":2020,"count":239207},{"year":2024,"count":226522}],
+  "parents": [{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1704001000","name":"Boac","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":54730},{"year":2020,"count":57283},{"year":2024,"count":54365}]},
+    {"code":"1704002000","name":"Buenavista","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":23988},{"year":2020,"count":26043},{"year":2024,"count":24136}]},
+    {"code":"1704003000","name":"Gasan","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":34828},{"year":2020,"count":36197},{"year":2024,"count":35315}]},
+    {"code":"1704004000","name":"Mogpog","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":34043},{"year":2020,"count":34516},{"year":2024,"count":32577}]},
+    {"code":"1704005000","name":"Santa Cruz","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":56408},{"year":2020,"count":54692},{"year":2024,"count":51594}]},
+    {"code":"1704006000","name":"Torrijos","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":30524},{"year":2020,"count":30476},{"year":2024,"count":28535}]}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405801000",
+  "name": "Angono",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":113283},{"year":2020,"count":130494},{"year":2024,"count":134975}],
+  "parents": [{"code":"0405800000","name":"Rizal"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405801001","name":"Bagumbayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2867},{"year":2020,"count":2779},{"year":2024,"count":2594}]},
+    {"code":"0405801005","name":"Kalayaan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":16854},{"year":2020,"count":20170},{"year":2024,"count":20886}]},
+    {"code":"0405801007","name":"Poblacion Ibaba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2789},{"year":2020,"count":3627},{"year":2024,"count":3747}]},
+    {"code":"0405801008","name":"Poblacion Itaas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":583},{"year":2020,"count":562},{"year":2024,"count":539}]},
+    {"code":"0405801009","name":"San Isidro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":31339},{"year":2020,"count":34229},{"year":2024,"count":35744}]},
+    {"code":"0405801010","name":"San Pedro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1919},{"year":2020,"count":1817},{"year":2024,"count":1875}]},
+    {"code":"0405801011","name":"San Roque","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9898},{"year":2020,"count":12754},{"year":2024,"count":13071}]},
+    {"code":"0405801012","name":"San Vicente","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11898},{"year":2020,"count":14255},{"year":2024,"count":14518}]},
+    {"code":"0405801013","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2392},{"year":2020,"count":2419},{"year":2024,"count":2275}]},
+    {"code":"0405801014","name":"Mahabang Parang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":32744},{"year":2020,"count":37882},{"year":2024,"count":39726}]}
+  ]
+}

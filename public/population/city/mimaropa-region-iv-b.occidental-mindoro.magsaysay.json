@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705105000",
+  "name": "Magsaysay",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":36016},{"year":2020,"count":39767},{"year":2024,"count":40987}],
+  "parents": [{"code":"1705100000","name":"Occidental Mindoro"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705105001","name":"Alibog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2802},{"year":2020,"count":3166},{"year":2024,"count":2781}]},
+    {"code":"1705105003","name":"Caguray","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3143},{"year":2020,"count":3442},{"year":2024,"count":3824}]},
+    {"code":"1705105004","name":"Calawag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1055},{"year":2020,"count":1089},{"year":2024,"count":1050}]},
+    {"code":"1705105005","name":"Gapasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2038},{"year":2020,"count":2404},{"year":2024,"count":2413}]},
+    {"code":"1705105006","name":"Laste","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1699},{"year":2020,"count":1836},{"year":2024,"count":1779}]},
+    {"code":"1705105007","name":"Lourdes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1921},{"year":2020,"count":1977},{"year":2024,"count":2410}]},
+    {"code":"1705105008","name":"Nicolas","level":"Bgy","urbanRural":"Rural","oldName":"Bulo","population":[{"year":2015,"count":3277},{"year":2020,"count":4136},{"year":2024,"count":4360}]},
+    {"code":"1705105009","name":"Paclolo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2857},{"year":2020,"count":3125},{"year":2024,"count":3581}]},
+    {"code":"1705105010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8987},{"year":2020,"count":9681},{"year":2024,"count":9339}]},
+    {"code":"1705105011","name":"Purnaga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4226},{"year":2020,"count":4310},{"year":2024,"count":4745}]},
+    {"code":"1705105012","name":"Santa Teresa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2307},{"year":2020,"count":2723},{"year":2024,"count":2836}]},
+    {"code":"1705105013","name":"Sibalat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1704},{"year":2020,"count":1878},{"year":2024,"count":1869}]}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606805000",
+  "name": "Cantilan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":31492},{"year":2020,"count":34060},{"year":2024,"count":34233}],
+  "parents": [{"code":"1606800000","name":"Surigao del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606805002","name":"Bugsukan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":637},{"year":2020,"count":673},{"year":2024,"count":654}]},
+    {"code":"1606805003","name":"Buntalid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1240},{"year":2020,"count":1333},{"year":2024,"count":1327}]},
+    {"code":"1606805004","name":"Cabangahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1194},{"year":2020,"count":1844},{"year":2024,"count":1898}]},
+    {"code":"1606805005","name":"Cabas-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1159},{"year":2020,"count":1262},{"year":2024,"count":1256}]},
+    {"code":"1606805006","name":"Calagdaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1980},{"year":2020,"count":2250},{"year":2024,"count":2203}]},
+    {"code":"1606805007","name":"Consuelo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1379},{"year":2020,"count":1529},{"year":2024,"count":1541}]},
+    {"code":"1606805008","name":"General Island","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":877},{"year":2020,"count":961},{"year":2024,"count":907}]},
+    {"code":"1606805009","name":"Lininti-an","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4335},{"year":2020,"count":3986},{"year":2024,"count":3877}]},
+    {"code":"1606805010","name":"Magasang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1322},{"year":2020,"count":1423},{"year":2024,"count":1525}]},
+    {"code":"1606805011","name":"Magosilom","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4820},{"year":2020,"count":5068},{"year":2024,"count":5021}]},
+    {"code":"1606805012","name":"Pag-Antayan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2205},{"year":2020,"count":2597},{"year":2024,"count":2707}]},
+    {"code":"1606805013","name":"Palasao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1326},{"year":2020,"count":1434},{"year":2024,"count":1353}]},
+    {"code":"1606805014","name":"Parang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4038},{"year":2020,"count":3777},{"year":2024,"count":3993}]},
+    {"code":"1606805015","name":"Tapi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":592},{"year":2020,"count":604},{"year":2024,"count":604}]},
+    {"code":"1606805016","name":"Tigabong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":940},{"year":2020,"count":1033},{"year":2024,"count":951}]},
+    {"code":"1606805017","name":"Lobo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":595},{"year":2020,"count":941},{"year":2024,"count":807}]},
+    {"code":"1606805018","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2853},{"year":2020,"count":3345},{"year":2024,"count":3609}]}
+  ]
+}

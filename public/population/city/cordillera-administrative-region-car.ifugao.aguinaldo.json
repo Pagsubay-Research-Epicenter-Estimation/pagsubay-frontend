@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1402708000",
+  "name": "Aguinaldo",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":19408},{"year":2020,"count":21128},{"year":2024,"count":20924}],
+  "parents": [{"code":"1402700000","name":"Ifugao"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1402708001","name":"Awayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1409},{"year":2020,"count":1557},{"year":2024,"count":1578}]},
+    {"code":"1402708002","name":"Bunhian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1089},{"year":2020,"count":1153},{"year":2024,"count":1166}]},
+    {"code":"1402708003","name":"Butac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1302},{"year":2020,"count":1371},{"year":2024,"count":1453}]},
+    {"code":"1402708004","name":"Chalalo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1448},{"year":2020,"count":1573},{"year":2024,"count":1554}]},
+    {"code":"1402708005","name":"Damag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":940},{"year":2020,"count":1051},{"year":2024,"count":1125}]},
+    {"code":"1402708006","name":"Galonogon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1139},{"year":2020,"count":1239},{"year":2024,"count":1179}]},
+    {"code":"1402708007","name":"Halag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1783},{"year":2020,"count":1999},{"year":2024,"count":2077}]},
+    {"code":"1402708008","name":"Itab","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":976},{"year":2020,"count":904},{"year":2024,"count":799}]},
+    {"code":"1402708009","name":"Jacmal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":744},{"year":2020,"count":1015},{"year":2024,"count":901}]},
+    {"code":"1402708010","name":"Majlong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":501},{"year":2020,"count":529},{"year":2024,"count":497}]},
+    {"code":"1402708011","name":"Mongayang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2088},{"year":2020,"count":2187},{"year":2024,"count":2116}]},
+    {"code":"1402708012","name":"Posnaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1458},{"year":2020,"count":1593},{"year":2024,"count":1579}]},
+    {"code":"1402708013","name":"Ta-ang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":650},{"year":2020,"count":729},{"year":2024,"count":656}]},
+    {"code":"1402708014","name":"Talite","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":849},{"year":2020,"count":882},{"year":2024,"count":777}]},
+    {"code":"1402708015","name":"Ubao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2648},{"year":2020,"count":2958},{"year":2024,"count":3043}]},
+    {"code":"1402708016","name":"Buwag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":384},{"year":2020,"count":388},{"year":2024,"count":424}]}
+  ]
+}

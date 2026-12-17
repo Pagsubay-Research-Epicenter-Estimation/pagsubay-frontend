@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1003512000",
+  "name": "Maigo",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":21666},{"year":2020,"count":23337},{"year":2024,"count":23400}],
+  "parents": [{"code":"1003500000","name":"Lanao del Norte"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1003512001","name":"Balagatasa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4090},{"year":2020,"count":4542},{"year":2024,"count":4629}]},
+    {"code":"1003512002","name":"Camp 1","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":499},{"year":2020,"count":599},{"year":2024,"count":570}]},
+    {"code":"1003512003","name":"Claro M. Recto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1613},{"year":2020,"count":2105},{"year":2024,"count":1650}]},
+    {"code":"1003512004","name":"Inoma","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":631},{"year":2020,"count":746},{"year":2024,"count":682}]},
+    {"code":"1003512005","name":"Labuay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2882},{"year":2020,"count":3041},{"year":2024,"count":3085}]},
+    {"code":"1003512006","name":"Liangan West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2155},{"year":2020,"count":2128},{"year":2024,"count":2435}]},
+    {"code":"1003512007","name":"Mahayahay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":537},{"year":2020,"count":673},{"year":2024,"count":559}]},
+    {"code":"1003512008","name":"Maliwanag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":669},{"year":2020,"count":697},{"year":2024,"count":576}]},
+    {"code":"1003512009","name":"Mentring","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1257},{"year":2020,"count":1189},{"year":2024,"count":1386}]},
+    {"code":"1003512010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3454},{"year":2020,"count":3412},{"year":2024,"count":3405}]},
+    {"code":"1003512011","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":942},{"year":2020,"count":1024},{"year":2024,"count":1069}]},
+    {"code":"1003512012","name":"Segapod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2110},{"year":2020,"count":2074},{"year":2024,"count":2116}]},
+    {"code":"1003512013","name":"Kulasihan","level":"Bgy","urbanRural":"Rural","oldName":"Villanueva","population":[{"year":2015,"count":827},{"year":2020,"count":1107},{"year":2024,"count":1238}]}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0205702000",
+  "name": "Cabarroguis",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "status": "Capital",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":30582},{"year":2020,"count":33533},{"year":2024,"count":34720}],
+  "parents": [{"code":"0205700000","name":"Quirino"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0205702001","name":"Banuar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":473},{"year":2020,"count":655},{"year":2024,"count":653}]},
+    {"code":"0205702002","name":"Burgos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3591},{"year":2020,"count":4133},{"year":2024,"count":4137}]},
+    {"code":"0205702003","name":"Calaocan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":777},{"year":2020,"count":748},{"year":2024,"count":971}]},
+    {"code":"0205702004","name":"Del Pilar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":561},{"year":2020,"count":676},{"year":2024,"count":680}]},
+    {"code":"0205702005","name":"Dibibi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2618},{"year":2020,"count":2594},{"year":2024,"count":3038}]},
+    {"code":"0205702006","name":"Eden","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1180},{"year":2020,"count":1088},{"year":2024,"count":1134}]},
+    {"code":"0205702007","name":"Gundaway","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4188},{"year":2020,"count":4465},{"year":2024,"count":4545}]},
+    {"code":"0205702008","name":"Mangandingay","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3448},{"year":2020,"count":3775},{"year":2024,"count":3814}]},
+    {"code":"0205702009","name":"San Marcos","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2506},{"year":2020,"count":2869},{"year":2024,"count":2879}]},
+    {"code":"0205702010","name":"Villamor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2279},{"year":2020,"count":2632},{"year":2024,"count":2645}]},
+    {"code":"0205702011","name":"Zamora","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3105},{"year":2020,"count":3396},{"year":2024,"count":3487}]},
+    {"code":"0205702012","name":"Villarose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":735},{"year":2020,"count":800},{"year":2024,"count":834}]},
+    {"code":"0205702013","name":"Villa Peña","level":"Bgy","urbanRural":"Rural","oldName":"Capellangan","population":[{"year":2015,"count":708},{"year":2020,"count":690},{"year":2024,"count":742}]},
+    {"code":"0205702014","name":"Dingasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1283},{"year":2020,"count":1573},{"year":2024,"count":1641}]},
+    {"code":"0205702015","name":"Tucod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1956},{"year":2020,"count":1932},{"year":2024,"count":1917}]},
+    {"code":"0205702016","name":"Gomez","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":522},{"year":2020,"count":619},{"year":2024,"count":684}]},
+    {"code":"0205702017","name":"Santo Domingo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":652},{"year":2020,"count":888},{"year":2024,"count":919}]}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0603010000",
+  "name": "Bingawan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":15199},{"year":2020,"count":16164},{"year":2024,"count":16247}],
+  "parents": [{"code":"0603000000","name":"Iloilo"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0603010001","name":"Agba-o","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":667},{"year":2020,"count":713},{"year":2024,"count":849}]},
+    {"code":"0603010002","name":"Alabidhan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1529},{"year":2020,"count":1772},{"year":2024,"count":1797}]},
+    {"code":"0603010003","name":"Bulabog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":790},{"year":2020,"count":822},{"year":2024,"count":843}]},
+    {"code":"0603010004","name":"Cairohan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":543},{"year":2020,"count":631},{"year":2024,"count":624}]},
+    {"code":"0603010005","name":"Guinhulacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":728},{"year":2020,"count":811},{"year":2024,"count":791}]},
+    {"code":"0603010006","name":"Inamyungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":657},{"year":2020,"count":883},{"year":2024,"count":701}]},
+    {"code":"0603010007","name":"Malitbog Ilawod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":783},{"year":2020,"count":811},{"year":2024,"count":832}]},
+    {"code":"0603010008","name":"Malitbog Ilaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":776},{"year":2020,"count":851},{"year":2024,"count":845}]},
+    {"code":"0603010009","name":"Ngingi-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":679},{"year":2020,"count":668},{"year":2024,"count":698}]},
+    {"code":"0603010010","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4516},{"year":2020,"count":4602},{"year":2024,"count":4711}]},
+    {"code":"0603010011","name":"Quinangyana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":693},{"year":2020,"count":707},{"year":2024,"count":651}]},
+    {"code":"0603010012","name":"Quinar-Upan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1478},{"year":2020,"count":1462},{"year":2024,"count":1446}]},
+    {"code":"0603010013","name":"Tapacon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":791},{"year":2020,"count":910},{"year":2024,"count":966}]},
+    {"code":"0603010014","name":"Tubod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":569},{"year":2020,"count":521},{"year":2024,"count":493}]}
+  ]
+}

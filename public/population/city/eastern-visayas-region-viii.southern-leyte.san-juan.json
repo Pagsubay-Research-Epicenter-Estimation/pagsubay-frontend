@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0806414000",
+  "name": "San Juan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "oldName": "Cabalian",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":14858},{"year":2020,"count":14912},{"year":2024,"count":15036}],
+  "parents": [{"code":"0806400000","name":"Southern Leyte"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0806414001","name":"Agay-ay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":579},{"year":2020,"count":596},{"year":2024,"count":516}]},
+    {"code":"0806414002","name":"Basak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1215},{"year":2020,"count":1297},{"year":2024,"count":1267}]},
+    {"code":"0806414003","name":"Bobon A","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":391},{"year":2020,"count":401},{"year":2024,"count":427}]},
+    {"code":"0806414004","name":"Dayanog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":893},{"year":2020,"count":840},{"year":2024,"count":960}]},
+    {"code":"0806414005","name":"Santa Filomena","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":385},{"year":2020,"count":402},{"year":2024,"count":499}]},
+    {"code":"0806414006","name":"Garrido","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":413},{"year":2020,"count":437},{"year":2024,"count":410}]},
+    {"code":"0806414007","name":"Minoyho","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1024},{"year":2020,"count":1035},{"year":2024,"count":1037}]},
+    {"code":"0806414008","name":"Pong-oy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1185},{"year":2020,"count":1065},{"year":2024,"count":1200}]},
+    {"code":"0806414009","name":"San Jose","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":974},{"year":2020,"count":934},{"year":2024,"count":750}]},
+    {"code":"0806414010","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":672},{"year":2020,"count":661},{"year":2024,"count":693}]},
+    {"code":"0806414011","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1211},{"year":2020,"count":1140},{"year":2024,"count":953}]},
+    {"code":"0806414012","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2055},{"year":2020,"count":1962},{"year":2024,"count":1852}]},
+    {"code":"0806414013","name":"Somoje","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":613},{"year":2020,"count":698},{"year":2024,"count":718}]},
+    {"code":"0806414014","name":"Sua","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":713},{"year":2020,"count":659},{"year":2024,"count":776}]},
+    {"code":"0806414015","name":"Timba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":446},{"year":2020,"count":464},{"year":2024,"count":508}]},
+    {"code":"0806414016","name":"Osao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1241},{"year":2020,"count":1395},{"year":2024,"count":1570}]},
+    {"code":"0806414017","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":496},{"year":2020,"count":591},{"year":2024,"count":534}]},
+    {"code":"0806414018","name":"Bobon B","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":352},{"year":2020,"count":335},{"year":2024,"count":366}]}
+  ]
+}

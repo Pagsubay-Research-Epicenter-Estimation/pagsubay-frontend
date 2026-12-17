@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0301404000",
+  "name": "Bocaue",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":119675},{"year":2020,"count":141412},{"year":2024,"count":147755}],
+  "parents": [{"code":"0301400000","name":"Bulacan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0301404001","name":"Antipona","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2289},{"year":2020,"count":1736},{"year":2024,"count":1957}]},
+    {"code":"0301404002","name":"Bagumbayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3573},{"year":2020,"count":3863},{"year":2024,"count":3878}]},
+    {"code":"0301404003","name":"Bambang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7830},{"year":2020,"count":8841},{"year":2024,"count":8299}]},
+    {"code":"0301404004","name":"Batia","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":31663},{"year":2020,"count":40700},{"year":2024,"count":45558}]},
+    {"code":"0301404005","name":"Biñang 1st","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3496},{"year":2020,"count":3406},{"year":2024,"count":3379}]},
+    {"code":"0301404006","name":"Biñang 2nd","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2072},{"year":2020,"count":2113},{"year":2024,"count":2220}]},
+    {"code":"0301404007","name":"Bolacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1199},{"year":2020,"count":1566},{"year":2024,"count":1650}]},
+    {"code":"0301404008","name":"Bundukan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6796},{"year":2020,"count":11129},{"year":2024,"count":11298}]},
+    {"code":"0301404009","name":"Bunlo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4686},{"year":2020,"count":4018},{"year":2024,"count":4011}]},
+    {"code":"0301404010","name":"Caingin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":5551},{"year":2020,"count":4813},{"year":2024,"count":4625}]},
+    {"code":"0301404011","name":"Duhat","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7444},{"year":2020,"count":8905},{"year":2024,"count":9209}]},
+    {"code":"0301404012","name":"Igulot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1408},{"year":2020,"count":1871},{"year":2024,"count":2027}]},
+    {"code":"0301404013","name":"Lolomboy","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":16507},{"year":2020,"count":14437},{"year":2024,"count":13368}]},
+    {"code":"0301404014","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":405},{"year":2020,"count":709},{"year":2024,"count":1483}]},
+    {"code":"0301404015","name":"Sulucan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2572},{"year":2020,"count":2793},{"year":2024,"count":2835}]},
+    {"code":"0301404016","name":"Taal","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8681},{"year":2020,"count":9082},{"year":2024,"count":9218}]},
+    {"code":"0301404017","name":"Tambobong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5558},{"year":2020,"count":7323},{"year":2024,"count":7547}]},
+    {"code":"0301404018","name":"Turo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6058},{"year":2020,"count":11864},{"year":2024,"count":12944}]},
+    {"code":"0301404019","name":"Wakas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1887},{"year":2020,"count":2243},{"year":2024,"count":2249}]}
+  ]
+}

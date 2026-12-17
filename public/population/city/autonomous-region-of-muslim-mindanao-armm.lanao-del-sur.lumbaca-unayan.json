@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1903641000",
+  "name": "Lumbaca-Unayan",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":7260},{"year":2020,"count":8131},{"year":2024,"count":8768}],
+  "parents": [{"code":"1903600000","name":"Lanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1903641001","name":"Bangon","level":"Bgy","urbanRural":"Rural","oldName":"Dilausan","population":[{"year":2015,"count":928},{"year":2020,"count":987},{"year":2024,"count":990}]},
+    {"code":"1903641002","name":"Beta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":840},{"year":2020,"count":753},{"year":2024,"count":761}]},
+    {"code":"1903641003","name":"Calalon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":663},{"year":2020,"count":809},{"year":2024,"count":909}]},
+    {"code":"1903641004","name":"Calipapa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":707},{"year":2020,"count":1030},{"year":2024,"count":1186}]},
+    {"code":"1903641005","name":"Dilausan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1110},{"year":2020,"count":1006},{"year":2024,"count":1046}]},
+    {"code":"1903641006","name":"Dimapaok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":837},{"year":2020,"count":800},{"year":2024,"count":806}]},
+    {"code":"1903641007","name":"Lumbac Dilausan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":504},{"year":2020,"count":691},{"year":2024,"count":771}]},
+    {"code":"1903641008","name":"Oriental Beta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1115},{"year":2020,"count":1419},{"year":2024,"count":1633}]},
+    {"code":"1903641009","name":"Tringun","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":556},{"year":2020,"count":636},{"year":2024,"count":666}]}
+  ]
+}

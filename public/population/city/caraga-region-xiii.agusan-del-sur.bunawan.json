@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600302000",
+  "name": "Bunawan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":45151},{"year":2020,"count":47512},{"year":2024,"count":50999}],
+  "parents": [{"code":"1600300000","name":"Agusan del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1600302001","name":"Bunawan Brook","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5283},{"year":2020,"count":5952},{"year":2024,"count":7187}]},
+    {"code":"1600302002","name":"Consuelo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9528},{"year":2020,"count":10387},{"year":2024,"count":10950}]},
+    {"code":"1600302003","name":"Libertad","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6583},{"year":2020,"count":6856},{"year":2024,"count":7478}]},
+    {"code":"1600302004","name":"Mambalili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3008},{"year":2020,"count":3349},{"year":2024,"count":3560}]},
+    {"code":"1600302005","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5379},{"year":2020,"count":4983},{"year":2024,"count":5919}]},
+    {"code":"1600302006","name":"San Andres","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3336},{"year":2020,"count":4406},{"year":2024,"count":3528}]},
+    {"code":"1600302007","name":"San Marcos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1212},{"year":2020,"count":1147},{"year":2024,"count":1666}]},
+    {"code":"1600302008","name":"Imelda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1672},{"year":2020,"count":1575},{"year":2024,"count":1654}]},
+    {"code":"1600302009","name":"Nueva Era","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1375},{"year":2020,"count":1773},{"year":2024,"count":1676}]},
+    {"code":"1600302010","name":"San Teodoro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7775},{"year":2020,"count":7084},{"year":2024,"count":7381}]}
+  ]
+}

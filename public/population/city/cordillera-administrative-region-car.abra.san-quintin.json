@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400123000",
+  "name": "San Quintin",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":5438},{"year":2020,"count":5705},{"year":2024,"count":5963}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400123001","name":"Labaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":973},{"year":2020,"count":1031},{"year":2024,"count":1094}]},
+    {"code":"1400123002","name":"Palang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":564},{"year":2020,"count":580},{"year":2024,"count":609}]},
+    {"code":"1400123003","name":"Pantoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":709},{"year":2020,"count":712},{"year":2024,"count":722}]},
+    {"code":"1400123004","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":771},{"year":2020,"count":807},{"year":2024,"count":845}]},
+    {"code":"1400123005","name":"Tangadan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1415},{"year":2020,"count":1552},{"year":2024,"count":1660}]},
+    {"code":"1400123006","name":"Villa Mercedes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1006},{"year":2020,"count":1023},{"year":2024,"count":1033}]}
+  ]
+}

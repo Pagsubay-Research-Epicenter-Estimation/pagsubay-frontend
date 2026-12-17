@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606802000",
+  "name": "Bayabas",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":8164},{"year":2020,"count":8979},{"year":2024,"count":9016}],
+  "parents": [{"code":"1606800000","name":"Surigao del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606802001","name":"Amag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1397},{"year":2020,"count":1504},{"year":2024,"count":1509}]},
+    {"code":"1606802002","name":"Balete","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":781},{"year":2020,"count":752},{"year":2024,"count":803}]},
+    {"code":"1606802003","name":"Cabugo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":411},{"year":2020,"count":503},{"year":2024,"count":540}]},
+    {"code":"1606802004","name":"Cagbaoto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":828},{"year":2020,"count":856},{"year":2024,"count":964}]},
+    {"code":"1606802005","name":"La Paz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2171},{"year":2020,"count":2563},{"year":2024,"count":2473}]},
+    {"code":"1606802006","name":"Magobawok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1133},{"year":2020,"count":1123},{"year":2024,"count":1082}]},
+    {"code":"1606802007","name":"Panaosawon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1443},{"year":2020,"count":1678},{"year":2024,"count":1645}]}
+  ]
+}

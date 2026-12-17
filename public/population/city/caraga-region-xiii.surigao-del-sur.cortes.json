@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606808000",
+  "name": "Cortes",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":15912},{"year":2020,"count":17924},{"year":2024,"count":18023}],
+  "parents": [{"code":"1606800000","name":"Surigao del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606808001","name":"Balibadon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":844},{"year":2020,"count":898},{"year":2024,"count":797}]},
+    {"code":"1606808002","name":"Burgos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3299},{"year":2020,"count":3631},{"year":2024,"count":3697}]},
+    {"code":"1606808003","name":"Capandan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":336},{"year":2020,"count":427},{"year":2024,"count":429}]},
+    {"code":"1606808004","name":"Mabahin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2564},{"year":2020,"count":3013},{"year":2024,"count":3107}]},
+    {"code":"1606808005","name":"Madrelino","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":587},{"year":2020,"count":635},{"year":2024,"count":689}]},
+    {"code":"1606808006","name":"Manlico","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":481},{"year":2020,"count":554},{"year":2024,"count":635}]},
+    {"code":"1606808007","name":"Matho","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1124},{"year":2020,"count":1451},{"year":2024,"count":1460}]},
+    {"code":"1606808008","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2747},{"year":2020,"count":3001},{"year":2024,"count":3027}]},
+    {"code":"1606808009","name":"Tag-Anongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":736},{"year":2020,"count":907},{"year":2024,"count":850}]},
+    {"code":"1606808010","name":"Tigao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2164},{"year":2020,"count":2222},{"year":2024,"count":2190}]},
+    {"code":"1606808011","name":"Tuboran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":263},{"year":2020,"count":252},{"year":2024,"count":276}]},
+    {"code":"1606808012","name":"Uba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":767},{"year":2020,"count":933},{"year":2024,"count":866}]}
+  ]
+}

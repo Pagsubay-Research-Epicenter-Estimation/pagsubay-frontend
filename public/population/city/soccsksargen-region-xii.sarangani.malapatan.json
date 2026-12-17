@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1208006000",
+  "name": "Malapatan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":76914},{"year":2020,"count":80741},{"year":2024,"count":82577}],
+  "parents": [{"code":"1208000000","name":"Sarangani"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1208006001","name":"Daan Suyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4078},{"year":2020,"count":4163},{"year":2024,"count":4255}]},
+    {"code":"1208006002","name":"Kihan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3966},{"year":2020,"count":4029},{"year":2024,"count":4085}]},
+    {"code":"1208006003","name":"Kinam","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10830},{"year":2020,"count":12779},{"year":2024,"count":12388}]},
+    {"code":"1208006004","name":"Libi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2272},{"year":2020,"count":2195},{"year":2024,"count":3084}]},
+    {"code":"1208006005","name":"Lun Masla","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4718},{"year":2020,"count":5250},{"year":2024,"count":5384}]},
+    {"code":"1208006006","name":"Lun Padidu","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10226},{"year":2020,"count":12177},{"year":2024,"count":13438}]},
+    {"code":"1208006007","name":"Patag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2269},{"year":2020,"count":2095},{"year":2024,"count":2107}]},
+    {"code":"1208006008","name":"Poblacion","level":"Bgy","urbanRural":"Urban","oldName":"Malapatan","population":[{"year":2015,"count":15920},{"year":2020,"count":16259},{"year":2024,"count":17823}]},
+    {"code":"1208006009","name":"Sapu Masla","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7763},{"year":2020,"count":7542},{"year":2024,"count":6384}]},
+    {"code":"1208006010","name":"Sapu Padidu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3215},{"year":2020,"count":2853},{"year":2024,"count":3060}]},
+    {"code":"1208006011","name":"Tuyan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6340},{"year":2020,"count":6414},{"year":2024,"count":6951}]},
+    {"code":"1208006012","name":"Upper Suyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":5317},{"year":2020,"count":4985},{"year":2024,"count":3618}]}
+  ]
+}

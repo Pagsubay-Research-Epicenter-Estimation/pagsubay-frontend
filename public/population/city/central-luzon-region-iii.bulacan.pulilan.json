@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0301418000",
+  "name": "Pulilan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":97323},{"year":2020,"count":108836},{"year":2024,"count":111384}],
+  "parents": [{"code":"0301400000","name":"Bulacan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0301418001","name":"Balatong A","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1656},{"year":2020,"count":1877},{"year":2024,"count":1769}]},
+    {"code":"0301418002","name":"Balatong B","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3691},{"year":2020,"count":4100},{"year":2024,"count":4302}]},
+    {"code":"0301418003","name":"Cutcot","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7152},{"year":2020,"count":8320},{"year":2024,"count":7285}]},
+    {"code":"0301418005","name":"Dampol I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6028},{"year":2020,"count":6770},{"year":2024,"count":7019}]},
+    {"code":"0301418006","name":"Dampol II-A","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4225},{"year":2020,"count":4896},{"year":2024,"count":5045}]},
+    {"code":"0301418007","name":"Dampol II-B","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4706},{"year":2020,"count":5317},{"year":2024,"count":5389}]},
+    {"code":"0301418008","name":"Dulong Malabon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3926},{"year":2020,"count":4114},{"year":2024,"count":4286}]},
+    {"code":"0301418009","name":"Inaon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8037},{"year":2020,"count":9453},{"year":2024,"count":8275}]},
+    {"code":"0301418010","name":"Longos","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5426},{"year":2020,"count":5817},{"year":2024,"count":6105}]},
+    {"code":"0301418011","name":"Lumbac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4073},{"year":2020,"count":4766},{"year":2024,"count":4868}]},
+    {"code":"0301418018","name":"Paltao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6543},{"year":2020,"count":6457},{"year":2024,"count":6781}]},
+    {"code":"0301418020","name":"Penabatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1996},{"year":2020,"count":2377},{"year":2024,"count":2526}]},
+    {"code":"0301418022","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12227},{"year":2020,"count":13353},{"year":2024,"count":14050}]},
+    {"code":"0301418025","name":"Santa Peregrina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1553},{"year":2020,"count":1666},{"year":2024,"count":1800}]},
+    {"code":"0301418026","name":"Santo Cristo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6831},{"year":2020,"count":7700},{"year":2024,"count":8326}]},
+    {"code":"0301418033","name":"Taal","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6774},{"year":2020,"count":7912},{"year":2024,"count":9063}]},
+    {"code":"0301418034","name":"Tabon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4355},{"year":2020,"count":4931},{"year":2024,"count":5055}]},
+    {"code":"0301418035","name":"Tibag","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4235},{"year":2020,"count":4857},{"year":2024,"count":5017}]},
+    {"code":"0301418037","name":"Tinejero","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3889},{"year":2020,"count":4153},{"year":2024,"count":4423}]}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004206000",
+  "name": "Concepcion",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":10937},{"year":2020,"count":9324},{"year":2024,"count":6608}],
+  "parents": [{"code":"1004200000","name":"Misamis Occidental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004206001","name":"Bagong Nayon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1030},{"year":2020,"count":997},{"year":2024,"count":602}]},
+    {"code":"1004206002","name":"Capule","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":385},{"year":2020,"count":374},{"year":2024,"count":308}]},
+    {"code":"1004206003","name":"New Casul","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":460},{"year":2020,"count":452},{"year":2024,"count":208}]},
+    {"code":"1004206004","name":"Guiban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":434},{"year":2020,"count":400},{"year":2024,"count":376}]},
+    {"code":"1004206005","name":"Laya-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":620},{"year":2020,"count":496},{"year":2024,"count":306}]},
+    {"code":"1004206006","name":"Lingatongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":298},{"year":2020,"count":244},{"year":2024,"count":110}]},
+    {"code":"1004206007","name":"Maligubaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":930},{"year":2020,"count":726},{"year":2024,"count":609}]},
+    {"code":"1004206008","name":"Mantukoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":641},{"year":2020,"count":485},{"year":2024,"count":400}]},
+    {"code":"1004206009","name":"Marugang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":356},{"year":2020,"count":297},{"year":2024,"count":246}]},
+    {"code":"1004206011","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":911},{"year":2020,"count":791},{"year":2024,"count":699}]},
+    {"code":"1004206012","name":"Pogan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1161},{"year":2020,"count":796},{"year":2024,"count":343}]},
+    {"code":"1004206013","name":"Small Potongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":630},{"year":2020,"count":618},{"year":2024,"count":558}]},
+    {"code":"1004206014","name":"Soso-on","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":462},{"year":2020,"count":420},{"year":2024,"count":219}]},
+    {"code":"1004206015","name":"Upper Dapitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":428},{"year":2020,"count":302},{"year":2024,"count":302}]},
+    {"code":"1004206016","name":"Upper Dioyo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":568},{"year":2020,"count":409},{"year":2024,"count":321}]},
+    {"code":"1004206017","name":"Upper Potongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":693},{"year":2020,"count":643},{"year":2024,"count":380}]},
+    {"code":"1004206018","name":"Upper Salimpono","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":464},{"year":2020,"count":439},{"year":2024,"count":408}]},
+    {"code":"1004206019","name":"Virayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":466},{"year":2020,"count":435},{"year":2024,"count":213}]}
+  ]
+}

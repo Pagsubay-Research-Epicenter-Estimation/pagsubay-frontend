@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0105542000",
+  "name": "Sual",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":34149},{"year":2020,"count":39091},{"year":2024,"count":38625}],
+  "parents": [{"code":"0105500000","name":"Pangasinan"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0105542001","name":"Baquioen","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2837},{"year":2020,"count":3334},{"year":2024,"count":3261}]},
+    {"code":"0105542002","name":"Baybay Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1339},{"year":2020,"count":1559},{"year":2024,"count":1752}]},
+    {"code":"0105542003","name":"Baybay Sur","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1506},{"year":2020,"count":1699},{"year":2024,"count":1848}]},
+    {"code":"0105542004","name":"Bolaoen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":903},{"year":2020,"count":1014},{"year":2024,"count":1035}]},
+    {"code":"0105542005","name":"Cabalitian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":993},{"year":2020,"count":1098},{"year":2024,"count":1029}]},
+    {"code":"0105542006","name":"Calumbuyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":626},{"year":2020,"count":775},{"year":2024,"count":852}]},
+    {"code":"0105542007","name":"Camagsingalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1751},{"year":2020,"count":1824},{"year":2024,"count":1700}]},
+    {"code":"0105542008","name":"Caoayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2575},{"year":2020,"count":3079},{"year":2024,"count":3154}]},
+    {"code":"0105542009","name":"Capantolan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1712},{"year":2020,"count":1962},{"year":2024,"count":2128}]},
+    {"code":"0105542010","name":"Macaycayawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":654},{"year":2020,"count":688},{"year":2024,"count":736}]},
+    {"code":"0105542011","name":"Paitan East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1101},{"year":2020,"count":2201},{"year":2024,"count":1254}]},
+    {"code":"0105542012","name":"Paitan West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1971},{"year":2020,"count":1994},{"year":2024,"count":2000}]},
+    {"code":"0105542013","name":"Pangascasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3172},{"year":2020,"count":3468},{"year":2024,"count":3323}]},
+    {"code":"0105542014","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7312},{"year":2020,"count":8028},{"year":2024,"count":8136}]},
+    {"code":"0105542015","name":"Santo Domingo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":772},{"year":2020,"count":917},{"year":2024,"count":941}]},
+    {"code":"0105542016","name":"Seselangen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1900},{"year":2020,"count":2077},{"year":2024,"count":2100}]},
+    {"code":"0105542018","name":"Sioasio East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1082},{"year":2020,"count":921},{"year":2024,"count":944}]},
+    {"code":"0105542019","name":"Sioasio West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":657},{"year":2020,"count":1195},{"year":2024,"count":1199}]},
+    {"code":"0105542020","name":"Victoria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1286},{"year":2020,"count":1258},{"year":2024,"count":1233}]}
+  ]
+}

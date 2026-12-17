@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0103309000",
+  "name": "Caba",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":22039},{"year":2020,"count":23119},{"year":2024,"count":23432}],
+  "parents": [{"code":"0103300000","name":"La Union"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0103309001","name":"Bautista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1093},{"year":2020,"count":1158},{"year":2024,"count":1087}]},
+    {"code":"0103309002","name":"Gana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2405},{"year":2020,"count":2248},{"year":2024,"count":2216}]},
+    {"code":"0103309003","name":"Juan Cartas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":788},{"year":2020,"count":734},{"year":2024,"count":708}]},
+    {"code":"0103309004","name":"Las-ud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1344},{"year":2020,"count":1350},{"year":2024,"count":1404}]},
+    {"code":"0103309005","name":"Liquicia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1227},{"year":2020,"count":1346},{"year":2024,"count":1353}]},
+    {"code":"0103309006","name":"Poblacion Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1395},{"year":2020,"count":1346},{"year":2024,"count":1263}]},
+    {"code":"0103309007","name":"Poblacion Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":883},{"year":2020,"count":1025},{"year":2024,"count":934}]},
+    {"code":"0103309009","name":"San Carlos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1472},{"year":2020,"count":1502},{"year":2024,"count":1888}]},
+    {"code":"0103309010","name":"San Cornelio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1404},{"year":2020,"count":1407},{"year":2024,"count":1377}]},
+    {"code":"0103309011","name":"San Fermin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":990},{"year":2020,"count":1138},{"year":2024,"count":1369}]},
+    {"code":"0103309012","name":"San Gregorio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1104},{"year":2020,"count":1215},{"year":2024,"count":1223}]},
+    {"code":"0103309013","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2454},{"year":2020,"count":2799},{"year":2024,"count":2684}]},
+    {"code":"0103309014","name":"Santiago Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1095},{"year":2020,"count":1137},{"year":2024,"count":1135}]},
+    {"code":"0103309015","name":"Santiago Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1969},{"year":2020,"count":2082},{"year":2024,"count":2189}]},
+    {"code":"0103309016","name":"Sobredillo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1325},{"year":2020,"count":1408},{"year":2024,"count":1397}]},
+    {"code":"0103309017","name":"Urayong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":684},{"year":2020,"count":759},{"year":2024,"count":706}]},
+    {"code":"0103309018","name":"Wenceslao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":407},{"year":2020,"count":465},{"year":2024,"count":499}]}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0105501000",
+  "name": "Agno",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":28052},{"year":2020,"count":29947},{"year":2024,"count":29270}],
+  "parents": [{"code":"0105500000","name":"Pangasinan"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0105501001","name":"Allabon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":661},{"year":2020,"count":854},{"year":2024,"count":718}]},
+    {"code":"0105501002","name":"Aloleng","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2560},{"year":2020,"count":3122},{"year":2024,"count":3200}]},
+    {"code":"0105501003","name":"Bangan-Oda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3771},{"year":2020,"count":3609},{"year":2024,"count":3660}]},
+    {"code":"0105501004","name":"Baruan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1664},{"year":2020,"count":1806},{"year":2024,"count":1773}]},
+    {"code":"0105501005","name":"Boboy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3311},{"year":2020,"count":3679},{"year":2024,"count":3662}]},
+    {"code":"0105501006","name":"Cayungnan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2119},{"year":2020,"count":1969},{"year":2024,"count":1860}]},
+    {"code":"0105501007","name":"Dangley","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":586},{"year":2020,"count":572},{"year":2024,"count":577}]},
+    {"code":"0105501009","name":"Gayusan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1416},{"year":2020,"count":1318},{"year":2024,"count":1495}]},
+    {"code":"0105501010","name":"Macaboboni","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2428},{"year":2020,"count":2664},{"year":2024,"count":2660}]},
+    {"code":"0105501011","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1155},{"year":2020,"count":1548},{"year":2024,"count":1302}]},
+    {"code":"0105501012","name":"Namatucan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1234},{"year":2020,"count":1248},{"year":2024,"count":1116}]},
+    {"code":"0105501013","name":"Patar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1020},{"year":2020,"count":1064},{"year":2024,"count":947}]},
+    {"code":"0105501014","name":"Poblacion East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1521},{"year":2020,"count":1531},{"year":2024,"count":1389}]},
+    {"code":"0105501015","name":"Poblacion West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1190},{"year":2020,"count":1214},{"year":2024,"count":1190}]},
+    {"code":"0105501016","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1220},{"year":2020,"count":1192},{"year":2024,"count":1147}]},
+    {"code":"0105501017","name":"Tupa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1228},{"year":2020,"count":1242},{"year":2024,"count":1276}]},
+    {"code":"0105501018","name":"Viga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":968},{"year":2020,"count":1315},{"year":2024,"count":1298}]}
+  ]
+}

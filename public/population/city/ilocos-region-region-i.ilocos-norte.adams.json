@@ -1,0 +1,13 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102801000",
+  "name": "Adams",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":1792},{"year":2020,"count":2189},{"year":2024,"count":2279}],
+  "parents": [{"code":"0102800000","name":"Ilocos Norte"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102801001","name":"Adams","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1792},{"year":2020,"count":2189},{"year":2024,"count":2279}]}
+  ]
+}

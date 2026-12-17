@@ -1,0 +1,17 @@
+{
+  "edition": "Q3_2026",
+  "code": "1200000000",
+  "name": "Region XII (SOCCSKSARGEN)",
+  "level": "Reg",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":4545276},{"year":2020,"count":4901486},{"year":2024,"count":4462776}],
+  "parents": [],
+  "note": "PSA's figures leave out the Special Geographic Area, barangays of Cotabato that joined BARMM in 2019. The map's outline still includes them.",
+  "places": [
+    {"code":"1204700000","name":"Cotabato","level":"Prov","incomeClass":"1st","oldName":"North Cotabato","population":[{"year":2015,"count":1379747},{"year":2020,"count":1490618},{"year":2024,"count":1286142}]},
+    {"code":"1206300000","name":"South Cotabato","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":915289,"remark":"excluding CITY OF GENERAL SANTOS"},{"year":2020,"count":975476,"remark":"excluding CITY OF GENERAL SANTOS"},{"year":2024,"count":1010009}]},
+    {"code":"1206500000","name":"Sultan Kudarat","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":812095},{"year":2020,"count":854052},{"year":2024,"count":863651}]},
+    {"code":"1208000000","name":"Sarangani","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":544261},{"year":2020,"count":558946},{"year":2024,"count":580915}]},
+    {"code":"1230800000","name":"City of General Santos","level":"City","cityClass":"HUC","incomeClass":"1st","oldName":"Dadiangas","population":[{"year":2015,"count":594446},{"year":2020,"count":697315},{"year":2024,"count":722059}]}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600310000",
+  "name": "Santa Josefa",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":26729},{"year":2020,"count":26432},{"year":2024,"count":24667}],
+  "parents": [{"code":"1600300000","name":"Agusan del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1600310001","name":"Angas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3271},{"year":2020,"count":3516},{"year":2024,"count":3198}]},
+    {"code":"1600310002","name":"Aurora","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2651},{"year":2020,"count":2969},{"year":2024,"count":2920}]},
+    {"code":"1600310003","name":"Awao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2232},{"year":2020,"count":2100},{"year":2024,"count":2012}]},
+    {"code":"1600310004","name":"Tapaz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1729},{"year":2020,"count":1647},{"year":2024,"count":1422}]},
+    {"code":"1600310005","name":"Patrocinio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2238},{"year":2020,"count":2869},{"year":2024,"count":2176}]},
+    {"code":"1600310006","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4962},{"year":2020,"count":4773},{"year":2024,"count":4177}]},
+    {"code":"1600310007","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2486},{"year":2020,"count":2352},{"year":2024,"count":2145}]},
+    {"code":"1600310008","name":"Santa Isabel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2363},{"year":2020,"count":1737},{"year":2024,"count":2124}]},
+    {"code":"1600310009","name":"Sayon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2620},{"year":2020,"count":2631},{"year":2024,"count":2614}]},
+    {"code":"1600310010","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1055},{"year":2020,"count":950},{"year":2024,"count":997}]},
+    {"code":"1600310011","name":"Pag-asa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1122},{"year":2020,"count":888},{"year":2024,"count":882}]}
+  ]
+}

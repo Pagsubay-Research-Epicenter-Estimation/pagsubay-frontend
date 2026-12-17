@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1003501000",
+  "name": "Bacolod",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":23034},{"year":2020,"count":24367},{"year":2024,"count":24963}],
+  "parents": [{"code":"1003500000","name":"Lanao del Norte"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1003501001","name":"Alegria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":549},{"year":2020,"count":547},{"year":2024,"count":516}]},
+    {"code":"1003501002","name":"Babalaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":655},{"year":2020,"count":690},{"year":2024,"count":769}]},
+    {"code":"1003501003","name":"Babalayan Townsite","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":768},{"year":2020,"count":857},{"year":2024,"count":790}]},
+    {"code":"1003501005","name":"Binuni","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1798},{"year":2020,"count":1910},{"year":2024,"count":1841}]},
+    {"code":"1003501006","name":"Demologan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1801},{"year":2020,"count":1833},{"year":2024,"count":1979}]},
+    {"code":"1003501007","name":"Dimarao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":763},{"year":2020,"count":772},{"year":2024,"count":871}]},
+    {"code":"1003501008","name":"Esperanza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2527},{"year":2020,"count":2698},{"year":2024,"count":2807}]},
+    {"code":"1003501009","name":"Kahayag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":739},{"year":2020,"count":760},{"year":2024,"count":710}]},
+    {"code":"1003501010","name":"Liangan East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2019},{"year":2020,"count":2139},{"year":2024,"count":2136}]},
+    {"code":"1003501012","name":"Punod","level":"Bgy","urbanRural":"Rural","oldName":"Maliwanag","population":[{"year":2015,"count":856},{"year":2020,"count":935},{"year":2024,"count":884}]},
+    {"code":"1003501013","name":"Mati","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":597},{"year":2020,"count":591},{"year":2024,"count":593}]},
+    {"code":"1003501016","name":"Minaulon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":694},{"year":2020,"count":732},{"year":2024,"count":638}]},
+    {"code":"1003501017","name":"Pagayawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1327},{"year":2020,"count":1054},{"year":2024,"count":1164}]},
+    {"code":"1003501018","name":"Poblacion Bacolod","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5647},{"year":2020,"count":6507},{"year":2024,"count":6712}]},
+    {"code":"1003501019","name":"Rupagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1698},{"year":2020,"count":1727},{"year":2024,"count":1896}]},
+    {"code":"1003501020","name":"Delabayan West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":596},{"year":2020,"count":615},{"year":2024,"count":657}]}
+  ]
+}

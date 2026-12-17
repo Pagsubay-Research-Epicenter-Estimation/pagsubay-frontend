@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0201518000",
+  "name": "Pamplona",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":23596},{"year":2020,"count":24781},{"year":2024,"count":25182}],
+  "parents": [{"code":"0201500000","name":"Cagayan"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0201518001","name":"Abanqueruan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":938},{"year":2020,"count":1150},{"year":2024,"count":1296}]},
+    {"code":"0201518002","name":"Allasitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1112},{"year":2020,"count":1238},{"year":2024,"count":1337}]},
+    {"code":"0201518003","name":"Bagu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2229},{"year":2020,"count":2409},{"year":2024,"count":2037}]},
+    {"code":"0201518004","name":"Balingit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":872},{"year":2020,"count":919},{"year":2024,"count":927}]},
+    {"code":"0201518005","name":"Bidduang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2115},{"year":2020,"count":2166},{"year":2024,"count":1923}]},
+    {"code":"0201518006","name":"Cabaggan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":723},{"year":2020,"count":848},{"year":2024,"count":1068}]},
+    {"code":"0201518007","name":"Capalalian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":734},{"year":2020,"count":756},{"year":2024,"count":943}]},
+    {"code":"0201518008","name":"Casitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":833},{"year":2020,"count":908},{"year":2024,"count":923}]},
+    {"code":"0201518009","name":"Centro","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1074},{"year":2020,"count":1061},{"year":2024,"count":1771}]},
+    {"code":"0201518010","name":"Curva","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3964},{"year":2020,"count":3900},{"year":2024,"count":5014}]},
+    {"code":"0201518011","name":"Gattu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":391},{"year":2020,"count":471},{"year":2024,"count":350}]},
+    {"code":"0201518012","name":"Masi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1998},{"year":2020,"count":2245},{"year":2024,"count":1324}]},
+    {"code":"0201518013","name":"Nagattatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1504},{"year":2020,"count":1618},{"year":2024,"count":1675}]},
+    {"code":"0201518014","name":"Nagtupacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":616},{"year":2020,"count":502},{"year":2024,"count":700}]},
+    {"code":"0201518015","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":698},{"year":2020,"count":751},{"year":2024,"count":505}]},
+    {"code":"0201518016","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2532},{"year":2020,"count":2563},{"year":2024,"count":2113}]},
+    {"code":"0201518017","name":"Tabba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":598},{"year":2020,"count":660},{"year":2024,"count":611}]},
+    {"code":"0201518018","name":"Tupanna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":665},{"year":2020,"count":616},{"year":2024,"count":665}]}
+  ]
+}

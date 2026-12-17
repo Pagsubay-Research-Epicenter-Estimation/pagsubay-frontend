@@ -68,7 +68,7 @@ function LoginForm() {
       <div className="flex h-150 w-270 bg-white rounded-4xl shadow-lg overflow-hidden">
         <div className="relative w-1/2 h-full">
           <Image
-            src="/loginPage_background.png"
+            src="/images/loginPage_background.png"
             alt="Login Image"
             fill
             sizes="50vw"

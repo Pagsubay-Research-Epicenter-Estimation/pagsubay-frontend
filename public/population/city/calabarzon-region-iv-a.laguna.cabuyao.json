@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0403404000",
+  "name": "City of Cabuyao",
+  "level": "City",
+  "cityClass": "CC",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":308745},{"year":2020,"count":355330},{"year":2024,"count":365202}],
+  "parents": [{"code":"0403400000","name":"Laguna"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0403404001","name":"Baclaran","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":13626},{"year":2020,"count":14606},{"year":2024,"count":14399}]},
+    {"code":"0403404002","name":"Banaybanay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":30197},{"year":2020,"count":34260},{"year":2024,"count":25157}]},
+    {"code":"0403404003","name":"Banlic","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":16854},{"year":2020,"count":20646},{"year":2024,"count":20549}]},
+    {"code":"0403404004","name":"Butong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":13442},{"year":2020,"count":14764},{"year":2024,"count":14505}]},
+    {"code":"0403404005","name":"Bigaa","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10967},{"year":2020,"count":13665},{"year":2024,"count":12018}]},
+    {"code":"0403404006","name":"Casile","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2393},{"year":2020,"count":3619},{"year":2024,"count":4661}]},
+    {"code":"0403404007","name":"Gulod","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":14611},{"year":2020,"count":17215},{"year":2024,"count":21643}]},
+    {"code":"0403404009","name":"Mamatid","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":55803},{"year":2020,"count":61085},{"year":2024,"count":56237}]},
+    {"code":"0403404010","name":"Marinig","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":43315},{"year":2020,"count":45343},{"year":2024,"count":64301}]},
+    {"code":"0403404011","name":"Niugan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":31461},{"year":2020,"count":38576},{"year":2024,"count":26890}]},
+    {"code":"0403404012","name":"Pittland","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3235},{"year":2020,"count":6052},{"year":2024,"count":5486}]},
+    {"code":"0403404013","name":"Pulo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":26636},{"year":2020,"count":35113},{"year":2024,"count":41837}]},
+    {"code":"0403404014","name":"Sala","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9160},{"year":2020,"count":10903},{"year":2024,"count":14841}]},
+    {"code":"0403404015","name":"San Isidro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":24446},{"year":2020,"count":23324},{"year":2024,"count":26022}]},
+    {"code":"0403404016","name":"Diezmo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4468},{"year":2020,"count":6622},{"year":2024,"count":6495}]},
+    {"code":"0403404017","name":"Barangay Uno","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3349},{"year":2020,"count":3690},{"year":2024,"count":4621}]},
+    {"code":"0403404018","name":"Barangay Dos","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1855},{"year":2020,"count":1573},{"year":2024,"count":3324}]},
+    {"code":"0403404019","name":"Barangay Tres","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":2927},{"year":2020,"count":4274},{"year":2024,"count":2216}]}
+  ]
+}

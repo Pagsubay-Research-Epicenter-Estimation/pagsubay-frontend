@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0402117000",
+  "name": "Rosario",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":110706},{"year":2020,"count":110807},{"year":2024,"count":112572}],
+  "parents": [{"code":"0402100000","name":"Cavite"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0402117001","name":"Silangan I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7683},{"year":2020,"count":9152},{"year":2024,"count":9343}]},
+    {"code":"0402117002","name":"Bagbag I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6070},{"year":2020,"count":6032},{"year":2024,"count":6045}]},
+    {"code":"0402117003","name":"Kanluran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3971},{"year":2020,"count":3769},{"year":2024,"count":3757}]},
+    {"code":"0402117005","name":"Ligtong I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4674},{"year":2020,"count":4792},{"year":2024,"count":4898}]},
+    {"code":"0402117006","name":"Ligtong II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2055},{"year":2020,"count":1897},{"year":2024,"count":2346}]},
+    {"code":"0402117007","name":"Muzon I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3923},{"year":2020,"count":3886},{"year":2024,"count":4025}]},
+    {"code":"0402117008","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1894},{"year":2020,"count":2099},{"year":2024,"count":1936}]},
+    {"code":"0402117009","name":"Sapa I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2210},{"year":2020,"count":1953},{"year":2024,"count":2065}]},
+    {"code":"0402117010","name":"Tejeros Convention","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":19697},{"year":2020,"count":20499},{"year":2024,"count":19146}]},
+    {"code":"0402117011","name":"Wawa I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4894},{"year":2020,"count":5511},{"year":2024,"count":5641}]},
+    {"code":"0402117012","name":"Ligtong III","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6821},{"year":2020,"count":5681},{"year":2024,"count":6467}]},
+    {"code":"0402117013","name":"Bagbag II","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5890},{"year":2020,"count":6153},{"year":2024,"count":7148}]},
+    {"code":"0402117014","name":"Ligtong IV","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2893},{"year":2020,"count":2961},{"year":2024,"count":3022}]},
+    {"code":"0402117015","name":"Muzon II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3051},{"year":2020,"count":2812},{"year":2024,"count":2987}]},
+    {"code":"0402117016","name":"Sapa II","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7254},{"year":2020,"count":6779},{"year":2024,"count":6232}]},
+    {"code":"0402117017","name":"Sapa III","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3953},{"year":2020,"count":4225},{"year":2024,"count":4351}]},
+    {"code":"0402117018","name":"Sapa IV","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":969},{"year":2020,"count":968},{"year":2024,"count":971}]},
+    {"code":"0402117019","name":"Silangan II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4612},{"year":2020,"count":3873},{"year":2024,"count":3979}]},
+    {"code":"0402117020","name":"Wawa II","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6271},{"year":2020,"count":5875},{"year":2024,"count":6032}]},
+    {"code":"0402117021","name":"Wawa III","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11921},{"year":2020,"count":11890},{"year":2024,"count":12181}]}
+  ]
+}

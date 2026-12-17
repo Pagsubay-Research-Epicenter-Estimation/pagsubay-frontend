@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0600605000",
+  "name": "Caluya",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":35496},{"year":2020,"count":38908},{"year":2024,"count":42895}],
+  "parents": [{"code":"0600600000","name":"Antique"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0600605001","name":"Alegria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2468},{"year":2020,"count":3041},{"year":2024,"count":3409}]},
+    {"code":"0600605002","name":"Bacong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":640},{"year":2020,"count":650},{"year":2024,"count":682}]},
+    {"code":"0600605003","name":"Banago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1155},{"year":2020,"count":1169},{"year":2024,"count":1295}]},
+    {"code":"0600605004","name":"Bonbon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":662},{"year":2020,"count":739},{"year":2024,"count":744}]},
+    {"code":"0600605005","name":"Dawis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":785},{"year":2020,"count":842},{"year":2024,"count":845}]},
+    {"code":"0600605006","name":"Dionela","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":316},{"year":2020,"count":363},{"year":2024,"count":379}]},
+    {"code":"0600605007","name":"Harigue","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3292},{"year":2020,"count":3022},{"year":2024,"count":2888}]},
+    {"code":"0600605008","name":"Hininga-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1350},{"year":2020,"count":1476},{"year":2024,"count":1480}]},
+    {"code":"0600605009","name":"Imba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1385},{"year":2020,"count":1476},{"year":2024,"count":1629}]},
+    {"code":"0600605010","name":"Masanag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1169},{"year":2020,"count":1277},{"year":2024,"count":1731}]},
+    {"code":"0600605011","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1856},{"year":2020,"count":1960},{"year":2024,"count":1967}]},
+    {"code":"0600605012","name":"Sabang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":873},{"year":2020,"count":1044},{"year":2024,"count":1055}]},
+    {"code":"0600605013","name":"Salamento","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1122},{"year":2020,"count":1196},{"year":2024,"count":1501}]},
+    {"code":"0600605014","name":"Semirara","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12434},{"year":2020,"count":13605},{"year":2024,"count":15954}]},
+    {"code":"0600605015","name":"Sibato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1164},{"year":2020,"count":1262},{"year":2024,"count":1314}]},
+    {"code":"0600605016","name":"Sibay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":916},{"year":2020,"count":1005},{"year":2024,"count":1027}]},
+    {"code":"0600605017","name":"Sibolo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1323},{"year":2020,"count":1493},{"year":2024,"count":1642}]},
+    {"code":"0600605018","name":"Tinogboc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2586},{"year":2020,"count":3288},{"year":2024,"count":3353}]}
+  ]
+}

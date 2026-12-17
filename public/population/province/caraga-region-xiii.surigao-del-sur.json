@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606800000",
+  "name": "Surigao del Sur",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":592250},{"year":2020,"count":642255},{"year":2024,"count":648858}],
+  "parents": [{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606801000","name":"Barobo","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":49730},{"year":2020,"count":53146},{"year":2024,"count":53729}]},
+    {"code":"1606802000","name":"Bayabas","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":8164},{"year":2020,"count":8979},{"year":2024,"count":9016}]},
+    {"code":"1606803000","name":"City of Bislig","level":"City","cityClass":"CC","incomeClass":"2nd","population":[{"year":2015,"count":94535},{"year":2020,"count":99290},{"year":2024,"count":99872}]},
+    {"code":"1606804000","name":"Cagwait","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":20384},{"year":2020,"count":21747},{"year":2024,"count":22305}]},
+    {"code":"1606805000","name":"Cantilan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":31492},{"year":2020,"count":34060},{"year":2024,"count":34233}]},
+    {"code":"1606806000","name":"Carmen","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":10347},{"year":2020,"count":11720},{"year":2024,"count":11859}]},
+    {"code":"1606807000","name":"Carrascal","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":22479},{"year":2020,"count":24586},{"year":2024,"count":25672}]},
+    {"code":"1606808000","name":"Cortes","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":15912},{"year":2020,"count":17924},{"year":2024,"count":18023}]},
+    {"code":"1606809000","name":"Hinatuan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":39842},{"year":2020,"count":43841},{"year":2024,"count":44475}]},
+    {"code":"1606810000","name":"Lanuza","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":12001},{"year":2020,"count":13642},{"year":2024,"count":13750}]},
+    {"code":"1606811000","name":"Lianga","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":29493},{"year":2020,"count":33869},{"year":2024,"count":34213}]},
+    {"code":"1606812000","name":"Lingig","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":31485},{"year":2020,"count":35142},{"year":2024,"count":35203}]},
+    {"code":"1606813000","name":"Madrid","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":15223},{"year":2020,"count":16653},{"year":2024,"count":16872}]},
+    {"code":"1606814000","name":"Marihatag","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":18518},{"year":2020,"count":19441},{"year":2024,"count":19730}]},
+    {"code":"1606815000","name":"San Agustin","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":22779},{"year":2020,"count":22855},{"year":2024,"count":23612}]},
+    {"code":"1606816000","name":"San Miguel","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":39340},{"year":2020,"count":41809},{"year":2024,"count":41942}]},
+    {"code":"1606817000","name":"Tagbina","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":38833},{"year":2020,"count":41051},{"year":2024,"count":41157}]},
+    {"code":"1606818000","name":"Tago","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":35329},{"year":2020,"count":39831},{"year":2024,"count":40097}]},
+    {"code":"1606819000","name":"City of Tandag","level":"City","cityClass":"CC","incomeClass":"3rd","status":"Capital","population":[{"year":2015,"count":56364},{"year":2020,"count":62669},{"year":2024,"count":63098}]}
+  ]
+}

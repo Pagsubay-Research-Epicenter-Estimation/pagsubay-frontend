@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1907011000",
+  "name": "Sibutu",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":30387},{"year":2020,"count":34243},{"year":2024,"count":38070}],
+  "parents": [{"code":"1907000000","name":"Tawi-Tawi"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1907011001","name":"Ambulong Sapal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1739},{"year":2020,"count":2015},{"year":2024,"count":2302}]},
+    {"code":"1907011002","name":"Datu Amilhamja Jaafar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1372},{"year":2020,"count":1540},{"year":2024,"count":1587}]},
+    {"code":"1907011003","name":"Hadji Imam Bidin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1158},{"year":2020,"count":1356},{"year":2024,"count":1510}]},
+    {"code":"1907011004","name":"Hadji Mohtar Sulayman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2058},{"year":2020,"count":2295},{"year":2024,"count":2584}]},
+    {"code":"1907011005","name":"Hadji Taha","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1549},{"year":2020,"count":1832},{"year":2024,"count":2070}]},
+    {"code":"1907011006","name":"Imam Hadji Mohammad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1524},{"year":2020,"count":1752},{"year":2024,"count":1780}]},
+    {"code":"1907011007","name":"Ligayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1964},{"year":2020,"count":2517},{"year":2024,"count":2834}]},
+    {"code":"1907011008","name":"Nunukan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2124},{"year":2020,"count":2431},{"year":2024,"count":2738}]},
+    {"code":"1907011009","name":"Sheik Makdum","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2749},{"year":2020,"count":3084},{"year":2024,"count":3435}]},
+    {"code":"1907011010","name":"Sibutu","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":919},{"year":2020,"count":1105},{"year":2024,"count":1248}]},
+    {"code":"1907011011","name":"Talisay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1630},{"year":2020,"count":1836},{"year":2024,"count":2068}]},
+    {"code":"1907011012","name":"Tandu Banak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2509},{"year":2020,"count":2739},{"year":2024,"count":3084}]},
+    {"code":"1907011013","name":"Taungoh","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3050},{"year":2020,"count":3334},{"year":2024,"count":3752}]},
+    {"code":"1907011014","name":"Tongehat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1559},{"year":2020,"count":1708},{"year":2024,"count":1922}]},
+    {"code":"1907011015","name":"Tongsibalo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2216},{"year":2020,"count":2308},{"year":2024,"count":2495}]},
+    {"code":"1907011016","name":"Ungus-ungus","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2267},{"year":2020,"count":2391},{"year":2024,"count":2661}]}
+  ]
+}

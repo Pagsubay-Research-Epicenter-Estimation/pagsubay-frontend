@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606810000",
+  "name": "Lanuza",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":12001},{"year":2020,"count":13642},{"year":2024,"count":13750}],
+  "parents": [{"code":"1606800000","name":"Surigao del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606810001","name":"Agsam","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2094},{"year":2020,"count":2454},{"year":2024,"count":2544}]},
+    {"code":"1606810003","name":"Bocawe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":747},{"year":2020,"count":855},{"year":2024,"count":871}]},
+    {"code":"1606810004","name":"Bunga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1264},{"year":2020,"count":1329},{"year":2024,"count":1357}]},
+    {"code":"1606810008","name":"Gamuton","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1105},{"year":2020,"count":1307},{"year":2024,"count":1319}]},
+    {"code":"1606810009","name":"Habag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":820},{"year":2020,"count":956},{"year":2024,"count":980}]},
+    {"code":"1606810010","name":"Mampi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":625},{"year":2020,"count":930},{"year":2024,"count":879}]},
+    {"code":"1606810011","name":"Nurcia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1115},{"year":2020,"count":1229},{"year":2024,"count":1254}]},
+    {"code":"1606810015","name":"Sibahay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1086},{"year":2020,"count":1328},{"year":2024,"count":1322}]},
+    {"code":"1606810016","name":"Zone I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":464},{"year":2020,"count":416},{"year":2024,"count":356}]},
+    {"code":"1606810017","name":"Pakwan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1042},{"year":2020,"count":1078},{"year":2024,"count":1082}]},
+    {"code":"1606810018","name":"Zone II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":319},{"year":2020,"count":351},{"year":2024,"count":630}]},
+    {"code":"1606810019","name":"Zone III","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":802},{"year":2020,"count":881},{"year":2024,"count":621}]},
+    {"code":"1606810020","name":"Zone IV","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":518},{"year":2020,"count":528},{"year":2024,"count":535}]}
+  ]
+}

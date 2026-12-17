@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0600603000",
+  "name": "Belison",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":13539},{"year":2020,"count":14129},{"year":2024,"count":14433}],
+  "parents": [{"code":"0600600000","name":"Antique"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0600603001","name":"Borocboroc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1261},{"year":2020,"count":1283},{"year":2024,"count":1410}]},
+    {"code":"0600603002","name":"Buenavista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":504},{"year":2020,"count":602},{"year":2024,"count":618}]},
+    {"code":"0600603003","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1263},{"year":2020,"count":1275},{"year":2024,"count":1293}]},
+    {"code":"0600603004","name":"Delima","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":790},{"year":2020,"count":793},{"year":2024,"count":858}]},
+    {"code":"0600603005","name":"Ipil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":744},{"year":2020,"count":834},{"year":2024,"count":841}]},
+    {"code":"0600603006","name":"Maradiona","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1613},{"year":2020,"count":1550},{"year":2024,"count":1552}]},
+    {"code":"0600603007","name":"Mojon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":461},{"year":2020,"count":637},{"year":2024,"count":658}]},
+    {"code":"0600603008","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4503},{"year":2020,"count":4504},{"year":2024,"count":4518}]},
+    {"code":"0600603009","name":"Rombang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1016},{"year":2020,"count":1084},{"year":2024,"count":1108}]},
+    {"code":"0600603010","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":497},{"year":2020,"count":516},{"year":2024,"count":520}]},
+    {"code":"0600603011","name":"Sinaja","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":887},{"year":2020,"count":1051},{"year":2024,"count":1057}]}
+  ]
+}

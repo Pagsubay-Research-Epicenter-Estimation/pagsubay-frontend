@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705902000",
+  "name": "Banton",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":5536},{"year":2020,"count":5737},{"year":2024,"count":5848}],
+  "parents": [{"code":"1705900000","name":"Romblon"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705902001","name":"Balogo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":450},{"year":2020,"count":401},{"year":2024,"count":336}]},
+    {"code":"1705902002","name":"Banice","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":382},{"year":2020,"count":343},{"year":2024,"count":372}]},
+    {"code":"1705902004","name":"Hambi-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":291},{"year":2020,"count":255},{"year":2024,"count":251}]},
+    {"code":"1705902005","name":"Lagang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":65},{"year":2020,"count":101},{"year":2024,"count":102}]},
+    {"code":"1705902006","name":"Libtong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":239},{"year":2020,"count":198},{"year":2024,"count":214}]},
+    {"code":"1705902007","name":"Mainit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":342},{"year":2020,"count":361},{"year":2024,"count":363}]},
+    {"code":"1705902008","name":"Nabalay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":83},{"year":2020,"count":94},{"year":2024,"count":168}]},
+    {"code":"1705902009","name":"Nasunogan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":320},{"year":2020,"count":286},{"year":2024,"count":367}]},
+    {"code":"1705902010","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1173},{"year":2020,"count":1336},{"year":2024,"count":1169}]},
+    {"code":"1705902011","name":"Sibay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":367},{"year":2020,"count":335},{"year":2024,"count":406}]},
+    {"code":"1705902012","name":"Tan-Ag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":278},{"year":2020,"count":334},{"year":2024,"count":342}]},
+    {"code":"1705902013","name":"Toctoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":135},{"year":2020,"count":183},{"year":2024,"count":189}]},
+    {"code":"1705902014","name":"Togbongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":67},{"year":2020,"count":104},{"year":2024,"count":215}]},
+    {"code":"1705902015","name":"Togong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":362},{"year":2020,"count":371},{"year":2024,"count":357}]},
+    {"code":"1705902016","name":"Tungonan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":333},{"year":2020,"count":368},{"year":2024,"count":345}]},
+    {"code":"1705902017","name":"Tumalum","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":322},{"year":2020,"count":351},{"year":2024,"count":309}]},
+    {"code":"1705902018","name":"Yabawon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":327},{"year":2020,"count":316},{"year":2024,"count":343}]}
+  ]
+}

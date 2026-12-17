@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0105535000",
+  "name": "San Manuel",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":52939},{"year":2020,"count":54271},{"year":2024,"count":56876}],
+  "parents": [{"code":"0105500000","name":"Pangasinan"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0105535001","name":"San Antonio-Arzadon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2599},{"year":2020,"count":2816},{"year":2024,"count":2968}]},
+    {"code":"0105535003","name":"Cabacaraan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1983},{"year":2020,"count":2251},{"year":2024,"count":2447}]},
+    {"code":"0105535004","name":"Cabaritan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2531},{"year":2020,"count":2401},{"year":2024,"count":2571}]},
+    {"code":"0105535005","name":"Flores","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6499},{"year":2020,"count":5927},{"year":2024,"count":6419}]},
+    {"code":"0105535007","name":"Guiset Norte","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4973},{"year":2020,"count":5368},{"year":2024,"count":5319}]},
+    {"code":"0105535008","name":"Guiset Sur","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":5039},{"year":2020,"count":4821},{"year":2024,"count":4877}]},
+    {"code":"0105535009","name":"Lapalo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1544},{"year":2020,"count":1582},{"year":2024,"count":1912}]},
+    {"code":"0105535010","name":"Nagsaag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2885},{"year":2020,"count":2714},{"year":2024,"count":2904}]},
+    {"code":"0105535011","name":"Narra","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3453},{"year":2020,"count":3876},{"year":2024,"count":4166}]},
+    {"code":"0105535013","name":"San Bonifacio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3523},{"year":2020,"count":3709},{"year":2024,"count":4010}]},
+    {"code":"0105535014","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2901},{"year":2020,"count":3150},{"year":2024,"count":3173}]},
+    {"code":"0105535015","name":"San Roque","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5714},{"year":2020,"count":5600},{"year":2024,"count":5567}]},
+    {"code":"0105535016","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3672},{"year":2020,"count":3959},{"year":2024,"count":4347}]},
+    {"code":"0105535018","name":"Sto. Domingo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5623},{"year":2020,"count":6097},{"year":2024,"count":6196}]}
+  ]
+}
