@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Bigaa clay loam","series":"Bigaa","zone":"Lowlands","group":"clay-loam","percent":68.1},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":30.3},
+    {"description":"Prensa silty clay loam","series":"Prensa","zone":"Lowlands","group":"clay-loam","percent":1.6}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":69.7},
+    {"group":"loam","percent":30.3}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

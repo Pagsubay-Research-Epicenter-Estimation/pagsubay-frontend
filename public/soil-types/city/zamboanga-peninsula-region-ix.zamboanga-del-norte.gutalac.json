@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Pasonanca loam","series":"Pasonanca","zone":"Highlands","group":"loam","percent":94.4},
+    {"description":"Pulupandan sandy loam","series":"Pulupandan","zone":"Lowlands","group":"sandy-loam","percent":2}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"loam","percent":94.4},
+    {"group":"sandy-loam","percent":2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":94.4},
+    {"zone":"Lowlands","percent":2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.6
+}

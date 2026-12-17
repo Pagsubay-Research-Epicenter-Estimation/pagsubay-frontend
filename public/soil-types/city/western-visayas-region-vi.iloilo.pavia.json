@@ -1,0 +1,14 @@
+{
+  "soils": [
+    {"description":"Sta. Rita clay","series":"Sta. Rita","zone":"Lowlands","group":"clay","percent":79.2},
+    {"description":"Umingan clay","series":"Umingan","zone":"Lowlands","group":"clay","percent":20.8}
+  ],
+  "groups": [
+    {"group":"clay","percent":100}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

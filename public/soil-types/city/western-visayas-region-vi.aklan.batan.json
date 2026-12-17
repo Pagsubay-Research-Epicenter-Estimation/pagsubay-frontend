@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Sapian clay","series":"Sapian","zone":"Highlands","group":"clay","percent":52},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":14.9},
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":13},
+    {"description":"San Manuel sandy clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":9.5},
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":8.6},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":1.1}
+  ],
+  "groups": [
+    {"group":"clay","percent":65},
+    {"group":"clay-loam","percent":18.1},
+    {"group":"wet","percent":14.9},
+    {"group":"sand","percent":1.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":60.6},
+    {"zone":"Lowlands","percent":38.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.9
+}

@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":80.8},
+    {"description":"Bauang clay","series":"Bauang","zone":"Highlands","group":"clay","percent":19.2}
+  ],
+  "groups": [
+    {"group":"mountain","percent":80.8},
+    {"group":"clay","percent":19.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

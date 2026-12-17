@@ -1,0 +1,24 @@
+{
+  "soils": [
+    {"description":"Binidayan silt loam","series":"Binidayan","zone":"Lowlands","group":"loam","percent":50.6},
+    {"description":"Caromatan loam","series":"Caromatan","zone":"Uplands","group":"loam","percent":42.7},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":3},
+    {"description":"Malabang sandy loam","series":"Malabang","zone":"Uplands","group":"sandy-loam","percent":1.6},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":1.2},
+    {"description":"Bauyan clay loam","series":"Bauyan","zone":"Uplands","group":"clay-loam","percent":0.5}
+  ],
+  "groups": [
+    {"group":"loam","percent":93.3},
+    {"group":"wet","percent":3},
+    {"group":"sandy-loam","percent":1.6},
+    {"group":"mountain","percent":1.2},
+    {"group":"clay-loam","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":53.6},
+    {"zone":"Uplands","percent":44.8},
+    {"zone":"Highlands","percent":1.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.3
+}

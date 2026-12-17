@@ -1,0 +1,33 @@
+{
+  "soils": [
+    {"description":"Antipolo–Alimodian–Luisiana complex","series":"Antipolo","zone":"Highlands","group":"other","percent":17},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":14.6},
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":12.3},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":9.3},
+    {"description":"Tigaon clay","series":"Tigaon","zone":"Highlands","group":"clay","percent":9.1},
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":7.8},
+    {"description":"Pili clay loam","series":"Pili","zone":"Lowlands","group":"clay-loam","percent":7.4},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":5.4},
+    {"description":"Macolod sandy loam","series":"Macolod","zone":"Highlands","group":"sandy-loam","percent":4.2},
+    {"description":"Pili loam","series":"Pili","zone":"Lowlands","group":"loam","percent":2.5},
+    {"description":"Pili clay","series":"Pili","zone":"Lowlands","group":"clay","percent":1.9},
+    {"description":"Macolod–Pili complex","series":"Macolod","zone":"Highlands","group":"other","percent":1.6}
+  ],
+  "otherSoils": {"count":8,"percent":4.5},
+  "groups": [
+    {"group":"clay-loam","percent":33},
+    {"group":"clay","percent":27.7},
+    {"group":"other","percent":18.6},
+    {"group":"mountain","percent":9.3},
+    {"group":"loam","percent":4.4},
+    {"group":"sandy-loam","percent":4.4},
+    {"group":"wet","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":62.1},
+    {"zone":"Uplands","percent":20},
+    {"zone":"Lowlands","percent":15.5}
+  ],
+  "waterPercent": 0.5,
+  "unmappedPercent": 2
+}

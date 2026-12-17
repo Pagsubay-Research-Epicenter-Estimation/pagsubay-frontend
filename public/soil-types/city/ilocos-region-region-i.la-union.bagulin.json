@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":51.5},
+    {"description":"Burgos clay","series":"Burgos","zone":"Highlands","group":"clay","percent":25},
+    {"description":"Bauang clay","series":"Bauang","zone":"Highlands","group":"clay","percent":23.5}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"mountain","percent":51.6},
+    {"group":"clay","percent":48.4}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

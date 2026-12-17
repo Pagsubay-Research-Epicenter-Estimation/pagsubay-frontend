@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Bolinao clay loam","series":"Bolinao","zone":"Uplands","group":"clay-loam","percent":38.1},
+    {"description":"Siain silt loam","series":"Siain","zone":"Highlands","group":"loam","percent":35.3},
+    {"description":"Bauang clay loam","series":"Bauang","zone":"Highlands","group":"clay-loam","percent":13.1},
+    {"description":"Bantay clay loam","series":"Bantay","zone":"Uplands","group":"clay-loam","percent":7.2},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":5.2},
+    {"description":"Catanauan clay loam","series":"Catanauan","zone":"Lowlands","group":"clay-loam","percent":1.1}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":59.4},
+    {"group":"loam","percent":35.3},
+    {"group":"wet","percent":5.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":48.4},
+    {"zone":"Uplands","percent":45.3},
+    {"zone":"Lowlands","percent":6.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

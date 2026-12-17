@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":52.1},
+    {"description":"Guimbalaon clay","series":"Guimbalaon","zone":"Uplands","group":"clay","percent":39.8},
+    {"description":"Umingan clay loam","series":"Umingan","zone":"Lowlands","group":"clay-loam","percent":4.3}
+  ],
+  "groups": [
+    {"group":"mountain","percent":52.1},
+    {"group":"clay","percent":39.8},
+    {"group":"clay-loam","percent":4.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":52.1},
+    {"zone":"Uplands","percent":39.8},
+    {"zone":"Lowlands","percent":4.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.7
+}

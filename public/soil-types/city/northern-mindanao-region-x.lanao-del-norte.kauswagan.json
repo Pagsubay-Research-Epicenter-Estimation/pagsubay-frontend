@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Adtuyon clay stony phase","series":"Adtuyon","zone":"Uplands","group":"clay","percent":53.3},
+    {"description":"Adtuyon clay loam","series":"Adtuyon","zone":"Uplands","group":"clay-loam","percent":30.7},
+    {"description":"Boac clay loam","series":"Boac","zone":"Uplands","group":"clay-loam","percent":16}
+  ],
+  "groups": [
+    {"group":"clay","percent":53.3},
+    {"group":"clay-loam","percent":46.7}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

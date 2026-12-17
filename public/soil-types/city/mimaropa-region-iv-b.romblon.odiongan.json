@@ -1,0 +1,26 @@
+{
+  "soils": [
+    {"description":"Odiongan clay loam","series":"Odiongan","zone":"Highlands","group":"clay-loam","percent":32.4},
+    {"description":"Malalag–Faraon complex","series":"Malalag","zone":"Uplands","group":"other","percent":25},
+    {"description":"Tuguis clay","series":"Tuguis","zone":"Highlands","group":"clay","percent":24.3},
+    {"description":"Mogpog clay loam","series":"Mogpog","zone":"Lowlands","group":"clay-loam","percent":11.5},
+    {"description":"Lonos loam","series":"Lonos","zone":"Uplands","group":"loam","percent":2.8},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":2},
+    {"description":"Zamboanguita sandy loam","series":"Zamboanguita","zone":"Uplands","group":"sandy-loam","percent":1.1}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":43.9},
+    {"group":"other","percent":25},
+    {"group":"clay","percent":24.3},
+    {"group":"loam","percent":2.8},
+    {"group":"wet","percent":2},
+    {"group":"sandy-loam","percent":1.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":56.7},
+    {"zone":"Uplands","percent":28.9},
+    {"zone":"Lowlands","percent":13.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.9
+}

@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Taal loam","series":"Taal","zone":"Highlands","group":"loam","percent":55.6},
+    {"description":"Lipa loam (deep phase)","series":"Lipa","zone":"Uplands","group":"loam","percent":21.4},
+    {"description":"Lipa loam","series":"Lipa","zone":"Uplands","group":"loam","percent":12.6},
+    {"description":"Tagaytay loam","series":"Tagaytay","zone":"Highlands","group":"loam","percent":6.4},
+    {"description":"Tagaytay sandy loam","series":"Tagaytay","zone":"Highlands","group":"sandy-loam","percent":1.2},
+    {"description":"Taal fine sandy loam","series":"Taal","zone":"Highlands","group":"sandy-loam","percent":0.5}
+  ],
+  "groups": [
+    {"group":"loam","percent":96},
+    {"group":"sandy-loam","percent":1.8}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":63.8},
+    {"zone":"Uplands","percent":34}
+  ],
+  "waterPercent": 2.3,
+  "unmappedPercent": 0
+}

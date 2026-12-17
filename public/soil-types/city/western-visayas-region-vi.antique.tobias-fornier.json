@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Alimodian sandy clay","series":"Alimodian","zone":"Highlands","group":"clay","percent":73.4},
+    {"description":"Sta. Rita clay","series":"Sta. Rita","zone":"Lowlands","group":"clay","percent":9.6},
+    {"description":"Patnongon sandy clay loam","series":"Patnongon","zone":"Lowlands","group":"clay-loam","percent":8.4},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":2}
+  ],
+  "otherSoils": {"count":2,"percent":0.4},
+  "groups": [
+    {"group":"clay","percent":83},
+    {"group":"clay-loam","percent":8.4},
+    {"group":"sand","percent":2},
+    {"group":"mountain","percent":0.3},
+    {"group":"other","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":73.8},
+    {"zone":"Lowlands","percent":20}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 6.2
+}

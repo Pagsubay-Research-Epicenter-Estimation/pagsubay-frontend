@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Lonos loam","series":"Lonos","zone":"Uplands","group":"loam","percent":73},
+    {"description":"Laylay sandy clay loam","series":"Laylay","zone":"Lowlands","group":"clay-loam","percent":15.3},
+    {"description":"Malalag–Faraon complex","series":"Malalag","zone":"Uplands","group":"other","percent":11.3}
+  ],
+  "groups": [
+    {"group":"loam","percent":73},
+    {"group":"clay-loam","percent":15.3},
+    {"group":"other","percent":11.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":84.3},
+    {"zone":"Lowlands","percent":15.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.4
+}

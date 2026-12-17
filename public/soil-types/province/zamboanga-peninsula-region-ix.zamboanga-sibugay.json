@@ -1,0 +1,28 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":30},
+    {"description":"Antipolo clay loam","series":"Antipolo","zone":"Highlands","group":"clay-loam","percent":20},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":17.7},
+    {"description":"Castilla clay","series":"Castilla","zone":"Uplands","group":"clay","percent":13.5},
+    {"description":"Faraon clay loam","series":"Faraon","zone":"Uplands","group":"clay-loam","percent":7},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":4.5},
+    {"description":"San Manuel sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":4.4},
+    {"description":"Titay sandy clay loam","series":"Titay","zone":"Highlands","group":"clay-loam","percent":0.5}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"mountain","percent":30},
+    {"group":"clay-loam","percent":27.5},
+    {"group":"loam","percent":18.1},
+    {"group":"clay","percent":13.5},
+    {"group":"wet","percent":4.5},
+    {"group":"sandy-loam","percent":4.4}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":51},
+    {"zone":"Lowlands","percent":26.5},
+    {"zone":"Uplands","percent":20.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.9
+}

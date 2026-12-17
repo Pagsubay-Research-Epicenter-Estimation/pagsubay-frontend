@@ -1,0 +1,28 @@
+{
+  "soils": [
+    {"description":"Tupi silt loam","series":"Tupi","zone":"Uplands","group":"loam","percent":23.2},
+    {"description":"Bantay clay loam","series":"Bantay","zone":"Uplands","group":"clay-loam","percent":21.6},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":18.3},
+    {"description":"Guimbalaon loam gravelly phase","series":"Guimbalaon","zone":"Uplands","group":"loam","percent":12.2},
+    {"description":"Isabela clay","series":"Isabela","zone":"Lowlands","group":"clay","percent":9.1},
+    {"description":"Butuan clay","series":"Butuan","zone":"Lowlands","group":"clay","percent":7},
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":5},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":2.4},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":0.6}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"loam","percent":38.3},
+    {"group":"clay-loam","percent":21.6},
+    {"group":"clay","percent":21.2},
+    {"group":"mountain","percent":18.3},
+    {"group":"wet","percent":0.6}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":62.5},
+    {"zone":"Lowlands","percent":19.2},
+    {"zone":"Highlands","percent":18.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

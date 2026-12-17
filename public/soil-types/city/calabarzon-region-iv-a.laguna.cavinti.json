@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":55.4},
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":44.1}
+  ],
+  "otherSoils": {"count":1,"percent":0.2},
+  "groups": [
+    {"group":"mountain","percent":55.4},
+    {"group":"clay-loam","percent":44.1},
+    {"group":"clay","percent":0.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":99.7}
+  ],
+  "waterPercent": 0.3,
+  "unmappedPercent": 0
+}

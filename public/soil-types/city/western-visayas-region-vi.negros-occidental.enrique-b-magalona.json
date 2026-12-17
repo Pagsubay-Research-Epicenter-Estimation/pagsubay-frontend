@@ -1,0 +1,28 @@
+{
+  "soils": [
+    {"description":"Silay sandy loam","series":"Silay","zone":"Lowlands","group":"sandy-loam","percent":32},
+    {"description":"Guimbalaon clay","series":"Guimbalaon","zone":"Uplands","group":"clay","percent":20.9},
+    {"description":"Silay loam","series":"Silay","zone":"Lowlands","group":"loam","percent":14},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":12.7},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":12.1},
+    {"description":"Guimbalaon loam","series":"Guimbalaon","zone":"Uplands","group":"loam","percent":3.1},
+    {"description":"Silay clay","series":"Silay","zone":"Lowlands","group":"clay","percent":2.6},
+    {"description":"Bago sandy loam","series":"Bago","zone":"Lowlands","group":"sandy-loam","percent":0.9},
+    {"description":"Bago loam","series":"Bago","zone":"Lowlands","group":"loam","percent":0.8}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"sandy-loam","percent":33},
+    {"group":"clay","percent":23.5},
+    {"group":"loam","percent":17.9},
+    {"group":"wet","percent":12.7},
+    {"group":"mountain","percent":12.1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":63.1},
+    {"zone":"Uplands","percent":24.1},
+    {"zone":"Highlands","percent":12.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.8
+}

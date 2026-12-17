@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Banga sandy loam","series":"Banga","zone":"Lowlands","group":"sandy-loam","percent":47.2},
+    {"description":"Dadiangas loamy sand","series":"Dadiangas","zone":"Lowlands","group":"sand","percent":20.7},
+    {"description":"Sinolon sandy loam","series":"Sinolon","zone":"Uplands","group":"sandy-loam","percent":16.3},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":10.1},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":5.7}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":63.5},
+    {"group":"sand","percent":20.7},
+    {"group":"clay","percent":10.1},
+    {"group":"mountain","percent":5.7}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":67.9},
+    {"zone":"Uplands","percent":26.4},
+    {"zone":"Highlands","percent":5.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

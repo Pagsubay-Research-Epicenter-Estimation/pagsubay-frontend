@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":76.3},
+    {"description":"Guimbalaon clay","series":"Guimbalaon","zone":"Uplands","group":"clay","percent":21.1},
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":1.7},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":0.5}
+  ],
+  "groups": [
+    {"group":"mountain","percent":76.3},
+    {"group":"clay","percent":22.8},
+    {"group":"loam","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":78},
+    {"zone":"Uplands","percent":21.1},
+    {"zone":"Lowlands","percent":0.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.3
+}

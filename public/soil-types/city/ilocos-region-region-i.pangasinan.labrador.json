@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Alaminos loam","series":"Alaminos","zone":"Uplands","group":"loam","percent":68.9},
+    {"description":"Alaminos soil (undifferentiated)","series":"Alaminos","zone":"Uplands","group":"other","percent":12.4},
+    {"description":"San Manuel fine sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":5.6},
+    {"description":"San Manuel silty clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":5.3},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":4.6},
+    {"description":"Pangasinan fine sand","series":"Pangasinan","zone":"Lowlands","group":"sand","percent":1.3},
+    {"description":"Legua clay loam","series":"Legua","zone":"Lowlands","group":"clay-loam","percent":0.5}
+  ],
+  "groups": [
+    {"group":"loam","percent":68.9},
+    {"group":"other","percent":12.4},
+    {"group":"clay-loam","percent":5.8},
+    {"group":"sandy-loam","percent":5.6},
+    {"group":"wet","percent":4.6},
+    {"group":"sand","percent":1.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":81.3},
+    {"zone":"Lowlands","percent":17.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.4
+}

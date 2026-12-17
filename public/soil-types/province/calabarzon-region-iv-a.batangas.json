@@ -1,0 +1,32 @@
+{
+  "soils": [
+    {"description":"Taal loam","series":"Taal","zone":"Highlands","group":"loam","percent":12.7},
+    {"description":"Guadalupe clay loam","series":"Guadalupe","zone":"Uplands","group":"clay-loam","percent":12},
+    {"description":"Ibaan loam","series":"Ibaan","zone":"Uplands","group":"loam","percent":10.2},
+    {"description":"Ibaan clay loam","series":"Ibaan","zone":"Uplands","group":"clay-loam","percent":9.6},
+    {"description":"Sibul clay","series":"Sibul","zone":"Uplands","group":"clay","percent":8.4},
+    {"description":"Ibaan loam (gravelly phase)","series":"Ibaan","zone":"Uplands","group":"loam","percent":7.9},
+    {"description":"Lipa loam","series":"Lipa","zone":"Uplands","group":"loam","percent":7.6},
+    {"description":"Magallanes clay loam","series":"Magallanes","zone":"Highlands","group":"clay-loam","percent":6.3},
+    {"description":"Magallanes sandy loam","series":"Magallanes","zone":"Highlands","group":"sandy-loam","percent":3.7},
+    {"description":"Lipa loam (deep phase)","series":"Lipa","zone":"Uplands","group":"loam","percent":3.6},
+    {"description":"Calumpang clay","series":"Calumpang","zone":"Lowlands","group":"clay","percent":1.8},
+    {"description":"Taal sandy loam","series":"Taal","zone":"Highlands","group":"sandy-loam","percent":1.7}
+  ],
+  "otherSoils": {"count":14,"percent":6.6},
+  "groups": [
+    {"group":"loam","percent":45.5},
+    {"group":"clay-loam","percent":28.8},
+    {"group":"clay","percent":10.1},
+    {"group":"sandy-loam","percent":6.5},
+    {"group":"sand","percent":0.8},
+    {"group":"mountain","percent":0.2}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":60.5},
+    {"zone":"Highlands","percent":29.7},
+    {"zone":"Lowlands","percent":1.8}
+  ],
+  "waterPercent": 7.4,
+  "unmappedPercent": 0.6
+}

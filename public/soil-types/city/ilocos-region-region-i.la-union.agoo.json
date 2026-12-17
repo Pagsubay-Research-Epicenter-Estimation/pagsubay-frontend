@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Bauang clay","series":"Bauang","zone":"Highlands","group":"clay","percent":37.1},
+    {"description":"Maligaya clay loam","series":"Maligaya","zone":"Lowlands","group":"clay-loam","percent":34.4},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":14.3},
+    {"description":"San Manuel sand","series":"San Manuel","zone":"Lowlands","group":"sand","percent":12.2},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":1.9}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":48.6},
+    {"group":"clay","percent":37.1},
+    {"group":"sand","percent":14.1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":48.5},
+    {"zone":"Highlands","percent":37.1},
+    {"zone":"Uplands","percent":14.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.2
+}

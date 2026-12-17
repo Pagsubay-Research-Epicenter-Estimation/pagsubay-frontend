@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Sapian clay","series":"Sapian","zone":"Highlands","group":"clay","percent":51.7},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":32.5},
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":8.6},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":2.1},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":0.7}
+  ],
+  "groups": [
+    {"group":"clay","percent":51.7},
+    {"group":"mountain","percent":32.5},
+    {"group":"clay-loam","percent":10.7},
+    {"group":"sand","percent":0.7}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":92.9},
+    {"zone":"Lowlands","percent":2.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 4.3
+}

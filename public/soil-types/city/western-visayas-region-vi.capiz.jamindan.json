@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":56},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":40.7},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":3.3}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":59.3},
+    {"group":"mountain","percent":40.7}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":96.7},
+    {"zone":"Lowlands","percent":3.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

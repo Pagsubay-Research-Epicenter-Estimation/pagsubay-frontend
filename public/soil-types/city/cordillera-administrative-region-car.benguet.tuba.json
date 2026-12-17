@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":55.7},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":15.5},
+    {"description":"Mirador clay loam","series":"Mirador","zone":"Highlands","group":"clay-loam","percent":15.4},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":10},
+    {"description":"Bakakeng sandy loam","series":"Bakakeng","zone":"Highlands","group":"sandy-loam","percent":1.9},
+    {"description":"Nangalisan gravelly clay loam","series":"Nangalisan","zone":"Highlands","group":"clay-loam","percent":1.5}
+  ],
+  "groups": [
+    {"group":"mountain","percent":71.2},
+    {"group":"clay-loam","percent":26.9},
+    {"group":"sandy-loam","percent":1.9}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":90},
+    {"zone":"Uplands","percent":10}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

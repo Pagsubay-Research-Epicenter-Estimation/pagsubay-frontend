@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Guimbalaon clay","series":"Guimbalaon","zone":"Uplands","group":"clay","percent":44.7},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":29},
+    {"description":"Tacloban clay","series":"Tacloban","zone":"Highlands","group":"clay","percent":15.9},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":5.5},
+    {"description":"San Manuel fine sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":1.7}
+  ],
+  "groups": [
+    {"group":"clay","percent":60.6},
+    {"group":"mountain","percent":29},
+    {"group":"loam","percent":5.5},
+    {"group":"sandy-loam","percent":1.7}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":44.8},
+    {"zone":"Uplands","percent":44.7},
+    {"zone":"Lowlands","percent":7.2}
+  ],
+  "waterPercent": 3.2,
+  "unmappedPercent": 0
+}

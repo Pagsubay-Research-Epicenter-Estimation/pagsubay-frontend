@@ -1,0 +1,27 @@
+{
+  "soils": [
+    {"description":"Sariaya sandy loam","series":"Sariaya","zone":"Uplands","group":"sandy-loam","percent":33.6},
+    {"description":"Ibaan loam","series":"Ibaan","zone":"Uplands","group":"loam","percent":19.3},
+    {"description":"Ibaan clay loam","series":"Ibaan","zone":"Uplands","group":"clay-loam","percent":15.3},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":8.6},
+    {"description":"Macolod clay loam","series":"Macolod","zone":"Highlands","group":"clay-loam","percent":7.3},
+    {"description":"San Manuel sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":7.3},
+    {"description":"Guadalupe loam","series":"Guadalupe","zone":"Uplands","group":"loam","percent":5.4},
+    {"description":"Buguey loamy sand","series":"Buguey","zone":"Lowlands","group":"sand","percent":2.4},
+    {"description":"Guadalupe clay loam","series":"Guadalupe","zone":"Uplands","group":"clay-loam","percent":0.8}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":40.9},
+    {"group":"loam","percent":24.8},
+    {"group":"clay-loam","percent":23.4},
+    {"group":"mountain","percent":8.6},
+    {"group":"sand","percent":2.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":74.4},
+    {"zone":"Highlands","percent":15.9},
+    {"zone":"Lowlands","percent":9.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Rock land","series":"Rock land","zone":"Uplands","group":"mountain","percent":25.3},
+    {"description":"Sta. Rita clay loam","series":"Sta. Rita","zone":"Lowlands","group":"clay-loam","percent":21.4},
+    {"description":"Bago sandy clay loam","series":"Bago","zone":"Lowlands","group":"clay-loam","percent":20.3},
+    {"description":"Isabela clay","series":"Isabela","zone":"Lowlands","group":"clay","percent":12.5},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":8.3},
+    {"description":"San Manuel sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":6.7},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":2}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"clay-loam","percent":50},
+    {"group":"mountain","percent":25.3},
+    {"group":"clay","percent":12.5},
+    {"group":"sandy-loam","percent":6.7},
+    {"group":"loam","percent":2}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":71.1},
+    {"zone":"Uplands","percent":25.4}
+  ],
+  "waterPercent": 3.5,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Langa clay loam","series":"Langa","zone":"Uplands","group":"clay-loam","percent":89.6},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":10.4}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"clay-loam","percent":89.6},
+    {"group":"mountain","percent":10.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":89.6},
+    {"zone":"Highlands","percent":10.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,30 @@
+{
+  "soils": [
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":50.3},
+    {"description":"Banto clay loam","series":"Banto","zone":"Uplands","group":"clay-loam","percent":12.1},
+    {"description":"La Castellana clay loam","series":"La Castellana","zone":"Uplands","group":"clay-loam","percent":9.7},
+    {"description":"Tarug–Faraon complex","series":"Tarug","zone":"Highlands","group":"other","percent":7.7},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":5.7},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":4.1},
+    {"description":"Timbo clay loam","series":"Timbo","zone":"Uplands","group":"clay-loam","percent":3.7},
+    {"description":"Cabahuan clay","series":"Cabahuan","zone":"Lowlands","group":"clay","percent":1.4},
+    {"description":"Matuya-tuya clay loam","series":"Matuya-tuya","zone":"Lowlands","group":"clay-loam","percent":1.4},
+    {"description":"Dolores clay loam","series":"Dolores","zone":"Highlands","group":"clay-loam","percent":0.7}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"wet","percent":50.3},
+    {"group":"clay-loam","percent":27.6},
+    {"group":"other","percent":7.7},
+    {"group":"clay","percent":7.1},
+    {"group":"mountain","percent":4.1},
+    {"group":"sand","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":53.5},
+    {"zone":"Uplands","percent":31.1},
+    {"zone":"Highlands","percent":12.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 2.9
+}

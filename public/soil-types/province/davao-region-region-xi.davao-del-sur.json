@@ -1,0 +1,31 @@
+{
+  "soils": [
+    {"description":"Malalag loam","series":"Malalag","zone":"Uplands","group":"loam","percent":29.9},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":22},
+    {"description":"Tugbok clay","series":"Tugbok","zone":"Uplands","group":"clay","percent":14.3},
+    {"description":"Madunga clay loam","series":"Madunga","zone":"Uplands","group":"clay-loam","percent":10.2},
+    {"description":"Camasan sandy clay loam","series":"Camansa","zone":"Highlands","group":"clay-loam","percent":6.3},
+    {"description":"Miral clay loam","series":"Miral","zone":"Uplands","group":"clay-loam","percent":5.8},
+    {"description":"San Manuel silty clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":3},
+    {"description":"Matina clay loam","series":"Matina","zone":"Lowlands","group":"clay-loam","percent":2.2},
+    {"description":"Kidapawan clay loam","series":"Kidapawan","zone":"Uplands","group":"clay-loam","percent":1.6},
+    {"description":"Cabangan clay loam","series":"Cabangan","zone":"Lowlands","group":"clay-loam","percent":1.5},
+    {"description":"Matina clay","series":"Matina","zone":"Lowlands","group":"clay","percent":1.2},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":0.8}
+  ],
+  "otherSoils": {"count":3,"percent":0.7},
+  "groups": [
+    {"group":"clay-loam","percent":31.1},
+    {"group":"loam","percent":29.9},
+    {"group":"mountain","percent":22},
+    {"group":"clay","percent":16.3},
+    {"group":"wet","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":63.1},
+    {"zone":"Highlands","percent":28.3},
+    {"zone":"Lowlands","percent":8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.6
+}

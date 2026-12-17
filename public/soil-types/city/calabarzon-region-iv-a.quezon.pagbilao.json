@@ -1,0 +1,26 @@
+{
+  "soils": [
+    {"description":"Bolinao clay loam","series":"Bolinao","zone":"Uplands","group":"clay-loam","percent":28.6},
+    {"description":"Macolod clay loam","series":"Macolod","zone":"Highlands","group":"clay-loam","percent":22.7},
+    {"description":"Bantay clay loam","series":"Bantay","zone":"Uplands","group":"clay-loam","percent":19.7},
+    {"description":"Quingua sandy clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":7.8},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":7.7},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":4.5},
+    {"description":"Guadalupe clay loam","series":"Guadalupe","zone":"Uplands","group":"clay-loam","percent":2.8},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":0.6}
+  ],
+  "otherSoils": {"count":2,"percent":0.5},
+  "groups": [
+    {"group":"clay-loam","percent":81.8},
+    {"group":"clay","percent":7.7},
+    {"group":"wet","percent":4.5},
+    {"group":"sand","percent":0.9}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":58.9},
+    {"zone":"Highlands","percent":22.7},
+    {"zone":"Lowlands","percent":13.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 5.1
+}

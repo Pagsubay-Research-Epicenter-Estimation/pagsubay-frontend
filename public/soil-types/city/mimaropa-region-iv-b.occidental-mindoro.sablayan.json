@@ -1,0 +1,30 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":77.4},
+    {"description":"Banto clay loam","series":"Banto","zone":"Uplands","group":"clay-loam","percent":7.9},
+    {"description":"Maranlig sandy clay loam gravelly phase","series":"Maranlig","zone":"Highlands","group":"clay-loam","percent":4.6},
+    {"description":"Umingan loam","series":"Umingan","zone":"Lowlands","group":"loam","percent":2.5},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":2.1},
+    {"description":"San Manuel sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":1.5},
+    {"description":"Quingua loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":1.1},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":0.8},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":0.7},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":0.6},
+    {"description":"Riverwash","series":"Riverwash","zone":"Lowlands","group":"sand","percent":0.5}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"mountain","percent":77.4},
+    {"group":"clay-loam","percent":14.5},
+    {"group":"loam","percent":4.9},
+    {"group":"sandy-loam","percent":1.5},
+    {"group":"sand","percent":1.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":82},
+    {"zone":"Lowlands","percent":9.7},
+    {"zone":"Uplands","percent":7.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.3
+}

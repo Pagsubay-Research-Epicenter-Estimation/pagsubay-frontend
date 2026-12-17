@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Kabacan clay loam","series":"Kabacan","zone":"Lowlands","group":"clay-loam","percent":9.2},
+    {"description":"Kabacan clay","series":"Kabacan","zone":"Lowlands","group":"clay","percent":0.7}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":9.2},
+    {"group":"clay","percent":0.7}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":9.9}
+  ],
+  "waterPercent": 90.1,
+  "unmappedPercent": 0
+}

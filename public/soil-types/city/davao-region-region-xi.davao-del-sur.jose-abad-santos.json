@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Malalag loam","series":"Malalag","zone":"Uplands","group":"loam","percent":99.7}
+  ],
+  "groups": [
+    {"group":"loam","percent":99.7}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":99.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.3
+}

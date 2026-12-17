@@ -1,0 +1,33 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":27.4},
+    {"description":"Guimbalaon clay loam","series":"Guimbalaon","zone":"Uplands","group":"clay-loam","percent":16.2},
+    {"description":"Adtuyon clay loam","series":"Adtuyon","zone":"Uplands","group":"clay-loam","percent":14.8},
+    {"description":"Adtuyon clay","series":"Adtuyon","zone":"Uplands","group":"clay","percent":12.2},
+    {"description":"Castilla clay loam","series":"Castilla","zone":"Uplands","group":"clay-loam","percent":8.4},
+    {"description":"Camiguin clay","series":"Camiguin","zone":"Highlands","group":"clay","percent":5},
+    {"description":"Jasaan clay loam","series":"Jasaan","zone":"Uplands","group":"clay-loam","percent":3.4},
+    {"description":"Adtuyon loam","series":"Adtuyon","zone":"Uplands","group":"loam","percent":3.3},
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":2.3},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":1.1},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":0.9},
+    {"description":"Baliangao clay loam","series":"Baliangao","zone":"Uplands","group":"clay-loam","percent":0.8}
+  ],
+  "otherSoils": {"count":10,"percent":3.1},
+  "groups": [
+    {"group":"clay-loam","percent":45.7},
+    {"group":"mountain","percent":27.4},
+    {"group":"clay","percent":19.4},
+    {"group":"loam","percent":5.1},
+    {"group":"wet","percent":0.9},
+    {"group":"sandy-loam","percent":0.2},
+    {"group":"sand","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":60.2},
+    {"zone":"Highlands","percent":32.4},
+    {"zone":"Lowlands","percent":6.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.1
+}

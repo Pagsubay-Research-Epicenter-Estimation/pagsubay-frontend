@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Libertad clay","series":"Libertad","zone":"Highlands","group":"clay","percent":41.8},
+    {"description":"La Castellana clay loam","series":"La Castellana","zone":"Uplands","group":"clay-loam","percent":36.8},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":8.8},
+    {"description":"Bugko sandy loam","series":"Bugko","zone":"Lowlands","group":"sandy-loam","percent":1.6}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"clay","percent":50.6},
+    {"group":"clay-loam","percent":36.8},
+    {"group":"sandy-loam","percent":1.6},
+    {"group":"loam","percent":0.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":45.7},
+    {"zone":"Highlands","percent":41.8},
+    {"zone":"Lowlands","percent":2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 10.6
+}

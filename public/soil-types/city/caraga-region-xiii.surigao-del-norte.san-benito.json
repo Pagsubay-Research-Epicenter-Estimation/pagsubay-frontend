@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Bolinao clay (steep phase)","series":"Bolinao","zone":"Uplands","group":"clay","percent":52.4},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":31},
+    {"description":"Jamoyaon clay loam","series":"Jamoyaon","zone":"Highlands","group":"clay-loam","percent":8.5}
+  ],
+  "groups": [
+    {"group":"clay","percent":83.4},
+    {"group":"clay-loam","percent":8.5}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":83.4},
+    {"zone":"Highlands","percent":8.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 8.1
+}

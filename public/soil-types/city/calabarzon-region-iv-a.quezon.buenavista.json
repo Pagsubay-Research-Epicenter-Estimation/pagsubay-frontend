@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":93.4},
+    {"description":"Polillo sandy clay loam","series":"Polillo","zone":"Lowlands","group":"clay-loam","percent":4.9},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1.3}
+  ],
+  "groups": [
+    {"group":"clay","percent":93.4},
+    {"group":"clay-loam","percent":4.9},
+    {"group":"wet","percent":1.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":93.4},
+    {"zone":"Lowlands","percent":6.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.4
+}

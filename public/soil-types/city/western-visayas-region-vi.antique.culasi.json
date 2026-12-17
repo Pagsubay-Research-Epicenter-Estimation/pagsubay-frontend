@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":37.4},
+    {"description":"Alimodian sandy clay","series":"Alimodian","zone":"Highlands","group":"clay","percent":34.3},
+    {"description":"Umingan clay loam","series":"Umingan","zone":"Lowlands","group":"clay-loam","percent":15.1},
+    {"description":"Umingan sandy loam","series":"Umingan","zone":"Lowlands","group":"sandy-loam","percent":4},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":3}
+  ],
+  "groups": [
+    {"group":"mountain","percent":37.4},
+    {"group":"clay","percent":34.3},
+    {"group":"clay-loam","percent":15.1},
+    {"group":"sandy-loam","percent":4},
+    {"group":"sand","percent":3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":71.7},
+    {"zone":"Lowlands","percent":22.1}
+  ],
+  "waterPercent": 1.9,
+  "unmappedPercent": 4.3
+}

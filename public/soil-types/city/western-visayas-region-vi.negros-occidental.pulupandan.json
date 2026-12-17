@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Silay sandy loam","series":"Silay","zone":"Lowlands","group":"sandy-loam","percent":31.3},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":31.1},
+    {"description":"Obando sand","series":"Obando","zone":"Lowlands","group":"sand","percent":17.4},
+    {"description":"Silay clay","series":"Silay","zone":"Lowlands","group":"clay","percent":14.2}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":31.3},
+    {"group":"wet","percent":31.1},
+    {"group":"sand","percent":17.4},
+    {"group":"clay","percent":14.2}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":93.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 6.1
+}

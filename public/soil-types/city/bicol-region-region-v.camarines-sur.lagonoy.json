@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Antipolo–Alimodian–Luisiana complex","series":"Antipolo","zone":"Highlands","group":"other","percent":47.3},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":43.5},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":4.4},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":2.4},
+    {"description":"Macolod sandy loam","series":"Macolod","zone":"Highlands","group":"sandy-loam","percent":0.8}
+  ],
+  "groups": [
+    {"group":"other","percent":47.3},
+    {"group":"mountain","percent":43.5},
+    {"group":"clay-loam","percent":4.4},
+    {"group":"loam","percent":2.4},
+    {"group":"sandy-loam","percent":0.8}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":91.6},
+    {"zone":"Uplands","percent":4.4},
+    {"zone":"Lowlands","percent":2.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.6
+}

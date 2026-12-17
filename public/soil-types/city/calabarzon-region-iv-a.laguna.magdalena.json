@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Lipa loam","series":"Lipa","zone":"Uplands","group":"loam","percent":82.8},
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":17.2}
+  ],
+  "groups": [
+    {"group":"loam","percent":82.8},
+    {"group":"clay-loam","percent":17.2}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":82.8},
+    {"zone":"Highlands","percent":17.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

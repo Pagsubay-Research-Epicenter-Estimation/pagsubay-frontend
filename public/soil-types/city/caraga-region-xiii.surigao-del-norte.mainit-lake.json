@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"San Manuel sandy clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":12.2},
+    {"description":"Sison clay loam","series":"Sison","zone":"Highlands","group":"clay-loam","percent":1.8},
+    {"description":"Bolinao silt loam","series":"Bolinao","zone":"Uplands","group":"loam","percent":0.6}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":14},
+    {"group":"loam","percent":0.6}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":12.2},
+    {"zone":"Highlands","percent":1.8},
+    {"zone":"Uplands","percent":0.6}
+  ],
+  "waterPercent": 85.4,
+  "unmappedPercent": 0
+}

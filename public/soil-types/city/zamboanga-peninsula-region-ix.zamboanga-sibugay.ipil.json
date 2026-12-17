@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Castilla clay","series":"Castilla","zone":"Uplands","group":"clay","percent":50.4},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":38.7},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":10.7}
+  ],
+  "groups": [
+    {"group":"clay","percent":50.4},
+    {"group":"mountain","percent":38.7},
+    {"group":"wet","percent":10.7}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":50.4},
+    {"zone":"Highlands","percent":38.7},
+    {"zone":"Lowlands","percent":10.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.2
+}

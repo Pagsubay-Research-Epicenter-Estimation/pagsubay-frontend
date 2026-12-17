@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":92},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":4.6},
+    {"description":"Bolog clay","series":"Bolog","zone":"Uplands","group":"clay","percent":1.8},
+    {"description":"Langa clay loam","series":"Langa","zone":"Uplands","group":"clay-loam","percent":1.4}
+  ],
+  "otherSoils": {"count":2,"percent":0.2},
+  "groups": [
+    {"group":"mountain","percent":92.1},
+    {"group":"clay-loam","percent":6.1},
+    {"group":"clay","percent":1.8},
+    {"group":"loam","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":92.1},
+    {"zone":"Uplands","percent":7.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

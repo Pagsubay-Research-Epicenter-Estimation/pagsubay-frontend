@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":77.4},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":9}
+  ],
+  "groups": [
+    {"group":"clay","percent":77.4},
+    {"group":"sand","percent":9}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":77.4},
+    {"zone":"Lowlands","percent":9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 13.6
+}

@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Sta. Rita clay loam","series":"Sta. Rita","zone":"Lowlands","group":"clay-loam","percent":74.3},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":17},
+    {"description":"Sta. Rita clay","series":"Sta. Rita","zone":"Lowlands","group":"clay","percent":5.6},
+    {"description":"Barotac clay loam","series":"Barotac","zone":"Highlands","group":"clay-loam","percent":0.7}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"clay-loam","percent":75},
+    {"group":"wet","percent":17},
+    {"group":"clay","percent":5.6},
+    {"group":"sand","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":97.2},
+    {"zone":"Highlands","percent":0.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 2.1
+}

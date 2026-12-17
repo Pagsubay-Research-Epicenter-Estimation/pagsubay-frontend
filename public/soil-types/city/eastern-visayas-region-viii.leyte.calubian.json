@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Lugo clay","series":"Lugo","zone":"Uplands","group":"clay","percent":87.6},
+    {"description":"Medellin clay","series":"Medellin","zone":"Uplands","group":"clay","percent":4.4},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":1.4}
+  ],
+  "groups": [
+    {"group":"clay","percent":92},
+    {"group":"sand","percent":1.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":92},
+    {"zone":"Lowlands","percent":1.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 6.6
+}

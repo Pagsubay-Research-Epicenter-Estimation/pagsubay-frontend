@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":66.7},
+    {"description":"Bolinao silt loam","series":"Bolinao","zone":"Uplands","group":"loam","percent":33.1}
+  ],
+  "groups": [
+    {"group":"mountain","percent":66.7},
+    {"group":"loam","percent":33.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":66.7},
+    {"zone":"Uplands","percent":33.1}
+  ],
+  "waterPercent": 0.2,
+  "unmappedPercent": 0
+}

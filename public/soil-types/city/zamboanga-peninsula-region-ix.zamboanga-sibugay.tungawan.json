@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":49.5},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":43.1},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":5.2}
+  ],
+  "groups": [
+    {"group":"loam","percent":49.5},
+    {"group":"mountain","percent":43.1},
+    {"group":"wet","percent":5.2}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":54.7},
+    {"zone":"Highlands","percent":43.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 2.2
+}

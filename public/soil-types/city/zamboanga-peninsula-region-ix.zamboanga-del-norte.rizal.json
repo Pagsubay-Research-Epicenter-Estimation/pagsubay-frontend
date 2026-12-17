@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Castilla clay loam","series":"Castilla","zone":"Uplands","group":"clay-loam","percent":81.9},
+    {"description":"Castilla clay","series":"Castilla","zone":"Uplands","group":"clay","percent":14.9}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":81.9},
+    {"group":"clay","percent":14.9}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":96.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.2
+}

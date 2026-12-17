@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Prensa silty clay loam","series":"Prensa","zone":"Lowlands","group":"clay-loam","percent":78.6},
+    {"description":"Bigaa clay loam","series":"Bigaa","zone":"Lowlands","group":"clay-loam","percent":19.6},
+    {"description":"Prensa clay loam","series":"Prensa","zone":"Lowlands","group":"clay-loam","percent":1.8}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":100}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

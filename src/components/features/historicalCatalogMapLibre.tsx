@@ -11,11 +11,13 @@ import {
   type PointLike,
 } from "maplibre-gl";
 import type { FeatureCollection, GeoJsonProperties } from "geojson";
-import { MapPin, LocateFixed, Layers } from "lucide-react";
+import { MapPin, LocateFixed } from "lucide-react";
 import { toast } from "sonner";
 import { RadiusDropdown } from "@/components/features/radiusdropdown";
 import { LocationSearch } from "@/components/features/locationSearch";
 import { MapControlField } from "@/components/features/mapControlField";
+import { MapLayersControl } from "@/components/features/mapLayersControl";
+import { MapLegend } from "@/components/features/mapLegend";
 import IntensityReportPanel from "@/components/features/intensityReportPanel";
 import PlaceInfoPanel from "@/components/features/placeInfoPanel";
 import {
@@ -33,6 +35,18 @@ import {
   addActiveFaultLayers,
   describeFault,
 } from "@/lib/maps/active-faults";
+import {
+  DEFAULT_VISIBLE_LAYERS,
+  showMapLayers,
+  toggleMapLayer,
+  visibleAreaLayer,
+  type MapLayerId,
+} from "@/lib/maps/map-layers";
+import {
+  describePopulationArea,
+  POPULATION_FILL_LAYER,
+} from "@/lib/maps/population-density";
+import { describeSoilArea, SOIL_TYPES_FILL_LAYER } from "@/lib/maps/soil-types";
 import { formatLocationLabel } from "@/lib/maps/location-search";
 import type {
   EpicenterReport,
@@ -43,6 +57,9 @@ const EMPTY: FeatureCollection = { type: "FeatureCollection", features: [] };
 
 /** The searched place's highlight, which opens its details when clicked. */
 const BOUNDARY_FILL_LAYER = "boundary-fill";
+
+/** The population and soil maps, whose areas show a popup when clicked. */
+const AREA_FILL_LAYERS = [POPULATION_FILL_LAYER, SOIL_TYPES_FILL_LAYER];
 
 const INITIAL_RADIUS_METERS = metersFromRadius(
   DEFAULT_HISTORICAL_CATALOG_RADIUS.value,
@@ -95,6 +112,17 @@ function addAreaLayers(map: MapLibreMap, beforeLayerId?: string) {
     },
     beforeLayerId,
   );
+  // A white edge for the outline, shown over the population and soil colours.
+  map.addLayer(
+    {
+      id: "boundary-casing",
+      type: "line",
+      source: "boundary",
+      layout: { visibility: "none" },
+      paint: { "line-color": "#ffffff", "line-width": 5 },
+    },
+    beforeLayerId,
+  );
   map.addLayer(
     {
       id: "boundary-outline",
@@ -113,15 +141,37 @@ function addAreaLayers(map: MapLibreMap, beforeLayerId?: string) {
     },
     beforeLayerId,
   );
+  // Dashed, which only shows over the population and soil colours: there the
+  // circle is drawn as this outline alone, so as not to darken them.
   map.addLayer(
     {
       id: "radius-outline",
       type: "line",
       source: "radius",
-      paint: { "line-color": "#0f172a", "line-opacity": 0.08, "line-width": 1 },
+      paint: {
+        "line-color": "#0f172a",
+        "line-opacity": 0.08,
+        "line-width": 1,
+        "line-dasharray": [3, 2],
+      },
     },
     beforeLayerId,
   );
+}
+
+/**
+ * Restyles the searched place and the radius circle for the map under them.
+ * Their tints would change the population and soil colours they cover,
+ * making a place look denser or another soil, so over those the place is
+ * drawn as a dark outline with a white edge, and the circle as a dashed line.
+ */
+function styleAreaLayers(map: MapLibreMap, overColouredAreas: boolean) {
+  map.setPaintProperty(BOUNDARY_FILL_LAYER, "fill-opacity", overColouredAreas ? 0 : 0.2);
+  map.setLayoutProperty("boundary-casing", "visibility", overColouredAreas ? "visible" : "none");
+  map.setPaintProperty("boundary-outline", "line-color", overColouredAreas ? "#1e293b" : "#0284c7");
+  map.setPaintProperty("radius-fill", "fill-opacity", overColouredAreas ? 0 : 0.18);
+  map.setPaintProperty("radius-outline", "line-opacity", overColouredAreas ? 0.9 : 0.08);
+  map.setPaintProperty("radius-outline", "line-width", overColouredAreas ? 1.5 : 1);
 }
 
 function drawRadiusCircle(
@@ -151,22 +201,27 @@ function fitPadding(map: MapLibreMap, controls: HTMLElement | null) {
   return fits ? room : 20;
 }
 
-/** What the popup says about a clicked fault: its name and how it moves. */
-function createFaultPopupContent(properties: GeoJsonProperties) {
-  const { name, movement } = describeFault(properties);
+/** A popup's text: a clicked fault's name, say, then a line on how it moves. */
+function createPopupContent({ title, details }: { title: string; details: string[] }) {
   const content = document.createElement("div");
-  const title = document.createElement("p");
-  title.className = "text-sm font-semibold text-pagsubay-slate-900";
-  title.textContent = name;
-  content.append(title);
+  const heading = document.createElement("p");
+  heading.className = "text-sm font-semibold text-pagsubay-slate-900";
+  heading.textContent = title;
+  content.append(heading);
 
-  if (movement) {
+  for (const line of details) {
     const detail = document.createElement("p");
     detail.className = "text-xs text-pagsubay-slate-600";
-    detail.textContent = `Movement: ${movement}`;
+    detail.textContent = line;
     content.append(detail);
   }
   return content;
+}
+
+/** What the popup says about a clicked fault: its name and how it moves. */
+function describeFaultForPopup(properties: GeoJsonProperties) {
+  const { name, movement } = describeFault(properties);
+  return { title: name, details: movement ? [`Movement: ${movement}`] : [] };
 }
 
 type HistoricalCatalogMapLibreProps = {
@@ -196,6 +251,11 @@ export default function HistoricalCatalogMapLibre({
   const [selectedReportId, setSelectedReportId] = useState<string | null>(null);
   /** Whether the searched place's PSA details are shown, after a click on it. */
   const [isPlaceInfoOpen, setIsPlaceInfoOpen] = useState(false);
+  /** The layers picked with the Layers button. */
+  const [visibleLayers, setVisibleLayers] = useState<MapLayerId[]>(
+    DEFAULT_VISIBLE_LAYERS,
+  );
+  const areaLayer = visibleAreaLayer(visibleLayers);
   const { boundary, status: boundaryStatus } =
     useLocationBoundary(selectedLocation);
 
@@ -283,30 +343,32 @@ export default function HistoricalCatalogMapLibre({
       return layers.length > 0 ? map.queryRenderedFeatures(point, { layers }) : [];
     };
 
-    // A pointer over what a click opens: a fault's name, or the searched
-    // place's details. One check for both, so leaving a fault that lies
-    // inside the place keeps the pointer.
+    // A pointer over what a click opens: a fault's name, a town's or soil's
+    // popup, or the searched place's details. One check for all, so leaving
+    // a fault that lies inside the place keeps the pointer. Layers hidden
+    // with the Layers button are left out by MapLibre.
     map.on("mousemove", (event) => {
       const clickable = clickableFeaturesAt(event.point, [
         ACTIVE_FAULTS_CLICK_LAYER,
         BOUNDARY_FILL_LAYER,
+        ...AREA_FILL_LAYERS,
       ]);
       map.getCanvas().style.cursor = clickable.length > 0 ? "pointer" : "";
     });
 
     // Closed by the click handler below, not by MapLibre: MapLibre would also
     // close it on the click meant to move it to another fault.
-    const faultPopup = new Popup({
+    const popup = new Popup({
       closeButton: false,
       closeOnClick: false,
       offset: 8,
       maxWidth: "280px",
     });
 
-    // Clicking a fault shows its name. Clicking the searched place, drawn as
-    // the highlight, closes that and shows the place's details instead of
-    // the report. Clicking anywhere else closes all three. Clicks on pins
-    // reach the map too, and are left to the pins.
+    // Clicking a fault shows its name. Clicking elsewhere closes the report,
+    // and shows what the population or soil map has there, if one is shown;
+    // clicking the searched place, drawn as the highlight, also opens its
+    // details. Clicks on pins reach the map too, and are left to the pins.
     map.on("click", (event) => {
       const target = event.originalEvent.target;
       if (target instanceof Element && target.closest(".maplibregl-marker")) {
@@ -317,29 +379,54 @@ export default function HistoricalCatalogMapLibre({
         ACTIVE_FAULTS_CLICK_LAYER,
       ]);
       if (fault) {
-        faultPopup
+        popup
           .setLngLat(event.lngLat)
-          .setDOMContent(createFaultPopupContent(fault.properties))
+          .setDOMContent(createPopupContent(describeFaultForPopup(fault.properties)))
           .addTo(map);
         return;
       }
 
-      faultPopup.remove();
       setSelectedReportId(null);
       setIsPlaceInfoOpen(
         clickableFeaturesAt(event.point, [BOUNDARY_FILL_LAYER]).length > 0,
       );
+
+      const [area] = clickableFeaturesAt(event.point, AREA_FILL_LAYERS);
+      if (!area) {
+        popup.remove();
+        return;
+      }
+      const describeArea =
+        area.layer.id === SOIL_TYPES_FILL_LAYER
+          ? describeSoilArea
+          : describePopulationArea;
+      popup
+        .setLngLat(event.lngLat)
+        .setDOMContent(createPopupContent(describeArea(area.properties)))
+        .addTo(map);
     });
 
     return () => {
       cancelAnimationFrame(radiusAnimationRef.current);
-      faultPopup.remove();
+      popup.remove();
       markers.forEach((marker) => marker.remove());
       map.remove();
       mapRef.current = null;
       setLoadedMap(null);
     };
   }, []);
+
+  // The layers picked, the population and soil maps beneath the searched
+  // place, the radius circle and the faults.
+  useEffect(() => {
+    if (!loadedMap) return;
+    showMapLayers(loadedMap, visibleLayers, BOUNDARY_FILL_LAYER);
+  }, [loadedMap, visibleLayers]);
+
+  useEffect(() => {
+    if (!loadedMap) return;
+    styleAreaLayers(loadedMap, areaLayer !== null);
+  }, [loadedMap, areaLayer]);
 
   useEffect(() => {
     if (!loadedMap) return;
@@ -490,13 +577,20 @@ export default function HistoricalCatalogMapLibre({
           <MapPin className="size-5" />
         </button>
 
-        <button
-          type="button"
-          className="absolute bottom-5 left-5 z-10 inline-flex size-10 items-center justify-center rounded-md bg-pagsubay-sky-600 text-white shadow-md"
-          aria-label="Map layers"
-        >
-          <Layers className="size-5" />
-        </button>
+        <MapLayersControl
+          className="absolute bottom-5 left-5 z-10"
+          visibleLayers={visibleLayers}
+          onToggleLayer={(id) =>
+            setVisibleLayers((visible) => toggleMapLayer(visible, id))
+          }
+        />
+
+        {/* Bottom right, clear of the map's credits, so that it stays in view
+            beside the Layers popup while layers are picked. */}
+        <MapLegend
+          className="absolute bottom-12 right-2.5 z-10"
+          visibleLayers={visibleLayers}
+        />
       </div>
 
       {selectedReport ? (
@@ -511,6 +605,7 @@ export default function HistoricalCatalogMapLibre({
         <PlaceInfoPanel
           location={selectedLocation}
           onClose={() => setIsPlaceInfoOpen(false)}
+          initialTab={areaLayer === "soil-types" ? "soil-types" : "population"}
         />
       ) : null}
     </section>

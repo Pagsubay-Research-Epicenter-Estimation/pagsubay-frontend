@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":46.9},
+    {"description":"Adtuyon loam","series":"Adtuyon","zone":"Uplands","group":"loam","percent":31},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":22.1}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":46.9},
+    {"group":"loam","percent":31},
+    {"group":"mountain","percent":22.1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":46.9},
+    {"zone":"Uplands","percent":31},
+    {"zone":"Highlands","percent":22.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

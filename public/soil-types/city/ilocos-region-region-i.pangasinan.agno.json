@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Bani clay","series":"Bani","zone":"Uplands","group":"clay","percent":85.3},
+    {"description":"Alaminos loam","series":"Alaminos","zone":"Uplands","group":"loam","percent":14.3}
+  ],
+  "groups": [
+    {"group":"clay","percent":85.3},
+    {"group":"loam","percent":14.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":99.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.4
+}

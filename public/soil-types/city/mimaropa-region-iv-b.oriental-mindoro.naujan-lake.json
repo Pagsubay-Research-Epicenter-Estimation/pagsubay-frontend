@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":11.3},
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":3.8}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"loam","percent":11.3},
+    {"group":"clay-loam","percent":3.9}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":11.3},
+    {"zone":"Highlands","percent":3.8}
+  ],
+  "waterPercent": 84.9,
+  "unmappedPercent": 0
+}

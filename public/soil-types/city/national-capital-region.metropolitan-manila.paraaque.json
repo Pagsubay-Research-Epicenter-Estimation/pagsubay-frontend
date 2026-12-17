@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Guadalupe clay adobe","series":"Guadalupe","zone":"Uplands","group":"clay","percent":57.4},
+    {"description":"Guadalupe clay","series":"Guadalupe","zone":"Uplands","group":"clay","percent":18.8},
+    {"description":"Obando fine sandy loam","series":"Obando","zone":"Lowlands","group":"sandy-loam","percent":11},
+    {"description":"Filled up soil","series":"Filled up soil","zone":"Lowlands","group":"other","percent":2.1}
+  ],
+  "groups": [
+    {"group":"clay","percent":76.1},
+    {"group":"sandy-loam","percent":11},
+    {"group":"other","percent":2.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":76.1},
+    {"zone":"Lowlands","percent":13.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 10.7
+}

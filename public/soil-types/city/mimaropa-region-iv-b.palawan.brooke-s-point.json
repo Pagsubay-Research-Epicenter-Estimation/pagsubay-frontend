@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":65.3},
+    {"description":"Brooke's clay","series":"Brookes","zone":"Lowlands","group":"clay","percent":19.2},
+    {"description":"Brooke's clay loam","series":"Brookes","zone":"Lowlands","group":"clay-loam","percent":13.9},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":1.3}
+  ],
+  "otherSoils": {"count":1,"percent":0.2},
+  "groups": [
+    {"group":"mountain","percent":65.3},
+    {"group":"clay","percent":19.2},
+    {"group":"clay-loam","percent":14.2},
+    {"group":"sand","percent":1.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":65.3},
+    {"zone":"Lowlands","percent":34.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

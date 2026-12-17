@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Cataingan clay","series":"Cataingan","zone":"Uplands","group":"clay","percent":86.3},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":7.8},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":2}
+  ],
+  "groups": [
+    {"group":"clay","percent":86.3},
+    {"group":"wet","percent":7.8},
+    {"group":"sand","percent":2}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":86.3},
+    {"zone":"Lowlands","percent":9.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.9
+}

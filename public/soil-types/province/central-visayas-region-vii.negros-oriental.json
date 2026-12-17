@@ -1,0 +1,34 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":54.3},
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":17.8},
+    {"description":"Tupi silt loam","series":"Tupi","zone":"Uplands","group":"loam","percent":5.5},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":5.4},
+    {"description":"La Castellana clay loam, steep phase","series":"La Castellana","zone":"Uplands","group":"clay-loam","percent":2.8},
+    {"description":"Zamboanguita clay loam","series":"Zamboanguita","zone":"Uplands","group":"clay-loam","percent":2.6},
+    {"description":"Taal sandy loam","series":"Taal","zone":"Highlands","group":"sandy-loam","percent":2},
+    {"description":"Isabela clay","series":"Isabela","zone":"Lowlands","group":"clay","percent":1.7},
+    {"description":"Calumpang clay","series":"Calumpang","zone":"Lowlands","group":"clay","percent":1.1},
+    {"description":"Butuan clay","series":"Butuan","zone":"Lowlands","group":"clay","percent":1.1},
+    {"description":"La Castellana clay loam","series":"La Castellana","zone":"Uplands","group":"clay-loam","percent":0.8},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":0.8}
+  ],
+  "otherSoils": {"count":16,"percent":3.7},
+  "groups": [
+    {"group":"mountain","percent":54.3},
+    {"group":"clay","percent":27.5},
+    {"group":"loam","percent":7},
+    {"group":"clay-loam","percent":6.3},
+    {"group":"sandy-loam","percent":3.4},
+    {"group":"other","percent":0.7},
+    {"group":"wet","percent":0.3},
+    {"group":"sand","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":56.3},
+    {"zone":"Uplands","percent":36.6},
+    {"zone":"Lowlands","percent":6.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.4
+}

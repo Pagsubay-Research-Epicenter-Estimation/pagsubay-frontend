@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Taal loam","series":"Taal","zone":"Highlands","group":"loam","percent":3.6},
+    {"description":"Taal Volcano sand","series":"Taal","zone":"Highlands","group":"sand","percent":2.3}
+  ],
+  "otherSoils": {"count":2,"percent":0.6},
+  "groups": [
+    {"group":"loam","percent":4.2},
+    {"group":"sand","percent":2.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":5.9},
+    {"zone":"Uplands","percent":0.6}
+  ],
+  "waterPercent": 93.5,
+  "unmappedPercent": 0
+}

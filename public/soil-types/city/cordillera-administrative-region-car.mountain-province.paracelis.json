@@ -1,0 +1,30 @@
+{
+  "soils": [
+    {"description":"Bantay silty clay loam","series":"Bantay","zone":"Uplands","group":"clay-loam","percent":30.1},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":26.8},
+    {"description":"Songsong clay loam","series":"Songsong","zone":"Highlands","group":"clay-loam","percent":14.2},
+    {"description":"San Juan clay","series":"San Juan","zone":"Uplands","group":"clay","percent":12.7},
+    {"description":"Alimodian sandy clay","series":"Alimodian","zone":"Highlands","group":"clay","percent":4.6},
+    {"description":"Sta. Maria clay","series":"Sta. Maria","zone":"Uplands","group":"clay","percent":3.4},
+    {"description":"Palitod silt loam","series":"Palitod","zone":"Highlands","group":"loam","percent":2.7},
+    {"description":"Quingua silty clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":2.3},
+    {"description":"Alimodian sandy loam","series":"Alimodian","zone":"Highlands","group":"sandy-loam","percent":1.8},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":0.9},
+    {"description":"Nambaran clay loam","series":"Nambaran","zone":"Highlands","group":"clay-loam","percent":0.5}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"clay-loam","percent":47.2},
+    {"group":"mountain","percent":26.8},
+    {"group":"clay","percent":20.7},
+    {"group":"loam","percent":3.5},
+    {"group":"sandy-loam","percent":1.8}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":50.5},
+    {"zone":"Uplands","percent":46.2},
+    {"zone":"Lowlands","percent":3.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

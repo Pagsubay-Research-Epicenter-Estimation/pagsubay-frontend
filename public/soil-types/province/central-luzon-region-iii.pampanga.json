@@ -1,0 +1,33 @@
+{
+  "soils": [
+    {"description":"Angeles sand","series":"Angeles","zone":"Lowlands","group":"sand","percent":22},
+    {"description":"Angeles soil (undifferentiated)","series":"Angeles","zone":"Lowlands","group":"other","percent":13.6},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":11.3},
+    {"description":"La Paz fine sand","series":"La Paz","zone":"Lowlands","group":"sand","percent":11.1},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":10.4},
+    {"description":"Candaba clay loam","series":"Candaba","zone":"Lowlands","group":"clay-loam","percent":4.9},
+    {"description":"Bigaa clay loam","series":"Bigaa","zone":"Lowlands","group":"clay-loam","percent":4.5},
+    {"description":"Arayat clay loam","series":"Arayat","zone":"Highlands","group":"clay-loam","percent":3},
+    {"description":"Bantog clay loam","series":"Bantog","zone":"Lowlands","group":"clay-loam","percent":2.8},
+    {"description":"San Fernando clay loam","series":"San Fernando","zone":"Lowlands","group":"clay-loam","percent":2.8},
+    {"description":"La Paz silt loam","series":"La Paz","zone":"Lowlands","group":"loam","percent":2.3},
+    {"description":"La Paz sand","series":"La Paz","zone":"Lowlands","group":"sand","percent":1.9}
+  ],
+  "otherSoils": {"count":11,"percent":7.3},
+  "groups": [
+    {"group":"sand","percent":35},
+    {"group":"clay-loam","percent":20.2},
+    {"group":"loam","percent":17.4},
+    {"group":"other","percent":13.6},
+    {"group":"wet","percent":10.4},
+    {"group":"clay","percent":1.1},
+    {"group":"mountain","percent":0.2},
+    {"group":"sandy-loam","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":91.7},
+    {"zone":"Highlands","percent":6.2}
+  ],
+  "waterPercent": 0.4,
+  "unmappedPercent": 1.7
+}

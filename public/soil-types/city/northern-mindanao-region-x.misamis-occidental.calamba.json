@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Guimbalaon clay loam","series":"Guimbalaon","zone":"Uplands","group":"clay-loam","percent":84.8},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":11.3},
+    {"description":"Castilla clay loam","series":"Castilla","zone":"Uplands","group":"clay-loam","percent":3.1}
+  ],
+  "otherSoils": {"count":3,"percent":0.8},
+  "groups": [
+    {"group":"clay-loam","percent":88.4},
+    {"group":"mountain","percent":11.3},
+    {"group":"loam","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":88.4},
+    {"zone":"Highlands","percent":11.3},
+    {"zone":"Lowlands","percent":0.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

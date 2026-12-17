@@ -1,0 +1,32 @@
+{
+  "soils": [
+    {"description":"Novaliches clay loam adobe phase","series":"Novaliches","zone":"Highlands","group":"clay-loam","percent":25.5},
+    {"description":"Guadalupe clay adobe","series":"Guadalupe","zone":"Uplands","group":"clay","percent":18.1},
+    {"description":"Novaliches clay loam","series":"Novaliches","zone":"Highlands","group":"clay-loam","percent":9.7},
+    {"description":"Guadalupe clay","series":"Guadalupe","zone":"Uplands","group":"clay","percent":9.3},
+    {"description":"Prensa clay loam","series":"Prensa","zone":"Lowlands","group":"clay-loam","percent":8.1},
+    {"description":"Filled up soil","series":"Filled up soil","zone":"Lowlands","group":"other","percent":7.6},
+    {"description":"Marikina silt loam","series":"Marikina","zone":"Lowlands","group":"loam","percent":5.1},
+    {"description":"Obando fine sandy loam","series":"Obando","zone":"Lowlands","group":"sandy-loam","percent":3.7},
+    {"description":"Marikina clay loam","series":"Marikina","zone":"Lowlands","group":"clay-loam","percent":3},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":1.3},
+    {"description":"Novaliches loam","series":"Novaliches","zone":"Highlands","group":"loam","percent":1},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":0.9}
+  ],
+  "otherSoils": {"count":6,"percent":2.3},
+  "groups": [
+    {"group":"clay-loam","percent":48.5},
+    {"group":"clay","percent":27.4},
+    {"group":"other","percent":7.6},
+    {"group":"loam","percent":7.6},
+    {"group":"sandy-loam","percent":3.7},
+    {"group":"wet","percent":0.9}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":36.7},
+    {"zone":"Lowlands","percent":31.6},
+    {"zone":"Uplands","percent":27.5}
+  ],
+  "waterPercent": 1.1,
+  "unmappedPercent": 3.2
+}

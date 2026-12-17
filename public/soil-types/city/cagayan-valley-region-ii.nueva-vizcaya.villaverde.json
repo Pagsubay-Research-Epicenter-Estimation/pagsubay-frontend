@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Guimbalaon clay loam gravelly phase","series":"Guimbalaon","zone":"Uplands","group":"clay-loam","percent":23.8},
+    {"description":"Bago sandy clay loam","series":"Bago","zone":"Lowlands","group":"clay-loam","percent":22.8},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":17.4},
+    {"description":"Maligaya clay loam","series":"Maligaya","zone":"Lowlands","group":"clay-loam","percent":13.1},
+    {"description":"Guimbalaon clay loam","series":"Guimbalaon","zone":"Uplands","group":"clay-loam","percent":9.8},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":6.3},
+    {"description":"Bantog clay loam","series":"Bantog","zone":"Lowlands","group":"clay-loam","percent":4.4},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":2.4}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":97.6},
+    {"group":"loam","percent":2.4}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":60.1},
+    {"zone":"Uplands","percent":39.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

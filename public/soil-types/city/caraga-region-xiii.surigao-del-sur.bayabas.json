@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Matho clay","series":"Matho","zone":"Uplands","group":"clay","percent":54.9},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":31.7},
+    {"description":"Butuan clay","series":"Butuan","zone":"Lowlands","group":"clay","percent":1.8}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"clay","percent":56.6},
+    {"group":"wet","percent":31.7},
+    {"group":"sand","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":54.9},
+    {"zone":"Lowlands","percent":33.8}
+  ],
+  "waterPercent": 1.4,
+  "unmappedPercent": 9.9
+}

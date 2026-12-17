@@ -1,0 +1,30 @@
+{
+  "soils": [
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":65.9},
+    {"description":"Manapla loam","series":"Manapla","zone":"Uplands","group":"loam","percent":13.4},
+    {"description":"Cadiz gravelly loam","series":"Cadiz","zone":"Uplands","group":"loam","percent":5.8},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":4},
+    {"description":"Bago loam","series":"Bago","zone":"Lowlands","group":"loam","percent":3.8},
+    {"description":"Guimbalaon clay","series":"Guimbalaon","zone":"Uplands","group":"clay","percent":1.7},
+    {"description":"Victorias clay loam","series":"Victorias","zone":"Uplands","group":"clay-loam","percent":1.5},
+    {"description":"Bago sandy loam","series":"Bago","zone":"Lowlands","group":"sandy-loam","percent":1.3},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":0.9},
+    {"description":"Silay loam","series":"Silay","zone":"Lowlands","group":"loam","percent":0.7},
+    {"description":"Silay sandy loam","series":"Silay","zone":"Lowlands","group":"sandy-loam","percent":0.7}
+  ],
+  "groups": [
+    {"group":"clay","percent":67.6},
+    {"group":"loam","percent":23.7},
+    {"group":"mountain","percent":4},
+    {"group":"sandy-loam","percent":2},
+    {"group":"clay-loam","percent":1.5},
+    {"group":"wet","percent":0.9}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":70},
+    {"zone":"Uplands","percent":22.3},
+    {"zone":"Lowlands","percent":7.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.3
+}

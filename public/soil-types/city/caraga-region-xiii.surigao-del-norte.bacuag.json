@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Jasaan clay loam","series":"Jasaan","zone":"Uplands","group":"clay-loam","percent":21.5},
+    {"description":"Anao-aon silty clay","series":"Anao-aon","zone":"Lowlands","group":"clay","percent":21.2},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":19.1},
+    {"description":"Sapa clay loam","series":"Sapa","zone":"Highlands","group":"clay-loam","percent":18.8},
+    {"description":"Bad-as sandy loam","series":"Bad-as","zone":"Highlands","group":"sandy-loam","percent":12.5},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":4.5},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":0.6}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":40.3},
+    {"group":"clay","percent":40.3},
+    {"group":"sandy-loam","percent":12.5},
+    {"group":"wet","percent":4.5},
+    {"group":"mountain","percent":0.6}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":40.6},
+    {"zone":"Highlands","percent":31.9},
+    {"zone":"Lowlands","percent":25.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.8
+}

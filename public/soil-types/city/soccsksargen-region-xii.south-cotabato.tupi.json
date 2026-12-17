@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Tupi fine sandy loam","series":"Tupi","zone":"Uplands","group":"sandy-loam","percent":59.2},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":40.8}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":59.2},
+    {"group":"mountain","percent":40.8}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":59.2},
+    {"zone":"Highlands","percent":40.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

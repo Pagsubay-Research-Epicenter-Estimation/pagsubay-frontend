@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":52.2},
+    {"description":"Bauang clay","series":"Bauang","zone":"Highlands","group":"clay","percent":32},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":14}
+  ],
+  "groups": [
+    {"group":"clay","percent":84.1},
+    {"group":"clay-loam","percent":14}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":66.2},
+    {"zone":"Highlands","percent":32}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.9
+}

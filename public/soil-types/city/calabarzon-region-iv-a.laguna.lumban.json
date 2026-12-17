@@ -1,0 +1,24 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":39.9},
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":25.3},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":10.4},
+    {"description":"Paete clay loam","series":"Paete","zone":"Highlands","group":"clay-loam","percent":6.8},
+    {"description":"Marikina silt loam","series":"Marikina","zone":"Lowlands","group":"loam","percent":5.9},
+    {"description":"Bay clay","series":"Bay","zone":"Lowlands","group":"clay","percent":1.6}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"mountain","percent":39.9},
+    {"group":"clay-loam","percent":32.4},
+    {"group":"wet","percent":10.4},
+    {"group":"loam","percent":5.9},
+    {"group":"clay","percent":1.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":72},
+    {"zone":"Lowlands","percent":18.2}
+  ],
+  "waterPercent": 8.3,
+  "unmappedPercent": 1.6
+}

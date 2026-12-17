@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Butuan loam","series":"Butuan","zone":"Lowlands","group":"loam","percent":57.1},
+    {"description":"Camasan sandy clay loam","series":"Camansa","zone":"Highlands","group":"clay-loam","percent":20.6},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":12.4},
+    {"description":"Kidapawan loam","series":"Kidapawan","zone":"Uplands","group":"loam","percent":9.9}
+  ],
+  "groups": [
+    {"group":"loam","percent":66.9},
+    {"group":"clay-loam","percent":20.6},
+    {"group":"wet","percent":12.4}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":69.5},
+    {"zone":"Highlands","percent":20.6},
+    {"zone":"Uplands","percent":9.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

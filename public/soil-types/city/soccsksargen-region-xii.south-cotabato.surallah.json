@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":68.4},
+    {"description":"Sinolon sandy loam","series":"Sinolon","zone":"Uplands","group":"sandy-loam","percent":23.4},
+    {"description":"Dadiangas loamy sand","series":"Dadiangas","zone":"Lowlands","group":"sand","percent":8.3}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"mountain","percent":68.4},
+    {"group":"sandy-loam","percent":23.4},
+    {"group":"sand","percent":8.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":68.4},
+    {"zone":"Uplands","percent":23.4},
+    {"zone":"Lowlands","percent":8.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

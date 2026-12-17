@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":59.4},
+    {"description":"Ilagan loam","series":"Ilagan","zone":"Highlands","group":"loam","percent":28.5},
+    {"description":"Cauayan sandy loam","series":"Cauayan","zone":"Uplands","group":"sandy-loam","percent":12.1}
+  ],
+  "groups": [
+    {"group":"mountain","percent":59.4},
+    {"group":"loam","percent":28.5},
+    {"group":"sandy-loam","percent":12.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":87.9},
+    {"zone":"Uplands","percent":12.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,28 @@
+{
+  "soils": [
+    {"description":"Alaminos clay loam","series":"Alaminos","zone":"Uplands","group":"clay-loam","percent":64.7},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":13.9},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":9},
+    {"description":"Bantay clay loam","series":"Bantay","zone":"Uplands","group":"clay-loam","percent":3},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":2.5},
+    {"description":"Toran silty clay","series":"Toran","zone":"Lowlands","group":"clay","percent":2.4},
+    {"description":"Quingua silty clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":1.4},
+    {"description":"Alaminos loam","series":"Alaminos","zone":"Uplands","group":"loam","percent":1.2},
+    {"description":"San Manuel silty clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":0.5}
+  ],
+  "otherSoils": {"count":3,"percent":1.3},
+  "groups": [
+    {"group":"clay-loam","percent":79},
+    {"group":"mountain","percent":13.9},
+    {"group":"loam","percent":4.2},
+    {"group":"clay","percent":2.4},
+    {"group":"sand","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":69},
+    {"zone":"Lowlands","percent":17.1},
+    {"zone":"Highlands","percent":13.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

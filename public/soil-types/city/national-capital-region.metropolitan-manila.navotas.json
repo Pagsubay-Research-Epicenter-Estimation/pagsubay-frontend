@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Obando fine sandy loam","series":"Obando","zone":"Lowlands","group":"sandy-loam","percent":67.7},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":14.1},
+    {"description":"Prensa silty clay loam","series":"Prensa","zone":"Lowlands","group":"clay-loam","percent":10.8}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":67.7},
+    {"group":"wet","percent":14.1},
+    {"group":"clay-loam","percent":10.8}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":92.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 7.4
+}

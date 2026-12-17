@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Alimodian sandy clay","series":"Alimodian","zone":"Highlands","group":"clay","percent":56},
+    {"description":"Patnongon sandy clay loam","series":"Patnongon","zone":"Lowlands","group":"clay-loam","percent":30.2}
+  ],
+  "groups": [
+    {"group":"clay","percent":56},
+    {"group":"clay-loam","percent":30.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":56},
+    {"zone":"Lowlands","percent":30.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 13.8
+}

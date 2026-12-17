@@ -1,0 +1,27 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":46.4},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":17.3},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":14.9},
+    {"description":"Maranlig sandy clay loam gravelly phase","series":"Maranlig","zone":"Highlands","group":"clay-loam","percent":12.7},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":4.4},
+    {"description":"Buguey loamy sand","series":"Buguey","zone":"Lowlands","group":"sand","percent":2.3},
+    {"description":"Maranlig clay","series":"Maranlig","zone":"Highlands","group":"clay","percent":0.8},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":0.7}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"mountain","percent":46.4},
+    {"group":"clay-loam","percent":34.4},
+    {"group":"loam","percent":14.9},
+    {"group":"sand","percent":3},
+    {"group":"clay","percent":0.8},
+    {"group":"sandy-loam","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":59.9},
+    {"zone":"Lowlands","percent":39.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.2
+}

@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Tacloban clay loam","series":"Tacloban","zone":"Highlands","group":"clay-loam","percent":94}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":94}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":94}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 6
+}

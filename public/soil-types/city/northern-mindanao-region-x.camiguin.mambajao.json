@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Camiguin clay","series":"Camiguin","zone":"Highlands","group":"clay","percent":36.5},
+    {"description":"Mambajao clay","series":"Mambajao","zone":"Lowlands","group":"clay","percent":23.1},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":19.7},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":16},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":1.2}
+  ],
+  "groups": [
+    {"group":"clay","percent":59.6},
+    {"group":"mountain","percent":19.7},
+    {"group":"loam","percent":16},
+    {"group":"sand","percent":1.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":56.2},
+    {"zone":"Lowlands","percent":40.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.5
+}

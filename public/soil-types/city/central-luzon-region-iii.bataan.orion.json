@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":61.5},
+    {"description":"Pilar silt loam","series":"Pilar","zone":"Lowlands","group":"loam","percent":21.9},
+    {"description":"Antipolo soils (undifferentiated)","series":"Antipolo","zone":"Highlands","group":"other","percent":9.6},
+    {"description":"Pilar fine sandy loam","series":"Pilar","zone":"Lowlands","group":"sandy-loam","percent":6.8}
+  ],
+  "otherSoils": {"count":1,"percent":0.2},
+  "groups": [
+    {"group":"clay","percent":61.5},
+    {"group":"loam","percent":21.9},
+    {"group":"other","percent":9.6},
+    {"group":"sandy-loam","percent":6.8},
+    {"group":"wet","percent":0.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":71.1},
+    {"zone":"Lowlands","percent":28.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

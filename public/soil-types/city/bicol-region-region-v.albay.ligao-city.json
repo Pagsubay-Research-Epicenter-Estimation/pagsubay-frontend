@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Sevilla clay","series":"Sevilla","zone":"Uplands","group":"clay","percent":31.4},
+    {"description":"Mauraro sandy loam gravelly phase","series":"Mauraro","zone":"Uplands","group":"sandy-loam","percent":19},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":15},
+    {"description":"Ligao loam","series":"Ligao","zone":"Lowlands","group":"loam","percent":13.1},
+    {"description":"Tigaon clay","series":"Tigaon","zone":"Highlands","group":"clay","percent":7.8},
+    {"description":"Guinobatan sandy loam","series":"Guinobatan","zone":"Highlands","group":"sandy-loam","percent":7.3},
+    {"description":"Libon silty clay","series":"Libon","zone":"Lowlands","group":"clay","percent":5.8}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"clay","percent":45.1},
+    {"group":"sandy-loam","percent":26.3},
+    {"group":"mountain","percent":15.3},
+    {"group":"loam","percent":13.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":50.4},
+    {"zone":"Highlands","percent":30.2},
+    {"zone":"Lowlands","percent":18.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.3
+}

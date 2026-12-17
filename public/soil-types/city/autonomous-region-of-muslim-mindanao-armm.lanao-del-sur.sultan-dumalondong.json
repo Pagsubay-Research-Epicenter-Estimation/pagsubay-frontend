@@ -1,0 +1,14 @@
+{
+  "soils": [
+    {"description":"Langkong sandy loam","series":"Langkong","zone":"Uplands","group":"sandy-loam","percent":100}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"sandy-loam","percent":100}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":55.1},
+    {"description":"Bantog clay loam","series":"Bantog","zone":"Lowlands","group":"clay-loam","percent":36.9},
+    {"description":"Zaragosa clay","series":"Zaragosa","zone":"Lowlands","group":"clay","percent":4.6},
+    {"description":"San Fabian clay loam","series":"San Fabian","zone":"Highlands","group":"clay-loam","percent":2.3},
+    {"description":"La Paz sandy loam","series":"La Paz","zone":"Lowlands","group":"sandy-loam","percent":1}
+  ],
+  "groups": [
+    {"group":"loam","percent":55.1},
+    {"group":"clay-loam","percent":39.2},
+    {"group":"clay","percent":4.6},
+    {"group":"sandy-loam","percent":1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":97.7},
+    {"zone":"Highlands","percent":2.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

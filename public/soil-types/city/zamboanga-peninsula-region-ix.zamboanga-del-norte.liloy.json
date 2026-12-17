@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Pasonanca loam","series":"Pasonanca","zone":"Highlands","group":"loam","percent":94.8}
+  ],
+  "groups": [
+    {"group":"loam","percent":94.8}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":94.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 5.2
+}

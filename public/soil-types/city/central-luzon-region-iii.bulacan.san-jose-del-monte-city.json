@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Novaliches clay loam","series":"Novaliches","zone":"Highlands","group":"clay-loam","percent":87.8},
+    {"description":"Novaliches loam","series":"Novaliches","zone":"Highlands","group":"loam","percent":7.6},
+    {"description":"Sibul clay","series":"Sibul","zone":"Uplands","group":"clay","percent":3.9},
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":0.7}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"clay-loam","percent":87.8},
+    {"group":"loam","percent":7.6},
+    {"group":"clay","percent":4.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":96.1},
+    {"zone":"Uplands","percent":3.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

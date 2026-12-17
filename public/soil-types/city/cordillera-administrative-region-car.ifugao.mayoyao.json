@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":63},
+    {"description":"Mayoyao clay loam","series":"Mayoyao","zone":"Uplands","group":"clay-loam","percent":30.6},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":4.4},
+    {"description":"San Juan clay","series":"San Juan","zone":"Uplands","group":"clay","percent":1.3},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":0.7}
+  ],
+  "groups": [
+    {"group":"mountain","percent":67.4},
+    {"group":"clay-loam","percent":31.3},
+    {"group":"clay","percent":1.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":67.4},
+    {"zone":"Uplands","percent":32.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,27 @@
+{
+  "soils": [
+    {"description":"Jasaan clay loam","series":"Jasaan","zone":"Uplands","group":"clay-loam","percent":53.7},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":15.8},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":8.7},
+    {"description":"Lourdes clay loam","series":"Lourdes","zone":"Highlands","group":"clay-loam","percent":7.2},
+    {"description":"Jasaan clay","series":"Jasaan","zone":"Uplands","group":"clay","percent":6.6},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":3.4},
+    {"description":"Matina clay","series":"Matina","zone":"Lowlands","group":"clay","percent":1.8},
+    {"description":"Umingan clay loam","series":"Umingan","zone":"Lowlands","group":"clay-loam","percent":1.5}
+  ],
+  "otherSoils": {"count":3,"percent":1},
+  "groups": [
+    {"group":"clay-loam","percent":62.4},
+    {"group":"clay","percent":18},
+    {"group":"mountain","percent":15.8},
+    {"group":"loam","percent":3.4},
+    {"group":"sand","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":69.5},
+    {"zone":"Highlands","percent":23},
+    {"zone":"Lowlands","percent":7.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.3
+}

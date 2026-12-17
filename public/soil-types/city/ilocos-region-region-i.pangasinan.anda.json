@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Alaminos loam","series":"Alaminos","zone":"Uplands","group":"loam","percent":95.4}
+  ],
+  "groups": [
+    {"group":"loam","percent":95.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":95.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 4.6
+}

@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Lipa loam","series":"Lipa","zone":"Uplands","group":"loam","percent":65.2},
+    {"description":"Guadalupe clay","series":"Guadalupe","zone":"Uplands","group":"clay","percent":27.4},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":3.1},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1.8},
+    {"description":"Carmona clay loam","series":"Carmona","zone":"Uplands","group":"clay-loam","percent":1.6}
+  ],
+  "otherSoils": {"count":2,"percent":0.3},
+  "groups": [
+    {"group":"loam","percent":68.3},
+    {"group":"clay","percent":27.4},
+    {"group":"clay-loam","percent":2},
+    {"group":"wet","percent":1.8}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":94.6},
+    {"zone":"Lowlands","percent":4.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.5
+}

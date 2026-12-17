@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Malitbog clay","series":"Malitbog","zone":"Highlands","group":"clay","percent":35},
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":31.9},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":25.2},
+    {"description":"Umingan clay","series":"Umingan","zone":"Lowlands","group":"clay","percent":4.2},
+    {"description":"Maasin clay","series":"Maasin","zone":"Uplands","group":"clay","percent":2.7},
+    {"description":"Medellin clay","series":"Medellin","zone":"Uplands","group":"clay","percent":0.9}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"clay","percent":100}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":60.8},
+    {"zone":"Highlands","percent":35},
+    {"zone":"Lowlands","percent":4.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

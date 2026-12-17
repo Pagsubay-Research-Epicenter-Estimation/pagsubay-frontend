@@ -1,0 +1,34 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":18.8},
+    {"description":"Bauang clay","series":"Bauang","zone":"Highlands","group":"clay","percent":9.7},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":6.6},
+    {"description":"Alaminos loam","series":"Alaminos","zone":"Uplands","group":"loam","percent":5.8},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":5.7},
+    {"description":"Cervantes clay loam","series":"Cervantes","zone":"Highlands","group":"clay-loam","percent":4.4},
+    {"description":"Bani clay","series":"Bani","zone":"Uplands","group":"clay","percent":3.9},
+    {"description":"Alaminos soil (undifferentiated)","series":"Alaminos","zone":"Uplands","group":"other","percent":3.5},
+    {"description":"Bolinao clay loam","series":"Bolinao","zone":"Uplands","group":"clay-loam","percent":3.3},
+    {"description":"San Manuel fine sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":3.2},
+    {"description":"Bantay clay loam","series":"Bantay","zone":"Uplands","group":"clay-loam","percent":2.9},
+    {"description":"Cervantes loam","series":"Cervantes","zone":"Highlands","group":"loam","percent":2.2}
+  ],
+  "otherSoils": {"count":55,"percent":29.2},
+  "groups": [
+    {"group":"clay-loam","percent":25.2},
+    {"group":"mountain","percent":20.4},
+    {"group":"loam","percent":19},
+    {"group":"clay","percent":17.8},
+    {"group":"sandy-loam","percent":7.9},
+    {"group":"sand","percent":4.4},
+    {"group":"other","percent":3.7},
+    {"group":"wet","percent":0.7}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":38.8},
+    {"zone":"Uplands","percent":30.5},
+    {"zone":"Lowlands","percent":29.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.9
+}

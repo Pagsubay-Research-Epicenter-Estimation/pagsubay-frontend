@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":53.4},
+    {"description":"Bauang clay","series":"Bauang","zone":"Highlands","group":"clay","percent":45.8},
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":0.7}
+  ],
+  "groups": [
+    {"group":"mountain","percent":53.4},
+    {"group":"clay","percent":46.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":99.3},
+    {"zone":"Lowlands","percent":0.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

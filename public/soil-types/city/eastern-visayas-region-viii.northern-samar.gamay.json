@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Lugo clay loam","series":"Lugo","zone":"Uplands","group":"clay-loam","percent":41.2},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":21.4},
+    {"description":"Catbalogan clay loam","series":"Catbalogan","zone":"Highlands","group":"clay-loam","percent":16.2},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":7.9},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":7.7}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":57.4},
+    {"group":"mountain","percent":21.4},
+    {"group":"loam","percent":7.9},
+    {"group":"sand","percent":7.7}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":41.2},
+    {"zone":"Highlands","percent":37.6},
+    {"zone":"Lowlands","percent":15.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 5.6
+}

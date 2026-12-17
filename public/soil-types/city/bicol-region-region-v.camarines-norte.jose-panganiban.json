@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Alaminos clay loam","series":"Alaminos","zone":"Uplands","group":"clay-loam","percent":76.8},
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":17},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":0.9}
+  ],
+  "otherSoils": {"count":2,"percent":0.5},
+  "groups": [
+    {"group":"clay-loam","percent":93.8},
+    {"group":"wet","percent":0.9},
+    {"group":"clay","percent":0.4},
+    {"group":"sand","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":77.2},
+    {"zone":"Highlands","percent":17},
+    {"zone":"Lowlands","percent":1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 4.8
+}

@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Paete clay loam","series":"Paete","zone":"Highlands","group":"clay-loam","percent":92.6},
+    {"description":"Faraon clay loam","series":"Faraon","zone":"Uplands","group":"clay-loam","percent":5.1},
+    {"description":"Medellin clay loam","series":"Medellin","zone":"Uplands","group":"clay-loam","percent":1}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":98.7}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":92.6},
+    {"zone":"Uplands","percent":6.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.3
+}

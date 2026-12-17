@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":97.7},
+    {"description":"Umingan silt loam","series":"Umingan","zone":"Lowlands","group":"loam","percent":2.3}
+  ],
+  "groups": [
+    {"group":"mountain","percent":97.7},
+    {"group":"loam","percent":2.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":97.7},
+    {"zone":"Lowlands","percent":2.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

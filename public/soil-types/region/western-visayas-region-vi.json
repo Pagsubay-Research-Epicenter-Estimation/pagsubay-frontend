@@ -1,0 +1,34 @@
+{
+  "soils": [
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":17.6},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":10.1},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":9.7},
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":5.7},
+    {"description":"Alimodian sandy clay","series":"Alimodian","zone":"Highlands","group":"clay","percent":5},
+    {"description":"Guimbalaon clay","series":"Guimbalaon","zone":"Uplands","group":"clay","percent":3.5},
+    {"description":"Sta. Rita clay","series":"Sta. Rita","zone":"Lowlands","group":"clay","percent":3.4},
+    {"description":"San Rafael loam","series":"San Rafael","zone":"Highlands","group":"loam","percent":3.1},
+    {"description":"Bantay clay loam","series":"Bantay","zone":"Uplands","group":"clay-loam","percent":2.9},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":2.5},
+    {"description":"Alimodian soils, undifferentiated","series":"Alimodian","zone":"Highlands","group":"other","percent":2.4},
+    {"description":"Guimaras gravelly loam","series":"Guimaras","zone":"Uplands","group":"loam","percent":1.9}
+  ],
+  "otherSoils": {"count":54,"percent":30.1},
+  "groups": [
+    {"group":"clay","percent":27.5},
+    {"group":"clay-loam","percent":25.5},
+    {"group":"mountain","percent":19.8},
+    {"group":"loam","percent":14.5},
+    {"group":"sandy-loam","percent":4.7},
+    {"group":"other","percent":2.9},
+    {"group":"wet","percent":2.5},
+    {"group":"sand","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":54.2},
+    {"zone":"Uplands","percent":22.8},
+    {"zone":"Lowlands","percent":20.9}
+  ],
+  "waterPercent": 1,
+  "unmappedPercent": 1.1
+}

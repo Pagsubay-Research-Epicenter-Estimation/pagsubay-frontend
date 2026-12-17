@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":52.9},
+    {"description":"Maligaya clay","series":"Maligaya","zone":"Lowlands","group":"clay","percent":32.9},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":11.6},
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":2.5}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"clay-loam","percent":64.5},
+    {"group":"clay","percent":35.5}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":52.9},
+    {"zone":"Lowlands","percent":47.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

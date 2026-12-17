@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":61.5},
+    {"description":"Banga sandy loam","series":"Banga","zone":"Lowlands","group":"sandy-loam","percent":37.5},
+    {"description":"Dadiangas loamy sand","series":"Dadiangas","zone":"Lowlands","group":"sand","percent":0.9}
+  ],
+  "groups": [
+    {"group":"mountain","percent":61.5},
+    {"group":"sandy-loam","percent":37.5},
+    {"group":"sand","percent":0.9}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":61.5},
+    {"zone":"Lowlands","percent":38.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

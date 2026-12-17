@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":89},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":4.5},
+    {"description":"San Manuel silty clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":4.3},
+    {"description":"Umingan silt loam","series":"Umingan","zone":"Lowlands","group":"loam","percent":1.2},
+    {"description":"Alaminos loam","series":"Alaminos","zone":"Uplands","group":"loam","percent":0.8}
+  ],
+  "groups": [
+    {"group":"mountain","percent":89},
+    {"group":"clay-loam","percent":8.8},
+    {"group":"loam","percent":2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":89},
+    {"zone":"Lowlands","percent":10},
+    {"zone":"Uplands","percent":0.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.2
+}

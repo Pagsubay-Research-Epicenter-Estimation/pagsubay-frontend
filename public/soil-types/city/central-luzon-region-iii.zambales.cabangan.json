@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":44.5},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":25.4},
+    {"description":"Cabangan sandy loam","series":"Cabangan","zone":"Lowlands","group":"sandy-loam","percent":20.9},
+    {"description":"Cabangan clay loam","series":"Cabangan","zone":"Lowlands","group":"clay-loam","percent":5.3},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":2.5}
+  ],
+  "otherSoils": {"count":1,"percent":0.5},
+  "groups": [
+    {"group":"clay","percent":44.5},
+    {"group":"mountain","percent":25.4},
+    {"group":"sandy-loam","percent":20.9},
+    {"group":"clay-loam","percent":5.3},
+    {"group":"sand","percent":3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":69.9},
+    {"zone":"Lowlands","percent":29.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.9
+}

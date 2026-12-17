@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":79.5},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":9.1},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":4.2},
+    {"description":"San Manuel fine sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":3.5},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1.4},
+    {"description":"Obando sand","series":"Obando","zone":"Lowlands","group":"sand","percent":0.7}
+  ],
+  "groups": [
+    {"group":"clay","percent":79.5},
+    {"group":"mountain","percent":9.1},
+    {"group":"loam","percent":4.2},
+    {"group":"sandy-loam","percent":3.5},
+    {"group":"wet","percent":1.4},
+    {"group":"sand","percent":0.7}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":79.5},
+    {"zone":"Lowlands","percent":9.8},
+    {"zone":"Highlands","percent":9.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.7
+}

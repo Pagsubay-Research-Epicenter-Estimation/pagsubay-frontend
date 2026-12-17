@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":33.7},
+    {"description":"Ambassador silt loam","series":"Ambassador","zone":"Highlands","group":"loam","percent":32.2},
+    {"description":"Puguis loam gravelly phase","series":"Puguis","zone":"Highlands","group":"loam","percent":25.2},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":9}
+  ],
+  "groups": [
+    {"group":"loam","percent":57.3},
+    {"group":"mountain","percent":42.7}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

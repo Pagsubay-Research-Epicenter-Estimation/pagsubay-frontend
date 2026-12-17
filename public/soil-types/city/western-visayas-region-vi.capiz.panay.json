@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":64.7},
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":23.7},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":9.5}
+  ],
+  "otherSoils": {"count":2,"percent":0.7},
+  "groups": [
+    {"group":"wet","percent":64.7},
+    {"group":"clay","percent":23.7},
+    {"group":"clay-loam","percent":9.7},
+    {"group":"sand","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":98.3},
+    {"zone":"Highlands","percent":0.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.5
+}

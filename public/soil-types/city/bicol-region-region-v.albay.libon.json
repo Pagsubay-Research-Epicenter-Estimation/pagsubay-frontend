@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Sevilla clay","series":"Sevilla","zone":"Uplands","group":"clay","percent":46.7},
+    {"description":"Libon silty clay","series":"Libon","zone":"Lowlands","group":"clay","percent":27.2},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":9.8},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":9.3},
+    {"description":"Macolod–Pili complex","series":"Macolod","zone":"Highlands","group":"other","percent":5.3}
+  ],
+  "groups": [
+    {"group":"clay","percent":83.7},
+    {"group":"mountain","percent":9.3},
+    {"group":"other","percent":5.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":56.5},
+    {"zone":"Lowlands","percent":27.2},
+    {"zone":"Highlands","percent":14.6}
+  ],
+  "waterPercent": 0.8,
+  "unmappedPercent": 1
+}

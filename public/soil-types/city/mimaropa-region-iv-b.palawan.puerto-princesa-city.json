@@ -1,0 +1,27 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":68.5},
+    {"description":"Tagburos clay","series":"Tagburos","zone":"Uplands","group":"clay","percent":8.1},
+    {"description":"Tapul clay loam","series":"Tapul","zone":"Uplands","group":"clay-loam","percent":5.6},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":4.7},
+    {"description":"Malalag clay","series":"Malalag","zone":"Uplands","group":"clay","percent":3.1},
+    {"description":"Guimbalaon clay","series":"Guimbalaon","zone":"Uplands","group":"clay","percent":2.3},
+    {"description":"Bay clay loam","series":"Bay","zone":"Lowlands","group":"clay-loam","percent":1.6},
+    {"description":"Aborlan loam","series":"Aborlan","zone":"Uplands","group":"loam","percent":1}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"mountain","percent":68.5},
+    {"group":"clay","percent":13.8},
+    {"group":"clay-loam","percent":7.3},
+    {"group":"wet","percent":4.7},
+    {"group":"loam","percent":1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":68.5},
+    {"zone":"Uplands","percent":20.2},
+    {"zone":"Lowlands","percent":6.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 4.7
+}

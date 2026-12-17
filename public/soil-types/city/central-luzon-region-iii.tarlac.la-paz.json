@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Luisita sandy loam","series":"Luisita","zone":"Lowlands","group":"sandy-loam","percent":33.7},
+    {"description":"Luisita sand","series":"Luisita","zone":"Lowlands","group":"sand","percent":28.8},
+    {"description":"Luisita fine sandy loam","series":"Luisita","zone":"Lowlands","group":"sandy-loam","percent":25.9},
+    {"description":"Zaragosa clay","series":"Zaragosa","zone":"Lowlands","group":"clay","percent":11.5}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":59.6},
+    {"group":"sand","percent":28.8},
+    {"group":"clay","percent":11.5}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

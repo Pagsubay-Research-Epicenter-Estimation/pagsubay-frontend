@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":45.3},
+    {"description":"Antipolo sandy clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":39.1},
+    {"description":"Polillo sandy clay loam","series":"Polillo","zone":"Lowlands","group":"clay-loam","percent":7.2},
+    {"description":"Baler silty clay loam","series":"Baler","zone":"Lowlands","group":"clay-loam","percent":6.5},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":0.9}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"mountain","percent":45.3},
+    {"group":"clay","percent":39.1},
+    {"group":"clay-loam","percent":13.8},
+    {"group":"sand","percent":0.9},
+    {"group":"wet","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":84.4},
+    {"zone":"Lowlands","percent":15}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.6
+}

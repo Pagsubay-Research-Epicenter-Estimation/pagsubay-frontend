@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Batuan–Faraon complex","series":"Batuan","zone":"Uplands","group":"other","percent":81.8},
+    {"description":"Inabanga clay","series":"Inabanga","zone":"Uplands","group":"clay","percent":12.9},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":4.3},
+    {"description":"Annam clay","series":"Annam","zone":"Uplands","group":"clay","percent":1}
+  ],
+  "groups": [
+    {"group":"other","percent":81.8},
+    {"group":"clay","percent":18.2}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Guimaras gravelly loam","series":"Guimaras","zone":"Uplands","group":"loam","percent":88.8},
+    {"description":"San Rafael loam","series":"San Rafael","zone":"Highlands","group":"loam","percent":1.9}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"loam","percent":90.7},
+    {"group":"clay","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":89},
+    {"zone":"Highlands","percent":1.9}
+  ],
+  "waterPercent": 5.7,
+  "unmappedPercent": 3.3
+}

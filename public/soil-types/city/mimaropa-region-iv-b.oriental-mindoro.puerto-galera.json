@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":78.9},
+    {"description":"Banto–Malalag complex","series":"Banto","zone":"Uplands","group":"other","percent":14.4},
+    {"description":"Lugo clay","series":"Lugo","zone":"Uplands","group":"clay","percent":3.8},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":1.3}
+  ],
+  "otherSoils": {"count":1,"percent":0.5},
+  "groups": [
+    {"group":"mountain","percent":78.9},
+    {"group":"other","percent":14.4},
+    {"group":"clay","percent":3.8},
+    {"group":"sand","percent":1.3},
+    {"group":"clay-loam","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":78.9},
+    {"zone":"Uplands","percent":18.2},
+    {"zone":"Lowlands","percent":1.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.1
+}

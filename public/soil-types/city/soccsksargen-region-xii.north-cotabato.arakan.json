@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":83.7},
+    {"description":"Soils undifferentiated","series":"Soils undifferentiated","zone":"Highlands","group":"mountain","percent":8.3},
+    {"description":"La Castellana clay loam","series":"La Castellana","zone":"Uplands","group":"clay-loam","percent":6.3},
+    {"description":"Macolod clay","series":"Macolod","zone":"Highlands","group":"clay","percent":1.7}
+  ],
+  "groups": [
+    {"group":"mountain","percent":92},
+    {"group":"clay-loam","percent":6.3},
+    {"group":"clay","percent":1.7}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":93.7},
+    {"zone":"Uplands","percent":6.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

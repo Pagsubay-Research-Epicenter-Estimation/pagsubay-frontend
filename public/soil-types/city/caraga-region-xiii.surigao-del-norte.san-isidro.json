@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":46.9},
+    {"description":"Jamoyaon clay loam","series":"Jamoyaon","zone":"Highlands","group":"clay-loam","percent":25.7},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":21.7}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"clay","percent":47.3},
+    {"group":"clay-loam","percent":25.7},
+    {"group":"mountain","percent":21.7}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":47.4},
+    {"zone":"Uplands","percent":47.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 5.3
+}

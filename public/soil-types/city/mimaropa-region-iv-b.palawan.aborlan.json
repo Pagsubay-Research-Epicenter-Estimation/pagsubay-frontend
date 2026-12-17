@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":65.4},
+    {"description":"Aborlan loam","series":"Aborlan","zone":"Uplands","group":"loam","percent":16.4},
+    {"description":"Babuyan silty clay","series":"Babuyan","zone":"Lowlands","group":"clay","percent":7.8},
+    {"description":"Brooke's clay","series":"Brookes","zone":"Lowlands","group":"clay","percent":5.9},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1.2}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"mountain","percent":65.4},
+    {"group":"loam","percent":16.4},
+    {"group":"clay","percent":13.7},
+    {"group":"wet","percent":1.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":65.4},
+    {"zone":"Uplands","percent":16.4},
+    {"zone":"Lowlands","percent":14.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.4
+}

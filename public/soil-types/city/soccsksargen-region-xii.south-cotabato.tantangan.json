@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Kudarangan clay","series":"Kudarangan","zone":"Uplands","group":"clay","percent":30.8},
+    {"description":"Banga sandy loam","series":"Banga","zone":"Lowlands","group":"sandy-loam","percent":25.6},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":17.9},
+    {"description":"Lutayan sandy loam","series":"Lutayan","zone":"Lowlands","group":"sandy-loam","percent":14.8},
+    {"description":"Tupi fine sandy loam","series":"Tupi","zone":"Uplands","group":"sandy-loam","percent":9.9},
+    {"description":"Tinambulan peat","series":"Tinambulan","zone":"Lowlands","group":"wet","percent":1}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":50.3},
+    {"group":"clay","percent":48.6},
+    {"group":"wet","percent":1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":58.6},
+    {"zone":"Lowlands","percent":41.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

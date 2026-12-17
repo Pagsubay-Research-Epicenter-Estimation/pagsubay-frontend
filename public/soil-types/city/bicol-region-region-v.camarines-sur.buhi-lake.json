@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Tigaon clay","series":"Tigaon","zone":"Highlands","group":"clay","percent":75},
+    {"description":"Umingan silt loam","series":"Umingan","zone":"Lowlands","group":"loam","percent":25}
+  ],
+  "groups": [
+    {"group":"clay","percent":75},
+    {"group":"loam","percent":25}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":75},
+    {"zone":"Lowlands","percent":25}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

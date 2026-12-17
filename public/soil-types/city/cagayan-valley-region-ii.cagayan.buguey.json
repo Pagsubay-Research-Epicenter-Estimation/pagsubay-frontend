@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"San Fernando clay","series":"San Fernando","zone":"Lowlands","group":"clay","percent":30.2},
+    {"description":"Alaminos clay loam","series":"Alaminos","zone":"Uplands","group":"clay-loam","percent":21.6},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":18.2},
+    {"description":"Toran silty clay","series":"Toran","zone":"Lowlands","group":"clay","percent":17.2},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":6.1},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":4.2},
+    {"description":"Buguey loamy sand","series":"Buguey","zone":"Lowlands","group":"sand","percent":2.4}
+  ],
+  "groups": [
+    {"group":"clay","percent":47.3},
+    {"group":"clay-loam","percent":27.6},
+    {"group":"wet","percent":18.2},
+    {"group":"sand","percent":6.6}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":78.2},
+    {"zone":"Uplands","percent":21.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.2
+}

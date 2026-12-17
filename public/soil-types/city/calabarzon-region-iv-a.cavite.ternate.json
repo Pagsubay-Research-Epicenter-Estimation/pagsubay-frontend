@@ -1,0 +1,24 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":62.2},
+    {"description":"Magallanes clay loam (steep phase)","series":"Magallanes","zone":"Highlands","group":"clay-loam","percent":12.5},
+    {"description":"Guadalupe clay","series":"Guadalupe","zone":"Uplands","group":"clay","percent":12.1},
+    {"description":"Magallanes loam","series":"Magallanes","zone":"Highlands","group":"loam","percent":6},
+    {"description":"Guadalupe sand","series":"Guadalupe","zone":"Uplands","group":"sand","percent":2.3}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"mountain","percent":62.2},
+    {"group":"clay-loam","percent":12.5},
+    {"group":"clay","percent":12.1},
+    {"group":"loam","percent":6},
+    {"group":"sand","percent":2.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":80.7},
+    {"zone":"Uplands","percent":14.4},
+    {"zone":"Lowlands","percent":0.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 4.6
+}

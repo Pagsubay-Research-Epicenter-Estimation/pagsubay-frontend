@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Bolinao clay loam","series":"Bolinao","zone":"Uplands","group":"clay-loam","percent":28.9},
+    {"description":"Camansa clay","series":"Camansa","zone":"Highlands","group":"clay","percent":21.1},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":19.4},
+    {"description":"Malalag loam","series":"Malalag","zone":"Uplands","group":"loam","percent":16},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":11.4}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":28.9},
+    {"group":"clay","percent":21.1},
+    {"group":"wet","percent":19.4},
+    {"group":"loam","percent":16},
+    {"group":"mountain","percent":11.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":44.9},
+    {"zone":"Highlands","percent":32.5},
+    {"zone":"Lowlands","percent":19.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.3
+}

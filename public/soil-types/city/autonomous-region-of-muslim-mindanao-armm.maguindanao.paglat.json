@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":1.6}
+  ],
+  "groups": [
+    {"group":"loam","percent":1.6}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":1.6}
+  ],
+  "waterPercent": 98.4,
+  "unmappedPercent": 0
+}

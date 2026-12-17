@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":33.7},
+    {"description":"Adtuyon clay stony phase","series":"Adtuyon","zone":"Uplands","group":"clay","percent":30.4},
+    {"description":"Adtuyon clay loam","series":"Adtuyon","zone":"Uplands","group":"clay-loam","percent":29.4},
+    {"description":"Boac clay loam","series":"Boac","zone":"Uplands","group":"clay-loam","percent":6.3}
+  ],
+  "groups": [
+    {"group":"clay","percent":64.1},
+    {"group":"clay-loam","percent":35.6}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":66.1},
+    {"zone":"Highlands","percent":33.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.2
+}

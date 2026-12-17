@@ -1,0 +1,31 @@
+{
+  "soils": [
+    {"description":"Alimodian sandy clay","series":"Alimodian","zone":"Highlands","group":"clay","percent":36.5},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":34.8},
+    {"description":"Sta. Rita clay","series":"Sta. Rita","zone":"Lowlands","group":"clay","percent":4.6},
+    {"description":"Umingan sandy loam","series":"Umingan","zone":"Lowlands","group":"sandy-loam","percent":4.4},
+    {"description":"Umingan clay loam","series":"Umingan","zone":"Lowlands","group":"clay-loam","percent":2.2},
+    {"description":"Sta. Rita sandy loam","series":"Sta. Rita","zone":"Lowlands","group":"sandy-loam","percent":1.9},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":1.9},
+    {"description":"Patnongon sandy clay loam","series":"Patnongon","zone":"Lowlands","group":"clay-loam","percent":1.8},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":1.4},
+    {"description":"Alimodian soils, undifferentiated","series":"Alimodian","zone":"Highlands","group":"other","percent":1.3},
+    {"description":"Magcalon sandy loam","series":"Magcalon","zone":"Lowlands","group":"sandy-loam","percent":0.7}
+  ],
+  "otherSoils": {"count":3,"percent":0.3},
+  "groups": [
+    {"group":"clay","percent":41.1},
+    {"group":"mountain","percent":34.8},
+    {"group":"sandy-loam","percent":7},
+    {"group":"clay-loam","percent":4.3},
+    {"group":"sand","percent":1.9},
+    {"group":"loam","percent":1.4},
+    {"group":"other","percent":1.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":72.9},
+    {"zone":"Lowlands","percent":19}
+  ],
+  "waterPercent": 4.2,
+  "unmappedPercent": 3.9
+}

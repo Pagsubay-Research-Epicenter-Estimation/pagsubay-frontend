@@ -1,0 +1,14 @@
+{
+  "soils": [
+    {"description":"Tamontaka clay","series":"Tamontaka","zone":"Lowlands","group":"clay","percent":3.7},
+    {"description":"Kabacan clay","series":"Kabacan","zone":"Lowlands","group":"clay","percent":1}
+  ],
+  "groups": [
+    {"group":"clay","percent":4.7}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":4.7}
+  ],
+  "waterPercent": 95.3,
+  "unmappedPercent": 0
+}

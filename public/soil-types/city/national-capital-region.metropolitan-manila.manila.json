@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Filled up soil","series":"Filled up soil","zone":"Lowlands","group":"other","percent":82.2},
+    {"description":"Obando fine sandy loam","series":"Obando","zone":"Lowlands","group":"sandy-loam","percent":2.1},
+    {"description":"Novaliches clay loam adobe phase","series":"Novaliches","zone":"Highlands","group":"clay-loam","percent":1.5},
+    {"description":"Guadalupe clay","series":"Guadalupe","zone":"Uplands","group":"clay","percent":1.1},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":0.6}
+  ],
+  "groups": [
+    {"group":"other","percent":82.2},
+    {"group":"sandy-loam","percent":2.1},
+    {"group":"clay-loam","percent":1.5},
+    {"group":"clay","percent":1.1},
+    {"group":"wet","percent":0.6}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":84.9},
+    {"zone":"Highlands","percent":1.5},
+    {"zone":"Uplands","percent":1.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 12.5
+}

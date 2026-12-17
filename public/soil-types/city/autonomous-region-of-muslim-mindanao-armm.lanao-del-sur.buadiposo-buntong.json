@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Adtuyon clay loam","series":"Adtuyon","zone":"Uplands","group":"clay-loam","percent":43.9},
+    {"description":"Ramain loam","series":"Ramain","zone":"Lowlands","group":"loam","percent":43.3},
+    {"description":"Bog deep","series":"Bog deep","zone":"Lowlands","group":"wet","percent":8.2}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"clay-loam","percent":44.2},
+    {"group":"loam","percent":43.3},
+    {"group":"wet","percent":8.2}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":51.8},
+    {"zone":"Uplands","percent":43.9}
+  ],
+  "waterPercent": 4.3,
+  "unmappedPercent": 0
+}

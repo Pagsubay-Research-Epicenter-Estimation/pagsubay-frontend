@@ -1,0 +1,34 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":47.4},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":3.7},
+    {"description":"Cauayan sandy loam","series":"Cauayan","zone":"Uplands","group":"sandy-loam","percent":3.5},
+    {"description":"Bago sandy clay loam","series":"Bago","zone":"Lowlands","group":"clay-loam","percent":3.3},
+    {"description":"Ilagan loam","series":"Ilagan","zone":"Highlands","group":"loam","percent":2.6},
+    {"description":"Alaminos clay loam","series":"Alaminos","zone":"Uplands","group":"clay-loam","percent":2.5},
+    {"description":"Guimbalaon clay loam","series":"Guimbalaon","zone":"Uplands","group":"clay-loam","percent":2.3},
+    {"description":"San Manuel sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":2.3},
+    {"description":"San Juan clay","series":"San Juan","zone":"Uplands","group":"clay","percent":2.3},
+    {"description":"Rugao clay","series":"Rugao","zone":"Uplands","group":"clay","percent":2.1},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":1.7},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":1.7}
+  ],
+  "otherSoils": {"count":53,"percent":21},
+  "groups": [
+    {"group":"mountain","percent":48},
+    {"group":"clay-loam","percent":24.2},
+    {"group":"clay","percent":8},
+    {"group":"sandy-loam","percent":7.6},
+    {"group":"loam","percent":6.9},
+    {"group":"other","percent":0.9},
+    {"group":"sand","percent":0.6},
+    {"group":"wet","percent":0.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":53.7},
+    {"zone":"Uplands","percent":25.8},
+    {"zone":"Lowlands","percent":16.9}
+  ],
+  "waterPercent": 0.7,
+  "unmappedPercent": 2.9
+}

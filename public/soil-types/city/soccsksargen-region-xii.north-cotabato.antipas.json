@@ -1,0 +1,14 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":71.9},
+    {"description":"Soils undifferentiated","series":"Soils undifferentiated","zone":"Highlands","group":"mountain","percent":28.1}
+  ],
+  "groups": [
+    {"group":"mountain","percent":100}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

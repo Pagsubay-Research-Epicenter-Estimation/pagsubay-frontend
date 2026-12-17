@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"La Paz sandy loam","series":"La Paz","zone":"Lowlands","group":"sandy-loam","percent":39.2},
+    {"description":"La Paz fine sand","series":"La Paz","zone":"Lowlands","group":"sand","percent":24.3},
+    {"description":"Tarlac sandy clay loam","series":"Tarlac","zone":"Uplands","group":"clay-loam","percent":14.8},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":11.5},
+    {"description":"Angeles sand","series":"Angeles","zone":"Lowlands","group":"sand","percent":7.3},
+    {"description":"Tarlac clay loam","series":"Tarlac","zone":"Uplands","group":"clay-loam","percent":2.9}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":39.2},
+    {"group":"sand","percent":31.6},
+    {"group":"clay-loam","percent":17.6},
+    {"group":"loam","percent":11.5}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":82.4},
+    {"zone":"Uplands","percent":17.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

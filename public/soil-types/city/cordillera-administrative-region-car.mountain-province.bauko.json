@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Abatan clay loam","series":"Abatan","zone":"Highlands","group":"clay-loam","percent":36.5},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":22},
+    {"description":"Sabangan loam","series":"Sabangan","zone":"Highlands","group":"loam","percent":18.7},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":12.2},
+    {"description":"Natonin loam","series":"Natonin","zone":"Highlands","group":"loam","percent":7.9},
+    {"description":"Guinaoang sandy loam","series":"Guinaoang","zone":"Highlands","group":"sandy-loam","percent":2.8}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":36.5},
+    {"group":"mountain","percent":34.1},
+    {"group":"loam","percent":26.6},
+    {"group":"sandy-loam","percent":2.8}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

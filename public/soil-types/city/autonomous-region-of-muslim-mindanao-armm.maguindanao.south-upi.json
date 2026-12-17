@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":87.2},
+    {"description":"Parang clay loam","series":"Parang","zone":"Uplands","group":"clay-loam","percent":12.8}
+  ],
+  "groups": [
+    {"group":"mountain","percent":87.2},
+    {"group":"clay-loam","percent":12.8}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":87.2},
+    {"zone":"Uplands","percent":12.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

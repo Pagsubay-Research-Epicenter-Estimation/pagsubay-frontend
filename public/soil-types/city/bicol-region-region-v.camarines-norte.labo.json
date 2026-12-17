@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":56.5},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":22.1},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":13.4},
+    {"description":"Alaminos clay loam","series":"Alaminos","zone":"Uplands","group":"clay-loam","percent":6.4},
+    {"description":"Indan silt loam","series":"Indan","zone":"Lowlands","group":"loam","percent":1.6}
+  ],
+  "otherSoils": {"count":1,"percent":0.2},
+  "groups": [
+    {"group":"clay-loam","percent":62.8},
+    {"group":"mountain","percent":22.1},
+    {"group":"loam","percent":15.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":78.5},
+    {"zone":"Lowlands","percent":15.1},
+    {"zone":"Uplands","percent":6.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

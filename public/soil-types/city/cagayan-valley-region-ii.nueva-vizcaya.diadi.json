@@ -1,0 +1,26 @@
+{
+  "soils": [
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":58.8},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":16.8},
+    {"description":"Luisiana–Annam complex","series":"Luisiana","zone":"Highlands","group":"other","percent":6},
+    {"description":"Rugao sandy loam","series":"Rugao","zone":"Uplands","group":"sandy-loam","percent":5.8},
+    {"description":"Bantay–Annam complex","series":"Bantay","zone":"Uplands","group":"other","percent":4.4},
+    {"description":"San Juan clay","series":"San Juan","zone":"Uplands","group":"clay","percent":3.4},
+    {"description":"Rugao clay loam","series":"Rugao","zone":"Uplands","group":"clay-loam","percent":2.7},
+    {"description":"Maligaya clay loam","series":"Maligaya","zone":"Lowlands","group":"clay-loam","percent":2.1}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":63.6},
+    {"group":"mountain","percent":16.8},
+    {"group":"other","percent":10.4},
+    {"group":"sandy-loam","percent":5.8},
+    {"group":"clay","percent":3.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":75.1},
+    {"zone":"Highlands","percent":22.8},
+    {"zone":"Lowlands","percent":2.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

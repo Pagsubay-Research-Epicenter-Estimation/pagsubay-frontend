@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Himayangan sandy clay loam","series":"Himayangan","zone":"Highlands","group":"clay-loam","percent":50.9},
+    {"description":"Ubay clay","series":"Ubay","zone":"Uplands","group":"clay","percent":40.7},
+    {"description":"Mandawe loam","series":"Mandawe","zone":"Lowlands","group":"loam","percent":5.6},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":1.7}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":50.9},
+    {"group":"clay","percent":40.7},
+    {"group":"loam","percent":5.6},
+    {"group":"sand","percent":1.7}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":50.9},
+    {"zone":"Uplands","percent":40.7},
+    {"zone":"Lowlands","percent":7.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.2
+}

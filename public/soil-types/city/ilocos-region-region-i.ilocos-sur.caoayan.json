@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Riverwash","series":"Riverwash","zone":"Lowlands","group":"sand","percent":55.4},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":26.9},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":5.4}
+  ],
+  "groups": [
+    {"group":"sand","percent":60.8},
+    {"group":"clay-loam","percent":26.9}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":87.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 12.4
+}

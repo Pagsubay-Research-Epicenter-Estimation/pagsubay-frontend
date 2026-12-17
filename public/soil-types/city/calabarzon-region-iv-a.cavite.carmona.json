@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Carmona sandy clay loam","series":"Carmona","zone":"Uplands","group":"clay-loam","percent":51.7},
+    {"description":"Carmona clay loam","series":"Carmona","zone":"Uplands","group":"clay-loam","percent":38.2},
+    {"description":"Carmona clay loam (steep phase)","series":"Carmona","zone":"Uplands","group":"clay-loam","percent":9.4},
+    {"description":"Magallanes loam","series":"Magallanes","zone":"Highlands","group":"loam","percent":0.7}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":99.3},
+    {"group":"loam","percent":0.7}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":99.3},
+    {"zone":"Highlands","percent":0.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

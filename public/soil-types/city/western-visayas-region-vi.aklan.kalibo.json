@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Sta. Rita clay","series":"Sta. Rita","zone":"Lowlands","group":"clay","percent":45.6},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":27.6},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":17.2},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":4.1},
+    {"description":"Umingan sandy loam","series":"Umingan","zone":"Lowlands","group":"sandy-loam","percent":2.3},
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":2.1}
+  ],
+  "groups": [
+    {"group":"clay","percent":47.7},
+    {"group":"clay-loam","percent":27.6},
+    {"group":"sand","percent":17.2},
+    {"group":"wet","percent":4.1},
+    {"group":"sandy-loam","percent":2.3}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":98.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.2
+}

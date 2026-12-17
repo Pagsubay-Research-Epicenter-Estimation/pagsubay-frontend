@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Caromatan loam","series":"Caromatan","zone":"Uplands","group":"loam","percent":69.4},
+    {"description":"Bauyan clay loam","series":"Bauyan","zone":"Uplands","group":"clay-loam","percent":23.8},
+    {"description":"Camansa clay","series":"Camansa","zone":"Highlands","group":"clay","percent":6.5}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"loam","percent":69.4},
+    {"group":"clay-loam","percent":23.8},
+    {"group":"clay","percent":6.5},
+    {"group":"wet","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":93.2},
+    {"zone":"Highlands","percent":6.5},
+    {"zone":"Lowlands","percent":0.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.2
+}

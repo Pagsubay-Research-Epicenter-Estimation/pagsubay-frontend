@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Banga sandy loam","series":"Banga","zone":"Lowlands","group":"sandy-loam","percent":83.5},
+    {"description":"Kudarangan clay","series":"Kudarangan","zone":"Uplands","group":"clay","percent":16.5}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":83.5},
+    {"group":"clay","percent":16.5}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":83.5},
+    {"zone":"Uplands","percent":16.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

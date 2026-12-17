@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"San Rafael loam","series":"San Rafael","zone":"Highlands","group":"loam","percent":76.1},
+    {"description":"Umingan fine sandy loam","series":"Umingan","zone":"Lowlands","group":"sandy-loam","percent":19.9},
+    {"description":"Barotac loam lowland phase","series":"Barotac","zone":"Highlands","group":"loam","percent":4}
+  ],
+  "groups": [
+    {"group":"loam","percent":80.1},
+    {"group":"sandy-loam","percent":19.9}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":80.1},
+    {"zone":"Lowlands","percent":19.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

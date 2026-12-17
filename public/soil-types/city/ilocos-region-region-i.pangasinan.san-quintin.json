@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":57.3},
+    {"description":"Umingan silt loam","series":"Umingan","zone":"Lowlands","group":"loam","percent":21.4},
+    {"description":"San Manuel sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":17.6},
+    {"description":"Umingan sandy loam","series":"Umingan","zone":"Lowlands","group":"sandy-loam","percent":3.2}
+  ],
+  "otherSoils": {"count":3,"percent":0.5},
+  "groups": [
+    {"group":"clay-loam","percent":57.6},
+    {"group":"loam","percent":21.6},
+    {"group":"sandy-loam","percent":20.8},
+    {"group":"sand","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":57.6},
+    {"zone":"Lowlands","percent":42.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

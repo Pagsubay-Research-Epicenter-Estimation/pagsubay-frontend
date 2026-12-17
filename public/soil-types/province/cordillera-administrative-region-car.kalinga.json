@@ -1,0 +1,32 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":48.1},
+    {"description":"Alimodian sandy loam","series":"Alimodian","zone":"Highlands","group":"sandy-loam","percent":13.3},
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":8},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":7.6},
+    {"description":"San Juan clay","series":"San Juan","zone":"Uplands","group":"clay","percent":6.4},
+    {"description":"Bauyan clay loam","series":"Bauyan","zone":"Uplands","group":"clay-loam","percent":4.1},
+    {"description":"Pulupandan sandy loam","series":"Pulupandan","zone":"Lowlands","group":"sandy-loam","percent":2.2},
+    {"description":"Isabela clay","series":"Isabela","zone":"Lowlands","group":"clay","percent":1.8},
+    {"description":"Nambaran clay loam","series":"Nambaran","zone":"Highlands","group":"clay-loam","percent":1.5},
+    {"description":"Umingan sandy loam","series":"Umingan","zone":"Lowlands","group":"sandy-loam","percent":1.2},
+    {"description":"Annam sandy clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":1},
+    {"description":"San Juan sandy clay loam","series":"San Juan","zone":"Uplands","group":"clay-loam","percent":0.8}
+  ],
+  "otherSoils": {"count":14,"percent":3.4},
+  "groups": [
+    {"group":"mountain","percent":48.2},
+    {"group":"clay-loam","percent":24.2},
+    {"group":"sandy-loam","percent":17},
+    {"group":"clay","percent":8.8},
+    {"group":"loam","percent":0.9},
+    {"group":"sand","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":71.5},
+    {"zone":"Uplands","percent":20.7},
+    {"zone":"Lowlands","percent":7.1}
+  ],
+  "waterPercent": 0.6,
+  "unmappedPercent": 0
+}

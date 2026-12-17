@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Kidapawan clay loam","series":"Kidapawan","zone":"Uplands","group":"clay-loam","percent":84.6},
+    {"description":"Macolod clay","series":"Macolod","zone":"Highlands","group":"clay","percent":15.4}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":84.6},
+    {"group":"clay","percent":15.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":84.6},
+    {"zone":"Highlands","percent":15.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

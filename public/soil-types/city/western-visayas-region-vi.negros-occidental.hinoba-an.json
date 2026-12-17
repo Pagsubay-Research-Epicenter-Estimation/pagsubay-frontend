@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":84.8},
+    {"description":"Tupi silt loam","series":"Tupi","zone":"Uplands","group":"loam","percent":14.3}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"clay","percent":84.8},
+    {"group":"loam","percent":14.3},
+    {"group":"clay-loam","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":99.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.5
+}

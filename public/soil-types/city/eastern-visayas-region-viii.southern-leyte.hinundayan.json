@@ -1,0 +1,26 @@
+{
+  "soils": [
+    {"description":"Guimbalaon clay","series":"Guimbalaon","zone":"Uplands","group":"clay","percent":27.4},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":18.2},
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":16.3},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":10.7},
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":6.3},
+    {"description":"Taal fine sandy loam","series":"Taal","zone":"Highlands","group":"sandy-loam","percent":3.5},
+    {"description":"Obando fine sand","series":"Obando","zone":"Lowlands","group":"sand","percent":1.4},
+    {"description":"San Manuel fine sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":1.3}
+  ],
+  "groups": [
+    {"group":"clay","percent":50.1},
+    {"group":"loam","percent":18.2},
+    {"group":"mountain","percent":10.7},
+    {"group":"sandy-loam","percent":4.8},
+    {"group":"sand","percent":1.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":43.7},
+    {"zone":"Lowlands","percent":20.8},
+    {"zone":"Highlands","percent":20.5}
+  ],
+  "waterPercent": 2.2,
+  "unmappedPercent": 12.7
+}

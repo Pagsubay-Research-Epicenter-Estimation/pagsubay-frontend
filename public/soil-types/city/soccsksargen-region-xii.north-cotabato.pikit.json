@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Kabacan clay","series":"Kabacan","zone":"Lowlands","group":"clay","percent":78.1},
+    {"description":"Kabacan clay loam","series":"Kabacan","zone":"Lowlands","group":"clay-loam","percent":5.3},
+    {"description":"Kudarangan clay","series":"Kudarangan","zone":"Uplands","group":"clay","percent":3.1},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":0.5}
+  ],
+  "otherSoils": {"count":1,"percent":0.5},
+  "groups": [
+    {"group":"clay","percent":81.7},
+    {"group":"clay-loam","percent":5.3},
+    {"group":"wet","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":83.9},
+    {"zone":"Uplands","percent":3.6}
+  ],
+  "waterPercent": 12.5,
+  "unmappedPercent": 0
+}

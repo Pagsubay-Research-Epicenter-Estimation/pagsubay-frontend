@@ -1,0 +1,32 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":36.4},
+    {"description":"Cervantes clay loam","series":"Cervantes","zone":"Highlands","group":"clay-loam","percent":16.4},
+    {"description":"Bantay clay loam","series":"Bantay","zone":"Uplands","group":"clay-loam","percent":10.6},
+    {"description":"Bolinao clay loam","series":"Bolinao","zone":"Uplands","group":"clay-loam","percent":3.6},
+    {"description":"San Fernando clay","series":"San Fernando","zone":"Lowlands","group":"clay","percent":2.9},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":2.9},
+    {"description":"Riverwash","series":"Riverwash","zone":"Lowlands","group":"sand","percent":2.6},
+    {"description":"Rock land","series":"Rock land","zone":"Uplands","group":"mountain","percent":2.4},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":2.1},
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":1.7},
+    {"description":"Dune land (sand dunes)","series":"Dune land","zone":"Lowlands","group":"sand","percent":1.7},
+    {"description":"Umingan loam","series":"Umingan","zone":"Lowlands","group":"loam","percent":1.6}
+  ],
+  "otherSoils": {"count":26,"percent":14.5},
+  "groups": [
+    {"group":"clay-loam","percent":42.5},
+    {"group":"mountain","percent":39},
+    {"group":"loam","percent":8.6},
+    {"group":"sand","percent":4.3},
+    {"group":"clay","percent":4.2},
+    {"group":"sandy-loam","percent":0.9}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":54.9},
+    {"zone":"Lowlands","percent":22.4},
+    {"zone":"Uplands","percent":22}
+  ],
+  "waterPercent": 0.1,
+  "unmappedPercent": 0.5
+}

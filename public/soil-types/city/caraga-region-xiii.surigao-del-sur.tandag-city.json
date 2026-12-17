@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Matho clay","series":"Matho","zone":"Uplands","group":"clay","percent":82.5},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":9.1},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":3.8},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":3.1},
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":0.6}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"clay","percent":83.1},
+    {"group":"mountain","percent":9.1},
+    {"group":"loam","percent":3.8},
+    {"group":"sand","percent":3.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":82.5},
+    {"zone":"Highlands","percent":9.1},
+    {"zone":"Lowlands","percent":7.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1
+}

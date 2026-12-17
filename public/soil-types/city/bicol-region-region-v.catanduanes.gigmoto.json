@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":48.9},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":47},
+    {"description":"Bantog clay loam","series":"Bantog","zone":"Lowlands","group":"clay-loam","percent":3.2}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":52.1},
+    {"group":"mountain","percent":47}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":95.9},
+    {"zone":"Lowlands","percent":3.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.9
+}

@@ -1,0 +1,31 @@
+{
+  "soils": [
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":22.6},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":20.1},
+    {"description":"Guimbalaon clay","series":"Guimbalaon","zone":"Uplands","group":"clay","percent":16.9},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":9.4},
+    {"description":"Manapla loam","series":"Manapla","zone":"Uplands","group":"loam","percent":9.2},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":6.2},
+    {"description":"La Castellana clay loam","series":"La Castellana","zone":"Uplands","group":"clay-loam","percent":5},
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":3.5},
+    {"description":"Cadiz gravelly loam","series":"Cadiz","zone":"Uplands","group":"loam","percent":2},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":1.8},
+    {"description":"Manapla–Bago complex","series":"Manapla","zone":"Uplands","group":"other","percent":1.4}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"clay","percent":63.2},
+    {"group":"loam","percent":13},
+    {"group":"mountain","percent":9.4},
+    {"group":"wet","percent":6.2},
+    {"group":"clay-loam","percent":5},
+    {"group":"other","percent":1.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":58.2},
+    {"zone":"Highlands","percent":32},
+    {"zone":"Lowlands","percent":8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.8
+}

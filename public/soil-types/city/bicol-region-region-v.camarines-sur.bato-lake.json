@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Macolod–Pili complex","series":"Macolod","zone":"Highlands","group":"other","percent":3.8},
+    {"description":"Pili loam","series":"Pili","zone":"Lowlands","group":"loam","percent":0.5}
+  ],
+  "groups": [
+    {"group":"other","percent":3.8},
+    {"group":"loam","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":3.8},
+    {"zone":"Lowlands","percent":0.5}
+  ],
+  "waterPercent": 95.7,
+  "unmappedPercent": 0
+}

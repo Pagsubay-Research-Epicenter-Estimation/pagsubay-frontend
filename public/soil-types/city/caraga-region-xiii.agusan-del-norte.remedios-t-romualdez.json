@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Malalag silt loam","series":"Malalag","zone":"Uplands","group":"loam","percent":38.7},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":32.1},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":22.2},
+    {"description":"Butuan loam","series":"Butuan","zone":"Lowlands","group":"loam","percent":3.9},
+    {"description":"Rubble land","series":"Rubble land","zone":"Uplands","group":"mountain","percent":3}
+  ],
+  "groups": [
+    {"group":"loam","percent":64.8},
+    {"group":"mountain","percent":35.2}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":41.8},
+    {"zone":"Highlands","percent":32.1},
+    {"zone":"Lowlands","percent":26.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

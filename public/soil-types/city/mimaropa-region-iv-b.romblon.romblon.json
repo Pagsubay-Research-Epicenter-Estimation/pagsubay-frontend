@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Lonos sandy loam","series":"Lonos","zone":"Uplands","group":"sandy-loam","percent":53.6},
+    {"description":"Romblon clay","series":"Romblon","zone":"Highlands","group":"clay","percent":43.9}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":53.6},
+    {"group":"clay","percent":43.9}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":53.6},
+    {"zone":"Highlands","percent":43.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 2.5
+}
