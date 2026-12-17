@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804530000",
+  "name": "Valladolid",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":40487}],
+  "parents": [{"code":"1804500000","name":"Negros Occidental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804530001","name":"Alijis","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3175}]},
+    {"code":"1804530002","name":"Ayungon","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1347}]},
+    {"code":"1804530003","name":"Bagumbayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3680}]},
+    {"code":"1804530004","name":"Batuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1104}]},
+    {"code":"1804530005","name":"Bayabas","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1294}]},
+    {"code":"1804530006","name":"Central Tabao","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3540}]},
+    {"code":"1804530007","name":"Doldol","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":828}]},
+    {"code":"1804530008","name":"Guintorilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1096}]},
+    {"code":"1804530010","name":"Lacaron","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2171}]},
+    {"code":"1804530011","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4057}]},
+    {"code":"1804530012","name":"Pacol","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2008}]},
+    {"code":"1804530013","name":"Palaka","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3210}]},
+    {"code":"1804530014","name":"Paloma","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1708}]},
+    {"code":"1804530015","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3599}]},
+    {"code":"1804530016","name":"Sagua Banua","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":3370}]},
+    {"code":"1804530017","name":"Tabao Proper","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4300}]}
+  ]
+}

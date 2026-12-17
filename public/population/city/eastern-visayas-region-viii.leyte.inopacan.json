@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0803721000",
+  "name": "Inopacan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":20550},{"year":2020,"count":21389},{"year":2024,"count":21629}],
+  "parents": [{"code":"0803700000","name":"Leyte"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0803721001","name":"Apid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":606},{"year":2020,"count":613},{"year":2024,"count":578}]},
+    {"code":"0803721002","name":"Cabulisan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":582},{"year":2020,"count":660},{"year":2024,"count":693}]},
+    {"code":"0803721003","name":"Caminto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":228},{"year":2020,"count":216},{"year":2024,"count":222}]},
+    {"code":"0803721004","name":"Can-angay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":661},{"year":2020,"count":659},{"year":2024,"count":468}]},
+    {"code":"0803721005","name":"Caulisihan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":342},{"year":2020,"count":343},{"year":2024,"count":345}]},
+    {"code":"0803721006","name":"Conalum","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2106},{"year":2020,"count":2203},{"year":2024,"count":2138}]},
+    {"code":"0803721007","name":"De los Santos","level":"Bgy","urbanRural":"Rural","oldName":"Mahilum","population":[{"year":2015,"count":184},{"year":2020,"count":182},{"year":2024,"count":203}]},
+    {"code":"0803721008","name":"Esperanza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1412},{"year":2020,"count":1419},{"year":2024,"count":1513}]},
+    {"code":"0803721009","name":"Guadalupe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1040},{"year":2020,"count":1192},{"year":2024,"count":1193}]},
+    {"code":"0803721010","name":"Guinsanga-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":305},{"year":2020,"count":361},{"year":2024,"count":385}]},
+    {"code":"0803721011","name":"Hinabay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":543},{"year":2020,"count":470},{"year":2024,"count":471}]},
+    {"code":"0803721012","name":"Jubasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":973},{"year":2020,"count":1096},{"year":2024,"count":1110}]},
+    {"code":"0803721013","name":"Linao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":996},{"year":2020,"count":1336},{"year":2024,"count":1357}]},
+    {"code":"0803721014","name":"Macagoco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":335},{"year":2020,"count":302},{"year":2024,"count":281}]},
+    {"code":"0803721016","name":"Maljo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":800},{"year":2020,"count":908},{"year":2024,"count":792}]},
+    {"code":"0803721017","name":"Marao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1077},{"year":2020,"count":1051},{"year":2024,"count":999}]},
+    {"code":"0803721018","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2238},{"year":2020,"count":1873},{"year":2024,"count":1930}]},
+    {"code":"0803721019","name":"Tahud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1618},{"year":2020,"count":1659},{"year":2024,"count":1753}]},
+    {"code":"0803721020","name":"Taotaon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1672},{"year":2020,"count":1769},{"year":2024,"count":1912}]},
+    {"code":"0803721021","name":"Tinago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2832},{"year":2020,"count":3077},{"year":2024,"count":3286}]}
+  ]
+}

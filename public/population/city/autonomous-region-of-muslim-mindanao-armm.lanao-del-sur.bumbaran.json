@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "1903637000",
+  "name": "Amai Manabilang",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "oldName": "Bumbaran",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":10401},{"year":2020,"count":12124},{"year":2024,"count":14837}],
+  "parents": [{"code":"1903600000","name":"Lanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1903637001","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Apartfort","population":[{"year":2015,"count":758},{"year":2020,"count":872},{"year":2024,"count":1046}]},
+    {"code":"1903637002","name":"Bagumbayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":564},{"year":2020,"count":607},{"year":2024,"count":698}]},
+    {"code":"1903637003","name":"Bandara-Ingud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":251},{"year":2020,"count":285},{"year":2024,"count":342}]},
+    {"code":"1903637005","name":"Comara","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":802},{"year":2020,"count":1014},{"year":2024,"count":1314}]},
+    {"code":"1903637006","name":"Frankfort","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1416},{"year":2020,"count":1633},{"year":2024,"count":2123}]},
+    {"code":"1903637008","name":"Lambanogan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":449},{"year":2020,"count":502},{"year":2024,"count":577}]},
+    {"code":"1903637009","name":"Lico","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":517},{"year":2020,"count":560},{"year":2024,"count":672}]},
+    {"code":"1903637010","name":"Mansilano","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":562},{"year":2020,"count":584},{"year":2024,"count":680}]},
+    {"code":"1903637012","name":"Natangcopan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":600},{"year":2020,"count":725},{"year":2024,"count":870}]},
+    {"code":"1903637013","name":"Pagonayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":604},{"year":2020,"count":622},{"year":2024,"count":715}]},
+    {"code":"1903637014","name":"Pagalamatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":833},{"year":2020,"count":1067},{"year":2024,"count":1271}]},
+    {"code":"1903637015","name":"Piagma","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":262},{"year":2020,"count":324},{"year":2024,"count":373}]},
+    {"code":"1903637016","name":"Punud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":710},{"year":2020,"count":809},{"year":2024,"count":1008}]},
+    {"code":"1903637017","name":"Ranao-Baning","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":498},{"year":2020,"count":638},{"year":2024,"count":829}]},
+    {"code":"1903637018","name":"Salam","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":428},{"year":2020,"count":516},{"year":2024,"count":628}]},
+    {"code":"1903637019","name":"Sagua-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":416},{"year":2020,"count":456},{"year":2024,"count":524}]},
+    {"code":"1903637021","name":"Sumugot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":731},{"year":2020,"count":910},{"year":2024,"count":1167}]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0205012000",
+  "name": "Santa Fe",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":16180},{"year":2020,"count":18276},{"year":2024,"count":18950}],
+  "parents": [{"code":"0205000000","name":"Nueva Vizcaya"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0205012002","name":"Bacneng","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1428},{"year":2020,"count":1855},{"year":2024,"count":2087}]},
+    {"code":"0205012003","name":"Baliling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1980},{"year":2020,"count":1853},{"year":2024,"count":1866}]},
+    {"code":"0205012004","name":"Bantinan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1310},{"year":2020,"count":1517},{"year":2024,"count":1601}]},
+    {"code":"0205012005","name":"Baracbac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":693},{"year":2020,"count":778},{"year":2024,"count":800}]},
+    {"code":"0205012006","name":"Buyasyas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":921},{"year":2020,"count":1219},{"year":2024,"count":1347}]},
+    {"code":"0205012008","name":"Imugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":751},{"year":2020,"count":828},{"year":2024,"count":843}]},
+    {"code":"0205012009","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1084},{"year":2020,"count":1197},{"year":2024,"count":1262}]},
+    {"code":"0205012010","name":"Sinapaoan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1087},{"year":2020,"count":1172},{"year":2024,"count":1250}]},
+    {"code":"0205012011","name":"Tactac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1274},{"year":2020,"count":1402},{"year":2024,"count":1463}]},
+    {"code":"0205012012","name":"Villa Flores","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2077},{"year":2020,"count":2041},{"year":2024,"count":2109}]},
+    {"code":"0205012013","name":"Atbu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":448},{"year":2020,"count":555},{"year":2024,"count":572}]},
+    {"code":"0205012014","name":"Balete","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":716},{"year":2020,"count":850},{"year":2024,"count":879}]},
+    {"code":"0205012015","name":"Canabuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1650},{"year":2020,"count":2047},{"year":2024,"count":1721}]},
+    {"code":"0205012016","name":"Malico","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":226},{"year":2020,"count":234},{"year":2024,"count":312}]},
+    {"code":"0205012017","name":"Santa Rosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":209},{"year":2020,"count":306},{"year":2024,"count":346}]},
+    {"code":"0205012018","name":"Unib","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":326},{"year":2020,"count":422},{"year":2024,"count":492}]}
+  ]
+}

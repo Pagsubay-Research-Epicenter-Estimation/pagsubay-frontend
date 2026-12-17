@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0300812000",
+  "name": "Samal",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":35298},{"year":2020,"count":38302},{"year":2024,"count":40843}],
+  "parents": [{"code":"0300800000","name":"Bataan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0300812001","name":"East Calaguiman","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2573},{"year":2020,"count":2789},{"year":2024,"count":2993}]},
+    {"code":"0300812002","name":"East Daang Bago","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1169},{"year":2020,"count":1314},{"year":2024,"count":1132}]},
+    {"code":"0300812003","name":"Ibaba","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3210},{"year":2020,"count":3230},{"year":2024,"count":3015}]},
+    {"code":"0300812004","name":"Imelda","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2665},{"year":2020,"count":3058},{"year":2024,"count":3560}]},
+    {"code":"0300812005","name":"Lalawigan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3926},{"year":2020,"count":4787},{"year":2024,"count":5389}]},
+    {"code":"0300812006","name":"Palili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2092},{"year":2020,"count":2284},{"year":2024,"count":2667}]},
+    {"code":"0300812008","name":"San Juan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4230},{"year":2020,"count":4456},{"year":2024,"count":4664}]},
+    {"code":"0300812009","name":"San Roque","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1159},{"year":2020,"count":936},{"year":2024,"count":943}]},
+    {"code":"0300812010","name":"Santa Lucia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2480},{"year":2020,"count":2555},{"year":2024,"count":2214}]},
+    {"code":"0300812011","name":"Sapa","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3682},{"year":2020,"count":4638},{"year":2024,"count":5783}]},
+    {"code":"0300812012","name":"Tabing Ilog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2184},{"year":2020,"count":2289},{"year":2024,"count":2378}]},
+    {"code":"0300812013","name":"Gugo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3756},{"year":2020,"count":3639},{"year":2024,"count":3861}]},
+    {"code":"0300812014","name":"West Calaguiman","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1419},{"year":2020,"count":1534},{"year":2024,"count":1585}]},
+    {"code":"0300812015","name":"West Daang Bago","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":753},{"year":2020,"count":793},{"year":2024,"count":659}]}
+  ]
+}

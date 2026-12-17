@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0304909000",
+  "name": "General Mamerto Natividad",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":41656},{"year":2020,"count":44311},{"year":2024,"count":43779}],
+  "parents": [{"code":"0304900000","name":"Nueva Ecija"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0304909002","name":"Balangkare Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1552},{"year":2020,"count":1656},{"year":2024,"count":1624}]},
+    {"code":"0304909003","name":"Balangkare Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1524},{"year":2020,"count":1510},{"year":2024,"count":1585}]},
+    {"code":"0304909004","name":"Balaring","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2000},{"year":2020,"count":2002},{"year":2024,"count":2125}]},
+    {"code":"0304909005","name":"Belen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2216},{"year":2020,"count":2341},{"year":2024,"count":2386}]},
+    {"code":"0304909006","name":"Bravo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1040},{"year":2020,"count":1192},{"year":2024,"count":1271}]},
+    {"code":"0304909007","name":"Burol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1722},{"year":2020,"count":1891},{"year":2024,"count":2053}]},
+    {"code":"0304909009","name":"Kabulihan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2148},{"year":2020,"count":2465},{"year":2024,"count":2561}]},
+    {"code":"0304909010","name":"Mag-asawang Sampaloc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1184},{"year":2020,"count":1243},{"year":2024,"count":2201}]},
+    {"code":"0304909011","name":"Manarog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1262},{"year":2020,"count":1302},{"year":2024,"count":1394}]},
+    {"code":"0304909012","name":"Mataas na Kahoy","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5050},{"year":2020,"count":5582},{"year":2024,"count":5734}]},
+    {"code":"0304909014","name":"Panacsac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1166},{"year":2020,"count":1237},{"year":2024,"count":1332}]},
+    {"code":"0304909016","name":"Picaleon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1128},{"year":2020,"count":1160},{"year":2024,"count":1252}]},
+    {"code":"0304909017","name":"Pinahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3546},{"year":2020,"count":3537},{"year":2024,"count":2524}]},
+    {"code":"0304909018","name":"Platero","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3367},{"year":2020,"count":3787},{"year":2024,"count":3820}]},
+    {"code":"0304909019","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3670},{"year":2020,"count":3866},{"year":2024,"count":2970}]},
+    {"code":"0304909020","name":"Pula","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":674},{"year":2020,"count":731},{"year":2024,"count":null}]},
+    {"code":"0304909021","name":"Pulong Singkamas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":618},{"year":2020,"count":624},{"year":2024,"count":319}]},
+    {"code":"0304909023","name":"Sapang Bato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1476},{"year":2020,"count":1538},{"year":2024,"count":1550}]},
+    {"code":"0304909025","name":"Talabutab Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3872},{"year":2020,"count":4054},{"year":2024,"count":4344}]},
+    {"code":"0304909026","name":"Talabutab Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2441},{"year":2020,"count":2593},{"year":2024,"count":2734}]}
+  ]
+}

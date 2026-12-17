@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908711000",
+  "name": "Sultan Mastura",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":22261},{"year":2020,"count":25331},{"year":2024,"count":30828}],
+  "parents": [{"code":"1908700000","name":"Maguindanao del Norte"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908711001","name":"Balut","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2134},{"year":2020,"count":2295},{"year":2024,"count":2543}]},
+    {"code":"1908711002","name":"Boliok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1944},{"year":2020,"count":2196},{"year":2024,"count":2363}]},
+    {"code":"1908711003","name":"Bungabong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1167},{"year":2020,"count":1284},{"year":2024,"count":1468}]},
+    {"code":"1908711004","name":"Dagurongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":849},{"year":2020,"count":1052},{"year":2024,"count":1331}]},
+    {"code":"1908711005","name":"Kirkir","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":952},{"year":2020,"count":1039},{"year":2024,"count":1303}]},
+    {"code":"1908711006","name":"Macabico","level":"Bgy","urbanRural":"Urban","oldName":"Macabiso","population":[{"year":2015,"count":3379},{"year":2020,"count":4051},{"year":2024,"count":5059}]},
+    {"code":"1908711007","name":"Namuken","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":958},{"year":2020,"count":1127},{"year":2024,"count":1260}]},
+    {"code":"1908711008","name":"Simuay/Seashore","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1866},{"year":2020,"count":2056},{"year":2024,"count":2276}]},
+    {"code":"1908711009","name":"Solon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2089},{"year":2020,"count":2220},{"year":2024,"count":2297}]},
+    {"code":"1908711010","name":"Tambo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":893},{"year":2020,"count":1295},{"year":2024,"count":2212}]},
+    {"code":"1908711011","name":"Tapayan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4259},{"year":2020,"count":4563},{"year":2024,"count":5713}]},
+    {"code":"1908711012","name":"Tariken","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":941},{"year":2020,"count":1099},{"year":2024,"count":1389}]},
+    {"code":"1908711013","name":"Tuka","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":830},{"year":2020,"count":1054},{"year":2024,"count":1614}]}
+  ]
+}

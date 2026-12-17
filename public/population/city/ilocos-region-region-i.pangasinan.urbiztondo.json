@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0105545000",
+  "name": "Urbiztondo",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":50170},{"year":2020,"count":55557},{"year":2024,"count":56349}],
+  "parents": [{"code":"0105500000","name":"Pangasinan"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0105545001","name":"Angatel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2771},{"year":2020,"count":3151},{"year":2024,"count":3285}]},
+    {"code":"0105545002","name":"Balangay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1397},{"year":2020,"count":1719},{"year":2024,"count":1768}]},
+    {"code":"0105545003","name":"Batancaoa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1722},{"year":2020,"count":2061},{"year":2024,"count":2175}]},
+    {"code":"0105545004","name":"Baug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1626},{"year":2020,"count":1685},{"year":2024,"count":1967}]},
+    {"code":"0105545005","name":"Bayaoas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3864},{"year":2020,"count":4351},{"year":2024,"count":4571}]},
+    {"code":"0105545006","name":"Bituag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2106},{"year":2020,"count":2451},{"year":2024,"count":2591}]},
+    {"code":"0105545007","name":"Camambugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1355},{"year":2020,"count":1563},{"year":2024,"count":1673}]},
+    {"code":"0105545008","name":"Dalanguiring","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5995},{"year":2020,"count":6458},{"year":2024,"count":6197}]},
+    {"code":"0105545009","name":"Duplac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1126},{"year":2020,"count":1189},{"year":2024,"count":1038}]},
+    {"code":"0105545010","name":"Galarin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2080},{"year":2020,"count":2256},{"year":2024,"count":2635}]},
+    {"code":"0105545011","name":"Gueteb","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1774},{"year":2020,"count":2123},{"year":2024,"count":2153}]},
+    {"code":"0105545012","name":"Malaca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1346},{"year":2020,"count":1558},{"year":2024,"count":1640}]},
+    {"code":"0105545013","name":"Malayo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1822},{"year":2020,"count":2029},{"year":2024,"count":1726}]},
+    {"code":"0105545014","name":"Malibong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2876},{"year":2020,"count":3263},{"year":2024,"count":2835}]},
+    {"code":"0105545015","name":"Pasibi East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2440},{"year":2020,"count":2369},{"year":2024,"count":2037}]},
+    {"code":"0105545016","name":"Pasibi West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1159},{"year":2020,"count":1371},{"year":2024,"count":1214}]},
+    {"code":"0105545017","name":"Pisuac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3025},{"year":2020,"count":3148},{"year":2024,"count":3690}]},
+    {"code":"0105545018","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5106},{"year":2020,"count":5234},{"year":2024,"count":5016}]},
+    {"code":"0105545019","name":"Real","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2727},{"year":2020,"count":3128},{"year":2024,"count":3351}]},
+    {"code":"0105545020","name":"Salavante","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1028},{"year":2020,"count":1128},{"year":2024,"count":1247}]},
+    {"code":"0105545021","name":"Sawat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2825},{"year":2020,"count":3322},{"year":2024,"count":3540}]}
+  ]
+}

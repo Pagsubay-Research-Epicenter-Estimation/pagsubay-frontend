@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0305420000",
+  "name": "Santa Rita",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":40979},{"year":2020,"count":48209},{"year":2024,"count":42915}],
+  "parents": [{"code":"0305400000","name":"Pampanga"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0305420001","name":"Becuran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3847},{"year":2020,"count":4285},{"year":2024,"count":4592}]},
+    {"code":"0305420002","name":"Dila-dila","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9481},{"year":2020,"count":10449},{"year":2024,"count":10907}]},
+    {"code":"0305420003","name":"San Agustin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3113},{"year":2020,"count":3792},{"year":2024,"count":2624}]},
+    {"code":"0305420004","name":"San Basilio","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8407},{"year":2020,"count":11823},{"year":2024,"count":10152}]},
+    {"code":"0305420005","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3653},{"year":2020,"count":3956},{"year":2024,"count":3639}]},
+    {"code":"0305420006","name":"San Jose","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2627},{"year":2020,"count":3002},{"year":2024,"count":2676}]},
+    {"code":"0305420007","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2330},{"year":2020,"count":2994},{"year":2024,"count":1552}]},
+    {"code":"0305420008","name":"San Matias","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3312},{"year":2020,"count":3577},{"year":2024,"count":3181}]},
+    {"code":"0305420009","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1231},{"year":2020,"count":1268},{"year":2024,"count":1019}]},
+    {"code":"0305420010","name":"Santa Monica","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2978},{"year":2020,"count":3063},{"year":2024,"count":2573}]}
+  ]
+}

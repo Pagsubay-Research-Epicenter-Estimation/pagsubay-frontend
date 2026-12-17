@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0603036000",
+  "name": "Pavia",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":55603},{"year":2020,"count":70388},{"year":2024,"count":74594}],
+  "parents": [{"code":"0603000000","name":"Iloilo"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0603036001","name":"Aganan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3242},{"year":2020,"count":4968},{"year":2024,"count":5174}]},
+    {"code":"0603036002","name":"Amparo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1519},{"year":2020,"count":1752},{"year":2024,"count":1889}]},
+    {"code":"0603036003","name":"Anilao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2343},{"year":2020,"count":1360},{"year":2024,"count":2010}]},
+    {"code":"0603036004","name":"Balabag","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9179},{"year":2020,"count":14308},{"year":2024,"count":15189}]},
+    {"code":"0603036005","name":"Purok I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1508},{"year":2020,"count":1758},{"year":2024,"count":1811}]},
+    {"code":"0603036006","name":"Purok II","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1778},{"year":2020,"count":1472},{"year":2024,"count":1368}]},
+    {"code":"0603036007","name":"Purok III","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1199},{"year":2020,"count":1139},{"year":2024,"count":1125}]},
+    {"code":"0603036008","name":"Purok IV","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2195},{"year":2020,"count":2287},{"year":2024,"count":2371}]},
+    {"code":"0603036009","name":"Cabugao Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2352},{"year":2020,"count":2800},{"year":2024,"count":2814}]},
+    {"code":"0603036010","name":"Cabugao Sur","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2894},{"year":2020,"count":2999},{"year":2024,"count":3094}]},
+    {"code":"0603036011","name":"Jibao-an","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5576},{"year":2020,"count":11486},{"year":2024,"count":11881}]},
+    {"code":"0603036012","name":"Mali-ao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2456},{"year":2020,"count":2618},{"year":2024,"count":2455}]},
+    {"code":"0603036013","name":"Pagsanga-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1645},{"year":2020,"count":1476},{"year":2024,"count":2035}]},
+    {"code":"0603036014","name":"Pandac","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5341},{"year":2020,"count":7401},{"year":2024,"count":7628}]},
+    {"code":"0603036017","name":"Tigum","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2517},{"year":2020,"count":2607},{"year":2024,"count":2636}]},
+    {"code":"0603036018","name":"Ungka I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2999},{"year":2020,"count":2514},{"year":2024,"count":2575}]},
+    {"code":"0603036019","name":"Ungka II","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5040},{"year":2020,"count":5423},{"year":2024,"count":5641}]},
+    {"code":"0603036020","name":"Pal-agon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1820},{"year":2020,"count":2020},{"year":2024,"count":2898}]}
+  ]
+}

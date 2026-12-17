@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1108208000",
+  "name": "Montevista",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":43706},{"year":2020,"count":46558},{"year":2024,"count":46581}],
+  "parents": [{"code":"1108200000","name":"Davao de Oro"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1108208001","name":"Banagbanag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1365},{"year":2020,"count":1358},{"year":2024,"count":1371}]},
+    {"code":"1108208002","name":"Banglasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":999},{"year":2020,"count":831},{"year":2024,"count":856}]},
+    {"code":"1108208003","name":"Bankerohan Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1166},{"year":2020,"count":1356},{"year":2024,"count":1384}]},
+    {"code":"1108208004","name":"Bankerohan Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1401},{"year":2020,"count":1473},{"year":2024,"count":1512}]},
+    {"code":"1108208005","name":"Camansi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1442},{"year":2020,"count":1573},{"year":2024,"count":1653}]},
+    {"code":"1108208006","name":"Camantangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1097},{"year":2020,"count":973},{"year":2024,"count":928}]},
+    {"code":"1108208007","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1829},{"year":2020,"count":1777},{"year":2024,"count":1703}]},
+    {"code":"1108208008","name":"Dauman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1644},{"year":2020,"count":1711},{"year":2024,"count":1746}]},
+    {"code":"1108208009","name":"Canidkid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1299},{"year":2020,"count":1331},{"year":2024,"count":1332}]},
+    {"code":"1108208010","name":"Lebanon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1257},{"year":2020,"count":1206},{"year":2024,"count":1174}]},
+    {"code":"1108208011","name":"Linoan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3553},{"year":2020,"count":4184},{"year":2024,"count":4444}]},
+    {"code":"1108208012","name":"Mayaon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3538},{"year":2020,"count":3335},{"year":2024,"count":3115}]},
+    {"code":"1108208014","name":"New Calape","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1074},{"year":2020,"count":1061},{"year":2024,"count":1138}]},
+    {"code":"1108208015","name":"New Dalaguete","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1109},{"year":2020,"count":1036},{"year":2024,"count":1010}]},
+    {"code":"1108208016","name":"New Cebulan","level":"Bgy","urbanRural":"Rural","oldName":"Sambayon","population":[{"year":2015,"count":882},{"year":2020,"count":966},{"year":2024,"count":1006}]},
+    {"code":"1108208017","name":"New Visayas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3664},{"year":2020,"count":5773},{"year":2024,"count":5949}]},
+    {"code":"1108208019","name":"Prosperidad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2787},{"year":2020,"count":2652},{"year":2024,"count":2706}]},
+    {"code":"1108208020","name":"San Jose","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":9080},{"year":2020,"count":9076},{"year":2024,"count":9072}]},
+    {"code":"1108208021","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1900},{"year":2020,"count":2274},{"year":2024,"count":2296}]},
+    {"code":"1108208022","name":"Tapia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2620},{"year":2020,"count":2612},{"year":2024,"count":2186}]}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606718000",
+  "name": "San Benito",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":5404},{"year":2020,"count":5663},{"year":2024,"count":5880}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606718001","name":"Bongdo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":481},{"year":2020,"count":534},{"year":2024,"count":571}]},
+    {"code":"1606718002","name":"Maribojoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1066},{"year":2020,"count":1173},{"year":2024,"count":1186}]},
+    {"code":"1606718003","name":"Nuevo Campo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":517},{"year":2020,"count":547},{"year":2024,"count":621}]},
+    {"code":"1606718005","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":678},{"year":2020,"count":750},{"year":2024,"count":761}]},
+    {"code":"1606718006","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":870},{"year":2020,"count":735},{"year":2024,"count":892}]},
+    {"code":"1606718007","name":"Talisay","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1792},{"year":2020,"count":1924},{"year":2024,"count":1849}]}
+  ]
+}

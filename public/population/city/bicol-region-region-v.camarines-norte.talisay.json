@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0501611000",
+  "name": "Talisay",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":25841},{"year":2020,"count":27244},{"year":2024,"count":26371}],
+  "parents": [{"code":"0501600000","name":"Camarines Norte"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0501611001","name":"Binanuaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2789},{"year":2020,"count":2925},{"year":2024,"count":2562}]},
+    {"code":"0501611002","name":"Caawigan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1467},{"year":2020,"count":1564},{"year":2024,"count":1689}]},
+    {"code":"0501611003","name":"Cahabaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":721},{"year":2020,"count":940},{"year":2024,"count":892}]},
+    {"code":"0501611004","name":"Calintaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1422},{"year":2020,"count":1429},{"year":2024,"count":1369}]},
+    {"code":"0501611005","name":"Del Carmen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1066},{"year":2020,"count":1152},{"year":2024,"count":1113}]},
+    {"code":"0501611006","name":"Gabon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2077},{"year":2020,"count":2501},{"year":2024,"count":2674}]},
+    {"code":"0501611007","name":"Itomang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1557},{"year":2020,"count":1502},{"year":2024,"count":1391}]},
+    {"code":"0501611008","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2587},{"year":2020,"count":2377},{"year":2024,"count":2101}]},
+    {"code":"0501611009","name":"San Francisco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2268},{"year":2020,"count":2504},{"year":2024,"count":2550}]},
+    {"code":"0501611010","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2353},{"year":2020,"count":2294},{"year":2024,"count":2198}]},
+    {"code":"0501611011","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2289},{"year":2020,"count":2503},{"year":2024,"count":2522}]},
+    {"code":"0501611012","name":"San Nicolas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1365},{"year":2020,"count":1435},{"year":2024,"count":1452}]},
+    {"code":"0501611013","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1621},{"year":2020,"count":1701},{"year":2024,"count":1838}]},
+    {"code":"0501611014","name":"Santa Elena","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1427},{"year":2020,"count":1556},{"year":2024,"count":1263}]},
+    {"code":"0501611015","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":832},{"year":2020,"count":861},{"year":2024,"count":757}]}
+  ]
+}

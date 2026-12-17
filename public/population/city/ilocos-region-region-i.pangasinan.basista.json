@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0105509000",
+  "name": "Basista",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":32959},{"year":2020,"count":37679},{"year":2024,"count":37840}],
+  "parents": [{"code":"0105500000","name":"Pangasinan"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0105509001","name":"Anambongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3206},{"year":2020,"count":3540},{"year":2024,"count":3785}]},
+    {"code":"0105509002","name":"Bayoyong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1847},{"year":2020,"count":2292},{"year":2024,"count":2438}]},
+    {"code":"0105509003","name":"Cabeldatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2896},{"year":2020,"count":3227},{"year":2024,"count":3276}]},
+    {"code":"0105509004","name":"Dumpay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5955},{"year":2020,"count":6755},{"year":2024,"count":6396}]},
+    {"code":"0105509005","name":"Malimpec East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1604},{"year":2020,"count":1677},{"year":2024,"count":1806}]},
+    {"code":"0105509006","name":"Mapolopolo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2311},{"year":2020,"count":2591},{"year":2024,"count":2673}]},
+    {"code":"0105509007","name":"Nalneran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1296},{"year":2020,"count":1717},{"year":2024,"count":1603}]},
+    {"code":"0105509008","name":"Navatat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3049},{"year":2020,"count":3620},{"year":2024,"count":3221}]},
+    {"code":"0105509009","name":"Obong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2314},{"year":2020,"count":2581},{"year":2024,"count":2611}]},
+    {"code":"0105509010","name":"Osmena Sr.","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1873},{"year":2020,"count":1847},{"year":2024,"count":1735}]},
+    {"code":"0105509011","name":"Palma","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2266},{"year":2020,"count":2867},{"year":2024,"count":3151}]},
+    {"code":"0105509012","name":"Patacbo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1619},{"year":2020,"count":1868},{"year":2024,"count":2039}]},
+    {"code":"0105509013","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2723},{"year":2020,"count":3097},{"year":2024,"count":3106}]}
+  ]
+}

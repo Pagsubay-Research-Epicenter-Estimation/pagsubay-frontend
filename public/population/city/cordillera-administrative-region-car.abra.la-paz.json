@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400108000",
+  "name": "La Paz",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":15437},{"year":2020,"count":16493},{"year":2024,"count":16014}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400108002","name":"Benben","level":"Bgy","urbanRural":"Rural","oldName":"Bonbon","population":[{"year":2015,"count":554},{"year":2020,"count":680},{"year":2024,"count":700}]},
+    {"code":"1400108003","name":"Bulbulala","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1288},{"year":2020,"count":1529},{"year":2024,"count":1409}]},
+    {"code":"1400108004","name":"Buli","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1531},{"year":2020,"count":1642},{"year":2024,"count":1538}]},
+    {"code":"1400108005","name":"Canan","level":"Bgy","urbanRural":"Rural","oldName":"Gapan","population":[{"year":2015,"count":1384},{"year":2020,"count":1532},{"year":2024,"count":1359}]},
+    {"code":"1400108006","name":"Liguis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":973},{"year":2020,"count":1029},{"year":2024,"count":1050}]},
+    {"code":"1400108007","name":"Malabbaga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1338},{"year":2020,"count":1430},{"year":2024,"count":1368}]},
+    {"code":"1400108008","name":"Mudeng","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1165},{"year":2020,"count":1208},{"year":2024,"count":1300}]},
+    {"code":"1400108009","name":"Pidipid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":831},{"year":2020,"count":810},{"year":2024,"count":866}]},
+    {"code":"1400108010","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3538},{"year":2020,"count":3686},{"year":2024,"count":3568}]},
+    {"code":"1400108011","name":"San Gregorio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1374},{"year":2020,"count":1493},{"year":2024,"count":1380}]},
+    {"code":"1400108012","name":"Toon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":960},{"year":2020,"count":896},{"year":2024,"count":901}]},
+    {"code":"1400108013","name":"Udangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":501},{"year":2020,"count":558},{"year":2024,"count":575}]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1206317000",
+  "name": "Tupi",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":69976},{"year":2020,"count":73459},{"year":2024,"count":78599}],
+  "parents": [{"code":"1206300000","name":"South Cotabato"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1206317001","name":"Acmonan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4613},{"year":2020,"count":4482},{"year":2024,"count":4692}]},
+    {"code":"1206317002","name":"Bololmala","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3780},{"year":2020,"count":3944},{"year":2024,"count":3876}]},
+    {"code":"1206317003","name":"Bunao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4548},{"year":2020,"count":5607},{"year":2024,"count":6422}]},
+    {"code":"1206317004","name":"Cebuano","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5627},{"year":2020,"count":6218},{"year":2024,"count":6928}]},
+    {"code":"1206317005","name":"Crossing Rubber","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4214},{"year":2020,"count":3966},{"year":2024,"count":4561}]},
+    {"code":"1206317006","name":"Kablon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5553},{"year":2020,"count":5912},{"year":2024,"count":6275}]},
+    {"code":"1206317007","name":"Kalkam","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1524},{"year":2020,"count":1862},{"year":2024,"count":2026}]},
+    {"code":"1206317009","name":"Linan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3188},{"year":2020,"count":3557},{"year":2024,"count":3733}]},
+    {"code":"1206317010","name":"Lunen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3105},{"year":2020,"count":3321},{"year":2024,"count":3473}]},
+    {"code":"1206317011","name":"Miasong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4244},{"year":2020,"count":4101},{"year":2024,"count":3713}]},
+    {"code":"1206317012","name":"Palian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2869},{"year":2020,"count":3116},{"year":2024,"count":3141}]},
+    {"code":"1206317013","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":15781},{"year":2020,"count":15398},{"year":2024,"count":16065}]},
+    {"code":"1206317014","name":"Polonuling","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6759},{"year":2020,"count":7656},{"year":2024,"count":7847}]},
+    {"code":"1206317015","name":"Simbo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1820},{"year":2020,"count":1835},{"year":2024,"count":2374}]},
+    {"code":"1206317016","name":"Tubeng","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2351},{"year":2020,"count":2484},{"year":2024,"count":2828}]},
+    {"code":"1206317017","name":"Juan-Loreto Tamayo","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":645}]}
+  ]
+}

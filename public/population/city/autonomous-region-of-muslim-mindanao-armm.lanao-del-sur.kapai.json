@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1903610000",
+  "name": "Kapai",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":18894},{"year":2020,"count":20581},{"year":2024,"count":21630}],
+  "parents": [{"code":"1903600000","name":"Lanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1903610003","name":"Cormatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1094},{"year":2020,"count":1295},{"year":2024,"count":1455}]},
+    {"code":"1903610007","name":"Dimagaling","level":"Bgy","urbanRural":"Rural","oldName":"Dimagalin Proper","population":[{"year":2015,"count":1431},{"year":2020,"count":1484},{"year":2024,"count":1487}]},
+    {"code":"1903610008","name":"Dimunda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1097},{"year":2020,"count":1111},{"year":2024,"count":1114}]},
+    {"code":"1903610009","name":"Doronan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1018},{"year":2020,"count":1279},{"year":2024,"count":1512}]},
+    {"code":"1903610012","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Kapai Proper","population":[{"year":2015,"count":735},{"year":2020,"count":895},{"year":2024,"count":1030}]},
+    {"code":"1903610017","name":"Malna Proper","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1030},{"year":2020,"count":1158},{"year":2024,"count":1245}]},
+    {"code":"1903610018","name":"Pagalongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":639},{"year":2020,"count":775},{"year":2024,"count":888}]},
+    {"code":"1903610019","name":"Parao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":947},{"year":2020,"count":1003},{"year":2024,"count":1025}]},
+    {"code":"1903610025","name":"Kasayanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":868},{"year":2020,"count":931},{"year":2024,"count":961}]},
+    {"code":"1903610026","name":"Kasayanan West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":967},{"year":2020,"count":1023},{"year":2024,"count":1043}]},
+    {"code":"1903610029","name":"Dilabayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1055},{"year":2020,"count":1118},{"year":2024,"count":1142}]},
+    {"code":"1903610030","name":"Dilimbayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":763},{"year":2020,"count":826},{"year":2024,"count":859}]},
+    {"code":"1903610031","name":"Kibolos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":636},{"year":2020,"count":671},{"year":2024,"count":682}]},
+    {"code":"1903610032","name":"Kining","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":723},{"year":2020,"count":759},{"year":2024,"count":769}]},
+    {"code":"1903610033","name":"Pindolonan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1793},{"year":2020,"count":1834},{"year":2024,"count":1837}]},
+    {"code":"1903610034","name":"Babayog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":647},{"year":2020,"count":707},{"year":2024,"count":738}]},
+    {"code":"1903610035","name":"Gadongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":606},{"year":2020,"count":668},{"year":2024,"count":705}]},
+    {"code":"1903610036","name":"Lidasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":948},{"year":2020,"count":1034},{"year":2024,"count":1083}]},
+    {"code":"1903610037","name":"Macadar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":561},{"year":2020,"count":625},{"year":2024,"count":667}]},
+    {"code":"1903610038","name":"Pantaon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1336},{"year":2020,"count":1385},{"year":2024,"count":1388}]}
+  ]
+}

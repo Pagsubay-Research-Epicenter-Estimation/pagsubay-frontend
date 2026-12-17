@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0402116000",
+  "name": "Noveleta",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":45846},{"year":2020,"count":49452},{"year":2024,"count":46172}],
+  "parents": [{"code":"0402100000","name":"Cavite"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0402116001","name":"Magdiwang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2036},{"year":2020,"count":2233},{"year":2024,"count":1954}]},
+    {"code":"0402116002","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2234},{"year":2020,"count":2176},{"year":2024,"count":2034}]},
+    {"code":"0402116003","name":"Salcedo I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2137},{"year":2020,"count":1899},{"year":2024,"count":2058}]},
+    {"code":"0402116004","name":"San Antonio I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4869},{"year":2020,"count":5513},{"year":2024,"count":5560}]},
+    {"code":"0402116005","name":"San Juan I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2312},{"year":2020,"count":2973},{"year":2024,"count":2509}]},
+    {"code":"0402116006","name":"San Rafael I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1353},{"year":2020,"count":1250},{"year":2024,"count":1174}]},
+    {"code":"0402116007","name":"San Rafael II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3656},{"year":2020,"count":3521},{"year":2024,"count":3138}]},
+    {"code":"0402116008","name":"San Jose I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1105},{"year":2020,"count":1455},{"year":2024,"count":1711}]},
+    {"code":"0402116009","name":"Santa Rosa I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4177},{"year":2020,"count":4932},{"year":2024,"count":3732}]},
+    {"code":"0402116010","name":"Salcedo II","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6032},{"year":2020,"count":6414},{"year":2024,"count":4472}]},
+    {"code":"0402116011","name":"San Antonio II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1855},{"year":2020,"count":2073},{"year":2024,"count":2138}]},
+    {"code":"0402116012","name":"San Jose II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1653},{"year":2020,"count":1844},{"year":2024,"count":1977}]},
+    {"code":"0402116013","name":"San Juan II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2994},{"year":2020,"count":3313},{"year":2024,"count":2940}]},
+    {"code":"0402116014","name":"San Rafael III","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6073},{"year":2020,"count":6165},{"year":2024,"count":6531}]},
+    {"code":"0402116015","name":"San Rafael IV","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2147},{"year":2020,"count":2456},{"year":2024,"count":3034}]},
+    {"code":"0402116016","name":"Santa Rosa II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1213},{"year":2020,"count":1235},{"year":2024,"count":1210}]}
+  ]
+}

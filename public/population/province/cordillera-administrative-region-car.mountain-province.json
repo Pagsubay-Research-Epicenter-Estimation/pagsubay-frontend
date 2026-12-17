@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1404400000",
+  "name": "Mountain Province",
+  "level": "Prov",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":154590},{"year":2020,"count":158200},{"year":2024,"count":149775}],
+  "parents": [{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1404401000","name":"Barlig","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":4819},{"year":2020,"count":4796},{"year":2024,"count":4363}]},
+    {"code":"1404402000","name":"Bauko","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":31065},{"year":2020,"count":32021},{"year":2024,"count":31470}]},
+    {"code":"1404403000","name":"Besao","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":7040},{"year":2020,"count":6873},{"year":2024,"count":6315}]},
+    {"code":"1404404000","name":"Bontoc","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":24643},{"year":2020,"count":24104},{"year":2024,"count":23466}]},
+    {"code":"1404405000","name":"Natonin","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":10272},{"year":2020,"count":10339},{"year":2024,"count":8906}]},
+    {"code":"1404406000","name":"Paracelis","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":28121},{"year":2020,"count":31168},{"year":2024,"count":30143}]},
+    {"code":"1404407000","name":"Sabangan","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":9315},{"year":2020,"count":9621},{"year":2024,"count":8556}]},
+    {"code":"1404408000","name":"Sadanga","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":8799},{"year":2020,"count":8427},{"year":2024,"count":7781}]},
+    {"code":"1404409000","name":"Sagada","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":11127},{"year":2020,"count":11510},{"year":2024,"count":10702}]},
+    {"code":"1404410000","name":"Tadian","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":19389},{"year":2020,"count":19341},{"year":2024,"count":18073}]}
+  ]
+}

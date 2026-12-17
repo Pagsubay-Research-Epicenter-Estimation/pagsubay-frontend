@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702221000",
+  "name": "Daanbantayan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":84430},{"year":2020,"count":93502},{"year":2024,"count":95080}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702221001","name":"Aguho","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5726},{"year":2020,"count":5992},{"year":2024,"count":6334}]},
+    {"code":"0702221002","name":"Bagay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4549},{"year":2020,"count":5151},{"year":2024,"count":5395}]},
+    {"code":"0702221003","name":"Bakhawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2540},{"year":2020,"count":3074},{"year":2024,"count":3202}]},
+    {"code":"0702221004","name":"Bateria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3664},{"year":2020,"count":3865},{"year":2024,"count":3961}]},
+    {"code":"0702221005","name":"Bitoon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4753},{"year":2020,"count":5267},{"year":2024,"count":5695}]},
+    {"code":"0702221006","name":"Calape","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2233},{"year":2020,"count":3218},{"year":2024,"count":3628}]},
+    {"code":"0702221007","name":"Carnaza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2259},{"year":2020,"count":2471},{"year":2024,"count":2310}]},
+    {"code":"0702221008","name":"Dalingding","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2137},{"year":2020,"count":2027},{"year":2024,"count":2381}]},
+    {"code":"0702221009","name":"Lanao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3313},{"year":2020,"count":4259},{"year":2024,"count":5309}]},
+    {"code":"0702221010","name":"Logon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5720},{"year":2020,"count":6257},{"year":2024,"count":6129}]},
+    {"code":"0702221011","name":"Malbago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4408},{"year":2020,"count":4661},{"year":2024,"count":4530}]},
+    {"code":"0702221012","name":"Malingin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1600},{"year":2020,"count":1804},{"year":2024,"count":1756}]},
+    {"code":"0702221013","name":"Maya","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8822},{"year":2020,"count":9804},{"year":2024,"count":9401}]},
+    {"code":"0702221014","name":"Pajo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3634},{"year":2020,"count":4453},{"year":2024,"count":4405}]},
+    {"code":"0702221015","name":"Paypay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2888},{"year":2020,"count":3305},{"year":2024,"count":3166}]},
+    {"code":"0702221016","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7794},{"year":2020,"count":8402},{"year":2024,"count":7387}]},
+    {"code":"0702221017","name":"Talisay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4297},{"year":2020,"count":4377},{"year":2024,"count":3981}]},
+    {"code":"0702221018","name":"Tapilon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8323},{"year":2020,"count":8843},{"year":2024,"count":8830}]},
+    {"code":"0702221019","name":"Tinubdan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2002},{"year":2020,"count":1920},{"year":2024,"count":2041}]},
+    {"code":"0702221020","name":"Tominjao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3768},{"year":2020,"count":4352},{"year":2024,"count":5239}]}
+  ]
+}

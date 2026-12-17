@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "1806100000",
+  "name": "Siquijor",
+  "level": "Prov",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":107642}],
+  "parents": [{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "note": "Part of the Negros Island Region since 2024.",
+  "places": [
+    {"code":"1806101000","name":"Enrique Villanueva","level":"Mun","incomeClass":"5th","population":[{"year":2024,"count":6965}]},
+    {"code":"1806102000","name":"Larena","level":"Mun","incomeClass":"4th","population":[{"year":2024,"count":14933}]},
+    {"code":"1806103000","name":"Lazi","level":"Mun","incomeClass":"4th","population":[{"year":2024,"count":23092}]},
+    {"code":"1806104000","name":"Maria","level":"Mun","incomeClass":"4th","population":[{"year":2024,"count":15146}]},
+    {"code":"1806105000","name":"San Juan","level":"Mun","incomeClass":"4th","population":[{"year":2024,"count":17291}]},
+    {"code":"1806106000","name":"Siquijor","level":"Mun","incomeClass":"3rd","status":"Capital","population":[{"year":2024,"count":30215}]}
+  ]
+}

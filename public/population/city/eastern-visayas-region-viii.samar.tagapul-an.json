@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0806024000",
+  "name": "Tagapul-An",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":8473},{"year":2020,"count":8805},{"year":2024,"count":9139}],
+  "parents": [{"code":"0806000000","name":"Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0806024001","name":"Baguiw","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1293},{"year":2020,"count":1380},{"year":2024,"count":1352}]},
+    {"code":"0806024002","name":"Balocawe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":696},{"year":2020,"count":750},{"year":2024,"count":856}]},
+    {"code":"0806024003","name":"Guinbarucan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":422},{"year":2020,"count":409},{"year":2024,"count":423}]},
+    {"code":"0806024004","name":"Labangbaybay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":783},{"year":2020,"count":812},{"year":2024,"count":823}]},
+    {"code":"0806024005","name":"Luna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":666},{"year":2020,"count":672},{"year":2024,"count":715}]},
+    {"code":"0806024006","name":"Mataluto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":617},{"year":2020,"count":646},{"year":2024,"count":632}]},
+    {"code":"0806024007","name":"Nipa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1017},{"year":2020,"count":1003},{"year":2024,"count":1031}]},
+    {"code":"0806024008","name":"Pantalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":182},{"year":2020,"count":183},{"year":2024,"count":192}]},
+    {"code":"0806024009","name":"Pulangbato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":498},{"year":2020,"count":558},{"year":2024,"count":544}]},
+    {"code":"0806024010","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":436},{"year":2020,"count":469},{"year":2024,"count":478}]},
+    {"code":"0806024011","name":"Sugod","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":673},{"year":2020,"count":680},{"year":2024,"count":805}]},
+    {"code":"0806024013","name":"Suarez","level":"Bgy","urbanRural":"Rural","oldName":"Manlangit","population":[{"year":2015,"count":269},{"year":2020,"count":364},{"year":2024,"count":367}]},
+    {"code":"0806024014","name":"San Jose","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":592},{"year":2020,"count":552},{"year":2024,"count":597}]},
+    {"code":"0806024015","name":"Trinidad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":329},{"year":2020,"count":327},{"year":2024,"count":324}]}
+  ]
+}

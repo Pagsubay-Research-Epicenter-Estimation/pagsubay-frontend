@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0403411000",
+  "name": "Los Baños",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":112008},{"year":2020,"count":115353},{"year":2024,"count":117030}],
+  "parents": [{"code":"0403400000","name":"Laguna"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0403411001","name":"Anos","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8039},{"year":2020,"count":8815},{"year":2024,"count":9368}]},
+    {"code":"0403411002","name":"Bagong Silang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":629},{"year":2020,"count":707},{"year":2024,"count":727}]},
+    {"code":"0403411003","name":"Bambang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7228},{"year":2020,"count":7638},{"year":2024,"count":7816}]},
+    {"code":"0403411004","name":"Batong Malake","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":15314},{"year":2020,"count":12578},{"year":2024,"count":12879}]},
+    {"code":"0403411005","name":"Baybayin","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1632},{"year":2020,"count":1466},{"year":2024,"count":1538}]},
+    {"code":"0403411006","name":"Bayog","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10460},{"year":2020,"count":11613},{"year":2024,"count":11782}]},
+    {"code":"0403411007","name":"Lalakay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5032},{"year":2020,"count":4234},{"year":2024,"count":4350}]},
+    {"code":"0403411008","name":"Maahas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7536},{"year":2020,"count":8785},{"year":2024,"count":9485}]},
+    {"code":"0403411010","name":"Mayondon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":17071},{"year":2020,"count":17817},{"year":2024,"count":16520}]},
+    {"code":"0403411011","name":"Putho Tuntungin","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9068},{"year":2020,"count":9300},{"year":2024,"count":9602}]},
+    {"code":"0403411012","name":"San Antonio","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":13537},{"year":2020,"count":15978},{"year":2024,"count":16512}]},
+    {"code":"0403411013","name":"Tadlak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3319},{"year":2020,"count":4043},{"year":2024,"count":4377}]},
+    {"code":"0403411014","name":"Timugan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":5775},{"year":2020,"count":5848},{"year":2024,"count":5913}]},
+    {"code":"0403411015","name":"Malinta","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7368},{"year":2020,"count":6531},{"year":2024,"count":6161}]}
+  ]
+}

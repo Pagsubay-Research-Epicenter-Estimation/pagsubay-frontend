@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701237000",
+  "name": "San Isidro",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":8744},{"year":2020,"count":9909},{"year":2024,"count":10228}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701237002","name":"Abehilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":620},{"year":2020,"count":731},{"year":2024,"count":736}]},
+    {"code":"0701237003","name":"Baunos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":432},{"year":2020,"count":511},{"year":2024,"count":634}]},
+    {"code":"0701237005","name":"Cabanugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":949},{"year":2020,"count":1047},{"year":2024,"count":1049}]},
+    {"code":"0701237006","name":"Caimbang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":638},{"year":2020,"count":779},{"year":2024,"count":746}]},
+    {"code":"0701237007","name":"Cambansag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":718},{"year":2020,"count":792},{"year":2024,"count":856}]},
+    {"code":"0701237008","name":"Candungao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":922},{"year":2020,"count":1204},{"year":2024,"count":1240}]},
+    {"code":"0701237009","name":"Cansague Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":404},{"year":2020,"count":482},{"year":2024,"count":476}]},
+    {"code":"0701237010","name":"Cansague Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":581},{"year":2020,"count":626},{"year":2024,"count":608}]},
+    {"code":"0701237011","name":"Causwagan Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":580},{"year":2020,"count":615},{"year":2024,"count":660}]},
+    {"code":"0701237012","name":"Masonoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":473},{"year":2020,"count":507},{"year":2024,"count":495}]},
+    {"code":"0701237013","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2135},{"year":2020,"count":2289},{"year":2024,"count":2400}]},
+    {"code":"0701237014","name":"Baryong Daan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":292},{"year":2020,"count":326},{"year":2024,"count":328}]}
+  ]
+}

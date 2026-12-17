@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1003507000",
+  "name": "Kauswagan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":26278},{"year":2020,"count":24193},{"year":2024,"count":25515}],
+  "parents": [{"code":"1003500000","name":"Lanao del Norte"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1003507001","name":"Bagumbayan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3726},{"year":2020,"count":3524},{"year":2024,"count":3939}]},
+    {"code":"1003507002","name":"Bara-ason","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1318},{"year":2020,"count":1002},{"year":2024,"count":1105}]},
+    {"code":"1003507003","name":"Cayontor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":902},{"year":2020,"count":670},{"year":2024,"count":744}]},
+    {"code":"1003507004","name":"Delabayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2582},{"year":2020,"count":2415},{"year":2024,"count":2512}]},
+    {"code":"1003507005","name":"Inudaran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":841},{"year":2020,"count":903},{"year":2024,"count":769}]},
+    {"code":"1003507006","name":"Kawit Occidental","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1141},{"year":2020,"count":1031},{"year":2024,"count":1197}]},
+    {"code":"1003507007","name":"Kawit Oriental","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1378},{"year":2020,"count":1429},{"year":2024,"count":1593}]},
+    {"code":"1003507008","name":"Libertad","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4036},{"year":2020,"count":3631},{"year":2024,"count":4118}]},
+    {"code":"1003507009","name":"Paiton","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":917},{"year":2020,"count":703},{"year":2024,"count":707}]},
+    {"code":"1003507010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4331},{"year":2020,"count":3866},{"year":2024,"count":3549}]},
+    {"code":"1003507011","name":"Tacub","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2754},{"year":2020,"count":2891},{"year":2024,"count":3296}]},
+    {"code":"1003507012","name":"Tingintingin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1274},{"year":2020,"count":956},{"year":2024,"count":918}]},
+    {"code":"1003507013","name":"Tugar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1078},{"year":2020,"count":1172},{"year":2024,"count":1068}]}
+  ]
+}

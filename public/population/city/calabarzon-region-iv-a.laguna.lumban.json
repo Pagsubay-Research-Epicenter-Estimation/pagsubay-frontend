@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0403413000",
+  "name": "Lumban",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":30652},{"year":2020,"count":32330},{"year":2024,"count":32793}],
+  "parents": [{"code":"0403400000","name":"Laguna"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0403413001","name":"Bagong Silang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2830},{"year":2020,"count":2963},{"year":2024,"count":3027}]},
+    {"code":"0403413002","name":"Balimbingan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":928},{"year":2020,"count":1052},{"year":2024,"count":1030}]},
+    {"code":"0403413003","name":"Balubad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1963},{"year":2020,"count":2131},{"year":2024,"count":2332}]},
+    {"code":"0403413004","name":"Caliraya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":971},{"year":2020,"count":1130},{"year":2024,"count":1190}]},
+    {"code":"0403413005","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3796},{"year":2020,"count":4298},{"year":2024,"count":4516}]},
+    {"code":"0403413006","name":"Lewin","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2125},{"year":2020,"count":2391},{"year":2024,"count":2394}]},
+    {"code":"0403413007","name":"Maracta","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":976},{"year":2020,"count":1068},{"year":2024,"count":1076}]},
+    {"code":"0403413008","name":"Maytalang I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3622},{"year":2020,"count":3986},{"year":2024,"count":4085}]},
+    {"code":"0403413009","name":"Maytalang II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1067},{"year":2020,"count":1088},{"year":2024,"count":1107}]},
+    {"code":"0403413010","name":"Primera Parang","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1080},{"year":2020,"count":1040},{"year":2024,"count":1006}]},
+    {"code":"0403413011","name":"Primera Pulo","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2296},{"year":2020,"count":2104},{"year":2024,"count":2105}]},
+    {"code":"0403413012","name":"Salac","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1317},{"year":2020,"count":1107},{"year":2024,"count":952}]},
+    {"code":"0403413013","name":"Segunda Parang","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1252},{"year":2020,"count":1199},{"year":2024,"count":1036}]},
+    {"code":"0403413014","name":"Segunda Pulo","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1544},{"year":2020,"count":1589},{"year":2024,"count":1630}]},
+    {"code":"0403413015","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1192},{"year":2020,"count":1100},{"year":2024,"count":1071}]},
+    {"code":"0403413016","name":"Wawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3693},{"year":2020,"count":4084},{"year":2024,"count":4236}]}
+  ]
+}

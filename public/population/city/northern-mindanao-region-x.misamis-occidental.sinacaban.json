@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004214000",
+  "name": "Sinacaban",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":18391},{"year":2020,"count":19671},{"year":2024,"count":20176}],
+  "parents": [{"code":"1004200000","name":"Misamis Occidental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004214001","name":"Cagay-anon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1307},{"year":2020,"count":1429},{"year":2024,"count":1596}]},
+    {"code":"1004214002","name":"Camanse","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":519},{"year":2020,"count":604},{"year":2024,"count":634}]},
+    {"code":"1004214004","name":"Colupan Alto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":761},{"year":2020,"count":765},{"year":2024,"count":791}]},
+    {"code":"1004214005","name":"Colupan Bajo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1377},{"year":2020,"count":1457},{"year":2024,"count":1433}]},
+    {"code":"1004214006","name":"Dinas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":710},{"year":2020,"count":744},{"year":2024,"count":744}]},
+    {"code":"1004214007","name":"Estrella","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":871},{"year":2020,"count":776},{"year":2024,"count":701}]},
+    {"code":"1004214008","name":"Katipunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1046},{"year":2020,"count":1144},{"year":2024,"count":1156}]},
+    {"code":"1004214010","name":"Libertad Alto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":996},{"year":2020,"count":1059},{"year":2024,"count":1055}]},
+    {"code":"1004214011","name":"Libertad Bajo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1690},{"year":2020,"count":1906},{"year":2024,"count":1914}]},
+    {"code":"1004214013","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2787},{"year":2020,"count":2798},{"year":2024,"count":2788}]},
+    {"code":"1004214014","name":"San Isidro Alto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":353},{"year":2020,"count":387},{"year":2024,"count":359}]},
+    {"code":"1004214015","name":"San Isidro Bajo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":492},{"year":2020,"count":537},{"year":2024,"count":548}]},
+    {"code":"1004214016","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1087},{"year":2020,"count":1192},{"year":2024,"count":1357}]},
+    {"code":"1004214017","name":"Señor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":663},{"year":2020,"count":765},{"year":2024,"count":780}]},
+    {"code":"1004214018","name":"Sinonoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2819},{"year":2020,"count":3047},{"year":2024,"count":3226}]},
+    {"code":"1004214019","name":"San Lorenzo Ruiz","level":"Bgy","urbanRural":"Rural","oldName":"Sungan","population":[{"year":2015,"count":288},{"year":2020,"count":357},{"year":2024,"count":369}]},
+    {"code":"1004214020","name":"Tipan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":625},{"year":2020,"count":704},{"year":2024,"count":725}]}
+  ]
+}

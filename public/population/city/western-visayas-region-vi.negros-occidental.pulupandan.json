@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804522000",
+  "name": "Pulupandan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":31942}],
+  "parents": [{"code":"1804500000","name":"Negros Occidental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804522001","name":"Barangay Zone 1-A","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":1414}]},
+    {"code":"1804522002","name":"Barangay Zone 4-A","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":1278}]},
+    {"code":"1804522003","name":"Barangay Zone 1","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":1805}]},
+    {"code":"1804522004","name":"Barangay Zone 2","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":2887}]},
+    {"code":"1804522005","name":"Barangay Zone 3","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":1026}]},
+    {"code":"1804522006","name":"Barangay Zone 4","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":1729}]},
+    {"code":"1804522007","name":"Barangay Zone 5","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":1383}]},
+    {"code":"1804522008","name":"Barangay Zone 6","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":2938}]},
+    {"code":"1804522009","name":"Barangay Zone 7","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":789}]},
+    {"code":"1804522010","name":"Canjusa","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2276}]},
+    {"code":"1804522011","name":"Crossing Pulupandan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1683}]},
+    {"code":"1804522012","name":"Culo","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":645}]},
+    {"code":"1804522013","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1131}]},
+    {"code":"1804522014","name":"Pag-ayon","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1405}]},
+    {"code":"1804522015","name":"Palaka Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1180}]},
+    {"code":"1804522016","name":"Palaka Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1112}]},
+    {"code":"1804522017","name":"Patic","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2687}]},
+    {"code":"1804522018","name":"Tapong","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1561}]},
+    {"code":"1804522019","name":"Ubay","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2229}]},
+    {"code":"1804522020","name":"Utod","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":784}]}
+  ]
+}

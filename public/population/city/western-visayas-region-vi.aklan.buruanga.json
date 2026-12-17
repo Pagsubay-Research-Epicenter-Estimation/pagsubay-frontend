@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0600405000",
+  "name": "Buruanga",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":19003},{"year":2020,"count":19357},{"year":2024,"count":19878}],
+  "parents": [{"code":"0600400000","name":"Aklan"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0600405001","name":"Alegria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1709},{"year":2020,"count":1566},{"year":2024,"count":1578}]},
+    {"code":"0600405002","name":"Bagongbayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1050},{"year":2020,"count":988},{"year":2024,"count":1007}]},
+    {"code":"0600405003","name":"Balusbos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1085},{"year":2020,"count":1161},{"year":2024,"count":1166}]},
+    {"code":"0600405004","name":"Bel-is","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":722},{"year":2020,"count":676},{"year":2024,"count":680}]},
+    {"code":"0600405005","name":"Cabugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":882},{"year":2020,"count":888},{"year":2024,"count":922}]},
+    {"code":"0600405006","name":"El Progreso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1147},{"year":2020,"count":1080},{"year":2024,"count":1339}]},
+    {"code":"0600405007","name":"Habana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1850},{"year":2020,"count":2082},{"year":2024,"count":2089}]},
+    {"code":"0600405008","name":"Katipunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2006},{"year":2020,"count":2016},{"year":2024,"count":2025}]},
+    {"code":"0600405009","name":"Mayapay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1106},{"year":2020,"count":1179},{"year":2024,"count":1193}]},
+    {"code":"0600405010","name":"Nazareth","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1923},{"year":2020,"count":2051},{"year":2024,"count":2101}]},
+    {"code":"0600405011","name":"Panilongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1186},{"year":2020,"count":1289},{"year":2024,"count":1338}]},
+    {"code":"0600405012","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1062},{"year":2020,"count":1033},{"year":2024,"count":1047}]},
+    {"code":"0600405013","name":"Santander","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1330},{"year":2020,"count":1411},{"year":2024,"count":1424}]},
+    {"code":"0600405014","name":"Tag-osip","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":299},{"year":2020,"count":330},{"year":2024,"count":332}]},
+    {"code":"0600405015","name":"Tigum","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1646},{"year":2020,"count":1607},{"year":2024,"count":1637}]}
+  ]
+}

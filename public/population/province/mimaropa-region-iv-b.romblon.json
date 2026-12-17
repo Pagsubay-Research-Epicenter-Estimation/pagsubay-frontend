@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705900000",
+  "name": "Romblon",
+  "level": "Prov",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":292781},{"year":2020,"count":308985},{"year":2024,"count":302824}],
+  "parents": [{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705901000","name":"Alcantara","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":16351},{"year":2020,"count":17171},{"year":2024,"count":16417}]},
+    {"code":"1705902000","name":"Banton","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":5536},{"year":2020,"count":5737},{"year":2024,"count":5848}]},
+    {"code":"1705903000","name":"Cajidiocan","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":21861},{"year":2020,"count":23259},{"year":2024,"count":23488}]},
+    {"code":"1705904000","name":"Calatrava","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":10275},{"year":2020,"count":11342},{"year":2024,"count":11254}]},
+    {"code":"1705905000","name":"Concepcion","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":4037},{"year":2020,"count":3561},{"year":2024,"count":3427}]},
+    {"code":"1705906000","name":"Corcuera","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":10283},{"year":2020,"count":10112},{"year":2024,"count":9021}]},
+    {"code":"1705907000","name":"Looc","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":22262},{"year":2020,"count":21799},{"year":2024,"count":21964}]},
+    {"code":"1705908000","name":"Magdiwang","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":14142},{"year":2020,"count":15385},{"year":2024,"count":15170}]},
+    {"code":"1705909000","name":"Odiongan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":45367},{"year":2020,"count":49284},{"year":2024,"count":48133}]},
+    {"code":"1705910000","name":"Romblon","level":"Mun","incomeClass":"2nd","status":"Capital","population":[{"year":2015,"count":38758},{"year":2020,"count":40554},{"year":2024,"count":39004}]},
+    {"code":"1705911000","name":"San Agustin","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":22598},{"year":2020,"count":24115},{"year":2024,"count":23698}]},
+    {"code":"1705912000","name":"San Andres","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":15589},{"year":2020,"count":15940},{"year":2024,"count":16350}]},
+    {"code":"1705913000","name":"San Fernando","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":23271},{"year":2020,"count":24171},{"year":2024,"count":23660}]},
+    {"code":"1705914000","name":"San Jose","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":10881},{"year":2020,"count":11759},{"year":2024,"count":11626}]},
+    {"code":"1705915000","name":"Santa Fe","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":16098},{"year":2020,"count":17802},{"year":2024,"count":17578}]},
+    {"code":"1705916000","name":"Ferrol","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":6964},{"year":2020,"count":8005},{"year":2024,"count":7826}]},
+    {"code":"1705917000","name":"Santa Maria","level":"Mun","incomeClass":"5th","oldName":"Imelda","population":[{"year":2015,"count":8508},{"year":2020,"count":8989},{"year":2024,"count":8360}]}
+  ]
+}

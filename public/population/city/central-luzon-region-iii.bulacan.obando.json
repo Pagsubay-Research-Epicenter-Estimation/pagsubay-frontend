@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0301414000",
+  "name": "Obando",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":59197},{"year":2020,"count":59978},{"year":2024,"count":61073}],
+  "parents": [{"code":"0301400000","name":"Bulacan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0301414001","name":"Binuangan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5218},{"year":2020,"count":5045},{"year":2024,"count":5049}]},
+    {"code":"0301414002","name":"Catanghalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3164},{"year":2020,"count":3238},{"year":2024,"count":3085}]},
+    {"code":"0301414003","name":"Hulo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2503},{"year":2020,"count":2465},{"year":2024,"count":2460}]},
+    {"code":"0301414004","name":"Lawa","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8452},{"year":2020,"count":8885},{"year":2024,"count":9174}]},
+    {"code":"0301414005","name":"Salambao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1575},{"year":2020,"count":1575},{"year":2024,"count":1841}]},
+    {"code":"0301414006","name":"Paco","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6866},{"year":2020,"count":7078},{"year":2024,"count":7253}]},
+    {"code":"0301414007","name":"Pag-asa","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3458},{"year":2020,"count":3448},{"year":2024,"count":3510}]},
+    {"code":"0301414008","name":"Paliwas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6113},{"year":2020,"count":5500},{"year":2024,"count":5523}]},
+    {"code":"0301414009","name":"Panghulo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12763},{"year":2020,"count":13122},{"year":2024,"count":13426}]},
+    {"code":"0301414010","name":"San Pascual","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7228},{"year":2020,"count":7769},{"year":2024,"count":7903}]},
+    {"code":"0301414011","name":"Tawiran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1857},{"year":2020,"count":1853},{"year":2024,"count":1849}]}
+  ]
+}

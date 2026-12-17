@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1206311000",
+  "name": "Norala",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":46642},{"year":2020,"count":46682},{"year":2024,"count":48499}],
+  "parents": [{"code":"1206300000","name":"South Cotabato"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1206311002","name":"Dumaguil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2169},{"year":2020,"count":2270},{"year":2024,"count":3135}]},
+    {"code":"1206311003","name":"Esperanza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2269},{"year":2020,"count":2300},{"year":2024,"count":2543}]},
+    {"code":"1206311006","name":"Kibid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1763},{"year":2020,"count":1900},{"year":2024,"count":1914}]},
+    {"code":"1206311007","name":"Lapuz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3141},{"year":2020,"count":3163},{"year":2024,"count":3247}]},
+    {"code":"1206311008","name":"Liberty","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2616},{"year":2020,"count":2200},{"year":2024,"count":2210}]},
+    {"code":"1206311009","name":"Lopez Jaena","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3219},{"year":2020,"count":3156},{"year":2024,"count":3224}]},
+    {"code":"1206311011","name":"Matapol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1774},{"year":2020,"count":1711},{"year":2024,"count":2182}]},
+    {"code":"1206311013","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12592},{"year":2020,"count":13238},{"year":2024,"count":13495}]},
+    {"code":"1206311014","name":"Puti","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2432},{"year":2020,"count":2506},{"year":2024,"count":2383}]},
+    {"code":"1206311016","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2621},{"year":2020,"count":2541},{"year":2024,"count":2581}]},
+    {"code":"1206311017","name":"San Miguel","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4799},{"year":2020,"count":4974},{"year":2024,"count":5135}]},
+    {"code":"1206311020","name":"Simsiman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3604},{"year":2020,"count":3289},{"year":2024,"count":2425}]},
+    {"code":"1206311021","name":"Tinago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2004},{"year":2020,"count":1781},{"year":2024,"count":2326}]},
+    {"code":"1206311022","name":"Benigno Aquino, Jr.","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1639},{"year":2020,"count":1653},{"year":2024,"count":1699}]}
+  ]
+}

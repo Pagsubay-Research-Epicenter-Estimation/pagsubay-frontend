@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0401025000",
+  "name": "San Nicolas",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":22623},{"year":2020,"count":23908},{"year":2024,"count":24392}],
+  "parents": [{"code":"0401000000","name":"Batangas"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0401025001","name":"Abelo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":978},{"year":2020,"count":1122},{"year":2024,"count":997}]},
+    {"code":"0401025002","name":"Balete","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1822},{"year":2020,"count":2147},{"year":2024,"count":1835}]},
+    {"code":"0401025003","name":"Baluk-baluk","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":916},{"year":2020,"count":879},{"year":2024,"count":987}]},
+    {"code":"0401025004","name":"Bancoro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2648},{"year":2020,"count":3151},{"year":2024,"count":3327}]},
+    {"code":"0401025005","name":"Bangin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2008},{"year":2020,"count":2356},{"year":2024,"count":2446}]},
+    {"code":"0401025006","name":"Calangay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1834},{"year":2020,"count":2139},{"year":2024,"count":2202}]},
+    {"code":"0401025007","name":"Hipit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":623},{"year":2020,"count":649},{"year":2024,"count":642}]},
+    {"code":"0401025009","name":"Maabud North","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":991},{"year":2020,"count":1191},{"year":2024,"count":1626}]},
+    {"code":"0401025010","name":"Maabud South","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":696},{"year":2020,"count":863},{"year":2024,"count":972}]},
+    {"code":"0401025011","name":"Munlawin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":976},{"year":2020,"count":1010},{"year":2024,"count":1013}]},
+    {"code":"0401025012","name":"Pansipit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":446},{"year":2020,"count":443},{"year":2024,"count":452}]},
+    {"code":"0401025013","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2481},{"year":2020,"count":3178},{"year":2024,"count":3239}]},
+    {"code":"0401025014","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":919},{"year":2020,"count":1060},{"year":2024,"count":1018}]},
+    {"code":"0401025015","name":"Sinturisan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1947},{"year":2020,"count":2235},{"year":2024,"count":2308}]},
+    {"code":"0401025016","name":"Tagudtod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":631},{"year":2020,"count":714},{"year":2024,"count":670}]},
+    {"code":"0401025017","name":"Talang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":721},{"year":2020,"count":771},{"year":2024,"count":658}]},
+    {"code":"0401025018","name":"Alas-as","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1327},{"year":2020,"count":null},{"year":2024,"count":null}]},
+    {"code":"0401025019","name":"Pulang-Bato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":659},{"year":2020,"count":null},{"year":2024,"count":null}]}
+  ]
+}

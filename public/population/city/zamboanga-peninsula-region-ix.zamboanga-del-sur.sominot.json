@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907340000",
+  "name": "Sominot",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "oldName": "Don Mariano Marcos",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":18537},{"year":2020,"count":19061},{"year":2024,"count":17247}],
+  "parents": [{"code":"0907300000","name":"Zamboanga del Sur"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907340001","name":"Bag-ong Baroy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":416},{"year":2020,"count":446},{"year":2024,"count":456}]},
+    {"code":"0907340002","name":"Bag-ong Oroquieta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":581},{"year":2020,"count":610},{"year":2024,"count":661}]},
+    {"code":"0907340003","name":"Barubuhan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":919},{"year":2020,"count":942},{"year":2024,"count":743}]},
+    {"code":"0907340004","name":"Bulanay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":897},{"year":2020,"count":927},{"year":2024,"count":956}]},
+    {"code":"0907340005","name":"Datagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1301},{"year":2020,"count":1317},{"year":2024,"count":1314}]},
+    {"code":"0907340006","name":"Eastern Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1185},{"year":2020,"count":1213},{"year":2024,"count":1148}]},
+    {"code":"0907340007","name":"Lantawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":728},{"year":2020,"count":746},{"year":2024,"count":587}]},
+    {"code":"0907340008","name":"Libertad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":596},{"year":2020,"count":640},{"year":2024,"count":651}]},
+    {"code":"0907340009","name":"Lumangoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":474},{"year":2020,"count":503},{"year":2024,"count":477}]},
+    {"code":"0907340010","name":"New Carmen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":870},{"year":2020,"count":899},{"year":2024,"count":830}]},
+    {"code":"0907340011","name":"Picturan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1046},{"year":2020,"count":1095},{"year":2024,"count":845}]},
+    {"code":"0907340012","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3394},{"year":2020,"count":3451},{"year":2024,"count":3148}]},
+    {"code":"0907340013","name":"Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1187},{"year":2020,"count":1205},{"year":2024,"count":779}]},
+    {"code":"0907340014","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":371},{"year":2020,"count":401},{"year":2024,"count":449}]},
+    {"code":"0907340015","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1163},{"year":2020,"count":1182},{"year":2024,"count":1112}]},
+    {"code":"0907340016","name":"Sawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":414},{"year":2020,"count":426},{"year":2024,"count":205}]},
+    {"code":"0907340017","name":"Tungawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1798},{"year":2020,"count":1840},{"year":2024,"count":1577}]},
+    {"code":"0907340018","name":"Upper Sicpao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1197},{"year":2020,"count":1218},{"year":2024,"count":1309}]}
+  ]
+}

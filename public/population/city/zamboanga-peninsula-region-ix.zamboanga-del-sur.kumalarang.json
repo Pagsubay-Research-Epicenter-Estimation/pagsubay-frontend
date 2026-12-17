@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907311000",
+  "name": "Kumalarang",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":28469},{"year":2020,"count":29479},{"year":2024,"count":30815}],
+  "parents": [{"code":"0907300000","name":"Zamboanga del Sur"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907311004","name":"Bogayo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1341},{"year":2020,"count":1370},{"year":2024,"count":1516}]},
+    {"code":"0907311005","name":"Bolisong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":651},{"year":2020,"count":867},{"year":2024,"count":993}]},
+    {"code":"0907311006","name":"Bualan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":923},{"year":2020,"count":961},{"year":2024,"count":979}]},
+    {"code":"0907311008","name":"Boyugan East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1268},{"year":2020,"count":1401},{"year":2024,"count":1585}]},
+    {"code":"0907311009","name":"Boyugan West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1799},{"year":2020,"count":1732},{"year":2024,"count":1728}]},
+    {"code":"0907311010","name":"Diplo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3540},{"year":2020,"count":3750},{"year":2024,"count":3992}]},
+    {"code":"0907311013","name":"Gawil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1676},{"year":2020,"count":1693},{"year":2024,"count":1717}]},
+    {"code":"0907311014","name":"Gusom","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":805},{"year":2020,"count":786},{"year":2024,"count":717}]},
+    {"code":"0907311015","name":"Kitaan Dagat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":372},{"year":2020,"count":488},{"year":2024,"count":495}]},
+    {"code":"0907311017","name":"Limamawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":304},{"year":2020,"count":311},{"year":2024,"count":323}]},
+    {"code":"0907311019","name":"Mahayahay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":776},{"year":2020,"count":785},{"year":2024,"count":794}]},
+    {"code":"0907311020","name":"Pangi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":718},{"year":2020,"count":806},{"year":2024,"count":821}]},
+    {"code":"0907311022","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7086},{"year":2020,"count":7211},{"year":2024,"count":7696}]},
+    {"code":"0907311023","name":"Picanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3886},{"year":2020,"count":3675},{"year":2024,"count":3657}]},
+    {"code":"0907311024","name":"Salagmanok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":803},{"year":2020,"count":851},{"year":2024,"count":871}]},
+    {"code":"0907311026","name":"Secade","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1244},{"year":2020,"count":1325},{"year":2024,"count":1372}]},
+    {"code":"0907311027","name":"Suminalum","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":923},{"year":2020,"count":1059},{"year":2024,"count":1126}]},
+    {"code":"0907311029","name":"Lantawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":354},{"year":2020,"count":408},{"year":2024,"count":433}]}
+  ]
+}

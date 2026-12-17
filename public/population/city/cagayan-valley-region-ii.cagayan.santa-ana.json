@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0201523000",
+  "name": "Santa Ana",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":32906},{"year":2020,"count":35688},{"year":2024,"count":34595}],
+  "parents": [{"code":"0201500000","name":"Cagayan"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0201523001","name":"Casagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":605},{"year":2020,"count":628},{"year":2024,"count":643}]},
+    {"code":"0201523002","name":"Casambalangan","level":"Bgy","urbanRural":"Rural","oldName":"Port Irene","population":[{"year":2015,"count":4561},{"year":2020,"count":4524},{"year":2024,"count":4345}]},
+    {"code":"0201523003","name":"Centro","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":5674},{"year":2020,"count":6311},{"year":2024,"count":6263}]},
+    {"code":"0201523004","name":"Diora-Zinungan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1321},{"year":2020,"count":1312},{"year":2024,"count":1038}]},
+    {"code":"0201523005","name":"Dungeg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":746},{"year":2020,"count":916},{"year":2024,"count":935}]},
+    {"code":"0201523006","name":"Kapanikian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":658},{"year":2020,"count":883},{"year":2024,"count":772}]},
+    {"code":"0201523007","name":"Marede","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1390},{"year":2020,"count":1493},{"year":2024,"count":1539}]},
+    {"code":"0201523008","name":"Palawig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2677},{"year":2020,"count":2998},{"year":2024,"count":2993}]},
+    {"code":"0201523009","name":"Batu-Parada","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":907},{"year":2020,"count":990},{"year":2024,"count":1024}]},
+    {"code":"0201523010","name":"Patunungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1444},{"year":2020,"count":1126},{"year":2024,"count":1195}]},
+    {"code":"0201523011","name":"Rapuli","level":"Bgy","urbanRural":"Rural","oldName":"Punti","population":[{"year":2015,"count":2884},{"year":2020,"count":3262},{"year":2024,"count":3394}]},
+    {"code":"0201523012","name":"San Vicente","level":"Bgy","urbanRural":"Urban","oldName":"Fort","population":[{"year":2015,"count":4856},{"year":2020,"count":5571},{"year":2024,"count":5297}]},
+    {"code":"0201523013","name":"Santa Clara","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":916},{"year":2020,"count":1004},{"year":2024,"count":976}]},
+    {"code":"0201523014","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":837},{"year":2020,"count":825},{"year":2024,"count":837}]},
+    {"code":"0201523015","name":"Visitacion","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1359},{"year":2020,"count":1279},{"year":2024,"count":1104}]},
+    {"code":"0201523016","name":"Tangatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2071},{"year":2020,"count":2566},{"year":2024,"count":2240}]}
+  ]
+}

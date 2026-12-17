@@ -3,8 +3,8 @@
 // <PhivolcsLogo variant="without-text" size="h-24" className="mb-6" />  without text
 
 import React from "react";
-import phivolcsLogoIcon from "../../../public/PhivolcsLogo.png";
-import phivolcsLogoWithText from "../../../public/PhivolcsLogoWithText.png";
+import phivolcsLogoIcon from "../../../public/images/PhivolcsLogo.png";
+import phivolcsLogoWithText from "../../../public/images/PhivolcsLogoWithText.png";
 
 interface PhivolcsLogoProps {
   variant?: "with-text" | "without-text";

@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0205007000",
+  "name": "Dupax del Norte",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":27514},{"year":2020,"count":33295},{"year":2024,"count":35509}],
+  "parents": [{"code":"0205000000","name":"Nueva Vizcaya"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0205007002","name":"Belance","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2748},{"year":2020,"count":3526},{"year":2024,"count":4531}]},
+    {"code":"0205007003","name":"Bulala","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":721},{"year":2020,"count":848},{"year":2024,"count":918}]},
+    {"code":"0205007009","name":"Inaban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2042},{"year":2020,"count":2328},{"year":2024,"count":2365}]},
+    {"code":"0205007010","name":"Ineangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3357},{"year":2020,"count":4330},{"year":2024,"count":4465}]},
+    {"code":"0205007011","name":"Lamo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1660},{"year":2020,"count":1894},{"year":2024,"count":1947}]},
+    {"code":"0205007012","name":"Mabasa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2319},{"year":2020,"count":2826},{"year":2024,"count":3009}]},
+    {"code":"0205007013","name":"Malasin","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3972},{"year":2020,"count":5017},{"year":2024,"count":5240}]},
+    {"code":"0205007015","name":"Munguia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1032},{"year":2020,"count":1375},{"year":2024,"count":1492}]},
+    {"code":"0205007016","name":"Oyao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2215},{"year":2020,"count":2222},{"year":2024,"count":2242}]},
+    {"code":"0205007018","name":"New Gumiad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":324},{"year":2020,"count":580},{"year":2024,"count":633}]},
+    {"code":"0205007019","name":"Yabbi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":549},{"year":2020,"count":547},{"year":2024,"count":588}]},
+    {"code":"0205007020","name":"Binuangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1846},{"year":2020,"count":2078},{"year":2024,"count":2039}]},
+    {"code":"0205007021","name":"Bitnong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2641},{"year":2020,"count":3239},{"year":2024,"count":3296}]},
+    {"code":"0205007022","name":"Macabenga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1307},{"year":2020,"count":1614},{"year":2024,"count":1725}]},
+    {"code":"0205007023","name":"Parai","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":781},{"year":2020,"count":871},{"year":2024,"count":1019}]}
+  ]
+}

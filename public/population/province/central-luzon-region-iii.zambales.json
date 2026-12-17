@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0307100000",
+  "name": "Zambales",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":590848,"remark":"excluding CITY OF OLONGAPO"},{"year":2020,"count":649615,"remark":"excluding CITY OF OLONGAPO"},{"year":2024,"count":681225}],
+  "parents": [{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "note": "Doesn't count City of Olongapo: PSA counts highly urbanized cities on their own.",
+  "places": [
+    {"code":"0307101000","name":"Botolan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":57707},{"year":2020,"count":66739},{"year":2024,"count":70340}]},
+    {"code":"0307102000","name":"Cabangan","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":25163},{"year":2020,"count":28118},{"year":2024,"count":29334}]},
+    {"code":"0307103000","name":"Candelaria","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":27174},{"year":2020,"count":30263},{"year":2024,"count":32182}]},
+    {"code":"0307104000","name":"Castillejos","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":64841},{"year":2020,"count":67889},{"year":2024,"count":70105}]},
+    {"code":"0307105000","name":"Iba","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":50506},{"year":2020,"count":55581},{"year":2024,"count":59580}]},
+    {"code":"0307106000","name":"Masinloc","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":47719},{"year":2020,"count":54529},{"year":2024,"count":56579}]},
+    {"code":"0307108000","name":"Palauig","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":34947},{"year":2020,"count":39784},{"year":2024,"count":43250}]},
+    {"code":"0307109000","name":"San Antonio","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":34661},{"year":2020,"count":37450},{"year":2024,"count":38617}]},
+    {"code":"0307110000","name":"San Felipe","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":23183},{"year":2020,"count":25033},{"year":2024,"count":26081}]},
+    {"code":"0307111000","name":"San Marcelino","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":33665},{"year":2020,"count":37719},{"year":2024,"count":39542}]},
+    {"code":"0307112000","name":"San Narciso","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":28360},{"year":2020,"count":30759},{"year":2024,"count":32180}]},
+    {"code":"0307113000","name":"Santa Cruz","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":58151},{"year":2020,"count":63839},{"year":2024,"count":66647}]},
+    {"code":"0307114000","name":"Subic","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":104771},{"year":2020,"count":111912},{"year":2024,"count":116788}]}
+  ]
+}

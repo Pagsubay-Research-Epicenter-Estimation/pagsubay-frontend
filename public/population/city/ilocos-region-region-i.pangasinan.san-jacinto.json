@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0105534000",
+  "name": "San Jacinto",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":40848},{"year":2020,"count":44351},{"year":2024,"count":44713}],
+  "parents": [{"code":"0105500000","name":"Pangasinan"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0105534001","name":"Awai","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1136},{"year":2020,"count":1103},{"year":2024,"count":1184}]},
+    {"code":"0105534002","name":"Bolo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1626},{"year":2020,"count":1862},{"year":2024,"count":1810}]},
+    {"code":"0105534003","name":"Capaoay","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2556},{"year":2020,"count":2436},{"year":2024,"count":2255}]},
+    {"code":"0105534004","name":"Casibong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2567},{"year":2020,"count":2842},{"year":2024,"count":3057}]},
+    {"code":"0105534005","name":"Imelda","level":"Bgy","urbanRural":"Rural","oldName":"Decrito","population":[{"year":2015,"count":1321},{"year":2020,"count":1499},{"year":2024,"count":1584}]},
+    {"code":"0105534006","name":"Guibel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2156},{"year":2020,"count":2159},{"year":2024,"count":2162}]},
+    {"code":"0105534007","name":"Labney","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2199},{"year":2020,"count":2615},{"year":2024,"count":2590}]},
+    {"code":"0105534009","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","oldName":"Capay","population":[{"year":2015,"count":1059},{"year":2020,"count":1068},{"year":2024,"count":1048}]},
+    {"code":"0105534010","name":"Lobong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4798},{"year":2020,"count":5474},{"year":2024,"count":5335}]},
+    {"code":"0105534011","name":"Macayug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3149},{"year":2020,"count":3803},{"year":2024,"count":3732}]},
+    {"code":"0105534013","name":"Bagong Pag-asa","level":"Bgy","urbanRural":"Rural","oldName":"Poblacion East","population":[{"year":2015,"count":1312},{"year":2020,"count":1309},{"year":2024,"count":1358}]},
+    {"code":"0105534014","name":"San Guillermo","level":"Bgy","urbanRural":"Rural","oldName":"Poblacion West","population":[{"year":2015,"count":920},{"year":2020,"count":855},{"year":2024,"count":775}]},
+    {"code":"0105534015","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2812},{"year":2020,"count":3172},{"year":2024,"count":3040}]},
+    {"code":"0105534016","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1819},{"year":2020,"count":1983},{"year":2024,"count":2069}]},
+    {"code":"0105534017","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1792},{"year":2020,"count":1695},{"year":2024,"count":1642}]},
+    {"code":"0105534018","name":"San Vicente","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4027},{"year":2020,"count":4871},{"year":2024,"count":5167}]},
+    {"code":"0105534019","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":551},{"year":2020,"count":573},{"year":2024,"count":543}]},
+    {"code":"0105534020","name":"Santa Maria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2690},{"year":2020,"count":2538},{"year":2024,"count":2451}]},
+    {"code":"0105534021","name":"Santo Tomas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2358},{"year":2020,"count":2494},{"year":2024,"count":2911}]}
+  ]
+}

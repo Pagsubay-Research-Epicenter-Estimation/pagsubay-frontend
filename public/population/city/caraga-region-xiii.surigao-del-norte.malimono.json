@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606715000",
+  "name": "Malimono",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":18054},{"year":2020,"count":18852},{"year":2024,"count":19442}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606715001","name":"Doro","level":"Bgy","urbanRural":"Rural","oldName":"Binocaran","population":[{"year":2015,"count":1309},{"year":2020,"count":1477},{"year":2024,"count":1508}]},
+    {"code":"1606715002","name":"Bunyasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":976},{"year":2020,"count":1083},{"year":2024,"count":1133}]},
+    {"code":"1606715003","name":"Cantapoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2560},{"year":2020,"count":2706},{"year":2024,"count":2848}]},
+    {"code":"1606715004","name":"Cagtinae","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1237},{"year":2020,"count":1227},{"year":2024,"count":1316}]},
+    {"code":"1606715005","name":"Cayawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":919},{"year":2020,"count":967},{"year":2024,"count":983}]},
+    {"code":"1606715007","name":"Hanagdong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1239},{"year":2020,"count":1298},{"year":2024,"count":1352}]},
+    {"code":"1606715008","name":"Karihatag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1387},{"year":2020,"count":1454},{"year":2024,"count":1503}]},
+    {"code":"1606715009","name":"Masgad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2411},{"year":2020,"count":2204},{"year":2024,"count":2242}]},
+    {"code":"1606715010","name":"Pili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1609},{"year":2020,"count":1956},{"year":2024,"count":1985}]},
+    {"code":"1606715012","name":"San Isidro","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":923},{"year":2020,"count":988},{"year":2024,"count":1049}]},
+    {"code":"1606715013","name":"Tinago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":757},{"year":2020,"count":871},{"year":2024,"count":890}]},
+    {"code":"1606715014","name":"Cansayong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1435},{"year":2020,"count":1478},{"year":2024,"count":1483}]},
+    {"code":"1606715015","name":"Can-aga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":721},{"year":2020,"count":710},{"year":2024,"count":731}]},
+    {"code":"1606715016","name":"Villariza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":571},{"year":2020,"count":433},{"year":2024,"count":419}]}
+  ]
+}

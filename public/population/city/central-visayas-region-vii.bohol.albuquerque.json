@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701201000",
+  "name": "Alburquerque",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":10540},{"year":2020,"count":11246},{"year":2024,"count":11489}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701201001","name":"Bahi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":928},{"year":2020,"count":1049},{"year":2024,"count":1073}]},
+    {"code":"0701201002","name":"Basacdacu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":793},{"year":2020,"count":850},{"year":2024,"count":806}]},
+    {"code":"0701201003","name":"Cantiguib","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":585},{"year":2020,"count":604},{"year":2024,"count":684}]},
+    {"code":"0701201004","name":"Dangay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":769},{"year":2020,"count":795},{"year":2024,"count":825}]},
+    {"code":"0701201005","name":"East Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2046},{"year":2020,"count":2241},{"year":2024,"count":2294}]},
+    {"code":"0701201006","name":"Ponong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1225},{"year":2020,"count":1263},{"year":2024,"count":1290}]},
+    {"code":"0701201007","name":"San Agustin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":552},{"year":2020,"count":609},{"year":2024,"count":567}]},
+    {"code":"0701201008","name":"Santa Filomena","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":914},{"year":2020,"count":963},{"year":2024,"count":966}]},
+    {"code":"0701201009","name":"Tagbuane","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":867},{"year":2020,"count":928},{"year":2024,"count":942}]},
+    {"code":"0701201010","name":"Toril","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":746},{"year":2020,"count":816},{"year":2024,"count":902}]},
+    {"code":"0701201011","name":"West Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1115},{"year":2020,"count":1128},{"year":2024,"count":1140}]}
+  ]
+}

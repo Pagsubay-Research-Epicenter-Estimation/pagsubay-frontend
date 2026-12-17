@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405802000",
+  "name": "City of Antipolo",
+  "level": "City",
+  "cityClass": "CC",
+  "incomeClass": "1st",
+  "status": "Capital",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":776386},{"year":2020,"count":887399},{"year":2024,"count":913712}],
+  "parents": [{"code":"0405800000","name":"Rizal"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405802001","name":"Calawis","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5709},{"year":2020,"count":8098},{"year":2024,"count":8935}]},
+    {"code":"0405802002","name":"Cupang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":113613},{"year":2020,"count":135064},{"year":2024,"count":135996}]},
+    {"code":"0405802003","name":"Dela Paz","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":68946},{"year":2020,"count":77207},{"year":2024,"count":81538}]},
+    {"code":"0405802004","name":"Mayamot","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":50421},{"year":2020,"count":52513},{"year":2024,"count":53654}]},
+    {"code":"0405802007","name":"San Isidro","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":64136},{"year":2020,"count":65530},{"year":2024,"count":67433}]},
+    {"code":"0405802008","name":"San Jose","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":103051},{"year":2020,"count":127621},{"year":2024,"count":129351}]},
+    {"code":"0405802009","name":"San Roque","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":58840},{"year":2020,"count":70120},{"year":2024,"count":74242}]},
+    {"code":"0405802010","name":"Mambugan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":52479},{"year":2020,"count":55281},{"year":2024,"count":55664}]},
+    {"code":"0405802011","name":"Bagong Nayon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":45976},{"year":2020,"count":49105},{"year":2024,"count":50326}]},
+    {"code":"0405802012","name":"Beverly Hills","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1562},{"year":2020,"count":1090},{"year":2024,"count":1069}]},
+    {"code":"0405802013","name":"Dalig","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":52222},{"year":2020,"count":58598},{"year":2024,"count":60743}]},
+    {"code":"0405802014","name":"Inarawan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":22894},{"year":2020,"count":31917},{"year":2024,"count":33061}]},
+    {"code":"0405802015","name":"San Juan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8671},{"year":2020,"count":10062},{"year":2024,"count":10441}]},
+    {"code":"0405802016","name":"San Luis","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":53230},{"year":2020,"count":66351},{"year":2024,"count":69136}]},
+    {"code":"0405802017","name":"Santa Cruz","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":62992},{"year":2020,"count":65327},{"year":2024,"count":67447}]},
+    {"code":"0405802018","name":"Muntingdilaw","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11644},{"year":2020,"count":13515},{"year":2024,"count":14676}]}
+  ]
+}

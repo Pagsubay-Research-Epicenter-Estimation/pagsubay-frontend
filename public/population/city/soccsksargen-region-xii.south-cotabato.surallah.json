@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1206313000",
+  "name": "Surallah",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":84539},{"year":2020,"count":89340},{"year":2024,"count":91412}],
+  "parents": [{"code":"1206300000","name":"South Cotabato"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1206313002","name":"Buenavista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1938},{"year":2020,"count":1996},{"year":2024,"count":2289}]},
+    {"code":"1206313003","name":"Centrala","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10310},{"year":2020,"count":11453},{"year":2024,"count":12195}]},
+    {"code":"1206313004","name":"Colongulo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5689},{"year":2020,"count":7128},{"year":2024,"count":6978}]},
+    {"code":"1206313005","name":"Dajay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9395},{"year":2020,"count":11104},{"year":2024,"count":11459}]},
+    {"code":"1206313006","name":"Duengas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1186},{"year":2020,"count":1277},{"year":2024,"count":1363}]},
+    {"code":"1206313008","name":"Canahay","level":"Bgy","urbanRural":"Rural","oldName":"Godwino","population":[{"year":2015,"count":2847},{"year":2020,"count":3042},{"year":2024,"count":2742}]},
+    {"code":"1206313014","name":"Lambontong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4219},{"year":2020,"count":4667},{"year":2024,"count":4974}]},
+    {"code":"1206313017","name":"Lamian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":5003},{"year":2020,"count":4429},{"year":2024,"count":3866}]},
+    {"code":"1206313018","name":"Lamsugod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3194},{"year":2020,"count":3455},{"year":2024,"count":3516}]},
+    {"code":"1206313019","name":"Libertad","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":15574},{"year":2020,"count":15364},{"year":2024,"count":14986}]},
+    {"code":"1206313020","name":"Little Baguio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3003},{"year":2020,"count":3171},{"year":2024,"count":3398}]},
+    {"code":"1206313023","name":"Moloy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3616},{"year":2020,"count":3861},{"year":2024,"count":3966}]},
+    {"code":"1206313024","name":"Naci","level":"Bgy","urbanRural":"Urban","oldName":"Doce","population":[{"year":2015,"count":4734},{"year":2020,"count":5299},{"year":2024,"count":5453}]},
+    {"code":"1206313028","name":"Talahik","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2795},{"year":2020,"count":2192},{"year":2024,"count":2621}]},
+    {"code":"1206313030","name":"Tubiala","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4548},{"year":2020,"count":5294},{"year":2024,"count":5725}]},
+    {"code":"1206313031","name":"Upper Sepaka","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4774},{"year":2020,"count":3868},{"year":2024,"count":4007}]},
+    {"code":"1206313032","name":"Veterans","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1714},{"year":2020,"count":1740},{"year":2024,"count":1874}]}
+  ]
+}

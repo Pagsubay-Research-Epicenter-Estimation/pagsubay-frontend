@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0401013000",
+  "name": "Lian",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":52660},{"year":2020,"count":56280},{"year":2024,"count":56788}],
+  "parents": [{"code":"0401000000","name":"Batangas"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0401013002","name":"Bagong Pook","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2321},{"year":2020,"count":2604},{"year":2024,"count":2762}]},
+    {"code":"0401013003","name":"Balibago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3250},{"year":2020,"count":3641},{"year":2024,"count":4085}]},
+    {"code":"0401013004","name":"Binubusan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4610},{"year":2020,"count":4533},{"year":2024,"count":4734}]},
+    {"code":"0401013005","name":"Bungahan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4249},{"year":2020,"count":5115},{"year":2024,"count":6288}]},
+    {"code":"0401013007","name":"Cumba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1724},{"year":2020,"count":1932},{"year":2024,"count":1587}]},
+    {"code":"0401013008","name":"Humayingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1557},{"year":2020,"count":1657},{"year":2024,"count":1729}]},
+    {"code":"0401013009","name":"Kapito","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3273},{"year":2020,"count":3729},{"year":2024,"count":3543}]},
+    {"code":"0401013012","name":"Lumaniag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2309},{"year":2020,"count":2397},{"year":2024,"count":2524}]},
+    {"code":"0401013013","name":"Luyahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2392},{"year":2020,"count":2667},{"year":2024,"count":2465}]},
+    {"code":"0401013014","name":"Malaruhatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4410},{"year":2020,"count":4817},{"year":2024,"count":4966}]},
+    {"code":"0401013015","name":"Matabungkay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4938},{"year":2020,"count":5398},{"year":2024,"count":5270}]},
+    {"code":"0401013016","name":"Barangay 1","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1895},{"year":2020,"count":1827},{"year":2024,"count":1343}]},
+    {"code":"0401013017","name":"Barangay 2","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":928},{"year":2020,"count":530},{"year":2024,"count":537}]},
+    {"code":"0401013018","name":"Barangay 3","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1411},{"year":2020,"count":1080},{"year":2024,"count":962}]},
+    {"code":"0401013019","name":"Barangay 4","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1463},{"year":2020,"count":1373},{"year":2024,"count":995}]},
+    {"code":"0401013020","name":"Barangay 5","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1056},{"year":2020,"count":998},{"year":2024,"count":1120}]},
+    {"code":"0401013021","name":"Prenza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4486},{"year":2020,"count":4604},{"year":2024,"count":4273}]},
+    {"code":"0401013022","name":"Puting-Kahoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1905},{"year":2020,"count":2197},{"year":2024,"count":2870}]},
+    {"code":"0401013023","name":"San Diego","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4483},{"year":2020,"count":5181},{"year":2024,"count":4735}]}
+  ]
+}

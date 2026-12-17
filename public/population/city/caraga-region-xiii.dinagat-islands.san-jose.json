@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1608506000",
+  "name": "San Jose",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "status": "Capital",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":27487},{"year":2020,"count":26375},{"year":2024,"count":26735}],
+  "parents": [{"code":"1608500000","name":"Dinagat Islands"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1608506001","name":"Aurelio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3944},{"year":2020,"count":3523},{"year":2024,"count":3460}]},
+    {"code":"1608506002","name":"Cuarinta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1461},{"year":2020,"count":1799},{"year":2024,"count":2235}]},
+    {"code":"1608506003","name":"Don Ruben Ecleo","level":"Bgy","urbanRural":"Urban","oldName":"Baltazar","population":[{"year":2015,"count":2543},{"year":2020,"count":2599},{"year":2024,"count":2794}]},
+    {"code":"1608506004","name":"Jacquez","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1051},{"year":2020,"count":1244},{"year":2024,"count":969}]},
+    {"code":"1608506005","name":"Justiniana Edera","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1633},{"year":2020,"count":1229},{"year":2024,"count":1279}]},
+    {"code":"1608506006","name":"Luna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1174},{"year":2020,"count":1829},{"year":2024,"count":2077}]},
+    {"code":"1608506007","name":"Mahayahay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2393},{"year":2020,"count":2343},{"year":2024,"count":2413}]},
+    {"code":"1608506008","name":"Matingbe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1122},{"year":2020,"count":1087},{"year":2024,"count":1192}]},
+    {"code":"1608506009","name":"San Jose","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":5223},{"year":2020,"count":4226},{"year":2024,"count":3373}]},
+    {"code":"1608506010","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2279},{"year":2020,"count":2104},{"year":2024,"count":2017}]},
+    {"code":"1608506011","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3006},{"year":2020,"count":2832},{"year":2024,"count":3138}]},
+    {"code":"1608506012","name":"Wilson","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1658},{"year":2020,"count":1560},{"year":2024,"count":1788}]}
+  ]
+}

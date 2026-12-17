@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0807802000",
+  "name": "Biliran",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":16882},{"year":2020,"count":17662},{"year":2024,"count":18721}],
+  "parents": [{"code":"0807800000","name":"Biliran"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0807802001","name":"Bato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1705},{"year":2020,"count":1961},{"year":2024,"count":1885}]},
+    {"code":"0807802002","name":"Burabod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1963},{"year":2020,"count":2222},{"year":2024,"count":2650}]},
+    {"code":"0807802003","name":"Busali","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1450},{"year":2020,"count":1505},{"year":2024,"count":1776}]},
+    {"code":"0807802004","name":"Hugpa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":913},{"year":2020,"count":967},{"year":2024,"count":977}]},
+    {"code":"0807802005","name":"Julita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1860},{"year":2020,"count":1815},{"year":2024,"count":1871}]},
+    {"code":"0807802006","name":"Canila","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":875},{"year":2020,"count":862},{"year":2024,"count":843}]},
+    {"code":"0807802007","name":"Pinangumhan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":852},{"year":2020,"count":860},{"year":2024,"count":930}]},
+    {"code":"0807802008","name":"San Isidro","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2926},{"year":2020,"count":2891},{"year":2024,"count":2710}]},
+    {"code":"0807802009","name":"San Roque","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2396},{"year":2020,"count":2438},{"year":2024,"count":1890}]},
+    {"code":"0807802010","name":"Sanggalang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1136},{"year":2020,"count":1111},{"year":2024,"count":1052}]},
+    {"code":"0807802011","name":"Villa Enage","level":"Bgy","urbanRural":"Rural","oldName":"Baras","population":[{"year":2015,"count":806},{"year":2020,"count":1030},{"year":2024,"count":2137}]}
+  ]
+}

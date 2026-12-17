@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0803733000",
+  "name": "Matag-Ob",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":18373},{"year":2020,"count":17522},{"year":2024,"count":18618}],
+  "parents": [{"code":"0803700000","name":"Leyte"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0803733001","name":"Balagtas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2045},{"year":2020,"count":1795},{"year":2024,"count":2039}]},
+    {"code":"0803733002","name":"Bulak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":570},{"year":2020,"count":575},{"year":2024,"count":601}]},
+    {"code":"0803733003","name":"Cambadbad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":534},{"year":2020,"count":497},{"year":2024,"count":456}]},
+    {"code":"0803733004","name":"Candelaria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":789},{"year":2020,"count":731},{"year":2024,"count":761}]},
+    {"code":"0803733005","name":"Cansoso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":692},{"year":2020,"count":726},{"year":2024,"count":836}]},
+    {"code":"0803733006","name":"Mansahaon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":923},{"year":2020,"count":878},{"year":2024,"count":1057}]},
+    {"code":"0803733007","name":"Masaba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":397},{"year":2020,"count":398},{"year":2024,"count":423}]},
+    {"code":"0803733008","name":"Naulayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":580},{"year":2020,"count":559},{"year":2024,"count":634}]},
+    {"code":"0803733009","name":"Bonoy","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":599},{"year":2020,"count":590},{"year":2024,"count":674}]},
+    {"code":"0803733010","name":"Mansalip","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1253},{"year":2020,"count":1286},{"year":2024,"count":1348}]},
+    {"code":"0803733011","name":"Riverside","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":836},{"year":2020,"count":654},{"year":2024,"count":610}]},
+    {"code":"0803733012","name":"Talisay","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":632},{"year":2020,"count":612},{"year":2024,"count":532}]},
+    {"code":"0803733013","name":"San Dionisio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":330},{"year":2020,"count":362},{"year":2024,"count":355}]},
+    {"code":"0803733014","name":"San Marcelino","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":840},{"year":2020,"count":886},{"year":2024,"count":926}]},
+    {"code":"0803733015","name":"San Sebastian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":880},{"year":2020,"count":751},{"year":2024,"count":861}]},
+    {"code":"0803733016","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1989},{"year":2020,"count":2008},{"year":2024,"count":2169}]},
+    {"code":"0803733017","name":"Santa Rosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1378},{"year":2020,"count":1202},{"year":2024,"count":1276}]},
+    {"code":"0803733018","name":"Santo Rosario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1741},{"year":2020,"count":1723},{"year":2024,"count":1699}]},
+    {"code":"0803733019","name":"Imelda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":437},{"year":2020,"count":408},{"year":2024,"count":409}]},
+    {"code":"0803733020","name":"Malazarte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":258},{"year":2020,"count":267},{"year":2024,"count":300}]},
+    {"code":"0803733021","name":"San Guillermo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":670},{"year":2020,"count":614},{"year":2024,"count":652}]}
+  ]
+}

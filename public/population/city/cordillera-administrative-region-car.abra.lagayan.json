@@ -1,0 +1,17 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400111000",
+  "name": "Lagayan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":4499},{"year":2020,"count":4488},{"year":2024,"count":5154}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400111002","name":"Ba-i","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":839},{"year":2020,"count":731},{"year":2024,"count":823}]},
+    {"code":"1400111004","name":"Collago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1064},{"year":2020,"count":1058},{"year":2024,"count":1186}]},
+    {"code":"1400111005","name":"Pang-ot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":332},{"year":2020,"count":325},{"year":2024,"count":417}]},
+    {"code":"1400111006","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1278},{"year":2020,"count":1343},{"year":2024,"count":1492}]},
+    {"code":"1400111007","name":"Pulot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":986},{"year":2020,"count":1031},{"year":2024,"count":1236}]}
+  ]
+}

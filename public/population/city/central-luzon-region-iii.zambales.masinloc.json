@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0307106000",
+  "name": "Masinloc",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":47719},{"year":2020,"count":54529},{"year":2024,"count":56579}],
+  "parents": [{"code":"0307100000","name":"Zambales"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0307106001","name":"Baloganon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6783},{"year":2020,"count":7786},{"year":2024,"count":7794}]},
+    {"code":"0307106002","name":"Bamban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2429},{"year":2020,"count":2666},{"year":2024,"count":2713}]},
+    {"code":"0307106003","name":"Bani","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3972},{"year":2020,"count":5818},{"year":2024,"count":5210}]},
+    {"code":"0307106004","name":"Collat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2781},{"year":2020,"count":3184},{"year":2024,"count":3293}]},
+    {"code":"0307106005","name":"Inhobol","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8409},{"year":2020,"count":9799},{"year":2024,"count":10225}]},
+    {"code":"0307106006","name":"North Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1681},{"year":2020,"count":1672},{"year":2024,"count":1664}]},
+    {"code":"0307106007","name":"San Lorenzo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3151},{"year":2020,"count":3359},{"year":2024,"count":3502}]},
+    {"code":"0307106008","name":"San Salvador","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2214},{"year":2020,"count":2544},{"year":2024,"count":2587}]},
+    {"code":"0307106009","name":"Santa Rita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2840},{"year":2020,"count":3097},{"year":2024,"count":3300}]},
+    {"code":"0307106010","name":"Santo Rosario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2102},{"year":2020,"count":2307},{"year":2024,"count":2407}]},
+    {"code":"0307106011","name":"South Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4112},{"year":2020,"count":4403},{"year":2024,"count":4609}]},
+    {"code":"0307106012","name":"Taltal","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4541},{"year":2020,"count":4807},{"year":2024,"count":6109}]},
+    {"code":"0307106013","name":"Tapuac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2704},{"year":2020,"count":3087},{"year":2024,"count":3166}]}
+  ]
+}

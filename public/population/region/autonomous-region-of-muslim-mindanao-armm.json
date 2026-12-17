@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "1900000000",
+  "name": "Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)",
+  "level": "Reg",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":3781387},{"year":2020,"count":4404288},{"year":2024,"count":4545486}],
+  "parents": [],
+  "note": "The map's outline is the former ARMM. These are PSA's figures for BARMM, which replaced it in 2019: they include the Special Geographic Area, which the map shows in Cotabato, but not Sulu or Isabela City, which PSA lists under Region IX.",
+  "places": [
+    {"code":"1900700000","name":"Basilan","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":346579,"remark":"excluding CITY OF ISABELA"},{"year":2020,"count":426207,"remark":"excluding CITY OF ISABELA"},{"year":2024,"count":541947}]},
+    {"code":"1903600000","name":"Lanao del Sur","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":1045429},{"year":2020,"count":1195518},{"year":2024,"count":1368137}]},
+    {"code":"1907000000","name":"Tawi-Tawi","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":390715},{"year":2020,"count":440276},{"year":2024,"count":482645}]},
+    {"code":"1908700000","name":"Maguindanao del Norte","level":"Prov","incomeClass":"4th","population":[{"year":2015,"count":536900,"remark":"excluding COTOBATO CITY"},{"year":2020,"count":618421,"remark":"excluding COTOBATO CITY"},{"year":2024,"count":1124811}]},
+    {"code":"1908800000","name":"Maguindanao del Sur","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":637033},{"year":2020,"count":723758},{"year":2024,"count":813243}]},
+    {"code":"1999900000","name":"Special Geographic Area","level":"","population":[{"year":2015,"count":null},{"year":2020,"count":null},{"year":2024,"count":214703}]}
+  ]
+}

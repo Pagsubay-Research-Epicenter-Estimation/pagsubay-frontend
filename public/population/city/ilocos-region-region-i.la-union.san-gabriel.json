@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0103315000",
+  "name": "San Gabriel",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":18172},{"year":2020,"count":18943},{"year":2024,"count":18579}],
+  "parents": [{"code":"0103300000","name":"La Union"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0103315002","name":"Amontoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2023},{"year":2020,"count":2051},{"year":2024,"count":2048}]},
+    {"code":"0103315003","name":"Apayao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":943},{"year":2020,"count":985},{"year":2024,"count":962}]},
+    {"code":"0103315004","name":"Balbalayang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":695},{"year":2020,"count":710},{"year":2024,"count":663}]},
+    {"code":"0103315006","name":"Bayabas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":494},{"year":2020,"count":613},{"year":2024,"count":562}]},
+    {"code":"0103315007","name":"Bucao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1908},{"year":2020,"count":2121},{"year":2024,"count":2227}]},
+    {"code":"0103315008","name":"Bumbuneg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2431},{"year":2020,"count":2694},{"year":2024,"count":2579}]},
+    {"code":"0103315012","name":"Lacong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1609},{"year":2020,"count":1540},{"year":2024,"count":1591}]},
+    {"code":"0103315013","name":"Lipay Este","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":527},{"year":2020,"count":537},{"year":2024,"count":503}]},
+    {"code":"0103315014","name":"Lipay Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":677},{"year":2020,"count":698},{"year":2024,"count":663}]},
+    {"code":"0103315015","name":"Lipay Proper","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":413},{"year":2020,"count":505},{"year":2024,"count":497}]},
+    {"code":"0103315016","name":"Lipay Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":821},{"year":2020,"count":997},{"year":2024,"count":839}]},
+    {"code":"0103315017","name":"Lon-oy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":760},{"year":2020,"count":871},{"year":2024,"count":901}]},
+    {"code":"0103315019","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2919},{"year":2020,"count":2825},{"year":2024,"count":2731}]},
+    {"code":"0103315020","name":"Polipol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":940},{"year":2020,"count":902},{"year":2024,"count":831}]},
+    {"code":"0103315021","name":"Daking","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1012},{"year":2020,"count":894},{"year":2024,"count":982}]}
+  ]
+}

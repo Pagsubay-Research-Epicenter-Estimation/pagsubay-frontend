@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0501610000",
+  "name": "Santa Elena",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":40786},{"year":2020,"count":43582},{"year":2024,"count":42585}],
+  "parents": [{"code":"0501600000","name":"Camarines Norte"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0501610001","name":"Basiad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3002},{"year":2020,"count":3362},{"year":2024,"count":3365}]},
+    {"code":"0501610002","name":"Bulala","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2061},{"year":2020,"count":2167},{"year":2024,"count":2232}]},
+    {"code":"0501610003","name":"Polungguitguit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1632},{"year":2020,"count":1578},{"year":2024,"count":1484}]},
+    {"code":"0501610004","name":"Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2864},{"year":2020,"count":3189},{"year":2024,"count":2855}]},
+    {"code":"0501610005","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":652},{"year":2020,"count":716},{"year":2024,"count":929}]},
+    {"code":"0501610006","name":"San Lorenzo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5584},{"year":2020,"count":5802},{"year":2024,"count":5592}]},
+    {"code":"0501610007","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1837},{"year":2020,"count":1785},{"year":2024,"count":1944}]},
+    {"code":"0501610008","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1192},{"year":2020,"count":1256},{"year":2024,"count":1193}]},
+    {"code":"0501610009","name":"Santa Elena","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":9278},{"year":2020,"count":10026},{"year":2024,"count":9628}]},
+    {"code":"0501610010","name":"Villa San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":302},{"year":2020,"count":279},{"year":2024,"count":363}]},
+    {"code":"0501610011","name":"Don Tomas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1943},{"year":2020,"count":2109},{"year":2024,"count":2013}]},
+    {"code":"0501610012","name":"Guitol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":484},{"year":2020,"count":394},{"year":2024,"count":454}]},
+    {"code":"0501610013","name":"Kabuluan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2062},{"year":2020,"count":2463},{"year":2024,"count":2047}]},
+    {"code":"0501610014","name":"Kagtalaba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1131},{"year":2020,"count":1260},{"year":2024,"count":1270}]},
+    {"code":"0501610015","name":"Maulawin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2316},{"year":2020,"count":2415},{"year":2024,"count":2163}]},
+    {"code":"0501610016","name":"Patag Ibaba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":534},{"year":2020,"count":646},{"year":2024,"count":673}]},
+    {"code":"0501610017","name":"Patag Iraya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":502},{"year":2020,"count":554},{"year":2024,"count":506}]},
+    {"code":"0501610018","name":"Plaridel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1607},{"year":2020,"count":1661},{"year":2024,"count":1663}]},
+    {"code":"0501610019","name":"Tabugon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1803},{"year":2020,"count":1920},{"year":2024,"count":2211}]}
+  ]
+}

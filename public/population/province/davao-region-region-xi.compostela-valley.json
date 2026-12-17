@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1108200000",
+  "name": "Davao de Oro",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "oldName": "Compostela Valley",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":736107},{"year":2020,"count":767547},{"year":2024,"count":783775}],
+  "parents": [{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "note": "Renamed Davao de Oro in 2019.",
+  "places": [
+    {"code":"1108201000","name":"Compostela","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":87474},{"year":2020,"count":89884},{"year":2024,"count":89224}]},
+    {"code":"1108202000","name":"Laak","level":"Mun","incomeClass":"1st","oldName":"San Vicente","population":[{"year":2015,"count":73874},{"year":2020,"count":79744},{"year":2024,"count":83632}]},
+    {"code":"1108203000","name":"Mabini","level":"Mun","incomeClass":"1st","oldName":"Do�a Alicia","population":[{"year":2015,"count":41102},{"year":2020,"count":43552},{"year":2024,"count":43971}]},
+    {"code":"1108204000","name":"Maco","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":81277},{"year":2020,"count":83237},{"year":2024,"count":87680}]},
+    {"code":"1108205000","name":"Maragusan","level":"Mun","incomeClass":"1st","oldName":"San Mariano","population":[{"year":2015,"count":60842},{"year":2020,"count":64412},{"year":2024,"count":67759}]},
+    {"code":"1108206000","name":"Mawab","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":37065},{"year":2020,"count":39631},{"year":2024,"count":41050}]},
+    {"code":"1108207000","name":"Monkayo","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":94908},{"year":2020,"count":93937},{"year":2024,"count":96405}]},
+    {"code":"1108208000","name":"Montevista","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":43706},{"year":2020,"count":46558},{"year":2024,"count":46581}]},
+    {"code":"1108209000","name":"Nabunturan","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":82234},{"year":2020,"count":84340},{"year":2024,"count":85949}]},
+    {"code":"1108210000","name":"New Bataan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":47726},{"year":2020,"count":51466},{"year":2024,"count":50212}]},
+    {"code":"1108211000","name":"Pantukan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":85899},{"year":2020,"count":90786},{"year":2024,"count":91312}]}
+  ]
+}

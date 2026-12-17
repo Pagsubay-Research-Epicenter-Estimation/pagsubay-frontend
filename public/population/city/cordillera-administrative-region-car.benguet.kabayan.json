@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1401107000",
+  "name": "Kabayan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":15260},{"year":2020,"count":15806},{"year":2024,"count":15841}],
+  "parents": [{"code":"1401100000","name":"Benguet"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1401107001","name":"Adaoay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":621},{"year":2020,"count":692},{"year":2024,"count":603}]},
+    {"code":"1401107002","name":"Anchukey","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":270},{"year":2020,"count":290},{"year":2024,"count":342}]},
+    {"code":"1401107003","name":"Ballay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2904},{"year":2020,"count":3011},{"year":2024,"count":3086}]},
+    {"code":"1401107004","name":"Bashoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2207},{"year":2020,"count":2165},{"year":2024,"count":2257}]},
+    {"code":"1401107005","name":"Batan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1110},{"year":2020,"count":1072},{"year":2024,"count":1144}]},
+    {"code":"1401107009","name":"Duacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":684},{"year":2020,"count":758},{"year":2024,"count":669}]},
+    {"code":"1401107010","name":"Eddet","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":883},{"year":2020,"count":927},{"year":2024,"count":864}]},
+    {"code":"1401107012","name":"Gusaran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1429},{"year":2020,"count":1460},{"year":2024,"count":1502}]},
+    {"code":"1401107013","name":"Kabayan Barrio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":343},{"year":2020,"count":423},{"year":2024,"count":383}]},
+    {"code":"1401107014","name":"Lusod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":861},{"year":2020,"count":872},{"year":2024,"count":854}]},
+    {"code":"1401107016","name":"Pacso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1254},{"year":2020,"count":1208},{"year":2024,"count":1222}]},
+    {"code":"1401107017","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Central","population":[{"year":2015,"count":1816},{"year":2020,"count":1918},{"year":2024,"count":1634}]},
+    {"code":"1401107018","name":"Tawangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":878},{"year":2020,"count":1010},{"year":2024,"count":1281}]}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0307105000",
+  "name": "Iba",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "status": "Capital",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":50506},{"year":2020,"count":55581},{"year":2024,"count":59580}],
+  "parents": [{"code":"0307100000","name":"Zambales"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0307105001","name":"Amungan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9017},{"year":2020,"count":10714},{"year":2024,"count":11649}]},
+    {"code":"0307105002","name":"Zone 2 Pob.","level":"Bgy","urbanRural":"Urban","oldName":"Aypa","population":[{"year":2015,"count":860},{"year":2020,"count":755},{"year":2024,"count":784}]},
+    {"code":"0307105003","name":"Zone 5 Pob.","level":"Bgy","urbanRural":"Rural","oldName":"Bano","population":[{"year":2015,"count":1611},{"year":2020,"count":1407},{"year":2024,"count":1426}]},
+    {"code":"0307105004","name":"Bangantalinga","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4759},{"year":2020,"count":5188},{"year":2024,"count":5397}]},
+    {"code":"0307105005","name":"Zone 6 Pob.","level":"Bgy","urbanRural":"Rural","oldName":"Baytan","population":[{"year":2015,"count":690},{"year":2020,"count":787},{"year":2024,"count":793}]},
+    {"code":"0307105007","name":"Zone 3 Pob.","level":"Bgy","urbanRural":"Rural","oldName":"Botlay","population":[{"year":2015,"count":415},{"year":2020,"count":549},{"year":2024,"count":598}]},
+    {"code":"0307105008","name":"Dirita-Baloguen","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3162},{"year":2020,"count":3763},{"year":2024,"count":3790}]},
+    {"code":"0307105009","name":"Zone 1 Pob.","level":"Bgy","urbanRural":"Urban","oldName":"Libaba","population":[{"year":2015,"count":2136},{"year":2020,"count":2403},{"year":2024,"count":2516}]},
+    {"code":"0307105010","name":"Lipay-Dingin-Panibuatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2987},{"year":2020,"count":3406},{"year":2024,"count":3522}]},
+    {"code":"0307105012","name":"Palanginan","level":"Bgy","urbanRural":"Urban","oldName":"Palanguinan-Tambak","population":[{"year":2015,"count":10413},{"year":2020,"count":10973},{"year":2024,"count":11216}]},
+    {"code":"0307105015","name":"Zone 4 Pob.","level":"Bgy","urbanRural":"Rural","oldName":"Sagapan","population":[{"year":2015,"count":523},{"year":2020,"count":443},{"year":2024,"count":573}]},
+    {"code":"0307105016","name":"San Agustin","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5609},{"year":2020,"count":6301},{"year":2024,"count":6855}]},
+    {"code":"0307105017","name":"Santa Barbara","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4345},{"year":2020,"count":4526},{"year":2024,"count":5154}]},
+    {"code":"0307105018","name":"Santo Rosario","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3979},{"year":2020,"count":4366},{"year":2024,"count":5307}]}
+  ]
+}

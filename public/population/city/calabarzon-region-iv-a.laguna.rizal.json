@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0403423000",
+  "name": "Rizal",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":17253},{"year":2020,"count":18332},{"year":2024,"count":18864}],
+  "parents": [{"code":"0403400000","name":"Laguna"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0403423001","name":"Antipolo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2753},{"year":2020,"count":2999},{"year":2024,"count":3037}]},
+    {"code":"0403423002","name":"Entablado","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":146},{"year":2020,"count":167},{"year":2024,"count":128}]},
+    {"code":"0403423003","name":"Laguan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":395},{"year":2020,"count":511},{"year":2024,"count":571}]},
+    {"code":"0403423004","name":"Paule 1","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1278},{"year":2020,"count":1277},{"year":2024,"count":1283}]},
+    {"code":"0403423005","name":"Paule 2","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1939},{"year":2020,"count":2110},{"year":2024,"count":2144}]},
+    {"code":"0403423006","name":"East Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":695},{"year":2020,"count":657},{"year":2024,"count":675}]},
+    {"code":"0403423007","name":"West Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1085},{"year":2020,"count":1074},{"year":2024,"count":1076}]},
+    {"code":"0403423008","name":"Pook","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2047},{"year":2020,"count":2089},{"year":2024,"count":2127}]},
+    {"code":"0403423009","name":"Tala","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2897},{"year":2020,"count":3014},{"year":2024,"count":3189}]},
+    {"code":"0403423010","name":"Talaga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2131},{"year":2020,"count":2319},{"year":2024,"count":2471}]},
+    {"code":"0403423011","name":"Tuy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1887},{"year":2020,"count":2115},{"year":2024,"count":2163}]}
+  ]
+}

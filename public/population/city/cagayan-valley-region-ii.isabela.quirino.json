@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0203123000",
+  "name": "Quirino",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":24501},{"year":2020,"count":25023},{"year":2024,"count":25205}],
+  "parents": [{"code":"0203100000","name":"Isabela"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0203123001","name":"Binarzang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1041},{"year":2020,"count":1105},{"year":2024,"count":1128}]},
+    {"code":"0203123002","name":"Cabaruan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":530},{"year":2020,"count":605},{"year":2024,"count":612}]},
+    {"code":"0203123003","name":"Camaal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1343},{"year":2020,"count":1283},{"year":2024,"count":1340}]},
+    {"code":"0203123004","name":"Dolores","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1334},{"year":2020,"count":1315},{"year":2024,"count":1306}]},
+    {"code":"0203123005","name":"Luna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1960},{"year":2020,"count":2190},{"year":2024,"count":2212}]},
+    {"code":"0203123006","name":"Manaoag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":878},{"year":2020,"count":892},{"year":2024,"count":893}]},
+    {"code":"0203123007","name":"Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":853},{"year":2020,"count":852},{"year":2024,"count":876}]},
+    {"code":"0203123008","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":400},{"year":2020,"count":428},{"year":2024,"count":426}]},
+    {"code":"0203123009","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":870},{"year":2020,"count":866},{"year":2024,"count":846}]},
+    {"code":"0203123010","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2199},{"year":2020,"count":2079},{"year":2024,"count":1990}]},
+    {"code":"0203123011","name":"San Mateo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1554},{"year":2020,"count":1558},{"year":2024,"count":1556}]},
+    {"code":"0203123012","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":790},{"year":2020,"count":819},{"year":2024,"count":827}]},
+    {"code":"0203123013","name":"Sta. Catalina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":871},{"year":2020,"count":906},{"year":2024,"count":938}]},
+    {"code":"0203123014","name":"Santa Lucia","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2098},{"year":2020,"count":2145},{"year":2024,"count":2143}]},
+    {"code":"0203123015","name":"Santiago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1774},{"year":2020,"count":1847},{"year":2024,"count":1914}]},
+    {"code":"0203123016","name":"Sto. Domingo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2745},{"year":2020,"count":2710},{"year":2024,"count":2720}]},
+    {"code":"0203123017","name":"Sinait","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":443},{"year":2020,"count":465},{"year":2024,"count":470}]},
+    {"code":"0203123018","name":"Suerte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":715},{"year":2020,"count":682},{"year":2024,"count":694}]},
+    {"code":"0203123019","name":"Villa Bulusan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":372},{"year":2020,"count":392},{"year":2024,"count":402}]},
+    {"code":"0203123020","name":"Villa Miguel","level":"Bgy","urbanRural":"Rural","oldName":"Ugak","population":[{"year":2015,"count":741},{"year":2020,"count":821},{"year":2024,"count":829}]},
+    {"code":"0203123021","name":"Vintar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":990},{"year":2020,"count":1063},{"year":2024,"count":1083}]}
+  ]
+}

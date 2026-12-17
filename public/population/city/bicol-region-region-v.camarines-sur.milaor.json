@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0501721000",
+  "name": "Milaor",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":31150},{"year":2020,"count":33963},{"year":2024,"count":33680}],
+  "parents": [{"code":"0501700000","name":"Camarines Sur"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0501721001","name":"Alimbuyog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1454},{"year":2020,"count":1659},{"year":2024,"count":1670}]},
+    {"code":"0501721002","name":"Amparado","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":470},{"year":2020,"count":421},{"year":2024,"count":412}]},
+    {"code":"0501721003","name":"Balagbag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1659},{"year":2020,"count":1727},{"year":2024,"count":1685}]},
+    {"code":"0501721004","name":"Borongborongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1165},{"year":2020,"count":1181},{"year":2024,"count":1083}]},
+    {"code":"0501721005","name":"Cabugao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1899},{"year":2020,"count":1958},{"year":2024,"count":2063}]},
+    {"code":"0501721006","name":"Capucnasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3123},{"year":2020,"count":3401},{"year":2024,"count":3665}]},
+    {"code":"0501721007","name":"Dalipay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1746},{"year":2020,"count":2394},{"year":2024,"count":2414}]},
+    {"code":"0501721008","name":"Del Rosario","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2556},{"year":2020,"count":2563},{"year":2024,"count":2569}]},
+    {"code":"0501721009","name":"Flordeliz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1487},{"year":2020,"count":1527},{"year":2024,"count":1563}]},
+    {"code":"0501721010","name":"Lipot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1410},{"year":2020,"count":1637},{"year":2024,"count":1702}]},
+    {"code":"0501721011","name":"Mayaopayawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1256},{"year":2020,"count":1390},{"year":2024,"count":1436}]},
+    {"code":"0501721012","name":"Maycatmon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1342},{"year":2020,"count":1704},{"year":2024,"count":1682}]},
+    {"code":"0501721013","name":"Maydaso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":765},{"year":2020,"count":820},{"year":2024,"count":831}]},
+    {"code":"0501721014","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3372},{"year":2020,"count":3941},{"year":2024,"count":3483}]},
+    {"code":"0501721015","name":"San Jose","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":2239},{"year":2020,"count":2265},{"year":2024,"count":2092}]},
+    {"code":"0501721016","name":"San Miguel","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1206},{"year":2020,"count":1305},{"year":2024,"count":1354}]},
+    {"code":"0501721017","name":"San Roque","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":852},{"year":2020,"count":882},{"year":2024,"count":941}]},
+    {"code":"0501721018","name":"San Vicente","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1083},{"year":2020,"count":1100},{"year":2024,"count":997}]},
+    {"code":"0501721019","name":"Santo Domingo","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1418},{"year":2020,"count":1331},{"year":2024,"count":1281}]},
+    {"code":"0501721020","name":"Tarusanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":648},{"year":2020,"count":757},{"year":2024,"count":757}]}
+  ]
+}

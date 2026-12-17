@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600211000",
+  "name": "Tubay",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":24932},{"year":2020,"count":25785},{"year":2024,"count":26463}],
+  "parents": [{"code":"1600200000","name":"Agusan del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1600211001","name":"Binuangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1372},{"year":2020,"count":1419},{"year":2024,"count":1439}]},
+    {"code":"1600211002","name":"Cabayawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1391},{"year":2020,"count":1597},{"year":2024,"count":1907}]},
+    {"code":"1600211003","name":"Doña Rosario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2750},{"year":2020,"count":3089},{"year":2024,"count":3329}]},
+    {"code":"1600211004","name":"La Fraternidad","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3183},{"year":2020,"count":2343},{"year":2024,"count":2615}]},
+    {"code":"1600211005","name":"Lawigan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":666},{"year":2020,"count":648},{"year":2024,"count":645}]},
+    {"code":"1600211006","name":"Poblacion 1","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1725},{"year":2020,"count":1994},{"year":2024,"count":1877}]},
+    {"code":"1600211007","name":"Poblacion 2","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2879},{"year":2020,"count":3276},{"year":2024,"count":2904}]},
+    {"code":"1600211008","name":"Santa Ana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3111},{"year":2020,"count":3462},{"year":2024,"count":3536}]},
+    {"code":"1600211009","name":"Tagmamarkay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1825},{"year":2020,"count":1932},{"year":2024,"count":2215}]},
+    {"code":"1600211010","name":"Tagpangahoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":519},{"year":2020,"count":414},{"year":2024,"count":485}]},
+    {"code":"1600211011","name":"Tinigbasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1001},{"year":2020,"count":980},{"year":2024,"count":905}]},
+    {"code":"1600211012","name":"Victory","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1130},{"year":2020,"count":1443},{"year":2024,"count":1439}]},
+    {"code":"1600211013","name":"Doña Telesfora","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3380},{"year":2020,"count":3188},{"year":2024,"count":3167}]}
+  ]
+}

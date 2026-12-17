@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908704000",
+  "name": "Datu Blah T. Sinsuat",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":25024},{"year":2020,"count":28243},{"year":2024,"count":32088}],
+  "parents": [{"code":"1908700000","name":"Maguindanao del Norte"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908704001","name":"Kinimi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2121},{"year":2020,"count":2654},{"year":2024,"count":3004}]},
+    {"code":"1908704002","name":"Laguitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1569},{"year":2020,"count":1610},{"year":2024,"count":1833}]},
+    {"code":"1908704003","name":"Lapaken","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1148},{"year":2020,"count":1396},{"year":2024,"count":1668}]},
+    {"code":"1908704004","name":"Matuber","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3088},{"year":2020,"count":3395},{"year":2024,"count":4030}]},
+    {"code":"1908704005","name":"Meti","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1703},{"year":2020,"count":1976},{"year":2024,"count":2122}]},
+    {"code":"1908704006","name":"Nalkan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2139},{"year":2020,"count":2330},{"year":2024,"count":2572}]},
+    {"code":"1908704007","name":"Penansaran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3048},{"year":2020,"count":3228},{"year":2024,"count":3633}]},
+    {"code":"1908704008","name":"Pura","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1663},{"year":2020,"count":2478},{"year":2024,"count":3111}]},
+    {"code":"1908704009","name":"Resa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2007},{"year":2020,"count":2150},{"year":2024,"count":2249}]},
+    {"code":"1908704010","name":"Sedem","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1226},{"year":2020,"count":1345},{"year":2024,"count":1372}]},
+    {"code":"1908704011","name":"Sinipak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1382},{"year":2020,"count":1488},{"year":2024,"count":1623}]},
+    {"code":"1908704012","name":"Tambak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1124},{"year":2020,"count":1292},{"year":2024,"count":1476}]},
+    {"code":"1908704013","name":"Tubuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2806},{"year":2020,"count":2901},{"year":2024,"count":3395}]}
+  ]
+}

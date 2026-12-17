@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0304913000",
+  "name": "Laur",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":35656},{"year":2020,"count":38263},{"year":2024,"count":40185}],
+  "parents": [{"code":"0304900000","name":"Nueva Ecija"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0304913001","name":"Barangay I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2715},{"year":2020,"count":2715},{"year":2024,"count":2801}]},
+    {"code":"0304913002","name":"Barangay II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1524},{"year":2020,"count":1557},{"year":2024,"count":1499}]},
+    {"code":"0304913003","name":"Barangay III","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1399},{"year":2020,"count":1278},{"year":2024,"count":1291}]},
+    {"code":"0304913004","name":"Barangay IV","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3054},{"year":2020,"count":3196},{"year":2024,"count":3274}]},
+    {"code":"0304913005","name":"Betania","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":586},{"year":2020,"count":625},{"year":2024,"count":589}]},
+    {"code":"0304913006","name":"Canantong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2471},{"year":2020,"count":2911},{"year":2024,"count":3040}]},
+    {"code":"0304913009","name":"Nauzon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":857},{"year":2020,"count":930},{"year":2024,"count":1522}]},
+    {"code":"0304913011","name":"Pangarulong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":420},{"year":2020,"count":459},{"year":2024,"count":533}]},
+    {"code":"0304913013","name":"Pinagbayanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1901},{"year":2020,"count":1927},{"year":2024,"count":1950}]},
+    {"code":"0304913016","name":"Sagana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2916},{"year":2020,"count":3173},{"year":2024,"count":3288}]},
+    {"code":"0304913017","name":"San Fernando","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3052},{"year":2020,"count":3183},{"year":2024,"count":3295}]},
+    {"code":"0304913018","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3457},{"year":2020,"count":4136},{"year":2024,"count":4303}]},
+    {"code":"0304913019","name":"San Josef","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1736},{"year":2020,"count":1984},{"year":2024,"count":1977}]},
+    {"code":"0304913020","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2115},{"year":2020,"count":2435},{"year":2024,"count":2058}]},
+    {"code":"0304913021","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2315},{"year":2020,"count":2058},{"year":2024,"count":2638}]},
+    {"code":"0304913022","name":"Siclong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3162},{"year":2020,"count":3399},{"year":2024,"count":3464}]},
+    {"code":"0304913023","name":"San Felipe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1976},{"year":2020,"count":2297},{"year":2024,"count":2663}]}
+  ]
+}

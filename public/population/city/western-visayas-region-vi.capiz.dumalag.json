@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0601903000",
+  "name": "Dumalag",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":29466},{"year":2020,"count":30098},{"year":2024,"count":30872}],
+  "parents": [{"code":"0601900000","name":"Capiz"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0601903001","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1427},{"year":2020,"count":1457},{"year":2024,"count":1504}]},
+    {"code":"0601903002","name":"Consolacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2346},{"year":2020,"count":2279},{"year":2024,"count":2284}]},
+    {"code":"0601903003","name":"Dolores","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1553},{"year":2020,"count":1548},{"year":2024,"count":1593}]},
+    {"code":"0601903004","name":"Duran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3283},{"year":2020,"count":3452},{"year":2024,"count":3553}]},
+    {"code":"0601903007","name":"San Agustin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":663},{"year":2020,"count":681},{"year":2024,"count":715}]},
+    {"code":"0601903008","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1321},{"year":2020,"count":1345},{"year":2024,"count":1379}]},
+    {"code":"0601903009","name":"San Martin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":458},{"year":2020,"count":433},{"year":2024,"count":442}]},
+    {"code":"0601903010","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2044},{"year":2020,"count":2283},{"year":2024,"count":2467}]},
+    {"code":"0601903011","name":"San Rafael","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1681},{"year":2020,"count":1765},{"year":2024,"count":1840}]},
+    {"code":"0601903012","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1964},{"year":2020,"count":2091},{"year":2024,"count":2181}]},
+    {"code":"0601903013","name":"Santa Carmen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":779},{"year":2020,"count":816},{"year":2024,"count":856}]},
+    {"code":"0601903014","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2183},{"year":2020,"count":2262},{"year":2024,"count":2534}]},
+    {"code":"0601903015","name":"Santa Monica","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":567},{"year":2020,"count":558},{"year":2024,"count":566}]},
+    {"code":"0601903016","name":"Santa Rita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":661},{"year":2020,"count":615},{"year":2024,"count":627}]},
+    {"code":"0601903017","name":"Santa Teresa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":802},{"year":2020,"count":772},{"year":2024,"count":775}]},
+    {"code":"0601903018","name":"Santo Angel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2480},{"year":2020,"count":2559},{"year":2024,"count":2640}]},
+    {"code":"0601903019","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1919},{"year":2020,"count":1970},{"year":2024,"count":1777}]},
+    {"code":"0601903020","name":"Santo Rosario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":624},{"year":2020,"count":660},{"year":2024,"count":736}]},
+    {"code":"0601903021","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2711},{"year":2020,"count":2552},{"year":2024,"count":2403}]}
+  ]
+}

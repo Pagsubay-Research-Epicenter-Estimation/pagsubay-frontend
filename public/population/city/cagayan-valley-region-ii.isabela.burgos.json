@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0203105000",
+  "name": "Burgos",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":23784},{"year":2020,"count":26040},{"year":2024,"count":26729}],
+  "parents": [{"code":"0203100000","name":"Isabela"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0203105001","name":"Bacnor East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":952},{"year":2020,"count":962},{"year":2024,"count":1090}]},
+    {"code":"0203105002","name":"Bacnor West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1351},{"year":2020,"count":1569},{"year":2024,"count":1520}]},
+    {"code":"0203105004","name":"Caliguian","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":6433},{"year":2020,"count":6925},{"year":2024,"count":7230}]},
+    {"code":"0203105005","name":"Catabban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1626},{"year":2020,"count":1707},{"year":2024,"count":2064}]},
+    {"code":"0203105006","name":"Cullalabo Del Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1349},{"year":2020,"count":1575},{"year":2024,"count":1622}]},
+    {"code":"0203105007","name":"Cullalabo San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3103},{"year":2020,"count":3391},{"year":2024,"count":3406}]},
+    {"code":"0203105008","name":"Cullalabo Del Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1126},{"year":2020,"count":1159},{"year":2024,"count":1161}]},
+    {"code":"0203105009","name":"Dalig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1128},{"year":2020,"count":1184},{"year":2024,"count":1203}]},
+    {"code":"0203105012","name":"Malasin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1222},{"year":2020,"count":1275},{"year":2024,"count":1299}]},
+    {"code":"0203105013","name":"Masigun","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":464},{"year":2020,"count":499},{"year":2024,"count":532}]},
+    {"code":"0203105014","name":"Raniag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":700},{"year":2020,"count":795},{"year":2024,"count":857}]},
+    {"code":"0203105015","name":"San Bonifacio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1285},{"year":2020,"count":1444},{"year":2024,"count":1239}]},
+    {"code":"0203105016","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1395},{"year":2020,"count":1602},{"year":2024,"count":1301}]},
+    {"code":"0203105017","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1650},{"year":2020,"count":1953},{"year":2024,"count":2205}]}
+  ]
+}

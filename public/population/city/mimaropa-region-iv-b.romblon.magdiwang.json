@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705908000",
+  "name": "Magdiwang",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":14142},{"year":2020,"count":15385},{"year":2024,"count":15170}],
+  "parents": [{"code":"1705900000","name":"Romblon"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705908001","name":"Agsao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":782},{"year":2020,"count":826},{"year":2024,"count":831}]},
+    {"code":"1705908002","name":"Agutay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1616},{"year":2020,"count":1721},{"year":2024,"count":1716}]},
+    {"code":"1705908003","name":"Ambulong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1195},{"year":2020,"count":1255},{"year":2024,"count":1283}]},
+    {"code":"1705908004","name":"Dulangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1621},{"year":2020,"count":1812},{"year":2024,"count":1539}]},
+    {"code":"1705908005","name":"Ipil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1716},{"year":2020,"count":1747},{"year":2024,"count":1744}]},
+    {"code":"1705908006","name":"Jao-asan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":964},{"year":2020,"count":1175},{"year":2024,"count":1108}]},
+    {"code":"1705908007","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2586},{"year":2020,"count":2643},{"year":2024,"count":2424}]},
+    {"code":"1705908008","name":"Silum","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":718},{"year":2020,"count":952},{"year":2024,"count":1063}]},
+    {"code":"1705908009","name":"Tampayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2944},{"year":2020,"count":3254},{"year":2024,"count":3462}]}
+  ]
+}

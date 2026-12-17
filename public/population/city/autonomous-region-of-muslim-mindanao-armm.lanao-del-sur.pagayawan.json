@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1903620000",
+  "name": "Pagayawan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "oldName": "Tatarikan",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":13139},{"year":2020,"count":15057},{"year":2024,"count":15659}],
+  "parents": [{"code":"1903600000","name":"Lanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1903620001","name":"Ayong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":757},{"year":2020,"count":790},{"year":2024,"count":822}]},
+    {"code":"1903620005","name":"Bandara Ingud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":827},{"year":2020,"count":841},{"year":2024,"count":875}]},
+    {"code":"1903620006","name":"Bangon","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":706},{"year":2020,"count":720},{"year":2024,"count":749}]},
+    {"code":"1903620011","name":"Biala-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":391},{"year":2020,"count":460},{"year":2024,"count":478}]},
+    {"code":"1903620015","name":"Diampaca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":545},{"year":2020,"count":680},{"year":2024,"count":707}]},
+    {"code":"1903620019","name":"Guiarong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":822},{"year":2020,"count":857},{"year":2024,"count":891}]},
+    {"code":"1903620020","name":"Ilian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":529},{"year":2020,"count":670},{"year":2024,"count":697}]},
+    {"code":"1903620029","name":"Madang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":487},{"year":2020,"count":827},{"year":2024,"count":860}]},
+    {"code":"1903620030","name":"Mapantao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":633},{"year":2020,"count":705},{"year":2024,"count":733}]},
+    {"code":"1903620034","name":"Ngingir","level":"Bgy","urbanRural":"Rural","oldName":"Kabasaran","population":[{"year":2015,"count":1690},{"year":2020,"count":1827},{"year":2024,"count":1900}]},
+    {"code":"1903620035","name":"Padas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":950},{"year":2020,"count":1191},{"year":2024,"count":1239}]},
+    {"code":"1903620037","name":"Paigoay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":698},{"year":2020,"count":772},{"year":2024,"count":803}]},
+    {"code":"1903620041","name":"Pinalangca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":943},{"year":2020,"count":1094},{"year":2024,"count":1138}]},
+    {"code":"1903620042","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Lumbac","population":[{"year":2015,"count":652},{"year":2020,"count":740},{"year":2024,"count":770}]},
+    {"code":"1903620045","name":"Rangiran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":600},{"year":2020,"count":753},{"year":2024,"count":783}]},
+    {"code":"1903620046","name":"Rubokun","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":590},{"year":2020,"count":609},{"year":2024,"count":633}]},
+    {"code":"1903620054","name":"Linindingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":613},{"year":2020,"count":636},{"year":2024,"count":661}]},
+    {"code":"1903620057","name":"Kalaludan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":706},{"year":2020,"count":885},{"year":2024,"count":920}]}
+  ]
+}

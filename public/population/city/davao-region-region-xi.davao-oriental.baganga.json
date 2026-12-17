@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102501000",
+  "name": "Baganga",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":56241},{"year":2020,"count":58714},{"year":2024,"count":59796}],
+  "parents": [{"code":"1102500000","name":"Davao Oriental"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102501001","name":"Baculin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3588},{"year":2020,"count":3922},{"year":2024,"count":4061}]},
+    {"code":"1102501002","name":"Banao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1647},{"year":2020,"count":1874},{"year":2024,"count":1901}]},
+    {"code":"1102501003","name":"Batawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":744},{"year":2020,"count":717},{"year":2024,"count":617}]},
+    {"code":"1102501004","name":"Batiano","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2831},{"year":2020,"count":2819},{"year":2024,"count":2779}]},
+    {"code":"1102501005","name":"Binondo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3232},{"year":2020,"count":3862},{"year":2024,"count":4031}]},
+    {"code":"1102501006","name":"Bobonao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1076},{"year":2020,"count":920},{"year":2024,"count":1459}]},
+    {"code":"1102501007","name":"Campawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2043},{"year":2020,"count":2114},{"year":2024,"count":2040}]},
+    {"code":"1102501008","name":"Central","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":4832},{"year":2020,"count":4627},{"year":2024,"count":4815}]},
+    {"code":"1102501009","name":"Dapnan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3061},{"year":2020,"count":3288},{"year":2024,"count":3309}]},
+    {"code":"1102501010","name":"Kinablangan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5487},{"year":2020,"count":6080},{"year":2024,"count":6108}]},
+    {"code":"1102501011","name":"Lambajon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7661},{"year":2020,"count":7635},{"year":2024,"count":7345}]},
+    {"code":"1102501012","name":"Mahanub","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4017},{"year":2020,"count":4462},{"year":2024,"count":4471}]},
+    {"code":"1102501013","name":"Mikit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":960},{"year":2020,"count":1136},{"year":2024,"count":1338}]},
+    {"code":"1102501014","name":"Salingcomot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2652},{"year":2020,"count":3013},{"year":2024,"count":3046}]},
+    {"code":"1102501015","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2107},{"year":2020,"count":2135},{"year":2024,"count":1864}]},
+    {"code":"1102501016","name":"San Victor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1461},{"year":2020,"count":1425},{"year":2024,"count":1537}]},
+    {"code":"1102501017","name":"Lucod","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5182},{"year":2020,"count":5087},{"year":2024,"count":5432}]},
+    {"code":"1102501018","name":"Saoquegue","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3660},{"year":2020,"count":3598},{"year":2024,"count":3643}]}
+  ]
+}

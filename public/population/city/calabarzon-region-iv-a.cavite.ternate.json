@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0402121000",
+  "name": "Ternate",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":23157},{"year":2020,"count":24653},{"year":2024,"count":24891}],
+  "parents": [{"code":"0402100000","name":"Cavite"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0402121001","name":"Poblacion I","level":"Bgy","urbanRural":"Rural","oldName":"Barangay I","population":[{"year":2015,"count":1992},{"year":2020,"count":1899},{"year":2024,"count":1812}]},
+    {"code":"0402121002","name":"Poblacion II","level":"Bgy","urbanRural":"Rural","oldName":"Barangay II","population":[{"year":2015,"count":1906},{"year":2020,"count":2005},{"year":2024,"count":2177}]},
+    {"code":"0402121003","name":"Bucana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":855},{"year":2020,"count":1111},{"year":2024,"count":814}]},
+    {"code":"0402121005","name":"Poblacion III","level":"Bgy","urbanRural":"Rural","oldName":"Barangay III","population":[{"year":2015,"count":1861},{"year":2020,"count":1757},{"year":2024,"count":1580}]},
+    {"code":"0402121006","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2038},{"year":2020,"count":1958},{"year":2024,"count":2306}]},
+    {"code":"0402121007","name":"San Juan I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2737},{"year":2020,"count":2865},{"year":2024,"count":2461}]},
+    {"code":"0402121008","name":"Sapang I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7686},{"year":2020,"count":7407},{"year":2024,"count":8186}]},
+    {"code":"0402121009","name":"Poblacion I A","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1456},{"year":2020,"count":1909},{"year":2024,"count":2167}]},
+    {"code":"0402121010","name":"San Juan II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1490},{"year":2020,"count":1658},{"year":2024,"count":2129}]},
+    {"code":"0402121011","name":"Sapang II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1136},{"year":2020,"count":2084},{"year":2024,"count":1259}]}
+  ]
+}

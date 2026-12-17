@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0403420000",
+  "name": "Pakil",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":20659},{"year":2020,"count":23495},{"year":2024,"count":23972}],
+  "parents": [{"code":"0403400000","name":"Laguna"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0403420001","name":"Baño","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":425},{"year":2020,"count":593},{"year":2024,"count":529}]},
+    {"code":"0403420002","name":"Banilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1680},{"year":2020,"count":1843},{"year":2024,"count":2033}]},
+    {"code":"0403420003","name":"Burgos","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2152},{"year":2020,"count":2203},{"year":2024,"count":2205}]},
+    {"code":"0403420004","name":"Casa Real","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1505},{"year":2020,"count":1992},{"year":2024,"count":2108}]},
+    {"code":"0403420005","name":"Casinsin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1662},{"year":2020,"count":2192},{"year":2024,"count":2342}]},
+    {"code":"0403420006","name":"Dorado","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":585},{"year":2020,"count":265},{"year":2024,"count":247}]},
+    {"code":"0403420007","name":"Gonzales","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2549},{"year":2020,"count":2614},{"year":2024,"count":2632}]},
+    {"code":"0403420008","name":"Kabulusan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3500},{"year":2020,"count":4330},{"year":2024,"count":4209}]},
+    {"code":"0403420009","name":"Matikiw","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":697},{"year":2020,"count":818},{"year":2024,"count":825}]},
+    {"code":"0403420010","name":"Rizal","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2362},{"year":2020,"count":3130},{"year":2024,"count":3218}]},
+    {"code":"0403420011","name":"Saray","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":269},{"year":2020,"count":405},{"year":2024,"count":460}]},
+    {"code":"0403420012","name":"Taft","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1347},{"year":2020,"count":1300},{"year":2024,"count":1310}]},
+    {"code":"0403420013","name":"Tavera","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1926},{"year":2020,"count":1810},{"year":2024,"count":1854}]}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0600411000",
+  "name": "Makato",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":27262},{"year":2020,"count":29717},{"year":2024,"count":30650}],
+  "parents": [{"code":"0600400000","name":"Aklan"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0600411001","name":"Agbalogo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1127},{"year":2020,"count":1196},{"year":2024,"count":1404}]},
+    {"code":"0600411002","name":"Aglucay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":557},{"year":2020,"count":590},{"year":2024,"count":606}]},
+    {"code":"0600411003","name":"Alibagon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":641},{"year":2020,"count":700},{"year":2024,"count":707}]},
+    {"code":"0600411004","name":"Bagong Barrio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":487},{"year":2020,"count":628},{"year":2024,"count":541}]},
+    {"code":"0600411005","name":"Baybay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2077},{"year":2020,"count":2302},{"year":2024,"count":2322}]},
+    {"code":"0600411006","name":"Cabatanga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1246},{"year":2020,"count":1256},{"year":2024,"count":1288}]},
+    {"code":"0600411007","name":"Cajilo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1446},{"year":2020,"count":1999},{"year":2024,"count":2063}]},
+    {"code":"0600411008","name":"Calangcang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1715},{"year":2020,"count":2147},{"year":2024,"count":2161}]},
+    {"code":"0600411009","name":"Calimbajan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2068},{"year":2020,"count":2075},{"year":2024,"count":2105}]},
+    {"code":"0600411010","name":"Castillo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":956},{"year":2020,"count":975},{"year":2024,"count":1138}]},
+    {"code":"0600411011","name":"Cayangwan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2125},{"year":2020,"count":2069},{"year":2024,"count":2133}]},
+    {"code":"0600411012","name":"Dumga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2170},{"year":2020,"count":2441},{"year":2024,"count":2494}]},
+    {"code":"0600411013","name":"Libang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1401},{"year":2020,"count":1492},{"year":2024,"count":1637}]},
+    {"code":"0600411014","name":"Mantiguib","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1921},{"year":2020,"count":1990},{"year":2024,"count":2093}]},
+    {"code":"0600411015","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3288},{"year":2020,"count":3342},{"year":2024,"count":3390}]},
+    {"code":"0600411016","name":"Tibiawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":869},{"year":2020,"count":950},{"year":2024,"count":967}]},
+    {"code":"0600411017","name":"Tina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1223},{"year":2020,"count":1370},{"year":2024,"count":1388}]},
+    {"code":"0600411018","name":"Tugas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1945},{"year":2020,"count":2195},{"year":2024,"count":2213}]}
+  ]
+}

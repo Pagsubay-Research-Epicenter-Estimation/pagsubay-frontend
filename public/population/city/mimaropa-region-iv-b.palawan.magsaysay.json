@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705314000",
+  "name": "Magsaysay",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":12196},{"year":2020,"count":12603},{"year":2024,"count":13273}],
+  "parents": [{"code":"1705300000","name":"Palawan"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705314001","name":"Alcoba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":596},{"year":2020,"count":685},{"year":2024,"count":687}]},
+    {"code":"1705314002","name":"Balaguen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1812},{"year":2020,"count":1819},{"year":2024,"count":1821}]},
+    {"code":"1705314003","name":"Canipo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":864},{"year":2020,"count":1031},{"year":2024,"count":1005}]},
+    {"code":"1705314004","name":"Cocoro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1305},{"year":2020,"count":1355},{"year":2024,"count":1614}]},
+    {"code":"1705314005","name":"Danawan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":676},{"year":2020,"count":711},{"year":2024,"count":758}]},
+    {"code":"1705314006","name":"Emilod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":621},{"year":2020,"count":655},{"year":2024,"count":643}]},
+    {"code":"1705314007","name":"Igabas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":958},{"year":2020,"count":930},{"year":2024,"count":1019}]},
+    {"code":"1705314008","name":"Lacaren","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":419},{"year":2020,"count":401},{"year":2024,"count":394}]},
+    {"code":"1705314009","name":"Los Angeles","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":949},{"year":2020,"count":936},{"year":2024,"count":855}]},
+    {"code":"1705314010","name":"Lucbuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1921},{"year":2020,"count":1983},{"year":2024,"count":2266}]},
+    {"code":"1705314011","name":"Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2075},{"year":2020,"count":2097},{"year":2024,"count":2211}]}
+  ]
+}

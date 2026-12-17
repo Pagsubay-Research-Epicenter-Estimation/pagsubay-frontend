@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0501702000",
+  "name": "Balatan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":30922},{"year":2020,"count":30669},{"year":2024,"count":31069}],
+  "parents": [{"code":"0501700000","name":"Camarines Sur"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0501702002","name":"Cabanbanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1384},{"year":2020,"count":1318},{"year":2024,"count":1314}]},
+    {"code":"0501702003","name":"Cabungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":959},{"year":2020,"count":962},{"year":2024,"count":915}]},
+    {"code":"0501702004","name":"Camangahan","level":"Bgy","urbanRural":"Rural","oldName":"Caorasan","population":[{"year":2015,"count":397},{"year":2020,"count":425},{"year":2024,"count":397}]},
+    {"code":"0501702006","name":"Cayogcog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":440},{"year":2020,"count":314},{"year":2024,"count":725}]},
+    {"code":"0501702007","name":"Coguit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2001},{"year":2020,"count":2977},{"year":2024,"count":1972}]},
+    {"code":"0501702008","name":"Duran","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5920},{"year":2020,"count":5473},{"year":2024,"count":6732}]},
+    {"code":"0501702009","name":"Laganac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2414},{"year":2020,"count":2340},{"year":2024,"count":3054}]},
+    {"code":"0501702010","name":"Luluasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3940},{"year":2020,"count":3923},{"year":2024,"count":3626}]},
+    {"code":"0501702011","name":"Montenegro","level":"Bgy","urbanRural":"Rural","oldName":"Maguiron","population":[{"year":2015,"count":374},{"year":2020,"count":362},{"year":2024,"count":395}]},
+    {"code":"0501702012","name":"Pararao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2154},{"year":2020,"count":2140},{"year":2024,"count":1853}]},
+    {"code":"0501702013","name":"Siramag","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":5088},{"year":2020,"count":4969},{"year":2024,"count":4624}]},
+    {"code":"0501702014","name":"Pulang Daga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1137},{"year":2020,"count":888},{"year":2024,"count":1014}]},
+    {"code":"0501702015","name":"Sagrada Nacacale","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":797},{"year":2020,"count":619},{"year":2024,"count":564}]},
+    {"code":"0501702016","name":"San Francisco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1318},{"year":2020,"count":1301},{"year":2024,"count":1304}]},
+    {"code":"0501702017","name":"Santiago Nacacale","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":398},{"year":2020,"count":452},{"year":2024,"count":411}]},
+    {"code":"0501702018","name":"Tapayas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1698},{"year":2020,"count":1575},{"year":2024,"count":1623}]},
+    {"code":"0501702019","name":"Tomatarayo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":503},{"year":2020,"count":631},{"year":2024,"count":546}]}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908816000",
+  "name": "Pagalungan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":39653},{"year":2020,"count":46277},{"year":2024,"count":49326}],
+  "parents": [{"code":"1908800000","name":"Maguindanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908816001","name":"Bagoenged","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2643},{"year":2020,"count":2788},{"year":2024,"count":2910}]},
+    {"code":"1908816002","name":"Buliok","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3795},{"year":2020,"count":4947},{"year":2024,"count":5273}]},
+    {"code":"1908816003","name":"Dalgan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1453},{"year":2020,"count":1616},{"year":2024,"count":1788}]},
+    {"code":"1908816004","name":"Damalasak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2549},{"year":2020,"count":2882},{"year":2024,"count":3192}]},
+    {"code":"1908816005","name":"Galakit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2030},{"year":2020,"count":2490},{"year":2024,"count":2912}]},
+    {"code":"1908816006","name":"Inug-ug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1951},{"year":2020,"count":2223},{"year":2024,"count":2283}]},
+    {"code":"1908816007","name":"Kalbugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4244},{"year":2020,"count":4399},{"year":2024,"count":4578}]},
+    {"code":"1908816008","name":"Kilangan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3715},{"year":2020,"count":5527},{"year":2024,"count":5712}]},
+    {"code":"1908816009","name":"Kudal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1733},{"year":2020,"count":1848},{"year":2024,"count":2025}]},
+    {"code":"1908816010","name":"Layog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3886},{"year":2020,"count":4513},{"year":2024,"count":4747}]},
+    {"code":"1908816011","name":"Linandangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2369},{"year":2020,"count":2465},{"year":2024,"count":2559}]},
+    {"code":"1908816012","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9285},{"year":2020,"count":10579},{"year":2024,"count":11347}]}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701217000",
+  "name": "Dagohoy",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":19158},{"year":2020,"count":19874},{"year":2024,"count":20068}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701217001","name":"Babag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1278},{"year":2020,"count":1230},{"year":2024,"count":1249}]},
+    {"code":"0701217002","name":"Can-oling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":985},{"year":2020,"count":690},{"year":2024,"count":800}]},
+    {"code":"0701217003","name":"Candelaria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1057},{"year":2020,"count":1020},{"year":2024,"count":1003}]},
+    {"code":"0701217004","name":"Estaca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":537},{"year":2020,"count":545},{"year":2024,"count":562}]},
+    {"code":"0701217005","name":"Cagawasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":948},{"year":2020,"count":1189},{"year":2024,"count":1239}]},
+    {"code":"0701217006","name":"Cagawitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":665},{"year":2020,"count":665},{"year":2024,"count":349}]},
+    {"code":"0701217007","name":"Caluasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1892},{"year":2020,"count":2131},{"year":2024,"count":2117}]},
+    {"code":"0701217008","name":"La Esperanza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":997},{"year":2020,"count":1075},{"year":2024,"count":1062}]},
+    {"code":"0701217009","name":"Mahayag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":987},{"year":2020,"count":1008},{"year":2024,"count":1078}]},
+    {"code":"0701217010","name":"Malitbog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1633},{"year":2020,"count":1757},{"year":2024,"count":1748}]},
+    {"code":"0701217011","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2692},{"year":2020,"count":2732},{"year":2024,"count":2923}]},
+    {"code":"0701217012","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2754},{"year":2020,"count":2798},{"year":2024,"count":2989}]},
+    {"code":"0701217013","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1386},{"year":2020,"count":1645},{"year":2024,"count":1687}]},
+    {"code":"0701217014","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":891},{"year":2020,"count":953},{"year":2024,"count":888}]},
+    {"code":"0701217015","name":"Villa Aurora","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":456},{"year":2020,"count":436},{"year":2024,"count":374}]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600312000",
+  "name": "Trento",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":51565},{"year":2020,"count":54492},{"year":2024,"count":51179}],
+  "parents": [{"code":"1600300000","name":"Agusan del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1600312001","name":"Basa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2382},{"year":2020,"count":2587},{"year":2024,"count":1929}]},
+    {"code":"1600312002","name":"Cuevas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2265},{"year":2020,"count":2576},{"year":2024,"count":2100}]},
+    {"code":"1600312003","name":"Kapatungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4091},{"year":2020,"count":4992},{"year":2024,"count":3864}]},
+    {"code":"1600312004","name":"Langkila-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2236},{"year":2020,"count":2295},{"year":2024,"count":2053}]},
+    {"code":"1600312005","name":"New Visayas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":906},{"year":2020,"count":902},{"year":2024,"count":930}]},
+    {"code":"1600312006","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":18139},{"year":2020,"count":18923},{"year":2024,"count":18876}]},
+    {"code":"1600312007","name":"Pulang-lupa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3353},{"year":2020,"count":3728},{"year":2024,"count":3677}]},
+    {"code":"1600312008","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2594},{"year":2020,"count":2498},{"year":2024,"count":2542}]},
+    {"code":"1600312009","name":"San Ignacio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":959},{"year":2020,"count":1035},{"year":2024,"count":1102}]},
+    {"code":"1600312010","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1713},{"year":2020,"count":1875},{"year":2024,"count":1621}]},
+    {"code":"1600312011","name":"San Roque","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1348},{"year":2020,"count":1233},{"year":2024,"count":1085}]},
+    {"code":"1600312012","name":"Santa Maria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4535},{"year":2020,"count":4735},{"year":2024,"count":4535}]},
+    {"code":"1600312013","name":"Tudela","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1621},{"year":2020,"count":1742},{"year":2024,"count":1660}]},
+    {"code":"1600312014","name":"Cebolin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1093},{"year":2020,"count":1152},{"year":2024,"count":1082}]},
+    {"code":"1600312015","name":"Manat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3781},{"year":2020,"count":3664},{"year":2024,"count":3565}]},
+    {"code":"1600312016","name":"Pangyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":549},{"year":2020,"count":555},{"year":2024,"count":558}]}
+  ]
+}

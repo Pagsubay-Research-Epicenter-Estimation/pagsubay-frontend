@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004326000",
+  "name": "Villanueva",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":39378},{"year":2020,"count":40419},{"year":2024,"count":42456}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004326001","name":"Balacanas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2524},{"year":2020,"count":71},{"year":2024,"count":1675}]},
+    {"code":"1004326003","name":"Dayawan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6702},{"year":2020,"count":9040},{"year":2024,"count":9084}]},
+    {"code":"1004326004","name":"Katipunan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5655},{"year":2020,"count":5291},{"year":2024,"count":5149}]},
+    {"code":"1004326005","name":"Kimaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1100},{"year":2020,"count":1078},{"year":2024,"count":1160}]},
+    {"code":"1004326007","name":"Poblacion 1","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2539},{"year":2020,"count":2393},{"year":2024,"count":2537}]},
+    {"code":"1004326008","name":"San Martin","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6924},{"year":2020,"count":7326},{"year":2024,"count":5691}]},
+    {"code":"1004326009","name":"Tambobong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":6},{"year":2020,"count":17},{"year":2024,"count":981}]},
+    {"code":"1004326010","name":"Imelda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3391},{"year":2020,"count":3425},{"year":2024,"count":3606}]},
+    {"code":"1004326011","name":"Looc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4238},{"year":2020,"count":4911},{"year":2024,"count":4848}]},
+    {"code":"1004326012","name":"Poblacion 2","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2355},{"year":2020,"count":2704},{"year":2024,"count":3547}]},
+    {"code":"1004326013","name":"Poblacion 3","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3944},{"year":2020,"count":4163},{"year":2024,"count":4178}]}
+  ]
+}

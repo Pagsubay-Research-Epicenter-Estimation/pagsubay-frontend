@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1907007000",
+  "name": "Tandubas",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":29390},{"year":2020,"count":34316},{"year":2024,"count":34702}],
+  "parents": [{"code":"1907000000","name":"Tawi-Tawi"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1907007002","name":"Baliungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1319},{"year":2020,"count":1756},{"year":2024,"count":1936}]},
+    {"code":"1907007009","name":"Kakoong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1847},{"year":2020,"count":2024},{"year":2024,"count":2082}]},
+    {"code":"1907007010","name":"Kepeng","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1243},{"year":2020,"count":1507},{"year":2024,"count":1699}]},
+    {"code":"1907007012","name":"Lahay-lahay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":781},{"year":2020,"count":893},{"year":2024,"count":902}]},
+    {"code":"1907007026","name":"Naungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":977},{"year":2020,"count":1291},{"year":2024,"count":1455}]},
+    {"code":"1907007030","name":"Sallangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1593},{"year":2020,"count":2105},{"year":2024,"count":2115}]},
+    {"code":"1907007031","name":"Sapa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2197},{"year":2020,"count":2593},{"year":2024,"count":2596}]},
+    {"code":"1907007033","name":"Silantup","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3244},{"year":2020,"count":3756},{"year":2024,"count":3952}]},
+    {"code":"1907007041","name":"Tapian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1298},{"year":2020,"count":1501},{"year":2024,"count":1750}]},
+    {"code":"1907007042","name":"Tongbangkaw","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1772},{"year":2020,"count":1874},{"year":2024,"count":1894}]},
+    {"code":"1907007043","name":"Tangngah","level":"Bgy","urbanRural":"Rural","oldName":"Tangngah Ungus Matata","population":[{"year":2015,"count":1991},{"year":2020,"count":2140},{"year":2024,"count":1877}]},
+    {"code":"1907007044","name":"Ballak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":754},{"year":2020,"count":894},{"year":2024,"count":806}]},
+    {"code":"1907007045","name":"Butun","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1601},{"year":2020,"count":1778},{"year":2024,"count":1802}]},
+    {"code":"1907007046","name":"Himbah","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2743},{"year":2020,"count":3060},{"year":2024,"count":2165}]},
+    {"code":"1907007047","name":"Kalang-kalang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":670},{"year":2020,"count":806},{"year":2024,"count":810}]},
+    {"code":"1907007048","name":"Salamat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":794},{"year":2020,"count":880},{"year":2024,"count":874}]},
+    {"code":"1907007049","name":"Sibakloon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1054},{"year":2020,"count":1295},{"year":2024,"count":1307}]},
+    {"code":"1907007050","name":"Tandubato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1362},{"year":2020,"count":1643},{"year":2024,"count":1850}]},
+    {"code":"1907007051","name":"Tapian Sukah","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1163},{"year":2020,"count":1399},{"year":2024,"count":1525}]},
+    {"code":"1907007052","name":"Taruk","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":987},{"year":2020,"count":1121},{"year":2024,"count":1305}]}
+  ]
+}

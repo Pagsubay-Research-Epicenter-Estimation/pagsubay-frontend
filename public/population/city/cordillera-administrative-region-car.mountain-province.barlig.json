@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1404401000",
+  "name": "Barlig",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":4819},{"year":2020,"count":4796},{"year":2024,"count":4363}],
+  "parents": [{"code":"1404400000","name":"Mountain Province"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1404401001","name":"Chupac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":498},{"year":2020,"count":467},{"year":2024,"count":437}]},
+    {"code":"1404401002","name":"Fiangtin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":485},{"year":2020,"count":455},{"year":2024,"count":485}]},
+    {"code":"1404401003","name":"Kaleo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":677},{"year":2020,"count":693},{"year":2024,"count":567}]},
+    {"code":"1404401005","name":"Latang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":407},{"year":2020,"count":387},{"year":2024,"count":376}]},
+    {"code":"1404401006","name":"Lias Kanluran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":351},{"year":2020,"count":328},{"year":2024,"count":285}]},
+    {"code":"1404401007","name":"Lingoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":208},{"year":2020,"count":235},{"year":2024,"count":261}]},
+    {"code":"1404401008","name":"Lunas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":378},{"year":2020,"count":374},{"year":2024,"count":338}]},
+    {"code":"1404401009","name":"Macalana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":278},{"year":2020,"count":273},{"year":2024,"count":247}]},
+    {"code":"1404401010","name":"Ogo-og","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":474},{"year":2020,"count":487},{"year":2024,"count":400}]},
+    {"code":"1404401011","name":"Gawana","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":622},{"year":2020,"count":717},{"year":2024,"count":601}]},
+    {"code":"1404401012","name":"Lias Silangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":441},{"year":2020,"count":380},{"year":2024,"count":366}]}
+  ]
+}

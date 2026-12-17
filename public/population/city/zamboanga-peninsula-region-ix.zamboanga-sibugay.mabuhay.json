@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0908307000",
+  "name": "Mabuhay",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":36870},{"year":2020,"count":37390},{"year":2024,"count":24296}],
+  "parents": [{"code":"0908300000","name":"Zamboanga Sibugay"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0908307001","name":"Abunda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":847},{"year":2020,"count":893},{"year":2024,"count":594}]},
+    {"code":"0908307002","name":"Bagong Silang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1486},{"year":2020,"count":1596},{"year":2024,"count":938}]},
+    {"code":"0908307003","name":"Bangkaw-bangkaw","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1958},{"year":2020,"count":1750},{"year":2024,"count":754}]},
+    {"code":"0908307007","name":"Caliran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2813},{"year":2020,"count":2828},{"year":2024,"count":2274}]},
+    {"code":"0908307008","name":"Catipan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1245},{"year":2020,"count":1486},{"year":2024,"count":896}]},
+    {"code":"0908307010","name":"Tandu-Comot","level":"Bgy","urbanRural":"Rural","oldName":"Katipunan","population":[{"year":2015,"count":1511},{"year":2020,"count":1426},{"year":2024,"count":481}]},
+    {"code":"0908307011","name":"Kauswagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1520},{"year":2020,"count":1600},{"year":2024,"count":793}]},
+    {"code":"0908307013","name":"Ligaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1692},{"year":2020,"count":1799},{"year":2024,"count":645}]},
+    {"code":"0908307014","name":"Looc-Barlak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2287},{"year":2020,"count":2297},{"year":2024,"count":964}]},
+    {"code":"0908307015","name":"Malinao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4077},{"year":2020,"count":3788},{"year":2024,"count":3654}]},
+    {"code":"0908307017","name":"Pamansaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1113},{"year":2020,"count":1155},{"year":2024,"count":802}]},
+    {"code":"0908307018","name":"Pinalim","level":"Bgy","urbanRural":"Rural","oldName":"San Roque","population":[{"year":2015,"count":1479},{"year":2020,"count":1573},{"year":2024,"count":1020}]},
+    {"code":"0908307019","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4582},{"year":2020,"count":4765},{"year":2024,"count":3346}]},
+    {"code":"0908307020","name":"Punawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1405},{"year":2020,"count":1466},{"year":2024,"count":897}]},
+    {"code":"0908307023","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","oldName":"Caliran","population":[{"year":2015,"count":1159},{"year":2020,"count":1321},{"year":2024,"count":682}]},
+    {"code":"0908307024","name":"Sawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2917},{"year":2020,"count":3027},{"year":2024,"count":2023}]},
+    {"code":"0908307025","name":"Sioton","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":710},{"year":2020,"count":842},{"year":2024,"count":724}]},
+    {"code":"0908307026","name":"Taguisian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4069},{"year":2020,"count":3778},{"year":2024,"count":2809}]}
+  ]
+}

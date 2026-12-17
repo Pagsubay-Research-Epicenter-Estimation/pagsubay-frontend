@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702201000",
+  "name": "Alcantara",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":15160},{"year":2020,"count":16910},{"year":2024,"count":17490}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702201001","name":"Cabadiangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":968},{"year":2020,"count":971},{"year":2024,"count":1519}]},
+    {"code":"0702201002","name":"Cabil-isan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":854},{"year":2020,"count":943},{"year":2024,"count":1237}]},
+    {"code":"0702201003","name":"Candabong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2421},{"year":2020,"count":2595},{"year":2024,"count":1645}]},
+    {"code":"0702201004","name":"Lawaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1706},{"year":2020,"count":1852},{"year":2024,"count":1939}]},
+    {"code":"0702201005","name":"Manga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1995},{"year":2020,"count":2102},{"year":2024,"count":2136}]},
+    {"code":"0702201006","name":"Palanas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2651},{"year":2020,"count":3239},{"year":2024,"count":3023}]},
+    {"code":"0702201007","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2440},{"year":2020,"count":2712},{"year":2024,"count":1168}]},
+    {"code":"0702201008","name":"Polo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1508},{"year":2020,"count":1783},{"year":2024,"count":4380}]},
+    {"code":"0702201009","name":"Salagmaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":617},{"year":2020,"count":713},{"year":2024,"count":443}]}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705207000",
+  "name": "Mansalay",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":54533},{"year":2020,"count":59114},{"year":2024,"count":60597}],
+  "parents": [{"code":"1705200000","name":"Oriental Mindoro"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705207001","name":"B. Del Mundo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8208},{"year":2020,"count":8278},{"year":2024,"count":8659}]},
+    {"code":"1705207002","name":"Balugo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2663},{"year":2020,"count":2777},{"year":2024,"count":2939}]},
+    {"code":"1705207003","name":"Bonbon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1955},{"year":2020,"count":1898},{"year":2024,"count":2007}]},
+    {"code":"1705207004","name":"Budburan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1370},{"year":2020,"count":1647},{"year":2024,"count":1615}]},
+    {"code":"1705207005","name":"Cabalwa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1192},{"year":2020,"count":1561},{"year":2024,"count":1487}]},
+    {"code":"1705207007","name":"Don Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3077},{"year":2020,"count":3401},{"year":2024,"count":3489}]},
+    {"code":"1705207010","name":"Maliwanag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1731},{"year":2020,"count":1801},{"year":2024,"count":1815}]},
+    {"code":"1705207011","name":"Manaul","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3321},{"year":2020,"count":3613},{"year":2024,"count":3746}]},
+    {"code":"1705207012","name":"Panaytayan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10592},{"year":2020,"count":12010},{"year":2024,"count":11735}]},
+    {"code":"1705207013","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4201},{"year":2020,"count":4304},{"year":2024,"count":4444}]},
+    {"code":"1705207014","name":"Roma","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1993},{"year":2020,"count":2052},{"year":2024,"count":2060}]},
+    {"code":"1705207016","name":"Santa Brigida","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2083},{"year":2020,"count":2453},{"year":2024,"count":2393}]},
+    {"code":"1705207017","name":"Santa Maria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1980},{"year":2020,"count":2133},{"year":2024,"count":2276}]},
+    {"code":"1705207018","name":"Villa Celestial","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1649},{"year":2020,"count":1780},{"year":2024,"count":1856}]},
+    {"code":"1705207019","name":"Wasig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2323},{"year":2020,"count":2224},{"year":2024,"count":2542}]},
+    {"code":"1705207020","name":"Santa Teresita","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4711},{"year":2020,"count":5383},{"year":2024,"count":5421}]},
+    {"code":"1705207021","name":"Waygan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1484},{"year":2020,"count":1799},{"year":2024,"count":2113}]}
+  ]
+}

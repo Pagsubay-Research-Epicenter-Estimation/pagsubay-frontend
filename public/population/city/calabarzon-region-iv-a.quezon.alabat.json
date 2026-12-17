@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405602000",
+  "name": "Alabat",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":15630},{"year":2020,"count":15936},{"year":2024,"count":15744}],
+  "parents": [{"code":"0405600000","name":"Quezon"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405602001","name":"Angeles","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":786},{"year":2020,"count":879},{"year":2024,"count":905}]},
+    {"code":"0405602002","name":"Bacong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":603},{"year":2020,"count":708},{"year":2024,"count":713}]},
+    {"code":"0405602003","name":"Balungay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":377},{"year":2020,"count":559},{"year":2024,"count":574}]},
+    {"code":"0405602004","name":"Buenavista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":538},{"year":2020,"count":539},{"year":2024,"count":459}]},
+    {"code":"0405602005","name":"Caglate","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":968},{"year":2020,"count":992},{"year":2024,"count":1014}]},
+    {"code":"0405602006","name":"Camagong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1232},{"year":2020,"count":1267},{"year":2024,"count":1286}]},
+    {"code":"0405602007","name":"Gordon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":561},{"year":2020,"count":626},{"year":2024,"count":635}]},
+    {"code":"0405602008","name":"Pambilan Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":562},{"year":2020,"count":521},{"year":2024,"count":488}]},
+    {"code":"0405602009","name":"Pambilan Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":324},{"year":2020,"count":319},{"year":2024,"count":338}]},
+    {"code":"0405602010","name":"Barangay 1","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1137},{"year":2020,"count":1099},{"year":2024,"count":981}]},
+    {"code":"0405602011","name":"Barangay 2","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1362},{"year":2020,"count":1205},{"year":2024,"count":1199}]},
+    {"code":"0405602012","name":"Barangay 3","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2039},{"year":2020,"count":2024},{"year":2024,"count":1953}]},
+    {"code":"0405602013","name":"Barangay 4","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1486},{"year":2020,"count":1431},{"year":2024,"count":1364}]},
+    {"code":"0405602014","name":"Barangay 5","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1071},{"year":2020,"count":1038},{"year":2024,"count":969}]},
+    {"code":"0405602015","name":"Villa Esperanza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":621},{"year":2020,"count":646},{"year":2024,"count":650}]},
+    {"code":"0405602016","name":"Villa Jesus Este","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":346},{"year":2020,"count":363},{"year":2024,"count":359}]},
+    {"code":"0405602017","name":"Villa Jesus Weste","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":324},{"year":2020,"count":394},{"year":2024,"count":407}]},
+    {"code":"0405602018","name":"Villa Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":789},{"year":2020,"count":841},{"year":2024,"count":883}]},
+    {"code":"0405602019","name":"Villa Victoria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":504},{"year":2020,"count":485},{"year":2024,"count":567}]}
+  ]
+}

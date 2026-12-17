@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0205706000",
+  "name": "Nagtipunan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":23484},{"year":2020,"count":25399},{"year":2024,"count":26541}],
+  "parents": [{"code":"0205700000","name":"Quirino"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0205706001","name":"Anak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1680},{"year":2020,"count":1674},{"year":2024,"count":1725}]},
+    {"code":"0205706002","name":"Dipantan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1415},{"year":2020,"count":1320},{"year":2024,"count":1322}]},
+    {"code":"0205706003","name":"Dissimungal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1954},{"year":2020,"count":2343},{"year":2024,"count":2451}]},
+    {"code":"0205706004","name":"Guino","level":"Bgy","urbanRural":"Rural","oldName":"Giayan","population":[{"year":2015,"count":1741},{"year":2020,"count":1766},{"year":2024,"count":1765}]},
+    {"code":"0205706005","name":"La Conwap","level":"Bgy","urbanRural":"Rural","oldName":"Guingin","population":[{"year":2015,"count":523},{"year":2020,"count":499},{"year":2024,"count":795}]},
+    {"code":"0205706006","name":"Landingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1868},{"year":2020,"count":1952},{"year":2024,"count":1957}]},
+    {"code":"0205706007","name":"Mataddi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":531},{"year":2020,"count":628},{"year":2024,"count":882}]},
+    {"code":"0205706008","name":"Matmad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":431},{"year":2020,"count":711},{"year":2024,"count":721}]},
+    {"code":"0205706009","name":"Old Gumiad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":845},{"year":2020,"count":1087},{"year":2024,"count":1050}]},
+    {"code":"0205706010","name":"Ponggo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3081},{"year":2020,"count":3035},{"year":2024,"count":3133}]},
+    {"code":"0205706011","name":"San Dionisio II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3795},{"year":2020,"count":4037},{"year":2024,"count":4144}]},
+    {"code":"0205706012","name":"San Pugo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":431},{"year":2020,"count":568},{"year":2024,"count":618}]},
+    {"code":"0205706013","name":"San Ramos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":829},{"year":2020,"count":817},{"year":2024,"count":812}]},
+    {"code":"0205706014","name":"Sangbay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1900},{"year":2020,"count":2093},{"year":2024,"count":2083}]},
+    {"code":"0205706015","name":"Wasid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1208},{"year":2020,"count":1444},{"year":2024,"count":1581}]},
+    {"code":"0205706016","name":"Asaklat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1252},{"year":2020,"count":1425},{"year":2024,"count":1502}]}
+  ]
+}

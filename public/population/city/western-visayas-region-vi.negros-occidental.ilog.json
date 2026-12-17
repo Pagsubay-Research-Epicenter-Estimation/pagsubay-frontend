@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804513000",
+  "name": "Ilog",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":63444}],
+  "parents": [{"code":"1804500000","name":"Negros Occidental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804513001","name":"Andulauan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4596}]},
+    {"code":"1804513002","name":"Balicotoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3817}]},
+    {"code":"1804513004","name":"Bocana","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4505}]},
+    {"code":"1804513006","name":"Calubang","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2664}]},
+    {"code":"1804513007","name":"Canlamay","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4004}]},
+    {"code":"1804513008","name":"Consuelo","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1346}]},
+    {"code":"1804513009","name":"Dancalan","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":9044}]},
+    {"code":"1804513010","name":"Delicioso","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2329}]},
+    {"code":"1804513011","name":"Galicia","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4911}]},
+    {"code":"1804513012","name":"Manalad","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2805}]},
+    {"code":"1804513013","name":"Pinggot","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3555}]},
+    {"code":"1804513014","name":"Barangay I","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":5309}]},
+    {"code":"1804513015","name":"Barangay II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":3293}]},
+    {"code":"1804513016","name":"Tabu","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":7999}]},
+    {"code":"1804513018","name":"Vista Alegre","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3267}]}
+  ]
+}

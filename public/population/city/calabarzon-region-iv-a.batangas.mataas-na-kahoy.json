@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0401018000",
+  "name": "Mataasnakahoy",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":29187},{"year":2020,"count":30621},{"year":2024,"count":31912}],
+  "parents": [{"code":"0401000000","name":"Batangas"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0401018001","name":"District I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2324},{"year":2020,"count":2351},{"year":2024,"count":2490}]},
+    {"code":"0401018002","name":"District II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2314},{"year":2020,"count":2157},{"year":2024,"count":2130}]},
+    {"code":"0401018003","name":"District III","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3158},{"year":2020,"count":3385},{"year":2024,"count":3436}]},
+    {"code":"0401018004","name":"District IV","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1699},{"year":2020,"count":1739},{"year":2024,"count":1775}]},
+    {"code":"0401018006","name":"Bayorbor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1076},{"year":2020,"count":1312},{"year":2024,"count":1429}]},
+    {"code":"0401018008","name":"Bubuyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1412},{"year":2020,"count":1626},{"year":2024,"count":1656}]},
+    {"code":"0401018009","name":"Calingatan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3067},{"year":2020,"count":3127},{"year":2024,"count":3395}]},
+    {"code":"0401018010","name":"Kinalaglagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2446},{"year":2020,"count":2665},{"year":2024,"count":2726}]},
+    {"code":"0401018011","name":"Loob","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1093},{"year":2020,"count":1171},{"year":2024,"count":1237}]},
+    {"code":"0401018012","name":"Lumang Lipa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2088},{"year":2020,"count":1923},{"year":2024,"count":2011}]},
+    {"code":"0401018013","name":"Manggahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":819},{"year":2020,"count":782},{"year":2024,"count":800}]},
+    {"code":"0401018014","name":"Nangkaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2374},{"year":2020,"count":2299},{"year":2024,"count":2312}]},
+    {"code":"0401018015","name":"San Sebastian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":809},{"year":2020,"count":928},{"year":2024,"count":988}]},
+    {"code":"0401018016","name":"Santol","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1837},{"year":2020,"count":2104},{"year":2024,"count":2202}]},
+    {"code":"0401018017","name":"Upa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1685},{"year":2020,"count":1946},{"year":2024,"count":2002}]},
+    {"code":"0401018018","name":"Barangay II-A","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":986},{"year":2020,"count":1106},{"year":2024,"count":1323}]}
+  ]
+}

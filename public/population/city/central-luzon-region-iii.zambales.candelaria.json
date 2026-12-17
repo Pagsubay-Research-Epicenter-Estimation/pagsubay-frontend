@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0307103000",
+  "name": "Candelaria",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":27174},{"year":2020,"count":30263},{"year":2024,"count":32182}],
+  "parents": [{"code":"0307100000","name":"Zambales"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0307103001","name":"Babancal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1769},{"year":2020,"count":1987},{"year":2024,"count":2029}]},
+    {"code":"0307103002","name":"Binabalian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1951},{"year":2020,"count":2302},{"year":2024,"count":2356}]},
+    {"code":"0307103003","name":"Catol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1344},{"year":2020,"count":1286},{"year":2024,"count":1279}]},
+    {"code":"0307103004","name":"Dampay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":927},{"year":2020,"count":963},{"year":2024,"count":838}]},
+    {"code":"0307103005","name":"Lauis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1894},{"year":2020,"count":2133},{"year":2024,"count":2890}]},
+    {"code":"0307103006","name":"Libertador","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1360},{"year":2020,"count":1416},{"year":2024,"count":1746}]},
+    {"code":"0307103007","name":"Malabon","level":"Bgy","urbanRural":"Rural","oldName":"San Roque","population":[{"year":2015,"count":2627},{"year":2020,"count":3175},{"year":2024,"count":3227}]},
+    {"code":"0307103008","name":"Malimanga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1148},{"year":2020,"count":1228},{"year":2024,"count":1646}]},
+    {"code":"0307103011","name":"Pamibian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1316},{"year":2020,"count":1431},{"year":2024,"count":1660}]},
+    {"code":"0307103012","name":"Panayonan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1067},{"year":2020,"count":1216},{"year":2024,"count":1218}]},
+    {"code":"0307103013","name":"Pinagrealan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1183},{"year":2020,"count":1441},{"year":2024,"count":1266}]},
+    {"code":"0307103015","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1093},{"year":2020,"count":1240},{"year":2024,"count":1241}]},
+    {"code":"0307103016","name":"Sinabacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3563},{"year":2020,"count":3906},{"year":2024,"count":4011}]},
+    {"code":"0307103017","name":"Taposo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1088},{"year":2020,"count":1164},{"year":2024,"count":1235}]},
+    {"code":"0307103018","name":"Uacon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3471},{"year":2020,"count":3851},{"year":2024,"count":3957}]},
+    {"code":"0307103019","name":"Yamot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1373},{"year":2020,"count":1524},{"year":2024,"count":1583}]}
+  ]
+}

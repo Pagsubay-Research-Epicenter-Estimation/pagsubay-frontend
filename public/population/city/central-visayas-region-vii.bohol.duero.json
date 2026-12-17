@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701221000",
+  "name": "Duero",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":17876},{"year":2020,"count":18861},{"year":2024,"count":19136}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701221001","name":"Alejawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":773},{"year":2020,"count":815},{"year":2024,"count":791}]},
+    {"code":"0701221002","name":"Angilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":514},{"year":2020,"count":512},{"year":2024,"count":533}]},
+    {"code":"0701221003","name":"Anibongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":479},{"year":2020,"count":506},{"year":2024,"count":505}]},
+    {"code":"0701221004","name":"Bangwalog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1358},{"year":2020,"count":1432},{"year":2024,"count":1292}]},
+    {"code":"0701221005","name":"Cansuhay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":789},{"year":2020,"count":789},{"year":2024,"count":891}]},
+    {"code":"0701221006","name":"Danao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":646},{"year":2020,"count":689},{"year":2024,"count":718}]},
+    {"code":"0701221007","name":"Duay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":482},{"year":2020,"count":536},{"year":2024,"count":604}]},
+    {"code":"0701221008","name":"Guinsularan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1689},{"year":2020,"count":1733},{"year":2024,"count":1770}]},
+    {"code":"0701221009","name":"Itum","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1135},{"year":2020,"count":1183},{"year":2024,"count":1184}]},
+    {"code":"0701221010","name":"Langkis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":980},{"year":2020,"count":1095},{"year":2024,"count":972}]},
+    {"code":"0701221011","name":"Lobogon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1338},{"year":2020,"count":1389},{"year":2024,"count":1395}]},
+    {"code":"0701221012","name":"Madua Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":515},{"year":2020,"count":570},{"year":2024,"count":639}]},
+    {"code":"0701221013","name":"Madua Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":731},{"year":2020,"count":823},{"year":2024,"count":824}]},
+    {"code":"0701221014","name":"Mambool","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":607},{"year":2020,"count":668},{"year":2024,"count":663}]},
+    {"code":"0701221015","name":"Mawi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":523},{"year":2020,"count":521},{"year":2024,"count":579}]},
+    {"code":"0701221016","name":"Payao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":639},{"year":2020,"count":617},{"year":2024,"count":643}]},
+    {"code":"0701221017","name":"San Antonio","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1181},{"year":2020,"count":1189},{"year":2024,"count":1196}]},
+    {"code":"0701221018","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":816},{"year":2020,"count":933},{"year":2024,"count":806}]},
+    {"code":"0701221019","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1467},{"year":2020,"count":1575},{"year":2024,"count":1518}]},
+    {"code":"0701221020","name":"Imelda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":603},{"year":2020,"count":574},{"year":2024,"count":608}]},
+    {"code":"0701221021","name":"Taytay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":611},{"year":2020,"count":712},{"year":2024,"count":1005}]}
+  ]
+}

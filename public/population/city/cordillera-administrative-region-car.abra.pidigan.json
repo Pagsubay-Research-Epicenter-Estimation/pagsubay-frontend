@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400118000",
+  "name": "Pidigan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":12185},{"year":2020,"count":12475},{"year":2024,"count":12058}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400118001","name":"Alinaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":920},{"year":2020,"count":1015},{"year":2024,"count":930}]},
+    {"code":"1400118002","name":"Arab","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":470},{"year":2020,"count":479},{"year":2024,"count":460}]},
+    {"code":"1400118004","name":"Garreta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":649},{"year":2020,"count":599},{"year":2024,"count":600}]},
+    {"code":"1400118005","name":"Immuli","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":614},{"year":2020,"count":674},{"year":2024,"count":700}]},
+    {"code":"1400118007","name":"Laskig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":568},{"year":2020,"count":590},{"year":2024,"count":562}]},
+    {"code":"1400118008","name":"Naguirayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":652},{"year":2020,"count":703},{"year":2024,"count":694}]},
+    {"code":"1400118009","name":"Monggoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1182},{"year":2020,"count":1202},{"year":2024,"count":1178}]},
+    {"code":"1400118010","name":"Pamutic","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":637},{"year":2020,"count":596},{"year":2024,"count":626}]},
+    {"code":"1400118011","name":"Pangtud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1372},{"year":2020,"count":1391},{"year":2024,"count":1361}]},
+    {"code":"1400118012","name":"Poblacion East","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1623},{"year":2020,"count":1683},{"year":2024,"count":1561}]},
+    {"code":"1400118013","name":"Poblacion West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1259},{"year":2020,"count":1169},{"year":2024,"count":1082}]},
+    {"code":"1400118014","name":"San Diego","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":513},{"year":2020,"count":477},{"year":2024,"count":529}]},
+    {"code":"1400118016","name":"Sulbec","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":682},{"year":2020,"count":762},{"year":2024,"count":733}]},
+    {"code":"1400118018","name":"Suyo","level":"Bgy","urbanRural":"Rural","oldName":"Malidong","population":[{"year":2015,"count":664},{"year":2020,"count":705},{"year":2024,"count":648}]},
+    {"code":"1400118019","name":"Yuyeng","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":380},{"year":2020,"count":430},{"year":2024,"count":394}]}
+  ]
+}

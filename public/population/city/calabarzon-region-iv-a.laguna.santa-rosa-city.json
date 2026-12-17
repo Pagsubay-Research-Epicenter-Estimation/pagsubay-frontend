@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0403428000",
+  "name": "City of Santa Rosa",
+  "level": "City",
+  "cityClass": "CC",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":353767},{"year":2020,"count":414812},{"year":2024,"count":430920}],
+  "parents": [{"code":"0403400000","name":"Laguna"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0403428001","name":"Aplaya","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":15519},{"year":2020,"count":15858},{"year":2024,"count":16950}]},
+    {"code":"0403428002","name":"Balibago","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":20594},{"year":2020,"count":21566},{"year":2024,"count":22225}]},
+    {"code":"0403428003","name":"Caingin","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":21597},{"year":2020,"count":24481},{"year":2024,"count":32297}]},
+    {"code":"0403428004","name":"Dila","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":30863},{"year":2020,"count":39496},{"year":2024,"count":36364}]},
+    {"code":"0403428005","name":"Dita","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":28258},{"year":2020,"count":34650},{"year":2024,"count":41431}]},
+    {"code":"0403428006","name":"Don Jose","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":18872},{"year":2020,"count":18039},{"year":2024,"count":18326}]},
+    {"code":"0403428007","name":"Ibaba","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8291},{"year":2020,"count":8069},{"year":2024,"count":9287}]},
+    {"code":"0403428008","name":"Labas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":19395},{"year":2020,"count":21288},{"year":2024,"count":19219}]},
+    {"code":"0403428009","name":"Macabling","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":19432},{"year":2020,"count":20406},{"year":2024,"count":22932}]},
+    {"code":"0403428010","name":"Malitlit","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":24500},{"year":2020,"count":27433},{"year":2024,"count":24545}]},
+    {"code":"0403428011","name":"Malusak","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2664},{"year":2020,"count":2906},{"year":2024,"count":2357}]},
+    {"code":"0403428012","name":"Market Area","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":14110},{"year":2020,"count":16017},{"year":2024,"count":10027}]},
+    {"code":"0403428015","name":"Kanluran","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4785},{"year":2020,"count":4236},{"year":2024,"count":3846}]},
+    {"code":"0403428016","name":"Pooc","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":42784},{"year":2020,"count":55705},{"year":2024,"count":61378}]},
+    {"code":"0403428018","name":"Pulong Santa Cruz","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":22553},{"year":2020,"count":29421},{"year":2024,"count":31929}]},
+    {"code":"0403428020","name":"Santo Domingo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4092},{"year":2020,"count":6863},{"year":2024,"count":6649}]},
+    {"code":"0403428022","name":"Sinalhan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":21797},{"year":2020,"count":26274},{"year":2024,"count":30790}]},
+    {"code":"0403428023","name":"Tagapo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":33661},{"year":2020,"count":42104},{"year":2024,"count":40368}]}
+  ]
+}

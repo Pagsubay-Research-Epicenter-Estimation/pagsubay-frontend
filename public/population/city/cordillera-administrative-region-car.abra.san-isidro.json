@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400121000",
+  "name": "San Isidro",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":4574},{"year":2020,"count":4745},{"year":2024,"count":4771}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400121001","name":"Cabayogan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":304},{"year":2020,"count":342},{"year":2024,"count":325}]},
+    {"code":"1400121002","name":"Dalimag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":687},{"year":2020,"count":683},{"year":2024,"count":781}]},
+    {"code":"1400121003","name":"Langbaban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":347},{"year":2020,"count":398},{"year":2024,"count":367}]},
+    {"code":"1400121004","name":"Manayday","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":581},{"year":2020,"count":592},{"year":2024,"count":608}]},
+    {"code":"1400121007","name":"Pantoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":425},{"year":2020,"count":471},{"year":2024,"count":458}]},
+    {"code":"1400121008","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":634},{"year":2020,"count":606},{"year":2024,"count":584}]},
+    {"code":"1400121010","name":"Sabtan-olo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":337},{"year":2020,"count":369},{"year":2024,"count":376}]},
+    {"code":"1400121012","name":"San Marcial","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":619},{"year":2020,"count":623},{"year":2024,"count":635}]},
+    {"code":"1400121013","name":"Tangbao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":640},{"year":2020,"count":661},{"year":2024,"count":637}]}
+  ]
+}

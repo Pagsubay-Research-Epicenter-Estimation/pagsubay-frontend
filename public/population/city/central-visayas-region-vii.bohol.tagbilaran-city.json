@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701242000",
+  "name": "City of Tagbilaran",
+  "level": "City",
+  "cityClass": "CC",
+  "incomeClass": "2nd",
+  "status": "Capital",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":105051},{"year":2020,"count":104976},{"year":2024,"count":106120}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701242001","name":"Bool","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6132},{"year":2020,"count":6953},{"year":2024,"count":7411}]},
+    {"code":"0701242002","name":"Booy","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9838},{"year":2020,"count":9996},{"year":2024,"count":9471}]},
+    {"code":"0701242003","name":"Cabawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1734},{"year":2020,"count":2173},{"year":2024,"count":2195}]},
+    {"code":"0701242004","name":"Cogon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":17750},{"year":2020,"count":15869},{"year":2024,"count":15171}]},
+    {"code":"0701242005","name":"Dao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8858},{"year":2020,"count":10695},{"year":2024,"count":10799}]},
+    {"code":"0701242006","name":"Dampas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9838},{"year":2020,"count":9072},{"year":2024,"count":9902}]},
+    {"code":"0701242008","name":"Manga","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7224},{"year":2020,"count":7552},{"year":2024,"count":7662}]},
+    {"code":"0701242009","name":"Mansasa","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6069},{"year":2020,"count":6523},{"year":2024,"count":6450}]},
+    {"code":"0701242010","name":"Poblacion I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3057},{"year":2020,"count":2926},{"year":2024,"count":3566}]},
+    {"code":"0701242011","name":"Poblacion II","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5431},{"year":2020,"count":4339},{"year":2024,"count":4483}]},
+    {"code":"0701242012","name":"Poblacion III","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5873},{"year":2020,"count":5037},{"year":2024,"count":4904}]},
+    {"code":"0701242013","name":"San Isidro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5424},{"year":2020,"count":6364},{"year":2024,"count":6149}]},
+    {"code":"0701242014","name":"Taloto","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7367},{"year":2020,"count":6383},{"year":2024,"count":6619}]},
+    {"code":"0701242015","name":"Tiptip","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4882},{"year":2020,"count":5533},{"year":2024,"count":5774}]},
+    {"code":"0701242016","name":"Ubujan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5574},{"year":2020,"count":5561},{"year":2024,"count":5564}]}
+  ]
+}

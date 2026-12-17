@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1108210000",
+  "name": "New Bataan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":47726},{"year":2020,"count":51466},{"year":2024,"count":50212}],
+  "parents": [{"code":"1108200000","name":"Davao de Oro"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1108210001","name":"Bantacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3457},{"year":2020,"count":3199},{"year":2024,"count":2882}]},
+    {"code":"1108210002","name":"Batinao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1174},{"year":2020,"count":1349},{"year":2024,"count":1585}]},
+    {"code":"1108210003","name":"Camanlangan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5638},{"year":2020,"count":5870},{"year":2024,"count":6040}]},
+    {"code":"1108210004","name":"Cogonon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1220},{"year":2020,"count":1233},{"year":2024,"count":1237}]},
+    {"code":"1108210005","name":"Fatima","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1034},{"year":2020,"count":1181},{"year":2024,"count":1227}]},
+    {"code":"1108210006","name":"Katipunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1978},{"year":2020,"count":2098},{"year":2024,"count":2106}]},
+    {"code":"1108210007","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1172},{"year":2020,"count":1256},{"year":2024,"count":1363}]},
+    {"code":"1108210008","name":"Magangit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1879},{"year":2020,"count":1796},{"year":2024,"count":1607}]},
+    {"code":"1108210009","name":"Pagsabangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":581},{"year":2020,"count":506},{"year":2024,"count":348}]},
+    {"code":"1108210010","name":"Panag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3835},{"year":2020,"count":4629},{"year":2024,"count":4792}]},
+    {"code":"1108210011","name":"Cabinuangan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":10575},{"year":2020,"count":11018},{"year":2024,"count":11241}]},
+    {"code":"1108210012","name":"San Roque","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3319},{"year":2020,"count":5949},{"year":2024,"count":5955}]},
+    {"code":"1108210013","name":"Andap","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7460},{"year":2020,"count":6697},{"year":2024,"count":5071}]},
+    {"code":"1108210014","name":"Kahayag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1380},{"year":2020,"count":1377},{"year":2024,"count":1423}]},
+    {"code":"1108210015","name":"Manurigao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1534},{"year":2020,"count":1533},{"year":2024,"count":1509}]},
+    {"code":"1108210016","name":"Tandawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1490},{"year":2020,"count":1775},{"year":2024,"count":1826}]}
+  ]
+}

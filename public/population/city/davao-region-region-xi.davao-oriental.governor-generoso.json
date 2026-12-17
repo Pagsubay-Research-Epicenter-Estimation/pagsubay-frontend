@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102506000",
+  "name": "Governor Generoso",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":55109},{"year":2020,"count":59891},{"year":2024,"count":63695}],
+  "parents": [{"code":"1102500000","name":"Davao Oriental"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102506001","name":"Anitap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1290},{"year":2020,"count":1405},{"year":2024,"count":1595}]},
+    {"code":"1102506002","name":"Manuel Roxas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2420},{"year":2020,"count":2665},{"year":2024,"count":2759}]},
+    {"code":"1102506003","name":"Don Aurelio Chicote","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2453},{"year":2020,"count":2810},{"year":2024,"count":3502}]},
+    {"code":"1102506004","name":"Lavigan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2668},{"year":2020,"count":2661},{"year":2024,"count":2820}]},
+    {"code":"1102506005","name":"Luzon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3128},{"year":2020,"count":3045},{"year":2024,"count":3082}]},
+    {"code":"1102506006","name":"Magdug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2307},{"year":2020,"count":2414},{"year":2024,"count":2614}]},
+    {"code":"1102506007","name":"Monserrat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1833},{"year":2020,"count":2004},{"year":2024,"count":2229}]},
+    {"code":"1102506008","name":"Nangan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4419},{"year":2020,"count":5168},{"year":2024,"count":5178}]},
+    {"code":"1102506009","name":"Oregon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1126},{"year":2020,"count":1186},{"year":2024,"count":1381}]},
+    {"code":"1102506010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4792},{"year":2020,"count":5692},{"year":2024,"count":5855}]},
+    {"code":"1102506011","name":"Pundaguitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2470},{"year":2020,"count":2485},{"year":2024,"count":2549}]},
+    {"code":"1102506012","name":"Sergio Osmeña","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1904},{"year":2020,"count":1973},{"year":2024,"count":2289}]},
+    {"code":"1102506013","name":"Surop","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2435},{"year":2020,"count":2656},{"year":2024,"count":3034}]},
+    {"code":"1102506014","name":"Tagabebe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2226},{"year":2020,"count":2150},{"year":2024,"count":1997}]},
+    {"code":"1102506015","name":"Tamban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1483},{"year":2020,"count":1650},{"year":2024,"count":1654}]},
+    {"code":"1102506016","name":"Tandang Sora","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1399},{"year":2020,"count":1557},{"year":2024,"count":1760}]},
+    {"code":"1102506017","name":"Tibanban","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9392},{"year":2020,"count":10016},{"year":2024,"count":10597}]},
+    {"code":"1102506018","name":"Tiblawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4182},{"year":2020,"count":4538},{"year":2024,"count":4582}]},
+    {"code":"1102506019","name":"Upper Tibanban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1454},{"year":2020,"count":1493},{"year":2024,"count":1528}]},
+    {"code":"1102506020","name":"Crispin Dela Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1728},{"year":2020,"count":2323},{"year":2024,"count":2690}]}
+  ]
+}

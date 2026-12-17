@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908813000",
+  "name": "Mamasapano",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":24800},{"year":2020,"count":27807},{"year":2024,"count":32831}],
+  "parents": [{"code":"1908800000","name":"Maguindanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908813001","name":"Bagumbong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1188},{"year":2020,"count":1283},{"year":2024,"count":1473}]},
+    {"code":"1908813002","name":"Dabenayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1359},{"year":2020,"count":1494},{"year":2024,"count":1806}]},
+    {"code":"1908813003","name":"Daladap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1044},{"year":2020,"count":1245},{"year":2024,"count":1453}]},
+    {"code":"1908813004","name":"Dasikil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":902},{"year":2020,"count":934},{"year":2024,"count":1133}]},
+    {"code":"1908813005","name":"Liab","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":752},{"year":2020,"count":857},{"year":2024,"count":1046}]},
+    {"code":"1908813006","name":"Libutan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2143},{"year":2020,"count":2367},{"year":2024,"count":2585}]},
+    {"code":"1908813007","name":"Lusay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":803},{"year":2020,"count":890},{"year":2024,"count":1134}]},
+    {"code":"1908813008","name":"Mamasapano","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3173},{"year":2020,"count":4039},{"year":2024,"count":4328}]},
+    {"code":"1908813009","name":"Manongkaling","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7017},{"year":2020,"count":7564},{"year":2024,"count":7680}]},
+    {"code":"1908813010","name":"Pidsandawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":756},{"year":2020,"count":888},{"year":2024,"count":1253}]},
+    {"code":"1908813011","name":"Pimbalakan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1224},{"year":2020,"count":1359},{"year":2024,"count":1498}]},
+    {"code":"1908813012","name":"Sapakan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1281},{"year":2020,"count":1324},{"year":2024,"count":1832}]},
+    {"code":"1908813013","name":"Tuka","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":878},{"year":2020,"count":1062},{"year":2024,"count":1471}]},
+    {"code":"1908813014","name":"Tukanalipao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2280},{"year":2020,"count":2501},{"year":2024,"count":4139}]}
+  ]
+}

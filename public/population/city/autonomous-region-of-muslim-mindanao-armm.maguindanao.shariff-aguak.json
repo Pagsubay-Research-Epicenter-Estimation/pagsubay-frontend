@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908820000",
+  "name": "Shariff Aguak",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "oldName": "Maganoy",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":31692},{"year":2020,"count":33982},{"year":2024,"count":37437}],
+  "parents": [{"code":"1908800000","name":"Maguindanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908820001","name":"Bagong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2081},{"year":2020,"count":2100},{"year":2024,"count":2476}]},
+    {"code":"1908820002","name":"Bialong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1981},{"year":2020,"count":2034},{"year":2024,"count":2346}]},
+    {"code":"1908820003","name":"Kuloy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1163},{"year":2020,"count":1361},{"year":2024,"count":1580}]},
+    {"code":"1908820004","name":"Labu-labu","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5239},{"year":2020,"count":5949},{"year":2024,"count":5960}]},
+    {"code":"1908820005","name":"Lapok","level":"Bgy","urbanRural":"Rural","oldName":"Lepok","population":[{"year":2015,"count":1207},{"year":2020,"count":1359},{"year":2024,"count":1607}]},
+    {"code":"1908820006","name":"Malingao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":872},{"year":2020,"count":928},{"year":2024,"count":1113}]},
+    {"code":"1908820007","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7010},{"year":2020,"count":8011},{"year":2024,"count":9055}]},
+    {"code":"1908820008","name":"Poblacion I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3280},{"year":2020,"count":3303},{"year":2024,"count":3524}]},
+    {"code":"1908820009","name":"Poblacion II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2477},{"year":2020,"count":2542},{"year":2024,"count":2788}]},
+    {"code":"1908820010","name":"Satan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2320},{"year":2020,"count":2568},{"year":2024,"count":2602}]},
+    {"code":"1908820011","name":"Tapikan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":804},{"year":2020,"count":1108},{"year":2024,"count":1198}]},
+    {"code":"1908820012","name":"Timbangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2055},{"year":2020,"count":1213},{"year":2024,"count":1479}]},
+    {"code":"1908820013","name":"Tina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1203},{"year":2020,"count":1506},{"year":2024,"count":1709}]}
+  ]
+}

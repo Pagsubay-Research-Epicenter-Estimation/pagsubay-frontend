@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0802622000",
+  "name": "Sulat",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":15377},{"year":2020,"count":15758},{"year":2024,"count":15776}],
+  "parents": [{"code":"0802600000","name":"Eastern Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0802622001","name":"A-et","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":493},{"year":2020,"count":513},{"year":2024,"count":452}]},
+    {"code":"0802622002","name":"Baybay","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":663},{"year":2020,"count":713},{"year":2024,"count":686}]},
+    {"code":"0802622003","name":"Kandalakit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":115},{"year":2020,"count":128},{"year":2024,"count":154}]},
+    {"code":"0802622004","name":"Del Remedio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1543},{"year":2020,"count":1587},{"year":2024,"count":1618}]},
+    {"code":"0802622005","name":"Loyola Heights","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":429},{"year":2020,"count":399},{"year":2024,"count":422}]},
+    {"code":"0802622006","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":342},{"year":2020,"count":288},{"year":2024,"count":280}]},
+    {"code":"0802622007","name":"Maglipay","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":899},{"year":2020,"count":944},{"year":2024,"count":961}]},
+    {"code":"0802622008","name":"Maramara","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":577},{"year":2020,"count":567},{"year":2024,"count":476}]},
+    {"code":"0802622009","name":"Riverside","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":604},{"year":2020,"count":594},{"year":2024,"count":618}]},
+    {"code":"0802622010","name":"San Francisco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":836},{"year":2020,"count":928},{"year":2024,"count":947}]},
+    {"code":"0802622011","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1904},{"year":2020,"count":2059},{"year":2024,"count":2045}]},
+    {"code":"0802622012","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1070},{"year":2020,"count":1098},{"year":2024,"count":1100}]},
+    {"code":"0802622013","name":"San Mateo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":397},{"year":2020,"count":456},{"year":2024,"count":494}]},
+    {"code":"0802622014","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1433},{"year":2020,"count":1507},{"year":2024,"count":1536}]},
+    {"code":"0802622015","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1297},{"year":2020,"count":1364},{"year":2024,"count":1533}]},
+    {"code":"0802622016","name":"Santo Tomas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1537},{"year":2020,"count":1462},{"year":2024,"count":1321}]},
+    {"code":"0802622017","name":"Tabi","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":499},{"year":2020,"count":456},{"year":2024,"count":482}]},
+    {"code":"0802622018","name":"Abucay","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":739},{"year":2020,"count":695},{"year":2024,"count":651}]}
+  ]
+}

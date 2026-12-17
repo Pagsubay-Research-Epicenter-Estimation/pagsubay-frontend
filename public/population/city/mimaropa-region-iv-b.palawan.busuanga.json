@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705307000",
+  "name": "Busuanga",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":22046},{"year":2020,"count":25617},{"year":2024,"count":26974}],
+  "parents": [{"code":"1705300000","name":"Palawan"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705307001","name":"Bogtong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1076},{"year":2020,"count":1250},{"year":2024,"count":1199}]},
+    {"code":"1705307002","name":"Buluang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2475},{"year":2020,"count":2809},{"year":2024,"count":3139}]},
+    {"code":"1705307004","name":"Cheey","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2258},{"year":2020,"count":2984},{"year":2024,"count":3270}]},
+    {"code":"1705307005","name":"Concepcion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1769},{"year":2020,"count":1869},{"year":2024,"count":1920}]},
+    {"code":"1705307006","name":"Maglalambay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1276},{"year":2020,"count":1384},{"year":2024,"count":1376}]},
+    {"code":"1705307007","name":"New Busuanga","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1558},{"year":2020,"count":1917},{"year":2024,"count":2033}]},
+    {"code":"1705307008","name":"Old Busuanga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":906},{"year":2020,"count":1075},{"year":2024,"count":1139}]},
+    {"code":"1705307009","name":"Panlaitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2550},{"year":2020,"count":3045},{"year":2024,"count":3161}]},
+    {"code":"1705307010","name":"Quezon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":985},{"year":2020,"count":1007},{"year":2024,"count":890}]},
+    {"code":"1705307011","name":"Sagrada","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1096},{"year":2020,"count":1426},{"year":2024,"count":1595}]},
+    {"code":"1705307012","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3084},{"year":2020,"count":3422},{"year":2024,"count":3665}]},
+    {"code":"1705307013","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1055},{"year":2020,"count":1243},{"year":2024,"count":1297}]},
+    {"code":"1705307014","name":"San Rafael","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":689},{"year":2020,"count":851},{"year":2024,"count":912}]},
+    {"code":"1705307015","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1269},{"year":2020,"count":1335},{"year":2024,"count":1378}]}
+  ]
+}

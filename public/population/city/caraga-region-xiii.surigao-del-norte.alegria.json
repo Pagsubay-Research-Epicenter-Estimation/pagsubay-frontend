@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606701000",
+  "name": "Alegria",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":16011},{"year":2020,"count":16184},{"year":2024,"count":17846}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606701001","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Alegria","population":[{"year":2015,"count":1871},{"year":2020,"count":1821},{"year":2024,"count":1901}]},
+    {"code":"1606701002","name":"Alipao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2161},{"year":2020,"count":2079},{"year":2024,"count":2302}]},
+    {"code":"1606701003","name":"Budlingin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":630},{"year":2020,"count":634},{"year":2024,"count":730}]},
+    {"code":"1606701004","name":"Camp Eduard","level":"Bgy","urbanRural":"Rural","oldName":"Geotina","population":[{"year":2015,"count":505},{"year":2020,"count":575},{"year":2024,"count":620}]},
+    {"code":"1606701005","name":"Ombong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":966},{"year":2020,"count":1162},{"year":2024,"count":1317}]},
+    {"code":"1606701006","name":"Pongtud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1536},{"year":2020,"count":1551},{"year":2024,"count":1624}]},
+    {"code":"1606701007","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2220},{"year":2020,"count":2435},{"year":2024,"count":2453}]},
+    {"code":"1606701008","name":"Ferlda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":174},{"year":2020,"count":243},{"year":2024,"count":252}]},
+    {"code":"1606701009","name":"Julio Ouano","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2056},{"year":2020,"count":2081},{"year":2024,"count":2464}]},
+    {"code":"1606701010","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1503},{"year":2020,"count":1560},{"year":2024,"count":1657}]},
+    {"code":"1606701011","name":"Anahaw","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1630},{"year":2020,"count":1540},{"year":2024,"count":1554}]},
+    {"code":"1606701012","name":"Gamuton","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":759},{"year":2020,"count":503},{"year":2024,"count":972}]}
+  ]
+}

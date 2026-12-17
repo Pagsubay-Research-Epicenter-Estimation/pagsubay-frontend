@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1208005000",
+  "name": "Maitum",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":44595},{"year":2020,"count":44185},{"year":2024,"count":46120}],
+  "parents": [{"code":"1208000000","name":"Sarangani"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1208005001","name":"Bati-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1037},{"year":2020,"count":1069},{"year":2024,"count":1283}]},
+    {"code":"1208005002","name":"Kalaneg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1575},{"year":2020,"count":1704},{"year":2024,"count":1691}]},
+    {"code":"1208005003","name":"Kalaong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2538},{"year":2020,"count":2728},{"year":2024,"count":2750}]},
+    {"code":"1208005004","name":"Kiambing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1032},{"year":2020,"count":1177},{"year":2024,"count":1125}]},
+    {"code":"1208005005","name":"Kiayap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1258},{"year":2020,"count":1616},{"year":2024,"count":1827}]},
+    {"code":"1208005006","name":"Mabay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3842},{"year":2020,"count":4389},{"year":2024,"count":4469}]},
+    {"code":"1208005007","name":"Maguling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2729},{"year":2020,"count":2672},{"year":2024,"count":2623}]},
+    {"code":"1208005008","name":"Malalag","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4451},{"year":2020,"count":4138},{"year":2024,"count":3990}]},
+    {"code":"1208005009","name":"Mindupok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3564},{"year":2020,"count":3181},{"year":2024,"count":3009}]},
+    {"code":"1208005010","name":"New La Union","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1264},{"year":2020,"count":1193},{"year":2024,"count":1280}]},
+    {"code":"1208005011","name":"Old Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Maitum","population":[{"year":2015,"count":4458},{"year":2020,"count":4672},{"year":2024,"count":4768}]},
+    {"code":"1208005012","name":"Pangi","level":"Bgy","urbanRural":"Rural","oldName":"Linao","population":[{"year":2015,"count":1072},{"year":2020,"count":1122},{"year":2024,"count":1142}]},
+    {"code":"1208005013","name":"Pinol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3248},{"year":2020,"count":1865},{"year":2024,"count":2376}]},
+    {"code":"1208005014","name":"Sison","level":"Bgy","urbanRural":"Rural","oldName":"Edenton","population":[{"year":2015,"count":2011},{"year":2020,"count":2821},{"year":2024,"count":2957}]},
+    {"code":"1208005015","name":"Ticulab","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1774},{"year":2020,"count":1512},{"year":2024,"count":1814}]},
+    {"code":"1208005016","name":"Tuanadatu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2703},{"year":2020,"count":1964},{"year":2024,"count":2315}]},
+    {"code":"1208005017","name":"Upo","level":"Bgy","urbanRural":"Rural","oldName":"Lanao","population":[{"year":2015,"count":2794},{"year":2020,"count":2644},{"year":2024,"count":2523}]},
+    {"code":"1208005018","name":"Wali","level":"Bgy","urbanRural":"Rural","oldName":"Kambuhan","population":[{"year":2015,"count":1584},{"year":2020,"count":2011},{"year":2024,"count":2102}]},
+    {"code":"1208005019","name":"Zion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1661},{"year":2020,"count":1707},{"year":2024,"count":2076}]}
+  ]
+}

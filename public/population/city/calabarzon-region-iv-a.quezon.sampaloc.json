@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405639000",
+  "name": "Sampaloc",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":13907},{"year":2020,"count":13629},{"year":2024,"count":13331}],
+  "parents": [{"code":"0405600000","name":"Quezon"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405639001","name":"Alupay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":996},{"year":2020,"count":1095},{"year":2024,"count":1045}]},
+    {"code":"0405639002","name":"Apasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":560},{"year":2020,"count":600},{"year":2024,"count":574}]},
+    {"code":"0405639003","name":"Banot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":994},{"year":2020,"count":1119},{"year":2024,"count":1091}]},
+    {"code":"0405639008","name":"Bataan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":709},{"year":2020,"count":823},{"year":2024,"count":807}]},
+    {"code":"0405639009","name":"Bayongon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1762},{"year":2020,"count":1475},{"year":2024,"count":1379}]},
+    {"code":"0405639010","name":"Bilucao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":704},{"year":2020,"count":794},{"year":2024,"count":804}]},
+    {"code":"0405639011","name":"Caldong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":158},{"year":2020,"count":279},{"year":2024,"count":435}]},
+    {"code":"0405639012","name":"Ibabang Owain","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":106},{"year":2020,"count":273},{"year":2024,"count":359}]},
+    {"code":"0405639013","name":"Ilayang Owain","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2115},{"year":2020,"count":1950},{"year":2024,"count":1883}]},
+    {"code":"0405639014","name":"Mamala","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":138},{"year":2020,"count":253},{"year":2024,"count":314}]},
+    {"code":"0405639016","name":"San Bueno","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":280},{"year":2020,"count":184},{"year":2024,"count":172}]},
+    {"code":"0405639017","name":"San Isidro","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2061},{"year":2020,"count":1743},{"year":2024,"count":1580}]},
+    {"code":"0405639018","name":"San Roque","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3241},{"year":2020,"count":2786},{"year":2024,"count":2628}]},
+    {"code":"0405639019","name":"Taquico","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":83},{"year":2020,"count":255},{"year":2024,"count":260}]}
+  ]
+}

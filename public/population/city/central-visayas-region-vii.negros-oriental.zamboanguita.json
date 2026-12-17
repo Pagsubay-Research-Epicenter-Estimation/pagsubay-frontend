@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804625000",
+  "name": "Zamboanguita",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":30412}],
+  "parents": [{"code":"1804600000","name":"Negros Oriental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804625001","name":"Basac","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2587}]},
+    {"code":"1804625002","name":"Calango","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1839}]},
+    {"code":"1804625003","name":"Lotuban","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1731}]},
+    {"code":"1804625004","name":"Malongcay Diot","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1056}]},
+    {"code":"1804625005","name":"Maluay","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3928}]},
+    {"code":"1804625006","name":"Mayabon","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":8551}]},
+    {"code":"1804625007","name":"Nabago","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1226}]},
+    {"code":"1804625008","name":"Nasig-id","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1574}]},
+    {"code":"1804625009","name":"Najandig","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1614}]},
+    {"code":"1804625010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":6306}]}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0103318000",
+  "name": "Santol",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":12476},{"year":2020,"count":14166},{"year":2024,"count":14877}],
+  "parents": [{"code":"0103300000","name":"La Union"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0103318002","name":"Corrooy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2169},{"year":2020,"count":2446},{"year":2024,"count":2645}]},
+    {"code":"0103318003","name":"Lettac Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1125},{"year":2020,"count":1358},{"year":2024,"count":1331}]},
+    {"code":"0103318004","name":"Lettac Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1152},{"year":2020,"count":1344},{"year":2024,"count":1302}]},
+    {"code":"0103318005","name":"Mangaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1141},{"year":2020,"count":1136},{"year":2024,"count":1475}]},
+    {"code":"0103318008","name":"Paagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1431},{"year":2020,"count":1657},{"year":2024,"count":1635}]},
+    {"code":"0103318010","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1582},{"year":2020,"count":1715},{"year":2024,"count":1743}]},
+    {"code":"0103318011","name":"Puguil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1056},{"year":2020,"count":1313},{"year":2024,"count":1277}]},
+    {"code":"0103318012","name":"Ramot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":728},{"year":2020,"count":821},{"year":2024,"count":863}]},
+    {"code":"0103318013","name":"Sapdaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":395},{"year":2020,"count":425},{"year":2024,"count":436}]},
+    {"code":"0103318014","name":"Sasaba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":878},{"year":2020,"count":947},{"year":2024,"count":1056}]},
+    {"code":"0103318015","name":"Tubaday","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":819},{"year":2020,"count":1004},{"year":2024,"count":1114}]}
+  ]
+}

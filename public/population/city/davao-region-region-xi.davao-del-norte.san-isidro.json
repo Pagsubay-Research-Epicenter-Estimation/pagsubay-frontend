@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102324000",
+  "name": "Sawata",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":26651},{"year":2020,"count":27233},{"year":2024,"count":27552}],
+  "parents": [{"code":"1102300000","name":"Davao del Norte"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102324001","name":"Dacudao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1604},{"year":2020,"count":1581},{"year":2024,"count":1579}]},
+    {"code":"1102324002","name":"Datu Balong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1445},{"year":2020,"count":1444},{"year":2024,"count":1543}]},
+    {"code":"1102324003","name":"Igangon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3030},{"year":2020,"count":3074},{"year":2024,"count":3065}]},
+    {"code":"1102324004","name":"Kipalili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2688},{"year":2020,"count":2845},{"year":2024,"count":2793}]},
+    {"code":"1102324005","name":"Libuton","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":963},{"year":2020,"count":971},{"year":2024,"count":974}]},
+    {"code":"1102324006","name":"Linao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2248},{"year":2020,"count":2177},{"year":2024,"count":2172}]},
+    {"code":"1102324007","name":"Mamangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2559},{"year":2020,"count":2885},{"year":2024,"count":2739}]},
+    {"code":"1102324008","name":"Monte Dujali","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1593},{"year":2020,"count":1560},{"year":2024,"count":1544}]},
+    {"code":"1102324009","name":"Pinamuno","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2065},{"year":2020,"count":1839},{"year":2024,"count":1967}]},
+    {"code":"1102324010","name":"Sabangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1766},{"year":2020,"count":1991},{"year":2024,"count":2036}]},
+    {"code":"1102324011","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1567},{"year":2020,"count":1589},{"year":2024,"count":1735}]},
+    {"code":"1102324012","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1178},{"year":2020,"count":1154},{"year":2024,"count":1253}]},
+    {"code":"1102324013","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3945},{"year":2020,"count":4123},{"year":2024,"count":4152}]}
+  ]
+}

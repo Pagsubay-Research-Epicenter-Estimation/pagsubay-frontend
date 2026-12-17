@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0600401000",
+  "name": "Altavas",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":24619},{"year":2020,"count":25639},{"year":2024,"count":26181}],
+  "parents": [{"code":"0600400000","name":"Aklan"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0600401001","name":"Cabangila","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1705},{"year":2020,"count":1710},{"year":2024,"count":1841}]},
+    {"code":"0600401002","name":"Cabugao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1964},{"year":2020,"count":2157},{"year":2024,"count":2165}]},
+    {"code":"0600401003","name":"Catmon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1208},{"year":2020,"count":1237},{"year":2024,"count":1245}]},
+    {"code":"0600401004","name":"Dalipdip","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":772},{"year":2020,"count":955},{"year":2024,"count":1022}]},
+    {"code":"0600401005","name":"Ginictan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1521},{"year":2020,"count":1632},{"year":2024,"count":1658}]},
+    {"code":"0600401006","name":"Linayasan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1872},{"year":2020,"count":2006},{"year":2024,"count":2051}]},
+    {"code":"0600401007","name":"Lumaynay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1593},{"year":2020,"count":1154},{"year":2024,"count":1166}]},
+    {"code":"0600401008","name":"Lupo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2127},{"year":2020,"count":2216},{"year":2024,"count":2267}]},
+    {"code":"0600401009","name":"Man-up","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1112},{"year":2020,"count":1114},{"year":2024,"count":1201}]},
+    {"code":"0600401010","name":"Odiong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3028},{"year":2020,"count":3264},{"year":2024,"count":3322}]},
+    {"code":"0600401011","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4406},{"year":2020,"count":4652},{"year":2024,"count":4673}]},
+    {"code":"0600401012","name":"Quinasay-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":491},{"year":2020,"count":501},{"year":2024,"count":469}]},
+    {"code":"0600401013","name":"Talon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1589},{"year":2020,"count":1850},{"year":2024,"count":1859}]},
+    {"code":"0600401014","name":"Tibiao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1231},{"year":2020,"count":1191},{"year":2024,"count":1242}]}
+  ]
+}

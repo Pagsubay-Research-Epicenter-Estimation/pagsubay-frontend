@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804516000",
+  "name": "City of La Carlota",
+  "level": "City",
+  "cityClass": "CC",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":67740}],
+  "parents": [{"code":"1804500000","name":"Negros Occidental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804516001","name":"Ara-al","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2839}]},
+    {"code":"1804516002","name":"Ayungon","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":4089}]},
+    {"code":"1804516003","name":"Balabag","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3059}]},
+    {"code":"1804516004","name":"Batuan","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":6866}]},
+    {"code":"1804516005","name":"Roberto S. Benedicto","level":"Bgy","urbanRural":"Urban","oldName":"Consuelo","population":[{"year":2024,"count":4643}]},
+    {"code":"1804516006","name":"Cubay","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":4989}]},
+    {"code":"1804516007","name":"Haguimit","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5142}]},
+    {"code":"1804516008","name":"La Granja","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":7119}]},
+    {"code":"1804516009","name":"Nagasi","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3438}]},
+    {"code":"1804516010","name":"Barangay I","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":3567}]},
+    {"code":"1804516011","name":"Barangay II","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":7353}]},
+    {"code":"1804516012","name":"Barangay III","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":7048}]},
+    {"code":"1804516013","name":"San Miguel","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":4787}]},
+    {"code":"1804516014","name":"Yubo","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2801}]}
+  ]
+}

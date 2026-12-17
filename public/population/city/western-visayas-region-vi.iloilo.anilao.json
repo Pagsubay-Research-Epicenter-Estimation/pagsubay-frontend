@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0603003000",
+  "name": "Anilao",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":28684},{"year":2020,"count":30520},{"year":2024,"count":30612}],
+  "parents": [{"code":"0603000000","name":"Iloilo"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0603003001","name":"Agbatuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":865},{"year":2020,"count":947},{"year":2024,"count":918}]},
+    {"code":"0603003002","name":"Badiang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2262},{"year":2020,"count":2775},{"year":2024,"count":2720}]},
+    {"code":"0603003003","name":"Balabag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1247},{"year":2020,"count":1447},{"year":2024,"count":1442}]},
+    {"code":"0603003004","name":"Balunos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1273},{"year":2020,"count":1339},{"year":2024,"count":1283}]},
+    {"code":"0603003005","name":"Cag-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1666},{"year":2020,"count":1807},{"year":2024,"count":1871}]},
+    {"code":"0603003006","name":"Camiros","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1612},{"year":2020,"count":1455},{"year":2024,"count":1636}]},
+    {"code":"0603003007","name":"Sambag Culob","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1575},{"year":2020,"count":1498},{"year":2024,"count":1512}]},
+    {"code":"0603003008","name":"Dangula-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2643},{"year":2020,"count":2546},{"year":2024,"count":2697}]},
+    {"code":"0603003009","name":"Guipis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":511},{"year":2020,"count":645},{"year":2024,"count":558}]},
+    {"code":"0603003010","name":"Manganese","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":721},{"year":2020,"count":666},{"year":2024,"count":702}]},
+    {"code":"0603003011","name":"Medina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1042},{"year":2020,"count":1100},{"year":2024,"count":1056}]},
+    {"code":"0603003012","name":"Mostro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1930},{"year":2020,"count":2103},{"year":2024,"count":2380}]},
+    {"code":"0603003013","name":"Palaypay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1227},{"year":2020,"count":1278},{"year":2024,"count":1145}]},
+    {"code":"0603003014","name":"Pantalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1017},{"year":2020,"count":1136},{"year":2024,"count":1140}]},
+    {"code":"0603003015","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2202},{"year":2020,"count":2239},{"year":2024,"count":2412}]},
+    {"code":"0603003016","name":"San Carlos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2258},{"year":2020,"count":2273},{"year":2024,"count":2195}]},
+    {"code":"0603003017","name":"San Juan Crisostomo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":882},{"year":2020,"count":912},{"year":2024,"count":826}]},
+    {"code":"0603003018","name":"Santa Rita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1400},{"year":2020,"count":1458},{"year":2024,"count":1359}]},
+    {"code":"0603003019","name":"Santo Rosario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":887},{"year":2020,"count":962},{"year":2024,"count":1031}]},
+    {"code":"0603003020","name":"Serallo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":815},{"year":2020,"count":995},{"year":2024,"count":1079}]},
+    {"code":"0603003021","name":"Vista Alegre","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":649},{"year":2020,"count":939},{"year":2024,"count":650}]}
+  ]
+}

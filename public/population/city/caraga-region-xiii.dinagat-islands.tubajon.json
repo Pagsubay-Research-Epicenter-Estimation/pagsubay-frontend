@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1608507000",
+  "name": "Tubajon",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":8276},{"year":2020,"count":8119},{"year":2024,"count":8964}],
+  "parents": [{"code":"1608500000","name":"Dinagat Islands"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1608507001","name":"Imelda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":806},{"year":2020,"count":660},{"year":2024,"count":791}]},
+    {"code":"1608507002","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1204},{"year":2020,"count":1174},{"year":2024,"count":1336}]},
+    {"code":"1608507003","name":"Malinao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1969},{"year":2020,"count":1707},{"year":2024,"count":1780}]},
+    {"code":"1608507004","name":"Navarro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":370},{"year":2020,"count":463},{"year":2024,"count":550}]},
+    {"code":"1608507005","name":"Diaz","level":"Bgy","urbanRural":"Rural","oldName":"Romualdez","population":[{"year":2015,"count":611},{"year":2020,"count":736},{"year":2024,"count":809}]},
+    {"code":"1608507006","name":"Roxas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":392},{"year":2020,"count":425},{"year":2024,"count":483}]},
+    {"code":"1608507007","name":"San Roque","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":444},{"year":2020,"count":486},{"year":2024,"count":550}]},
+    {"code":"1608507008","name":"San Vicente","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":835},{"year":2020,"count":899},{"year":2024,"count":1021}]},
+    {"code":"1608507009","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1645},{"year":2020,"count":1569},{"year":2024,"count":1644}]}
+  ]
+}

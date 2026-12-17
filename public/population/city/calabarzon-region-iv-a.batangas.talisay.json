@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0401030000",
+  "name": "Talisay",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":45301},{"year":2020,"count":46238},{"year":2024,"count":46477}],
+  "parents": [{"code":"0401000000","name":"Batangas"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0401030001","name":"Aya","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6215},{"year":2020,"count":6703},{"year":2024,"count":6517}]},
+    {"code":"0401030003","name":"Balas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1530},{"year":2020,"count":1596},{"year":2024,"count":1536}]},
+    {"code":"0401030004","name":"Banga","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4050},{"year":2020,"count":4834},{"year":2024,"count":4659}]},
+    {"code":"0401030006","name":"Buco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1005},{"year":2020,"count":1064},{"year":2024,"count":1069}]},
+    {"code":"0401030008","name":"Caloocan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1785},{"year":2020,"count":1741},{"year":2024,"count":1753}]},
+    {"code":"0401030009","name":"Leynes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1473},{"year":2020,"count":1523},{"year":2024,"count":1766}]},
+    {"code":"0401030010","name":"Miranda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1902},{"year":2020,"count":1949},{"year":2024,"count":1783}]},
+    {"code":"0401030011","name":"Poblacion Barangay 1","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1921},{"year":2020,"count":2028},{"year":2024,"count":1679}]},
+    {"code":"0401030012","name":"Poblacion Barangay 2","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1381},{"year":2020,"count":1370},{"year":2024,"count":1206}]},
+    {"code":"0401030013","name":"Poblacion Barangay 3","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":728},{"year":2020,"count":766},{"year":2024,"count":762}]},
+    {"code":"0401030014","name":"Poblacion Barangay 4","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":928},{"year":2020,"count":783},{"year":2024,"count":773}]},
+    {"code":"0401030015","name":"Poblacion Barangay 5","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":265},{"year":2020,"count":504},{"year":2024,"count":474}]},
+    {"code":"0401030016","name":"Poblacion Barangay 6","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3796},{"year":2020,"count":409},{"year":2024,"count":332}]},
+    {"code":"0401030017","name":"Poblacion Barangay 7","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":504},{"year":2020,"count":443},{"year":2024,"count":458}]},
+    {"code":"0401030018","name":"Poblacion Barangay 8","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":736},{"year":2020,"count":755},{"year":2024,"count":750}]},
+    {"code":"0401030019","name":"Quiling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4544},{"year":2020,"count":4999},{"year":2024,"count":4908}]},
+    {"code":"0401030020","name":"Sampaloc","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4531},{"year":2020,"count":5441},{"year":2024,"count":5447}]},
+    {"code":"0401030021","name":"San Guillermo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1066},{"year":2020,"count":1171},{"year":2024,"count":1188}]},
+    {"code":"0401030023","name":"Santa Maria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1387},{"year":2020,"count":1359},{"year":2024,"count":1383}]},
+    {"code":"0401030024","name":"Tranca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2950},{"year":2020,"count":3228},{"year":2024,"count":4355}]},
+    {"code":"0401030025","name":"Tumaway","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2604},{"year":2020,"count":3572},{"year":2024,"count":3679}]}
+  ]
+}

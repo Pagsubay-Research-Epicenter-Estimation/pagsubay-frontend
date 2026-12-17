@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804526000",
+  "name": "City of Silay",
+  "level": "City",
+  "cityClass": "CC",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":136802}],
+  "parents": [{"code":"1804500000","name":"Negros Occidental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804526001","name":"Balaring","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":6055}]},
+    {"code":"1804526002","name":"Barangay I","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":1049}]},
+    {"code":"1804526003","name":"Barangay II","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":2476}]},
+    {"code":"1804526004","name":"Barangay III","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":854}]},
+    {"code":"1804526005","name":"Barangay IV","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":4221}]},
+    {"code":"1804526006","name":"Barangay V","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":8847}]},
+    {"code":"1804526007","name":"Barangay VI Pob.","level":"Bgy","urbanRural":"Urban","oldName":"Hawaiian","population":[{"year":2024,"count":6807}]},
+    {"code":"1804526008","name":"Eustaquio Lopez","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":22068}]},
+    {"code":"1804526010","name":"Guimbala-on","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":11168}]},
+    {"code":"1804526011","name":"Guinhalaran","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":16065}]},
+    {"code":"1804526012","name":"Kapitan Ramon","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":7045}]},
+    {"code":"1804526013","name":"Lantad","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":9909}]},
+    {"code":"1804526015","name":"Mambulac","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":18777}]},
+    {"code":"1804526016","name":"Rizal","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":11041}]},
+    {"code":"1804526017","name":"Bagtic","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":6749}]},
+    {"code":"1804526018","name":"Patag","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3671}]}
+  ]
+}

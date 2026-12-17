@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702227000",
+  "name": "Liloan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":118753},{"year":2020,"count":153197},{"year":2024,"count":158387}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702227001","name":"Cabadiangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1982},{"year":2020,"count":2209},{"year":2024,"count":2544}]},
+    {"code":"0702227002","name":"Calero","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5315},{"year":2020,"count":6821},{"year":2024,"count":6936}]},
+    {"code":"0702227003","name":"Catarman","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":15829},{"year":2020,"count":20162},{"year":2024,"count":21587}]},
+    {"code":"0702227004","name":"Cotcot","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6796},{"year":2020,"count":10598},{"year":2024,"count":10610}]},
+    {"code":"0702227005","name":"Jubay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11931},{"year":2020,"count":14904},{"year":2024,"count":14938}]},
+    {"code":"0702227006","name":"Lataban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2245},{"year":2020,"count":2516},{"year":2024,"count":2523}]},
+    {"code":"0702227007","name":"Mulao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1067},{"year":2020,"count":1189},{"year":2024,"count":1259}]},
+    {"code":"0702227008","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":15041},{"year":2020,"count":16657},{"year":2024,"count":16381}]},
+    {"code":"0702227009","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1521},{"year":2020,"count":1797},{"year":2024,"count":2034}]},
+    {"code":"0702227010","name":"San Vicente","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10219},{"year":2020,"count":13069},{"year":2024,"count":15716}]},
+    {"code":"0702227011","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2203},{"year":2020,"count":2689},{"year":2024,"count":3037}]},
+    {"code":"0702227012","name":"Tabla","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1423},{"year":2020,"count":1562},{"year":2024,"count":1756}]},
+    {"code":"0702227013","name":"Tayud","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":15814},{"year":2020,"count":21978},{"year":2024,"count":21984}]},
+    {"code":"0702227014","name":"Yati","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":27367},{"year":2020,"count":37046},{"year":2024,"count":37082}]}
+  ]
+}

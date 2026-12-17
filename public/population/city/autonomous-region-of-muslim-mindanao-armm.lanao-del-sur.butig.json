@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1903607000",
+  "name": "Butig",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":19302},{"year":2020,"count":22768},{"year":2024,"count":25394}],
+  "parents": [{"code":"1903600000","name":"Lanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1903607012","name":"Butig Proper","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":891},{"year":2020,"count":1399},{"year":2024,"count":1540}]},
+    {"code":"1903607013","name":"Cabasaran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":728},{"year":2020,"count":1116},{"year":2024,"count":1245}]},
+    {"code":"1903607016","name":"Coloyan Tambo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1175},{"year":2020,"count":1184},{"year":2024,"count":1260}]},
+    {"code":"1903607019","name":"Dilimbayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":833},{"year":2020,"count":930},{"year":2024,"count":1015}]},
+    {"code":"1903607022","name":"Dolangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":708},{"year":2020,"count":805},{"year":2024,"count":1015}]},
+    {"code":"1903607041","name":"Pindolonan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1114},{"year":2020,"count":1255},{"year":2024,"count":1516}]},
+    {"code":"1903607044","name":"Bayabao Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2644},{"year":2020,"count":3277},{"year":2024,"count":3750}]},
+    {"code":"1903607045","name":"Poktan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":939},{"year":2020,"count":990},{"year":2024,"count":1050}]},
+    {"code":"1903607046","name":"Ragayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":999},{"year":2020,"count":1153},{"year":2024,"count":1190}]},
+    {"code":"1903607047","name":"Raya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1150},{"year":2020,"count":1249},{"year":2024,"count":1188}]},
+    {"code":"1903607051","name":"Samer","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1254},{"year":2020,"count":1383},{"year":2024,"count":1549}]},
+    {"code":"1903607052","name":"Sandab Madaya","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3790},{"year":2020,"count":4644},{"year":2024,"count":5115}]},
+    {"code":"1903607056","name":"Sundig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1029},{"year":2020,"count":1123},{"year":2024,"count":1510}]},
+    {"code":"1903607060","name":"Tiowi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":697},{"year":2020,"count":766},{"year":2024,"count":836}]},
+    {"code":"1903607062","name":"Timbab","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":539},{"year":2020,"count":579},{"year":2024,"count":600}]},
+    {"code":"1903607063","name":"Malungun","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":812},{"year":2020,"count":915},{"year":2024,"count":1015}]}
+  ]
+}

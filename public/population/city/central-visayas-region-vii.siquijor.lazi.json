@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "1806103000",
+  "name": "Lazi",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":23092}],
+  "parents": [{"code":"1806100000","name":"Siquijor"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1806103001","name":"Campalanas","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2277}]},
+    {"code":"1806103002","name":"Cangclaran","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":616}]},
+    {"code":"1806103003","name":"Cangomantong","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1133}]},
+    {"code":"1806103004","name":"Capalasanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1317}]},
+    {"code":"1806103005","name":"Catamboan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":1823}]},
+    {"code":"1806103006","name":"Gabayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2159}]},
+    {"code":"1806103007","name":"Kimba","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":878}]},
+    {"code":"1806103008","name":"Kinamandagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1043}]},
+    {"code":"1806103009","name":"Lower Cabangcalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1069}]},
+    {"code":"1806103010","name":"Nagerong","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1663}]},
+    {"code":"1806103011","name":"Po-o","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":762}]},
+    {"code":"1806103012","name":"Simacolong","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2269}]},
+    {"code":"1806103013","name":"Tagmanocan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":973}]},
+    {"code":"1806103014","name":"Talayong","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":674}]},
+    {"code":"1806103015","name":"Tigbawan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":1646}]},
+    {"code":"1806103016","name":"Tignao","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":960}]},
+    {"code":"1806103017","name":"Upper Cabangcalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":774}]},
+    {"code":"1806103018","name":"Ytaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1056}]}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600204000",
+  "name": "Carmen",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":20839},{"year":2020,"count":23172},{"year":2024,"count":23304}],
+  "parents": [{"code":"1600200000","name":"Agusan del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1600204001","name":"Cahayagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2395},{"year":2020,"count":2521},{"year":2024,"count":2655}]},
+    {"code":"1600204002","name":"Gosoon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1806},{"year":2020,"count":1858},{"year":2024,"count":1934}]},
+    {"code":"1600204004","name":"Manoligao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1356},{"year":2020,"count":1238},{"year":2024,"count":1300}]},
+    {"code":"1600204009","name":"Poblacion","level":"Bgy","urbanRural":"Urban","oldName":"Carmen","population":[{"year":2015,"count":5988},{"year":2020,"count":6799},{"year":2024,"count":7033}]},
+    {"code":"1600204010","name":"Rojales","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2542},{"year":2020,"count":3022},{"year":2024,"count":2758}]},
+    {"code":"1600204011","name":"San Agustin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1183},{"year":2020,"count":1269},{"year":2024,"count":1334}]},
+    {"code":"1600204012","name":"Tagcatong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3462},{"year":2020,"count":3789},{"year":2024,"count":3838}]},
+    {"code":"1600204014","name":"Vinapor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2107},{"year":2020,"count":2676},{"year":2024,"count":2452}]}
+  ]
+}

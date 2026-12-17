@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1403211000",
+  "name": "Rizal",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "oldName": "Liwan",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":17038},{"year":2020,"count":19554},{"year":2024,"count":20491}],
+  "parents": [{"code":"1403200000","name":"Kalinga"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1403211001","name":"Babalag East","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1164},{"year":2020,"count":1132},{"year":2024,"count":1125}]},
+    {"code":"1403211002","name":"Calaocan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1278},{"year":2020,"count":1503},{"year":2024,"count":1360}]},
+    {"code":"1403211005","name":"Kinama","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":854},{"year":2020,"count":1056},{"year":2024,"count":1131}]},
+    {"code":"1403211006","name":"Liwan East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1412},{"year":2020,"count":1504},{"year":2024,"count":1751}]},
+    {"code":"1403211007","name":"Liwan West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2672},{"year":2020,"count":3157},{"year":2024,"count":3543}]},
+    {"code":"1403211008","name":"Macutay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1720},{"year":2020,"count":1998},{"year":2024,"count":1977}]},
+    {"code":"1403211011","name":"San Pascual","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1194},{"year":2020,"count":1329},{"year":2024,"count":1481}]},
+    {"code":"1403211012","name":"San Quintin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":544},{"year":2020,"count":597},{"year":2024,"count":567}]},
+    {"code":"1403211014","name":"Santor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1495},{"year":2020,"count":1646},{"year":2024,"count":1618}]},
+    {"code":"1403211015","name":"Babalag West","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1901},{"year":2020,"count":2156},{"year":2024,"count":2283}]},
+    {"code":"1403211016","name":"Bulbol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":918},{"year":2020,"count":1109},{"year":2024,"count":1249}]},
+    {"code":"1403211017","name":"Romualdez","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":665},{"year":2020,"count":871},{"year":2024,"count":846}]},
+    {"code":"1403211018","name":"San Francisco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":599},{"year":2020,"count":711},{"year":2024,"count":731}]},
+    {"code":"1403211019","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":622},{"year":2020,"count":785},{"year":2024,"count":829}]}
+  ]
+}

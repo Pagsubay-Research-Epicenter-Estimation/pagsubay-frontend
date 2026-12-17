@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702253000",
+  "name": "Tudela",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":11296},{"year":2020,"count":11304},{"year":2024,"count":11638}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702253001","name":"Buenavista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":547},{"year":2020,"count":452},{"year":2024,"count":557}]},
+    {"code":"0702253002","name":"Calmante","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1464},{"year":2020,"count":1426},{"year":2024,"count":1739}]},
+    {"code":"0702253003","name":"Daan Secante","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":460},{"year":2020,"count":441},{"year":2024,"count":366}]},
+    {"code":"0702253004","name":"General","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1079},{"year":2020,"count":1249},{"year":2024,"count":1209}]},
+    {"code":"0702253005","name":"McArthur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1208},{"year":2020,"count":1533},{"year":2024,"count":1114}]},
+    {"code":"0702253006","name":"Northern Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":442},{"year":2020,"count":422},{"year":2024,"count":463}]},
+    {"code":"0702253007","name":"Puertobello","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3067},{"year":2020,"count":2702},{"year":2024,"count":2969}]},
+    {"code":"0702253008","name":"Santander","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":565},{"year":2020,"count":602},{"year":2024,"count":545}]},
+    {"code":"0702253009","name":"Secante Bag-o","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":577},{"year":2020,"count":646},{"year":2024,"count":616}]},
+    {"code":"0702253010","name":"Southern Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":763},{"year":2020,"count":745},{"year":2024,"count":873}]},
+    {"code":"0702253011","name":"Villahermosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1124},{"year":2020,"count":1086},{"year":2024,"count":1187}]}
+  ]
+}

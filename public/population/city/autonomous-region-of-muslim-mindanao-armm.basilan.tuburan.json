@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1900707000",
+  "name": "Tuburan",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":20207},{"year":2020,"count":24742},{"year":2024,"count":30027}],
+  "parents": [{"code":"1900700000","name":"Basilan"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1900707005","name":"Lahi-lahi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2239},{"year":2020,"count":2663},{"year":2024,"count":2807}]},
+    {"code":"1900707010","name":"Sinulatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":983},{"year":2020,"count":2127},{"year":2024,"count":2235}]},
+    {"code":"1900707016","name":"Bohetambis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1290},{"year":2020,"count":1539},{"year":2024,"count":3340}]},
+    {"code":"1900707021","name":"Duga-a","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2934},{"year":2020,"count":3277},{"year":2024,"count":3369}]},
+    {"code":"1900707025","name":"Mahawid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1975},{"year":2020,"count":2138},{"year":2024,"count":2856}]},
+    {"code":"1900707028","name":"Lower Sinangkapan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2652},{"year":2020,"count":2975},{"year":2024,"count":3060}]},
+    {"code":"1900707033","name":"Tablas Usew","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1879},{"year":2020,"count":2169},{"year":2024,"count":2928}]},
+    {"code":"1900707034","name":"Calut","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4146},{"year":2020,"count":4352},{"year":2024,"count":4458}]},
+    {"code":"1900707040","name":"Katipunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1405},{"year":2020,"count":1736},{"year":2024,"count":2511}]},
+    {"code":"1900707041","name":"Lower Tablas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":704},{"year":2020,"count":1766},{"year":2024,"count":2463}]}
+  ]
+}

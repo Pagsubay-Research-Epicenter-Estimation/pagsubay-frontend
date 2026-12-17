@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0804819000",
+  "name": "San Jose",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":17561},{"year":2020,"count":17641},{"year":2024,"count":18301}],
+  "parents": [{"code":"0804800000","name":"Northern Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0804819002","name":"Aguadahan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1661},{"year":2020,"count":1630},{"year":2024,"count":1585}]},
+    {"code":"0804819003","name":"Bagong Sabang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":663},{"year":2020,"count":676},{"year":2024,"count":810}]},
+    {"code":"0804819004","name":"Balite","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1920},{"year":2020,"count":1727},{"year":2024,"count":2074}]},
+    {"code":"0804819005","name":"Bonglas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":502},{"year":2020,"count":602},{"year":2024,"count":662}]},
+    {"code":"0804819007","name":"Da-o","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1395},{"year":2020,"count":1432},{"year":2024,"count":1574}]},
+    {"code":"0804819008","name":"Gengarog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":925},{"year":2020,"count":940},{"year":2024,"count":1039}]},
+    {"code":"0804819009","name":"Geratag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2143},{"year":2020,"count":2108},{"year":2024,"count":2280}]},
+    {"code":"0804819012","name":"Layuhan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":740},{"year":2020,"count":937},{"year":2024,"count":860}]},
+    {"code":"0804819013","name":"Mandugang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":503},{"year":2020,"count":576},{"year":2024,"count":632}]},
+    {"code":"0804819014","name":"P. Tingzon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2116},{"year":2020,"count":2077},{"year":2024,"count":2164}]},
+    {"code":"0804819025","name":"San Lorenzo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":729},{"year":2020,"count":803},{"year":2024,"count":653}]},
+    {"code":"0804819026","name":"Tubigdanao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":561},{"year":2020,"count":390},{"year":2024,"count":375}]},
+    {"code":"0804819027","name":"Barangay North","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1428},{"year":2020,"count":1501},{"year":2024,"count":1428}]},
+    {"code":"0804819028","name":"Barangay South","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":418},{"year":2020,"count":323},{"year":2024,"count":322}]},
+    {"code":"0804819029","name":"Barangay East","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":818},{"year":2020,"count":875},{"year":2024,"count":840}]},
+    {"code":"0804819030","name":"Barangay West","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1039},{"year":2020,"count":1044},{"year":2024,"count":1003}]}
+  ]
+}

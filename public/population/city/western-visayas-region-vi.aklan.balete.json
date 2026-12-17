@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0600402000",
+  "name": "Balete",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":28920},{"year":2020,"count":30090},{"year":2024,"count":30310}],
+  "parents": [{"code":"0600400000","name":"Aklan"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0600402001","name":"Aranas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5256},{"year":2020,"count":5609},{"year":2024,"count":5766}]},
+    {"code":"0600402002","name":"Arcangel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3486},{"year":2020,"count":3616},{"year":2024,"count":3645}]},
+    {"code":"0600402004","name":"Calizo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3863},{"year":2020,"count":4367},{"year":2024,"count":4427}]},
+    {"code":"0600402005","name":"Cortes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3278},{"year":2020,"count":3536},{"year":2024,"count":3572}]},
+    {"code":"0600402006","name":"Feliciano","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2883},{"year":2020,"count":2862},{"year":2024,"count":2928}]},
+    {"code":"0600402007","name":"Fulgencio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3568},{"year":2020,"count":3624},{"year":2024,"count":3649}]},
+    {"code":"0600402008","name":"Guanko","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1321},{"year":2020,"count":1180},{"year":2024,"count":1152}]},
+    {"code":"0600402009","name":"Morales","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3184},{"year":2020,"count":3392},{"year":2024,"count":3420}]},
+    {"code":"0600402010","name":"Oquendo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1234},{"year":2020,"count":1032},{"year":2024,"count":994}]},
+    {"code":"0600402011","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":847},{"year":2020,"count":872},{"year":2024,"count":757}]}
+  ]
+}

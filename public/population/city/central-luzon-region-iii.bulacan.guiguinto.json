@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0301408000",
+  "name": "Guiguinto",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":99730},{"year":2020,"count":113415},{"year":2024,"count":118173}],
+  "parents": [{"code":"0301400000","name":"Bulacan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0301408001","name":"Cutcut","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2940},{"year":2020,"count":3518},{"year":2024,"count":3763}]},
+    {"code":"0301408002","name":"Daungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1800},{"year":2020,"count":2140},{"year":2024,"count":2585}]},
+    {"code":"0301408003","name":"Ilang-Ilang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5628},{"year":2020,"count":5746},{"year":2024,"count":5852}]},
+    {"code":"0301408004","name":"Malis","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":16223},{"year":2020,"count":16851},{"year":2024,"count":17422}]},
+    {"code":"0301408005","name":"Panginay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1528},{"year":2020,"count":1693},{"year":2024,"count":2694}]},
+    {"code":"0301408006","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4099},{"year":2020,"count":3468},{"year":2024,"count":4294}]},
+    {"code":"0301408007","name":"Pritil","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5172},{"year":2020,"count":5270},{"year":2024,"count":5357}]},
+    {"code":"0301408008","name":"Pulong Gubat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1879},{"year":2020,"count":3915},{"year":2024,"count":3128}]},
+    {"code":"0301408009","name":"Santa Cruz","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12216},{"year":2020,"count":11739},{"year":2024,"count":12198}]},
+    {"code":"0301408010","name":"Santa Rita","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":13687},{"year":2020,"count":16386},{"year":2024,"count":16902}]},
+    {"code":"0301408011","name":"Tabang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8832},{"year":2020,"count":11465},{"year":2024,"count":12476}]},
+    {"code":"0301408012","name":"Tabe","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8310},{"year":2020,"count":9212},{"year":2024,"count":9165}]},
+    {"code":"0301408013","name":"Tiaong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7640},{"year":2020,"count":10151},{"year":2024,"count":10100}]},
+    {"code":"0301408015","name":"Tuktukan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9776},{"year":2020,"count":11861},{"year":2024,"count":12237}]}
+  ]
+}

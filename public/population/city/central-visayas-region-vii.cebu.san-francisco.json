@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702242000",
+  "name": "San Francisco",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":55180},{"year":2020,"count":59236},{"year":2024,"count":61092}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702242001","name":"Montealegre","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1735},{"year":2020,"count":1517},{"year":2024,"count":1517}]},
+    {"code":"0702242002","name":"Cabunga-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2226},{"year":2020,"count":2334},{"year":2024,"count":2008}]},
+    {"code":"0702242003","name":"Campo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3123},{"year":2020,"count":3207},{"year":2024,"count":3257}]},
+    {"code":"0702242004","name":"Consuelo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5750},{"year":2020,"count":6260},{"year":2024,"count":6661}]},
+    {"code":"0702242006","name":"Esperanza","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6370},{"year":2020,"count":6544},{"year":2024,"count":6520}]},
+    {"code":"0702242007","name":"Himensulan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2331},{"year":2020,"count":2486},{"year":2024,"count":2530}]},
+    {"code":"0702242008","name":"Northern Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4786},{"year":2020,"count":5334},{"year":2024,"count":5317}]},
+    {"code":"0702242009","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4346},{"year":2020,"count":4474},{"year":2024,"count":4755}]},
+    {"code":"0702242010","name":"Santa Cruz","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5465},{"year":2020,"count":6035},{"year":2024,"count":6626}]},
+    {"code":"0702242011","name":"Santiago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2412},{"year":2020,"count":2384},{"year":2024,"count":2611}]},
+    {"code":"0702242012","name":"Sonog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3799},{"year":2020,"count":4004},{"year":2024,"count":4088}]},
+    {"code":"0702242013","name":"Southern Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4143},{"year":2020,"count":4618},{"year":2024,"count":4604}]},
+    {"code":"0702242014","name":"Unidos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":992},{"year":2020,"count":964},{"year":2024,"count":1047}]},
+    {"code":"0702242015","name":"Union","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5023},{"year":2020,"count":6083},{"year":2024,"count":6388}]},
+    {"code":"0702242016","name":"Western Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2679},{"year":2020,"count":2992},{"year":2024,"count":3163}]}
+  ]
+}

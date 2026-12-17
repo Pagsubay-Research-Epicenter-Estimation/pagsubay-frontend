@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0501720000",
+  "name": "Magarao",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":25694},{"year":2020,"count":26742},{"year":2024,"count":28197}],
+  "parents": [{"code":"0501700000","name":"Camarines Sur"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0501720001","name":"Barobaybay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":589},{"year":2020,"count":730},{"year":2024,"count":752}]},
+    {"code":"0501720002","name":"Bell","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":2281},{"year":2020,"count":2496},{"year":2024,"count":2222}]},
+    {"code":"0501720003","name":"Carangcang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3227},{"year":2020,"count":3133},{"year":2024,"count":5421}]},
+    {"code":"0501720004","name":"Carigsa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":177},{"year":2020,"count":230},{"year":2024,"count":164}]},
+    {"code":"0501720005","name":"Casuray","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1097},{"year":2020,"count":1150},{"year":2024,"count":1153}]},
+    {"code":"0501720006","name":"Monserrat","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1385},{"year":2020,"count":979},{"year":2024,"count":1632}]},
+    {"code":"0501720007","name":"Ponong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1316},{"year":2020,"count":1396},{"year":2024,"count":1481}]},
+    {"code":"0501720008","name":"San Francisco","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1293},{"year":2020,"count":1308},{"year":2024,"count":652}]},
+    {"code":"0501720009","name":"San Isidro","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3200},{"year":2020,"count":3111},{"year":2024,"count":2978}]},
+    {"code":"0501720010","name":"San Juan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1125},{"year":2020,"count":1183},{"year":2024,"count":881}]},
+    {"code":"0501720011","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":864},{"year":2020,"count":752},{"year":2024,"count":635}]},
+    {"code":"0501720012","name":"San Pantaleon","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1227},{"year":2020,"count":1238},{"year":2024,"count":1312}]},
+    {"code":"0501720013","name":"Santa Lucia","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":5476},{"year":2020,"count":6478},{"year":2024,"count":5999}]},
+    {"code":"0501720014","name":"Santa Rosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":913},{"year":2020,"count":908},{"year":2024,"count":1372}]},
+    {"code":"0501720015","name":"Santo Tomas","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1524},{"year":2020,"count":1650},{"year":2024,"count":1543}]}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804527000",
+  "name": "City of Sipalay",
+  "level": "City",
+  "cityClass": "CC",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":73847}],
+  "parents": [{"code":"1804500000","name":"Negros Occidental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804527001","name":"Barangay 1","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":300}]},
+    {"code":"1804527002","name":"Barangay 2","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":4091}]},
+    {"code":"1804527003","name":"Barangay 3","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":1974}]},
+    {"code":"1804527004","name":"Barangay 4","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":2973}]},
+    {"code":"1804527005","name":"Barangay 5","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":3157}]},
+    {"code":"1804527006","name":"Cabadiangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4481}]},
+    {"code":"1804527007","name":"Camindangan","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":7917}]},
+    {"code":"1804527008","name":"Canturay","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5252}]},
+    {"code":"1804527009","name":"Cartagena","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4947}]},
+    {"code":"1804527010","name":"Cayhagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3654}]},
+    {"code":"1804527011","name":"Gil Montilla","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":6691}]},
+    {"code":"1804527012","name":"Mambaroto","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":3734}]},
+    {"code":"1804527013","name":"Manlucahoc","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5743}]},
+    {"code":"1804527014","name":"Maricalum","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4502}]},
+    {"code":"1804527015","name":"Nabulao","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":6257}]},
+    {"code":"1804527016","name":"Nauhang","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2175}]},
+    {"code":"1804527017","name":"San Jose","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5999}]}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1108211000",
+  "name": "Pantukan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":85899},{"year":2020,"count":90786},{"year":2024,"count":91312}],
+  "parents": [{"code":"1108200000","name":"Davao de Oro"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1108211001","name":"Bongabong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4647},{"year":2020,"count":4428},{"year":2024,"count":4632}]},
+    {"code":"1108211002","name":"Bongbong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3659},{"year":2020,"count":4579},{"year":2024,"count":5045}]},
+    {"code":"1108211003","name":"P. Fuentes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3781},{"year":2020,"count":3908},{"year":2024,"count":4082}]},
+    {"code":"1108211004","name":"Kingking","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":26988},{"year":2020,"count":29317},{"year":2024,"count":30367}]},
+    {"code":"1108211005","name":"Magnaga","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9762},{"year":2020,"count":10766},{"year":2024,"count":12251}]},
+    {"code":"1108211006","name":"Matiao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3434},{"year":2020,"count":4155},{"year":2024,"count":4182}]},
+    {"code":"1108211007","name":"Napnapan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":13403},{"year":2020,"count":12529},{"year":2024,"count":8945}]},
+    {"code":"1108211009","name":"Tagdangua","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4779},{"year":2020,"count":4765},{"year":2024,"count":5662}]},
+    {"code":"1108211010","name":"Tambongon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3368},{"year":2020,"count":4028},{"year":2024,"count":4047}]},
+    {"code":"1108211011","name":"Tibagon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4836},{"year":2020,"count":4792},{"year":2024,"count":4654}]},
+    {"code":"1108211012","name":"Las Arenas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":992},{"year":2020,"count":980},{"year":2024,"count":915}]},
+    {"code":"1108211013","name":"Araibo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2233},{"year":2020,"count":2531},{"year":2024,"count":2564}]},
+    {"code":"1108211014","name":"Tag-Ugpo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4017},{"year":2020,"count":4008},{"year":2024,"count":3966}]}
+  ]
+}

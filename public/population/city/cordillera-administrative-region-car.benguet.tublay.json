@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1401114000",
+  "name": "Tublay",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":17892},{"year":2020,"count":19429},{"year":2024,"count":20886}],
+  "parents": [{"code":"1401100000","name":"Benguet"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1401114001","name":"Ambassador","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5160},{"year":2020,"count":5645},{"year":2024,"count":6186}]},
+    {"code":"1401114002","name":"Ambongdolan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":968},{"year":2020,"count":1054},{"year":2024,"count":1170}]},
+    {"code":"1401114003","name":"Ba-ayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1784},{"year":2020,"count":1684},{"year":2024,"count":1866}]},
+    {"code":"1401114004","name":"Basil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1278},{"year":2020,"count":1302},{"year":2024,"count":1415}]},
+    {"code":"1401114005","name":"Daclan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2378},{"year":2020,"count":2385},{"year":2024,"count":2272}]},
+    {"code":"1401114006","name":"Caponga","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4295},{"year":2020,"count":5220},{"year":2024,"count":5710}]},
+    {"code":"1401114007","name":"Tublay Central","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":858},{"year":2020,"count":837},{"year":2024,"count":910}]},
+    {"code":"1401114008","name":"Tuel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1171},{"year":2020,"count":1302},{"year":2024,"count":1357}]}
+  ]
+}

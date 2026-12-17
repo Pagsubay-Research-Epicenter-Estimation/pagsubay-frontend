@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1204701000",
+  "name": "Alamada",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":64596},{"year":2020,"count":68659},{"year":2024,"count":71523}],
+  "parents": [{"code":"1204700000","name":"Cotabato"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1204701001","name":"Bao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9595},{"year":2020,"count":9425},{"year":2024,"count":9275}]},
+    {"code":"1204701002","name":"Barangiran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4706},{"year":2020,"count":5281},{"year":2024,"count":4801}]},
+    {"code":"1204701003","name":"Camansi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1597},{"year":2020,"count":1606},{"year":2024,"count":1984}]},
+    {"code":"1204701004","name":"Dado","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11800},{"year":2020,"count":11912},{"year":2024,"count":10923}]},
+    {"code":"1204701005","name":"Guiling","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5424},{"year":2020,"count":6181},{"year":2024,"count":6743}]},
+    {"code":"1204701006","name":"Kitacubong","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":5297},{"year":2020,"count":6075},{"year":2024,"count":5595}]},
+    {"code":"1204701007","name":"Macabasa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1786},{"year":2020,"count":2101},{"year":2024,"count":3113}]},
+    {"code":"1204701008","name":"Malitubog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2068},{"year":2020,"count":2422},{"year":2024,"count":3720}]},
+    {"code":"1204701009","name":"Mapurok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2382},{"year":2020,"count":2856},{"year":2024,"count":2565}]},
+    {"code":"1204701010","name":"Pacao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2092},{"year":2020,"count":2109},{"year":2024,"count":2116}]},
+    {"code":"1204701011","name":"Paruayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2574},{"year":2020,"count":2615},{"year":2024,"count":2318}]},
+    {"code":"1204701012","name":"Pigcawaran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4323},{"year":2020,"count":4428},{"year":2024,"count":4388}]},
+    {"code":"1204701013","name":"Polayagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2505},{"year":2020,"count":2666},{"year":2024,"count":3581}]},
+    {"code":"1204701014","name":"Rangayen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3484},{"year":2020,"count":3970},{"year":2024,"count":4621}]},
+    {"code":"1204701015","name":"Lower Dado","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1775},{"year":2020,"count":1770},{"year":2024,"count":2530}]},
+    {"code":"1204701016","name":"Mirasol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1353},{"year":2020,"count":1547},{"year":2024,"count":1411}]},
+    {"code":"1204701017","name":"Raradangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1835},{"year":2020,"count":1695},{"year":2024,"count":1839}]}
+  ]
+}

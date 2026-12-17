@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "0300806000",
+  "name": "Limay",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":68071},{"year":2020,"count":78272},{"year":2024,"count":81960}],
+  "parents": [{"code":"0300800000","name":"Bataan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0300806001","name":"Alangan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5803},{"year":2020,"count":6869},{"year":2024,"count":7501}]},
+    {"code":"0300806002","name":"Kitang I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1930},{"year":2020,"count":2089},{"year":2024,"count":2239}]},
+    {"code":"0300806003","name":"Kitang 2 & Luz","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4777},{"year":2020,"count":6141},{"year":2024,"count":6209}]},
+    {"code":"0300806004","name":"Lamao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":19329},{"year":2020,"count":19946},{"year":2024,"count":19492}]},
+    {"code":"0300806006","name":"Landing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3209},{"year":2020,"count":3191},{"year":2024,"count":3175}]},
+    {"code":"0300806007","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":701},{"year":2020,"count":653},{"year":2024,"count":614}]},
+    {"code":"0300806008","name":"Reformista","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4711},{"year":2020,"count":5169},{"year":2024,"count":5607}]},
+    {"code":"0300806009","name":"Townsite","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5178},{"year":2020,"count":5623},{"year":2024,"count":5961}]},
+    {"code":"0300806012","name":"Wawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":560},{"year":2020,"count":544},{"year":2024,"count":470}]},
+    {"code":"0300806013","name":"Duale","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7358},{"year":2020,"count":8905},{"year":2024,"count":9587}]},
+    {"code":"0300806014","name":"San Francisco de Asis","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5900},{"year":2020,"count":6290},{"year":2024,"count":7258}]},
+    {"code":"0300806015","name":"St. Francis II","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8615},{"year":2020,"count":12852},{"year":2024,"count":13847}]}
+  ]
+}

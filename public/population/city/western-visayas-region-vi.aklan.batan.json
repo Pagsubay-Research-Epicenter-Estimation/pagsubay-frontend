@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0600404000",
+  "name": "Batan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":32032},{"year":2020,"count":33484},{"year":2024,"count":33932}],
+  "parents": [{"code":"0600400000","name":"Aklan"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0600404001","name":"Ambolong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2302},{"year":2020,"count":2333},{"year":2024,"count":2341}]},
+    {"code":"0600404002","name":"Angas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1577},{"year":2020,"count":1553},{"year":2024,"count":1560}]},
+    {"code":"0600404003","name":"Bay-ang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2120},{"year":2020,"count":2192},{"year":2024,"count":2201}]},
+    {"code":"0600404004","name":"Caiyang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":941},{"year":2020,"count":1008},{"year":2024,"count":1035}]},
+    {"code":"0600404005","name":"Cabugao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2408},{"year":2020,"count":2589},{"year":2024,"count":2595}]},
+    {"code":"0600404006","name":"Camaligan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2821},{"year":2020,"count":3223},{"year":2024,"count":3255}]},
+    {"code":"0600404007","name":"Camanci","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2628},{"year":2020,"count":2643},{"year":2024,"count":2656}]},
+    {"code":"0600404008","name":"Ipil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":484},{"year":2020,"count":558},{"year":2024,"count":566}]},
+    {"code":"0600404009","name":"Lalab","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2990},{"year":2020,"count":3174},{"year":2024,"count":3192}]},
+    {"code":"0600404010","name":"Lupit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1562},{"year":2020,"count":1654},{"year":2024,"count":1669}]},
+    {"code":"0600404011","name":"Magpag-ong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1359},{"year":2020,"count":1329},{"year":2024,"count":1307}]},
+    {"code":"0600404012","name":"Magubahay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":550},{"year":2020,"count":501},{"year":2024,"count":516}]},
+    {"code":"0600404013","name":"Mambuquiao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1442},{"year":2020,"count":1650},{"year":2024,"count":1717}]},
+    {"code":"0600404014","name":"Man-up","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":972},{"year":2020,"count":1101},{"year":2024,"count":1105}]},
+    {"code":"0600404015","name":"Mandong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1701},{"year":2020,"count":1771},{"year":2024,"count":1782}]},
+    {"code":"0600404016","name":"Napti","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1120},{"year":2020,"count":1109},{"year":2024,"count":1150}]},
+    {"code":"0600404017","name":"Palay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1371},{"year":2020,"count":1460},{"year":2024,"count":1473}]},
+    {"code":"0600404018","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1611},{"year":2020,"count":1484},{"year":2024,"count":1565}]},
+    {"code":"0600404019","name":"Songcolan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1160},{"year":2020,"count":1228},{"year":2024,"count":1321}]},
+    {"code":"0600404020","name":"Tabon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":913},{"year":2020,"count":924},{"year":2024,"count":926}]}
+  ]
+}

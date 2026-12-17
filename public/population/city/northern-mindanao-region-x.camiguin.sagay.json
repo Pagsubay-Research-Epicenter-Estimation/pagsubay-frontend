@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1001805000",
+  "name": "Sagay",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":12626},{"year":2020,"count":12826},{"year":2024,"count":13192}],
+  "parents": [{"code":"1001800000","name":"Camiguin"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1001805001","name":"Alangilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1530},{"year":2020,"count":1564},{"year":2024,"count":1732}]},
+    {"code":"1001805002","name":"Bacnit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":874},{"year":2020,"count":866},{"year":2024,"count":935}]},
+    {"code":"1001805003","name":"Balite","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":979},{"year":2020,"count":1083},{"year":2024,"count":1138}]},
+    {"code":"1001805004","name":"Bonbon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1801},{"year":2020,"count":1685},{"year":2024,"count":1647}]},
+    {"code":"1001805005","name":"Bugang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":979},{"year":2020,"count":1048},{"year":2024,"count":1036}]},
+    {"code":"1001805006","name":"Cuna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":814},{"year":2020,"count":876},{"year":2024,"count":925}]},
+    {"code":"1001805007","name":"Manuyog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1415},{"year":2020,"count":1533},{"year":2024,"count":1592}]},
+    {"code":"1001805008","name":"Mayana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":905},{"year":2020,"count":892},{"year":2024,"count":942}]},
+    {"code":"1001805009","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3329},{"year":2020,"count":3279},{"year":2024,"count":3245}]}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1403208000",
+  "name": "Pasil",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":9644},{"year":2020,"count":10577},{"year":2024,"count":10690}],
+  "parents": [{"code":"1403200000","name":"Kalinga"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1403208001","name":"Ableg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":546},{"year":2020,"count":603},{"year":2024,"count":549}]},
+    {"code":"1403208002","name":"Balatoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1623},{"year":2020,"count":1719},{"year":2024,"count":1656}]},
+    {"code":"1403208003","name":"Balinciagao Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":747},{"year":2020,"count":1094},{"year":2024,"count":1046}]},
+    {"code":"1403208005","name":"Cagaluan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1276},{"year":2020,"count":1479},{"year":2024,"count":1429}]},
+    {"code":"1403208007","name":"Colayo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":366},{"year":2020,"count":393},{"year":2024,"count":361}]},
+    {"code":"1403208008","name":"Dalupa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":480},{"year":2020,"count":405},{"year":2024,"count":405}]},
+    {"code":"1403208009","name":"Dangtalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":580},{"year":2020,"count":476},{"year":2024,"count":480}]},
+    {"code":"1403208010","name":"Galdang","level":"Bgy","urbanRural":"Rural","oldName":"Casaloan","population":[{"year":2015,"count":397},{"year":2020,"count":403},{"year":2024,"count":405}]},
+    {"code":"1403208011","name":"Guina-ang","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":960},{"year":2020,"count":979},{"year":2024,"count":1123}]},
+    {"code":"1403208012","name":"Magsilay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":704},{"year":2020,"count":706},{"year":2024,"count":812}]},
+    {"code":"1403208013","name":"Malucsad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":429},{"year":2020,"count":582},{"year":2024,"count":619}]},
+    {"code":"1403208014","name":"Pugong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":679},{"year":2020,"count":767},{"year":2024,"count":789}]},
+    {"code":"1403208015","name":"Balenciagao Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":401},{"year":2020,"count":478},{"year":2024,"count":526}]},
+    {"code":"1403208016","name":"Bagtayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":456},{"year":2020,"count":493},{"year":2024,"count":490}]}
+  ]
+}

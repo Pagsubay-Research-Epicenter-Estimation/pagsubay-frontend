@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606723000",
+  "name": "Socorro",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":22314},{"year":2020,"count":25942},{"year":2024,"count":28436}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606723001","name":"Del Pilar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":479},{"year":2020,"count":511},{"year":2024,"count":528}]},
+    {"code":"1606723002","name":"Helene","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":839},{"year":2020,"count":812},{"year":2024,"count":849}]},
+    {"code":"1606723003","name":"Honrado","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":365},{"year":2020,"count":422},{"year":2024,"count":390}]},
+    {"code":"1606723004","name":"Navarro","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3784},{"year":2020,"count":2822},{"year":2024,"count":3657}]},
+    {"code":"1606723005","name":"Nueva Estrella","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1854},{"year":2020,"count":1876},{"year":2024,"count":1930}]},
+    {"code":"1606723006","name":"Pamosaingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1229},{"year":2020,"count":1191},{"year":2024,"count":1038}]},
+    {"code":"1606723007","name":"Rizal","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":5243},{"year":2020,"count":4910},{"year":2024,"count":5294}]},
+    {"code":"1606723008","name":"Salog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":930},{"year":2020,"count":1001},{"year":2024,"count":1097}]},
+    {"code":"1606723009","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":825},{"year":2020,"count":818},{"year":2024,"count":845}]},
+    {"code":"1606723010","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":445},{"year":2020,"count":493},{"year":2024,"count":462}]},
+    {"code":"1606723011","name":"Sering","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1927},{"year":2020,"count":4738},{"year":2024,"count":6516}]},
+    {"code":"1606723012","name":"Songkoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1024},{"year":2020,"count":1496},{"year":2024,"count":1542}]},
+    {"code":"1606723013","name":"Sudlon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":872},{"year":2020,"count":864},{"year":2024,"count":857}]},
+    {"code":"1606723014","name":"Albino Taruc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2498},{"year":2020,"count":3988},{"year":2024,"count":3431}]}
+  ]
+}

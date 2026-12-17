@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0600412000",
+  "name": "Malay",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":52973},{"year":2020,"count":60077},{"year":2024,"count":64723}],
+  "parents": [{"code":"0600400000","name":"Aklan"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0600412001","name":"Argao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1213},{"year":2020,"count":1291},{"year":2024,"count":1364}]},
+    {"code":"0600412002","name":"Balabag","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12296},{"year":2020,"count":10282},{"year":2024,"count":11275}]},
+    {"code":"0600412003","name":"Balusbus","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1310},{"year":2020,"count":1245},{"year":2024,"count":1316}]},
+    {"code":"0600412004","name":"Cabulihan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":772},{"year":2020,"count":736},{"year":2024,"count":764}]},
+    {"code":"0600412005","name":"Caticlan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7996},{"year":2020,"count":8223},{"year":2024,"count":8369}]},
+    {"code":"0600412006","name":"Cogon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":647},{"year":2020,"count":750},{"year":2024,"count":795}]},
+    {"code":"0600412007","name":"Cubay Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":365},{"year":2020,"count":396},{"year":2024,"count":403}]},
+    {"code":"0600412008","name":"Cubay Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1423},{"year":2020,"count":1545},{"year":2024,"count":1558}]},
+    {"code":"0600412009","name":"Dumlog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":863},{"year":2020,"count":1115},{"year":2024,"count":1158}]},
+    {"code":"0600412010","name":"Manoc-Manoc","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":14810},{"year":2020,"count":20504},{"year":2024,"count":22207}]},
+    {"code":"0600412011","name":"Naasug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":557},{"year":2020,"count":715},{"year":2024,"count":786}]},
+    {"code":"0600412012","name":"Nabaoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1220},{"year":2020,"count":1333},{"year":2024,"count":1357}]},
+    {"code":"0600412013","name":"Napaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":751},{"year":2020,"count":939},{"year":2024,"count":953}]},
+    {"code":"0600412014","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1304},{"year":2020,"count":1302},{"year":2024,"count":1321}]},
+    {"code":"0600412015","name":"San Viray","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1382},{"year":2020,"count":1577},{"year":2024,"count":1648}]},
+    {"code":"0600412016","name":"Yapak","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5161},{"year":2020,"count":7016},{"year":2024,"count":8295}]},
+    {"code":"0600412017","name":"Motag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":903},{"year":2020,"count":1108},{"year":2024,"count":1154}]}
+  ]
+}

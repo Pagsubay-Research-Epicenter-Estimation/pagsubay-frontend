@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705905000",
+  "name": "Concepcion",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":4037},{"year":2020,"count":3561},{"year":2024,"count":3427}],
+  "parents": [{"code":"1705900000","name":"Romblon"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705905002","name":"Bachawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":464},{"year":2020,"count":358},{"year":2024,"count":375}]},
+    {"code":"1705905003","name":"Calabasahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":587},{"year":2020,"count":568},{"year":2024,"count":552}]},
+    {"code":"1705905004","name":"Dalajican","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":346},{"year":2020,"count":295},{"year":2024,"count":269}]},
+    {"code":"1705905005","name":"Masudsud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":370},{"year":2020,"count":268},{"year":2024,"count":278}]},
+    {"code":"1705905006","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":910},{"year":2020,"count":866},{"year":2024,"count":829}]},
+    {"code":"1705905007","name":"Sampong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":397},{"year":2020,"count":333},{"year":2024,"count":342}]},
+    {"code":"1705905008","name":"San Pedro","level":"Bgy","urbanRural":"Rural","oldName":"Agbatang","population":[{"year":2015,"count":448},{"year":2020,"count":434},{"year":2024,"count":422}]},
+    {"code":"1705905009","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":263},{"year":2020,"count":257},{"year":2024,"count":188}]},
+    {"code":"1705905010","name":"Masadya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":252},{"year":2020,"count":182},{"year":2024,"count":172}]}
+  ]
+}

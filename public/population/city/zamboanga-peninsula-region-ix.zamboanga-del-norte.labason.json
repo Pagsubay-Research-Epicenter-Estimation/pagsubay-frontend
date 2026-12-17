@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907205000",
+  "name": "Labason",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":41357},{"year":2020,"count":43934},{"year":2024,"count":44615}],
+  "parents": [{"code":"0907200000","name":"Zamboanga del Norte"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907205001","name":"Antonino","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3952},{"year":2020,"count":4253},{"year":2024,"count":3581}]},
+    {"code":"0907205002","name":"Balas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1609},{"year":2020,"count":1998},{"year":2024,"count":1824}]},
+    {"code":"0907205005","name":"Bobongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1165},{"year":2020,"count":1438},{"year":2024,"count":1517}]},
+    {"code":"0907205009","name":"Dansalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1805},{"year":2020,"count":2025},{"year":2024,"count":2036}]},
+    {"code":"0907205011","name":"Gabu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1268},{"year":2020,"count":1273},{"year":2024,"count":1637}]},
+    {"code":"0907205013","name":"Immaculada","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":813},{"year":2020,"count":781},{"year":2024,"count":534}]},
+    {"code":"0907205015","name":"Kipit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3364},{"year":2020,"count":3476},{"year":2024,"count":3441}]},
+    {"code":"0907205017","name":"La Union","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2041},{"year":2020,"count":2188},{"year":2024,"count":2421}]},
+    {"code":"0907205019","name":"Lapatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1358},{"year":2020,"count":1598},{"year":2024,"count":1557}]},
+    {"code":"0907205020","name":"Lawagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1562},{"year":2020,"count":1591},{"year":2024,"count":1867}]},
+    {"code":"0907205021","name":"Lawigan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1404},{"year":2020,"count":1224},{"year":2024,"count":1693}]},
+    {"code":"0907205022","name":"Lopoc","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2746},{"year":2020,"count":2695},{"year":2024,"count":2668}]},
+    {"code":"0907205024","name":"Malintuboan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2941},{"year":2020,"count":3184},{"year":2024,"count":3133}]},
+    {"code":"0907205026","name":"New Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":822},{"year":2020,"count":778},{"year":2024,"count":875}]},
+    {"code":"0907205027","name":"Osukan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4195},{"year":2020,"count":4410},{"year":2024,"count":5082}]},
+    {"code":"0907205030","name":"Patawag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2480},{"year":2020,"count":2684},{"year":2024,"count":2534}]},
+    {"code":"0907205033","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":556},{"year":2020,"count":593},{"year":2024,"count":483}]},
+    {"code":"0907205035","name":"Ubay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1824},{"year":2020,"count":1858},{"year":2024,"count":2104}]},
+    {"code":"0907205036","name":"Gil Sanchez","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2769},{"year":2020,"count":2916},{"year":2024,"count":3067}]},
+    {"code":"0907205037","name":"Imelda","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2683},{"year":2020,"count":2971},{"year":2024,"count":2561}]}
+  ]
+}

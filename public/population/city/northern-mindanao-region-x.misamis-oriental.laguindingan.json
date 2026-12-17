@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004314000",
+  "name": "Laguindingan",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":24405},{"year":2020,"count":26363},{"year":2024,"count":27688}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004314001","name":"Aromahon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1299},{"year":2020,"count":1502},{"year":2024,"count":1634}]},
+    {"code":"1004314002","name":"Gasi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1454},{"year":2020,"count":1944},{"year":2024,"count":1967}]},
+    {"code":"1004314003","name":"Kibaghot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3826},{"year":2020,"count":4016},{"year":2024,"count":3864}]},
+    {"code":"1004314004","name":"Lapad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1380},{"year":2020,"count":1387},{"year":2024,"count":1671}]},
+    {"code":"1004314005","name":"Liberty","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1528},{"year":2020,"count":1841},{"year":2024,"count":1913}]},
+    {"code":"1004314006","name":"Mauswagon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3477},{"year":2020,"count":3519},{"year":2024,"count":3556}]},
+    {"code":"1004314007","name":"Moog","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1275},{"year":2020,"count":1176},{"year":2024,"count":1195}]},
+    {"code":"1004314008","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3787},{"year":2020,"count":3744},{"year":2024,"count":3962}]},
+    {"code":"1004314009","name":"Sambulawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1432},{"year":2020,"count":1741},{"year":2024,"count":1973}]},
+    {"code":"1004314010","name":"Sinai","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2209},{"year":2020,"count":2427},{"year":2024,"count":2482}]},
+    {"code":"1004314011","name":"Tubajon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2738},{"year":2020,"count":3066},{"year":2024,"count":3471}]}
+  ]
+}

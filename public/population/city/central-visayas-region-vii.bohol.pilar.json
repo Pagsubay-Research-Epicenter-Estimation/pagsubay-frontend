@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701234000",
+  "name": "Pilar",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":27256},{"year":2020,"count":28693},{"year":2024,"count":28860}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701234001","name":"Aurora","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":431},{"year":2020,"count":437},{"year":2024,"count":540}]},
+    {"code":"0701234002","name":"Bagacay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":862},{"year":2020,"count":858},{"year":2024,"count":826}]},
+    {"code":"0701234003","name":"Bagumbayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1908},{"year":2020,"count":1821},{"year":2024,"count":2005}]},
+    {"code":"0701234004","name":"Bayong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1432},{"year":2020,"count":1487},{"year":2024,"count":1398}]},
+    {"code":"0701234005","name":"Buenasuerte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1894},{"year":2020,"count":2105},{"year":2024,"count":2354}]},
+    {"code":"0701234006","name":"Cagawasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1079},{"year":2020,"count":1120},{"year":2024,"count":871}]},
+    {"code":"0701234007","name":"Cansungay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":820},{"year":2020,"count":861},{"year":2024,"count":834}]},
+    {"code":"0701234008","name":"Catagda-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1492},{"year":2020,"count":1628},{"year":2024,"count":1841}]},
+    {"code":"0701234009","name":"Del Pilar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":898},{"year":2020,"count":915},{"year":2024,"count":1012}]},
+    {"code":"0701234010","name":"Estaca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2924},{"year":2020,"count":3171},{"year":2024,"count":3010}]},
+    {"code":"0701234011","name":"Ilaud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":764},{"year":2020,"count":775},{"year":2024,"count":751}]},
+    {"code":"0701234012","name":"Inaghuban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1062},{"year":2020,"count":1116},{"year":2024,"count":1114}]},
+    {"code":"0701234013","name":"La Suerte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":726},{"year":2020,"count":791},{"year":2024,"count":742}]},
+    {"code":"0701234014","name":"Lumbay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1212},{"year":2020,"count":1193},{"year":2024,"count":1224}]},
+    {"code":"0701234015","name":"Lundag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":789},{"year":2020,"count":861},{"year":2024,"count":863}]},
+    {"code":"0701234016","name":"Pamacsalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":656},{"year":2020,"count":737},{"year":2024,"count":796}]},
+    {"code":"0701234017","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2890},{"year":2020,"count":3192},{"year":2024,"count":3038}]},
+    {"code":"0701234018","name":"Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1425},{"year":2020,"count":1376},{"year":2024,"count":1314}]},
+    {"code":"0701234019","name":"San Carlos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":679},{"year":2020,"count":720},{"year":2024,"count":711}]},
+    {"code":"0701234020","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2506},{"year":2020,"count":2722},{"year":2024,"count":2731}]},
+    {"code":"0701234021","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":807},{"year":2020,"count":807},{"year":2024,"count":885}]}
+  ]
+}

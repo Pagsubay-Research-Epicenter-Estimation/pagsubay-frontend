@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0403402000",
+  "name": "Bay",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":62143},{"year":2020,"count":67182},{"year":2024,"count":69802}],
+  "parents": [{"code":"0403400000","name":"Laguna"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0403402001","name":"Bitin","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5821},{"year":2020,"count":6888},{"year":2024,"count":7059}]},
+    {"code":"0403402002","name":"Calo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3798},{"year":2020,"count":4100},{"year":2024,"count":4105}]},
+    {"code":"0403402003","name":"Dila","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6117},{"year":2020,"count":6762},{"year":2024,"count":7384}]},
+    {"code":"0403402004","name":"Maitim","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4525},{"year":2020,"count":4657},{"year":2024,"count":4867}]},
+    {"code":"0403402005","name":"Masaya","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5694},{"year":2020,"count":5936},{"year":2024,"count":6150}]},
+    {"code":"0403402006","name":"Paciano Rizal","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4343},{"year":2020,"count":4041},{"year":2024,"count":4230}]},
+    {"code":"0403402009","name":"Puypuy","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3593},{"year":2020,"count":4390},{"year":2024,"count":4558}]},
+    {"code":"0403402010","name":"San Antonio","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5800},{"year":2020,"count":5730},{"year":2024,"count":5787}]},
+    {"code":"0403402011","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2677},{"year":2020,"count":2754},{"year":2024,"count":2823}]},
+    {"code":"0403402012","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2570},{"year":2020,"count":2726},{"year":2024,"count":2832}]},
+    {"code":"0403402013","name":"Santo Domingo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8572},{"year":2020,"count":9904},{"year":2024,"count":10404}]},
+    {"code":"0403402014","name":"Tagumpay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2452},{"year":2020,"count":3118},{"year":2024,"count":3078}]},
+    {"code":"0403402015","name":"Tranca","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3358},{"year":2020,"count":3388},{"year":2024,"count":3564}]},
+    {"code":"0403402016","name":"San Agustin","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1428},{"year":2020,"count":1432},{"year":2024,"count":1609}]},
+    {"code":"0403402017","name":"San Nicolas","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1395},{"year":2020,"count":1356},{"year":2024,"count":1352}]}
+  ]
+}

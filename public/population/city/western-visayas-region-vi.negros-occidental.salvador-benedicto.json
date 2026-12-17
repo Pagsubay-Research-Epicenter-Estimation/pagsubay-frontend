@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804532000",
+  "name": "Salvador Benedicto",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":28231}],
+  "parents": [{"code":"1804500000","name":"Negros Occidental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804532001","name":"Bago","level":"Bgy","urbanRural":"Rural","oldName":"Lalung","population":[{"year":2024,"count":3950}]},
+    {"code":"1804532002","name":"Bagong Silang","level":"Bgy","urbanRural":"Rural","oldName":"Marcelo","population":[{"year":2024,"count":3362}]},
+    {"code":"1804532003","name":"Bunga","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":6936}]},
+    {"code":"1804532004","name":"Igmaya-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4729}]},
+    {"code":"1804532005","name":"Kumaliskis","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3749}]},
+    {"code":"1804532006","name":"Pandanon","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2861}]},
+    {"code":"1804532007","name":"Pinowayan","level":"Bgy","urbanRural":"Rural","oldName":"Prosperidad","population":[{"year":2024,"count":2644}]}
+  ]
+}

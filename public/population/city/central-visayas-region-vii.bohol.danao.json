@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701218000",
+  "name": "Danao",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":17890},{"year":2020,"count":20245},{"year":2024,"count":20299}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701218001","name":"Cabatuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1428},{"year":2020,"count":1846},{"year":2024,"count":1795}]},
+    {"code":"0701218002","name":"Cantubod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1061},{"year":2020,"count":1112},{"year":2024,"count":1105}]},
+    {"code":"0701218003","name":"Carbon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":384},{"year":2020,"count":426},{"year":2024,"count":456}]},
+    {"code":"0701218004","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1566},{"year":2020,"count":1690},{"year":2024,"count":1738}]},
+    {"code":"0701218005","name":"Dagohoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":659},{"year":2020,"count":810},{"year":2024,"count":502}]},
+    {"code":"0701218006","name":"Hibale","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":843},{"year":2020,"count":874},{"year":2024,"count":1058}]},
+    {"code":"0701218007","name":"Magtangtang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1256},{"year":2020,"count":1284},{"year":2024,"count":1358}]},
+    {"code":"0701218008","name":"Nahud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":966},{"year":2020,"count":1196},{"year":2024,"count":904}]},
+    {"code":"0701218009","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3434},{"year":2020,"count":3622},{"year":2024,"count":3672}]},
+    {"code":"0701218010","name":"Remedios","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1288},{"year":2020,"count":1554},{"year":2024,"count":1567}]},
+    {"code":"0701218011","name":"San Carlos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1170},{"year":2020,"count":1318},{"year":2024,"count":1295}]},
+    {"code":"0701218012","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":559},{"year":2020,"count":528},{"year":2024,"count":619}]},
+    {"code":"0701218013","name":"Santa Fe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":567},{"year":2020,"count":644},{"year":2024,"count":721}]},
+    {"code":"0701218014","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":719},{"year":2020,"count":892},{"year":2024,"count":1055}]},
+    {"code":"0701218015","name":"Tabok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":946},{"year":2020,"count":1209},{"year":2024,"count":1214}]},
+    {"code":"0701218016","name":"Taming","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":932},{"year":2020,"count":1035},{"year":2024,"count":1083}]},
+    {"code":"0701218017","name":"Villa Anunciado","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":112},{"year":2020,"count":205},{"year":2024,"count":157}]}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1608504000",
+  "name": "Libjo",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "oldName": "Albor",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":17760},{"year":2020,"count":18051},{"year":2024,"count":18157}],
+  "parents": [{"code":"1608500000","name":"Dinagat Islands"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1608504001","name":"Albor","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1511},{"year":2020,"count":1661},{"year":2024,"count":1598}]},
+    {"code":"1608504002","name":"Arellano","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":604},{"year":2020,"count":635},{"year":2024,"count":603}]},
+    {"code":"1608504003","name":"Bayanihan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":916},{"year":2020,"count":911},{"year":2024,"count":1034}]},
+    {"code":"1608504004","name":"Doña Helen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":409},{"year":2020,"count":361},{"year":2024,"count":371}]},
+    {"code":"1608504005","name":"Garcia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1497},{"year":2020,"count":1656},{"year":2024,"count":1590}]},
+    {"code":"1608504006","name":"General Aguinaldo","level":"Bgy","urbanRural":"Rural","oldName":"Bolod-bolod","population":[{"year":2015,"count":1868},{"year":2020,"count":2128},{"year":2024,"count":2193}]},
+    {"code":"1608504007","name":"Kanihaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":145},{"year":2020,"count":180},{"year":2024,"count":220}]},
+    {"code":"1608504008","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":493},{"year":2020,"count":559},{"year":2024,"count":591}]},
+    {"code":"1608504009","name":"Osmeña","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":338},{"year":2020,"count":389},{"year":2024,"count":393}]},
+    {"code":"1608504010","name":"Plaridel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1895},{"year":2020,"count":1573},{"year":2024,"count":1562}]},
+    {"code":"1608504011","name":"Quezon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":589},{"year":2020,"count":540},{"year":2024,"count":582}]},
+    {"code":"1608504012","name":"San Antonio","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":2751},{"year":2020,"count":2789},{"year":2024,"count":2807}]},
+    {"code":"1608504013","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1639},{"year":2020,"count":1736},{"year":2024,"count":1690}]},
+    {"code":"1608504014","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":924},{"year":2020,"count":907},{"year":2024,"count":911}]},
+    {"code":"1608504015","name":"Llamera","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1134},{"year":2020,"count":1060},{"year":2024,"count":1045}]},
+    {"code":"1608504016","name":"Rosita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1047},{"year":2020,"count":966},{"year":2024,"count":967}]}
+  ]
+}

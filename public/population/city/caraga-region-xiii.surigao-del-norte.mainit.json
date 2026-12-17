@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606714000",
+  "name": "Mainit",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":26741},{"year":2020,"count":28019},{"year":2024,"count":29205}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606714001","name":"Binga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":387},{"year":2020,"count":395},{"year":2024,"count":396}]},
+    {"code":"1606714002","name":"Bobona-on","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":209},{"year":2020,"count":217},{"year":2024,"count":206}]},
+    {"code":"1606714003","name":"Cantugas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1673},{"year":2020,"count":1639},{"year":2024,"count":1784}]},
+    {"code":"1606714004","name":"Dayano","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":498},{"year":2020,"count":545},{"year":2024,"count":580}]},
+    {"code":"1606714005","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1183},{"year":2020,"count":1296},{"year":2024,"count":1312}]},
+    {"code":"1606714006","name":"Magpayang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1731},{"year":2020,"count":1764},{"year":2024,"count":1784}]},
+    {"code":"1606714007","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2074},{"year":2020,"count":2242},{"year":2024,"count":2242}]},
+    {"code":"1606714009","name":"Mansayao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":732},{"year":2020,"count":848},{"year":2024,"count":806}]},
+    {"code":"1606714010","name":"Marayag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":339},{"year":2020,"count":359},{"year":2024,"count":417}]},
+    {"code":"1606714011","name":"Matin-ao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4177},{"year":2020,"count":4482},{"year":2024,"count":4764}]},
+    {"code":"1606714012","name":"Paco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":591},{"year":2020,"count":610},{"year":2024,"count":701}]},
+    {"code":"1606714013","name":"Quezon","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3743},{"year":2020,"count":3791},{"year":2024,"count":3834}]},
+    {"code":"1606714014","name":"Roxas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1506},{"year":2020,"count":1601},{"year":2024,"count":1636}]},
+    {"code":"1606714015","name":"San Francisco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2051},{"year":2020,"count":2250},{"year":2024,"count":2440}]},
+    {"code":"1606714016","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1851},{"year":2020,"count":1810},{"year":2024,"count":1913}]},
+    {"code":"1606714017","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":840},{"year":2020,"count":866},{"year":2024,"count":948}]},
+    {"code":"1606714018","name":"Siana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":977},{"year":2020,"count":970},{"year":2024,"count":919}]},
+    {"code":"1606714019","name":"Silop","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":355},{"year":2020,"count":318},{"year":2024,"count":375}]},
+    {"code":"1606714020","name":"Tagbuyawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":363},{"year":2020,"count":412},{"year":2024,"count":446}]},
+    {"code":"1606714021","name":"Tapi-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":247},{"year":2020,"count":270},{"year":2024,"count":273}]},
+    {"code":"1606714022","name":"Tolingon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1214},{"year":2020,"count":1334},{"year":2024,"count":1429}]}
+  ]
+}

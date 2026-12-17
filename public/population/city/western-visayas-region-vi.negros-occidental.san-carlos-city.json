@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804524000",
+  "name": "City of San Carlos",
+  "level": "City",
+  "cityClass": "CC",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":133175}],
+  "parents": [{"code":"1804500000","name":"Negros Occidental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804524001","name":"Bagonbon","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5465}]},
+    {"code":"1804524002","name":"Buluangan","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":10800}]},
+    {"code":"1804524004","name":"Codcod","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":14844}]},
+    {"code":"1804524005","name":"Ermita","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2238}]},
+    {"code":"1804524006","name":"Guadalupe","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":10728}]},
+    {"code":"1804524008","name":"Nataban","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3783}]},
+    {"code":"1804524009","name":"Palampas","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":9387}]},
+    {"code":"1804524010","name":"Barangay I","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":10400}]},
+    {"code":"1804524011","name":"Barangay II","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":6336}]},
+    {"code":"1804524012","name":"Barangay III","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":3172}]},
+    {"code":"1804524013","name":"Barangay IV","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":640}]},
+    {"code":"1804524014","name":"Barangay V","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":6902}]},
+    {"code":"1804524015","name":"Barangay VI","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":5034}]},
+    {"code":"1804524016","name":"Prosperidad","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":6064}]},
+    {"code":"1804524017","name":"Punao","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":6372}]},
+    {"code":"1804524018","name":"Quezon","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":10624}]},
+    {"code":"1804524019","name":"Rizal","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":17867}]},
+    {"code":"1804524020","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2519}]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0802616000",
+  "name": "Mercedes",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":6070},{"year":2020,"count":6112},{"year":2024,"count":6114}],
+  "parents": [{"code":"0802600000","name":"Eastern Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0802616001","name":"Anuron","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":814},{"year":2020,"count":829},{"year":2024,"count":896}]},
+    {"code":"0802616002","name":"Banuyo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":420},{"year":2020,"count":448},{"year":2024,"count":456}]},
+    {"code":"0802616003","name":"Bobon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":282},{"year":2020,"count":299},{"year":2024,"count":236}]},
+    {"code":"0802616004","name":"Busay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":380},{"year":2020,"count":385},{"year":2024,"count":405}]},
+    {"code":"0802616005","name":"Buyayawon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":389},{"year":2020,"count":377},{"year":2024,"count":668}]},
+    {"code":"0802616006","name":"Cabunga-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":257},{"year":2020,"count":286},{"year":2024,"count":238}]},
+    {"code":"0802616007","name":"Cambante","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":285},{"year":2020,"count":276},{"year":2024,"count":270}]},
+    {"code":"0802616008","name":"Barangay 1 Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":283},{"year":2020,"count":307},{"year":2024,"count":275}]},
+    {"code":"0802616009","name":"Barangay 2 Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":248},{"year":2020,"count":251},{"year":2024,"count":244}]},
+    {"code":"0802616010","name":"Barangay 3 Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":198},{"year":2020,"count":186},{"year":2024,"count":166}]},
+    {"code":"0802616011","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":386},{"year":2020,"count":401},{"year":2024,"count":330}]},
+    {"code":"0802616012","name":"Sung-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":517},{"year":2020,"count":506},{"year":2024,"count":483}]},
+    {"code":"0802616013","name":"Palamrag","level":"Bgy","urbanRural":"Rural","oldName":"Cabiliri-an","population":[{"year":2015,"count":547},{"year":2020,"count":582},{"year":2024,"count":425}]},
+    {"code":"0802616014","name":"Barangay 4 Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":382},{"year":2020,"count":340},{"year":2024,"count":362}]},
+    {"code":"0802616015","name":"Port Kennedy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":242},{"year":2020,"count":199},{"year":2024,"count":207}]},
+    {"code":"0802616016","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":440},{"year":2020,"count":440},{"year":2024,"count":453}]}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405811000",
+  "name": "San Mateo",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":252527},{"year":2020,"count":273306},{"year":2024,"count":276449}],
+  "parents": [{"code":"0405800000","name":"Rizal"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405811001","name":"Ampid I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":28840},{"year":2020,"count":27346},{"year":2024,"count":26953}]},
+    {"code":"0405811002","name":"Dulong Bayan 1","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":6944},{"year":2020,"count":5229},{"year":2024,"count":4875}]},
+    {"code":"0405811003","name":"Dulong Bayan 2","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8777},{"year":2020,"count":13072},{"year":2024,"count":12657}]},
+    {"code":"0405811004","name":"Guinayang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9241},{"year":2020,"count":9871},{"year":2024,"count":10615}]},
+    {"code":"0405811005","name":"Guitnang Bayan I","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":30598},{"year":2020,"count":35121},{"year":2024,"count":35943}]},
+    {"code":"0405811006","name":"Guitnang Bayan II","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":17243},{"year":2020,"count":19661},{"year":2024,"count":19282}]},
+    {"code":"0405811007","name":"Malanday","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":15707},{"year":2020,"count":14526},{"year":2024,"count":15438}]},
+    {"code":"0405811008","name":"Maly","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":13865},{"year":2020,"count":14612},{"year":2024,"count":16744}]},
+    {"code":"0405811010","name":"Santa Ana","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10160},{"year":2020,"count":10862},{"year":2024,"count":10332}]},
+    {"code":"0405811011","name":"Ampid II","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6242},{"year":2020,"count":4657},{"year":2024,"count":4288}]},
+    {"code":"0405811012","name":"Banaba","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":24950},{"year":2020,"count":27910},{"year":2024,"count":27532}]},
+    {"code":"0405811013","name":"Gulod Malaya","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11406},{"year":2020,"count":12962},{"year":2024,"count":13127}]},
+    {"code":"0405811014","name":"Pintong Bocawe","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4156},{"year":2020,"count":5657},{"year":2024,"count":6094}]},
+    {"code":"0405811015","name":"Santo Niño","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11402},{"year":2020,"count":12769},{"year":2024,"count":13285}]},
+    {"code":"0405811016","name":"Silangan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":52996},{"year":2020,"count":59051},{"year":2024,"count":59284}]}
+  ]
+}

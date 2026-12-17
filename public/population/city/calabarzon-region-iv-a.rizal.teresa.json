@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405814000",
+  "name": "Teresa",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":57755},{"year":2020,"count":64072},{"year":2024,"count":67454}],
+  "parents": [{"code":"0405800000","name":"Rizal"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405814001","name":"Bagumbayan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11638},{"year":2020,"count":16283},{"year":2024,"count":14732}]},
+    {"code":"0405814003","name":"Dalig","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12365},{"year":2020,"count":15698},{"year":2024,"count":15146}]},
+    {"code":"0405814004","name":"Dulumbayan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8353},{"year":2020,"count":9295},{"year":2024,"count":10027}]},
+    {"code":"0405814005","name":"May-Iba","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8590},{"year":2020,"count":6170},{"year":2024,"count":7134}]},
+    {"code":"0405814006","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2519},{"year":2020,"count":1557},{"year":2024,"count":1100}]},
+    {"code":"0405814007","name":"Prinza","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5247},{"year":2020,"count":7500},{"year":2024,"count":7790}]},
+    {"code":"0405814008","name":"San Gabriel","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3950},{"year":2020,"count":2639},{"year":2024,"count":6101}]},
+    {"code":"0405814009","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3383},{"year":2020,"count":3474},{"year":2024,"count":4097}]},
+    {"code":"0405814010","name":"Calumpang Santo Cristo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1710},{"year":2020,"count":1456},{"year":2024,"count":1327}]}
+  ]
+}

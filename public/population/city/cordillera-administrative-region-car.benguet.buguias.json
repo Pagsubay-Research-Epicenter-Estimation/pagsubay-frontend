@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1401105000",
+  "name": "Buguias",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":43627},{"year":2020,"count":44877},{"year":2024,"count":45703}],
+  "parents": [{"code":"1401100000","name":"Benguet"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1401105001","name":"Abatan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3375},{"year":2020,"count":3548},{"year":2024,"count":3630}]},
+    {"code":"1401105002","name":"Amgaleyguey","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3480},{"year":2020,"count":3139},{"year":2024,"count":2840}]},
+    {"code":"1401105003","name":"Amlimay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2206},{"year":2020,"count":2347},{"year":2024,"count":2166}]},
+    {"code":"1401105004","name":"Baculongan Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2778},{"year":2020,"count":2974},{"year":2024,"count":2983}]},
+    {"code":"1401105006","name":"Bangao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4730},{"year":2020,"count":5319},{"year":2024,"count":5547}]},
+    {"code":"1401105007","name":"Buyacaoan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3326},{"year":2020,"count":3884},{"year":2024,"count":3964}]},
+    {"code":"1401105008","name":"Calamagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":816},{"year":2020,"count":931},{"year":2024,"count":1085}]},
+    {"code":"1401105009","name":"Catlubong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3125},{"year":2020,"count":3369},{"year":2024,"count":3376}]},
+    {"code":"1401105010","name":"Loo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5262},{"year":2020,"count":4881},{"year":2024,"count":5792}]},
+    {"code":"1401105012","name":"Natubleng","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2670},{"year":2020,"count":2746},{"year":2024,"count":2751}]},
+    {"code":"1401105013","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Central","population":[{"year":2015,"count":3507},{"year":2020,"count":3108},{"year":2024,"count":2764}]},
+    {"code":"1401105014","name":"Baculongan Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3556},{"year":2020,"count":3698},{"year":2024,"count":4101}]},
+    {"code":"1401105015","name":"Lengaoan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2049},{"year":2020,"count":2092},{"year":2024,"count":1858}]},
+    {"code":"1401105016","name":"Sebang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2747},{"year":2020,"count":2841},{"year":2024,"count":2846}]}
+  ]
+}

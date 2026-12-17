@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702212000",
+  "name": "Boljoon",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":16344},{"year":2020,"count":17525},{"year":2024,"count":17153}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702212001","name":"Baclayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":468},{"year":2020,"count":503},{"year":2024,"count":505}]},
+    {"code":"0702212002","name":"El Pardo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3264},{"year":2020,"count":3483},{"year":2024,"count":3721}]},
+    {"code":"0702212003","name":"Granada","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1253},{"year":2020,"count":1484},{"year":2024,"count":1674}]},
+    {"code":"0702212004","name":"Lower Becerril","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1297},{"year":2020,"count":1563},{"year":2024,"count":1251}]},
+    {"code":"0702212005","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4082},{"year":2020,"count":4169},{"year":2024,"count":3746}]},
+    {"code":"0702212006","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1114},{"year":2020,"count":1039},{"year":2024,"count":988}]},
+    {"code":"0702212007","name":"Upper Becerril","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1356},{"year":2020,"count":1435},{"year":2024,"count":1355}]},
+    {"code":"0702212008","name":"Arbor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1076},{"year":2020,"count":1235},{"year":2024,"count":1203}]},
+    {"code":"0702212009","name":"Lunop","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":916},{"year":2020,"count":984},{"year":2024,"count":1175}]},
+    {"code":"0702212010","name":"Nangka","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":679},{"year":2020,"count":689},{"year":2024,"count":650}]},
+    {"code":"0702212011","name":"South Granada","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":839},{"year":2020,"count":941},{"year":2024,"count":885}]}
+  ]
+}

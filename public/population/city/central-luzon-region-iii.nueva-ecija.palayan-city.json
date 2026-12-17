@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0304919000",
+  "name": "City of Palayan",
+  "level": "City",
+  "cityClass": "CC",
+  "incomeClass": "4th",
+  "status": "Capital",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":41041},{"year":2020,"count":45383},{"year":2024,"count":47883}],
+  "parents": [{"code":"0304900000","name":"Nueva Ecija"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0304919001","name":"Aulo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1190},{"year":2020,"count":1289},{"year":2024,"count":1404}]},
+    {"code":"0304919003","name":"Bo. Militar","level":"Bgy","urbanRural":"Urban","oldName":"Fort Magsaysay","population":[{"year":2015,"count":5859},{"year":2020,"count":6876},{"year":2024,"count":7322}]},
+    {"code":"0304919004","name":"Ganaderia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1323},{"year":2020,"count":1354},{"year":2024,"count":1437}]},
+    {"code":"0304919005","name":"Maligaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1406},{"year":2020,"count":1050},{"year":2024,"count":1385}]},
+    {"code":"0304919006","name":"Manacnac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1929},{"year":2020,"count":2189},{"year":2024,"count":2206}]},
+    {"code":"0304919007","name":"Mapait","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":681},{"year":2020,"count":711},{"year":2024,"count":773}]},
+    {"code":"0304919008","name":"Marcos Village","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2393},{"year":2020,"count":2742},{"year":2024,"count":2974}]},
+    {"code":"0304919010","name":"Malate","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1893},{"year":2020,"count":2131},{"year":2024,"count":2112}]},
+    {"code":"0304919011","name":"Sapang Buho","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3892},{"year":2020,"count":4496},{"year":2024,"count":4480}]},
+    {"code":"0304919012","name":"Singalat","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2093},{"year":2020,"count":2568},{"year":2024,"count":3172}]},
+    {"code":"0304919013","name":"Atate","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3210},{"year":2020,"count":3942},{"year":2024,"count":4872}]},
+    {"code":"0304919014","name":"Caballero","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2981},{"year":2020,"count":3614},{"year":2024,"count":3696}]},
+    {"code":"0304919015","name":"Caimito","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2359},{"year":2020,"count":2553},{"year":2024,"count":2415}]},
+    {"code":"0304919016","name":"Doña Josefa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2229},{"year":2020,"count":2024},{"year":2024,"count":1882}]},
+    {"code":"0304919017","name":"Imelda Valley","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2356},{"year":2020,"count":2596},{"year":2024,"count":2345}]},
+    {"code":"0304919018","name":"Langka","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1302},{"year":2020,"count":1349},{"year":2024,"count":837}]},
+    {"code":"0304919020","name":"Santolan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1985},{"year":2020,"count":1996},{"year":2024,"count":2006}]},
+    {"code":"0304919021","name":"Popolon Pagas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":997},{"year":2020,"count":1206},{"year":2024,"count":1279}]},
+    {"code":"0304919022","name":"Bagong Buhay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":963},{"year":2020,"count":697},{"year":2024,"count":1286}]}
+  ]
+}

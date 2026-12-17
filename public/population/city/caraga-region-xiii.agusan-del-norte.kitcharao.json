@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600206000",
+  "name": "Kitcharao",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":18659},{"year":2020,"count":21278},{"year":2024,"count":22671}],
+  "parents": [{"code":"1600200000","name":"Agusan del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1600206001","name":"Bangayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1254},{"year":2020,"count":1694},{"year":2024,"count":1835}]},
+    {"code":"1600206002","name":"Canaway","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1259},{"year":2020,"count":1411},{"year":2024,"count":1482}]},
+    {"code":"1600206003","name":"Hinimbangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":299},{"year":2020,"count":359},{"year":2024,"count":384}]},
+    {"code":"1600206004","name":"Jaliobong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1551},{"year":2020,"count":2047},{"year":2024,"count":2183}]},
+    {"code":"1600206005","name":"Mahayahay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2632},{"year":2020,"count":3035},{"year":2024,"count":3389}]},
+    {"code":"1600206006","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2198},{"year":2020,"count":2372},{"year":2024,"count":2536}]},
+    {"code":"1600206007","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1227},{"year":2020,"count":1167},{"year":2024,"count":1211}]},
+    {"code":"1600206008","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1947},{"year":2020,"count":2140},{"year":2024,"count":2254}]},
+    {"code":"1600206009","name":"Sangay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1038},{"year":2020,"count":1252},{"year":2024,"count":1398}]},
+    {"code":"1600206010","name":"Crossing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3274},{"year":2020,"count":3362},{"year":2024,"count":3441}]},
+    {"code":"1600206011","name":"Songkoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1980},{"year":2020,"count":2439},{"year":2024,"count":2558}]}
+  ]
+}

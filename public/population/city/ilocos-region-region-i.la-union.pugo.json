@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0103312000",
+  "name": "Pugo",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":19690},{"year":2020,"count":19337},{"year":2024,"count":19107}],
+  "parents": [{"code":"0103300000","name":"La Union"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0103312001","name":"Ambalite","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1037},{"year":2020,"count":1026},{"year":2024,"count":1033}]},
+    {"code":"0103312002","name":"Ambangonan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1192},{"year":2020,"count":1161},{"year":2024,"count":965}]},
+    {"code":"0103312003","name":"Cares","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2671},{"year":2020,"count":2708},{"year":2024,"count":2482}]},
+    {"code":"0103312004","name":"Cuenca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1931},{"year":2020,"count":1801},{"year":2024,"count":1807}]},
+    {"code":"0103312005","name":"Duplas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":604},{"year":2020,"count":696},{"year":2024,"count":678}]},
+    {"code":"0103312007","name":"Maoasoas Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1413},{"year":2020,"count":1289},{"year":2024,"count":1478}]},
+    {"code":"0103312008","name":"Maoasoas Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1005},{"year":2020,"count":1002},{"year":2024,"count":1181}]},
+    {"code":"0103312009","name":"Palina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1763},{"year":2020,"count":2167},{"year":2024,"count":2092}]},
+    {"code":"0103312010","name":"Poblacion East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":895},{"year":2020,"count":930},{"year":2024,"count":916}]},
+    {"code":"0103312011","name":"San Luis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2452},{"year":2020,"count":2044},{"year":2024,"count":2057}]},
+    {"code":"0103312012","name":"Saytan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1671},{"year":2020,"count":1422},{"year":2024,"count":1416}]},
+    {"code":"0103312013","name":"Tavora East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":752},{"year":2020,"count":767},{"year":2024,"count":751}]},
+    {"code":"0103312014","name":"Tavora Proper","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1256},{"year":2020,"count":1278},{"year":2024,"count":1238}]},
+    {"code":"0103312015","name":"Poblacion West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1048},{"year":2020,"count":1046},{"year":2024,"count":1013}]}
+  ]
+}

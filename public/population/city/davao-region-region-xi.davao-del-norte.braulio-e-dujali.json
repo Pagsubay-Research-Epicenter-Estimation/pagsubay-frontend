@@ -1,0 +1,17 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102323000",
+  "name": "Braulio E. Dujali",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":30104},{"year":2020,"count":35729},{"year":2024,"count":36092}],
+  "parents": [{"code":"1102300000","name":"Davao del Norte"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102323001","name":"Cabayangan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4893},{"year":2020,"count":5655},{"year":2024,"count":5925}]},
+    {"code":"1102323002","name":"Dujali","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7438},{"year":2020,"count":9131},{"year":2024,"count":9177}]},
+    {"code":"1102323003","name":"Magupising","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2194},{"year":2020,"count":2293},{"year":2024,"count":2294}]},
+    {"code":"1102323004","name":"New Casay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1842},{"year":2020,"count":1908},{"year":2024,"count":1836}]},
+    {"code":"1102323005","name":"Tanglaw","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":13737},{"year":2020,"count":16742},{"year":2024,"count":16860}]}
+  ]
+}

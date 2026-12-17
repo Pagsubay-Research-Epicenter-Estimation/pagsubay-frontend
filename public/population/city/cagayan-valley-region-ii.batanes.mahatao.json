@@ -1,0 +1,16 @@
+{
+  "edition": "Q3_2026",
+  "code": "0200904000",
+  "name": "Mahatao",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":1555},{"year":2020,"count":1703},{"year":2024,"count":1745}],
+  "parents": [{"code":"0200900000","name":"Batanes"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0200904001","name":"Hañib","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":365},{"year":2020,"count":404},{"year":2024,"count":387}]},
+    {"code":"0200904002","name":"Kaumbakan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":425},{"year":2020,"count":446},{"year":2024,"count":486}]},
+    {"code":"0200904003","name":"Panatayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":449},{"year":2020,"count":480},{"year":2024,"count":462}]},
+    {"code":"0200904004","name":"Uvoy","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":316},{"year":2020,"count":373},{"year":2024,"count":410}]}
+  ]
+}

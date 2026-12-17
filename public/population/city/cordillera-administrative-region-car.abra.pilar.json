@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400119000",
+  "name": "Pilar",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":10223},{"year":2020,"count":10146},{"year":2024,"count":10498}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400119002","name":"Bolbolo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":835},{"year":2020,"count":919},{"year":2024,"count":958}]},
+    {"code":"1400119003","name":"Brookside","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":367},{"year":2020,"count":422},{"year":2024,"count":418}]},
+    {"code":"1400119004","name":"Ocup","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":510},{"year":2020,"count":551},{"year":2024,"count":462}]},
+    {"code":"1400119005","name":"Dalit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":801},{"year":2020,"count":727},{"year":2024,"count":827}]},
+    {"code":"1400119006","name":"Dintan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":415},{"year":2020,"count":362},{"year":2024,"count":345}]},
+    {"code":"1400119007","name":"Gapang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":755},{"year":2020,"count":642},{"year":2024,"count":684}]},
+    {"code":"1400119008","name":"Kinabiti","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":831},{"year":2020,"count":830},{"year":2024,"count":819}]},
+    {"code":"1400119009","name":"Maliplipit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":308},{"year":2020,"count":304},{"year":2024,"count":364}]},
+    {"code":"1400119010","name":"Nagcanasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":267},{"year":2020,"count":263},{"year":2024,"count":295}]},
+    {"code":"1400119011","name":"Nanangduan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":320},{"year":2020,"count":323},{"year":2024,"count":342}]},
+    {"code":"1400119012","name":"Narnara","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":321},{"year":2020,"count":302},{"year":2024,"count":318}]},
+    {"code":"1400119014","name":"Pang-ot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":581},{"year":2020,"count":591},{"year":2024,"count":606}]},
+    {"code":"1400119015","name":"Patad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":288},{"year":2020,"count":283},{"year":2024,"count":330}]},
+    {"code":"1400119016","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1784},{"year":2020,"count":1668},{"year":2024,"count":1763}]},
+    {"code":"1400119017","name":"San Juan East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":302},{"year":2020,"count":296},{"year":2024,"count":298}]},
+    {"code":"1400119018","name":"San Juan West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":591},{"year":2020,"count":658},{"year":2024,"count":643}]},
+    {"code":"1400119019","name":"South Balioag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":429},{"year":2020,"count":510},{"year":2024,"count":533}]},
+    {"code":"1400119020","name":"Tikitik","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":313},{"year":2020,"count":294},{"year":2024,"count":300}]},
+    {"code":"1400119021","name":"Villavieja","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":205},{"year":2020,"count":201},{"year":2024,"count":193}]}
+  ]
+}

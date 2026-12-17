@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0501726000",
+  "name": "Pamplona",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":36390},{"year":2020,"count":39333},{"year":2024,"count":38556}],
+  "parents": [{"code":"0501700000","name":"Camarines Sur"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0501726001","name":"Batang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2143},{"year":2020,"count":2330},{"year":2024,"count":2284}]},
+    {"code":"0501726002","name":"Burabod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1918},{"year":2020,"count":1948},{"year":2024,"count":2037}]},
+    {"code":"0501726003","name":"Cagbibi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":446},{"year":2020,"count":523},{"year":2024,"count":520}]},
+    {"code":"0501726004","name":"Cagbunga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":670},{"year":2020,"count":927},{"year":2024,"count":752}]},
+    {"code":"0501726005","name":"Calawat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":604},{"year":2020,"count":750},{"year":2024,"count":743}]},
+    {"code":"0501726006","name":"Del Rosario","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2428},{"year":2020,"count":2674},{"year":2024,"count":2688}]},
+    {"code":"0501726007","name":"Patong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1372},{"year":2020,"count":1475},{"year":2024,"count":1493}]},
+    {"code":"0501726009","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5209},{"year":2020,"count":6242},{"year":2024,"count":5503}]},
+    {"code":"0501726010","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1047},{"year":2020,"count":1001},{"year":2024,"count":1689}]},
+    {"code":"0501726011","name":"San Gabriel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3702},{"year":2020,"count":3928},{"year":2024,"count":3018}]},
+    {"code":"0501726012","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2317},{"year":2020,"count":2525},{"year":2024,"count":2968}]},
+    {"code":"0501726013","name":"San Rafael","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":328},{"year":2020,"count":388},{"year":2024,"count":376}]},
+    {"code":"0501726014","name":"San Ramon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2154},{"year":2020,"count":1882},{"year":2024,"count":1953}]},
+    {"code":"0501726015","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3901},{"year":2020,"count":4260},{"year":2024,"count":3955}]},
+    {"code":"0501726016","name":"Veneracion","level":"Bgy","urbanRural":"Rural","oldName":"Taguilid","population":[{"year":2015,"count":2289},{"year":2020,"count":1854},{"year":2024,"count":1842}]},
+    {"code":"0501726017","name":"Tambo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3928},{"year":2020,"count":4231},{"year":2024,"count":4233}]},
+    {"code":"0501726018","name":"Tampadong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1934},{"year":2020,"count":2395},{"year":2024,"count":2502}]}
+  ]
+}

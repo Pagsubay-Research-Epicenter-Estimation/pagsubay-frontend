@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600304000",
+  "name": "La Paz",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":28217},{"year":2020,"count":30969},{"year":2024,"count":29096}],
+  "parents": [{"code":"1600300000","name":"Agusan del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1600304001","name":"Bataan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1893},{"year":2020,"count":2051},{"year":2024,"count":1877}]},
+    {"code":"1600304002","name":"Comota","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1641},{"year":2020,"count":2001},{"year":2024,"count":1842}]},
+    {"code":"1600304003","name":"Halapitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":508},{"year":2020,"count":663},{"year":2024,"count":716}]},
+    {"code":"1600304004","name":"Langasian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1233},{"year":2020,"count":1364},{"year":2024,"count":1393}]},
+    {"code":"1600304005","name":"Osmeña, Sr.","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1827},{"year":2020,"count":1781},{"year":2024,"count":2096}]},
+    {"code":"1600304006","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5563},{"year":2020,"count":5753},{"year":2024,"count":5381}]},
+    {"code":"1600304007","name":"Sagunto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1677},{"year":2020,"count":1990},{"year":2024,"count":1704}]},
+    {"code":"1600304008","name":"Villa Paz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1717},{"year":2020,"count":2194},{"year":2024,"count":2077}]},
+    {"code":"1600304009","name":"Angeles","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":823},{"year":2020,"count":1019},{"year":2024,"count":748}]},
+    {"code":"1600304010","name":"Kasapa II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1398},{"year":2020,"count":1304},{"year":2024,"count":1615}]},
+    {"code":"1600304011","name":"Lydia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1465},{"year":2020,"count":1879},{"year":2024,"count":1974}]},
+    {"code":"1600304012","name":"Panagangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3549},{"year":2020,"count":3346},{"year":2024,"count":3136}]},
+    {"code":"1600304013","name":"Sabang Adgawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1505},{"year":2020,"count":1858},{"year":2024,"count":1847}]},
+    {"code":"1600304014","name":"San Patricio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1476},{"year":2020,"count":1171},{"year":2024,"count":1091}]},
+    {"code":"1600304015","name":"Valentina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1942},{"year":2020,"count":2595},{"year":2024,"count":1599}]}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0804818000",
+  "name": "San Isidro",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":26650},{"year":2020,"count":27867},{"year":2024,"count":26068}],
+  "parents": [{"code":"0804800000","name":"Northern Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0804818001","name":"Alegria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3479},{"year":2020,"count":3383},{"year":2024,"count":3412}]},
+    {"code":"0804818003","name":"Balite","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3417},{"year":2020,"count":3533},{"year":2024,"count":3316}]},
+    {"code":"0804818004","name":"Buenavista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1046},{"year":2020,"count":1193},{"year":2024,"count":1163}]},
+    {"code":"0804818005","name":"Caglanipao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1210},{"year":2020,"count":1158},{"year":2024,"count":995}]},
+    {"code":"0804818007","name":"Happy Valley","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1615},{"year":2020,"count":2297},{"year":2024,"count":1498}]},
+    {"code":"0804818008","name":"Mabuhay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":929},{"year":2020,"count":1051},{"year":2024,"count":938}]},
+    {"code":"0804818009","name":"Palanit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3218},{"year":2020,"count":3410},{"year":2024,"count":3225}]},
+    {"code":"0804818010","name":"Poblacion Norte","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2230},{"year":2020,"count":2220},{"year":2024,"count":2372}]},
+    {"code":"0804818011","name":"Poblacion Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1123},{"year":2020,"count":1137},{"year":2024,"count":1211}]},
+    {"code":"0804818012","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1178},{"year":2020,"count":1284},{"year":2024,"count":1218}]},
+    {"code":"0804818013","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2426},{"year":2020,"count":2365},{"year":2024,"count":1977}]},
+    {"code":"0804818014","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1766},{"year":2020,"count":1817},{"year":2024,"count":1690}]},
+    {"code":"0804818015","name":"Seven Hills","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":806},{"year":2020,"count":817},{"year":2024,"count":802}]},
+    {"code":"0804818016","name":"Veriato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2207},{"year":2020,"count":2202},{"year":2024,"count":2251}]}
+  ]
+}

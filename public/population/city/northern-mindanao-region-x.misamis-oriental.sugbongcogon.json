@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004323000",
+  "name": "Sugbongcogon",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":9226},{"year":2020,"count":9764},{"year":2024,"count":11156}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004323001","name":"Alicomohan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":793},{"year":2020,"count":841},{"year":2024,"count":975}]},
+    {"code":"1004323002","name":"Ampianga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":577},{"year":2020,"count":643},{"year":2024,"count":723}]},
+    {"code":"1004323003","name":"Kaulayanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":480},{"year":2020,"count":447},{"year":2024,"count":674}]},
+    {"code":"1004323004","name":"Kidampas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":463},{"year":2020,"count":640},{"year":2024,"count":617}]},
+    {"code":"1004323005","name":"Kiraging","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":669},{"year":2020,"count":674},{"year":2024,"count":713}]},
+    {"code":"1004323006","name":"Mangga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1599},{"year":2020,"count":1503},{"year":2024,"count":2047}]},
+    {"code":"1004323007","name":"Mimbuahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":473},{"year":2020,"count":434},{"year":2024,"count":558}]},
+    {"code":"1004323008","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3347},{"year":2020,"count":3628},{"year":2024,"count":3963}]},
+    {"code":"1004323009","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","oldName":"Mabini","population":[{"year":2015,"count":335},{"year":2020,"count":343},{"year":2024,"count":227}]},
+    {"code":"1004323010","name":"Silad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":490},{"year":2020,"count":611},{"year":2024,"count":659}]}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701205000",
+  "name": "Baclayon",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":20591},{"year":2020,"count":22461},{"year":2024,"count":22754}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701205001","name":"Cambanac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":407},{"year":2020,"count":436},{"year":2024,"count":594}]},
+    {"code":"0701205002","name":"Dasitam","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":752},{"year":2020,"count":838},{"year":2024,"count":852}]},
+    {"code":"0701205003","name":"Buenaventura","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":395},{"year":2020,"count":420},{"year":2024,"count":422}]},
+    {"code":"0701205004","name":"Guiwanon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1474},{"year":2020,"count":2090},{"year":2024,"count":1998}]},
+    {"code":"0701205005","name":"Landican","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":869},{"year":2020,"count":997},{"year":2024,"count":1054}]},
+    {"code":"0701205006","name":"Laya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1068},{"year":2020,"count":1099},{"year":2024,"count":1094}]},
+    {"code":"0701205007","name":"Libertad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1315},{"year":2020,"count":1528},{"year":2024,"count":1860}]},
+    {"code":"0701205008","name":"Montana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1719},{"year":2020,"count":1871},{"year":2024,"count":1991}]},
+    {"code":"0701205009","name":"Pamilacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1418},{"year":2020,"count":1524},{"year":2024,"count":1426}]},
+    {"code":"0701205010","name":"Payahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":920},{"year":2020,"count":1100},{"year":2024,"count":1074}]},
+    {"code":"0701205011","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2009},{"year":2020,"count":1874},{"year":2024,"count":1778}]},
+    {"code":"0701205012","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":919},{"year":2020,"count":941},{"year":2024,"count":951}]},
+    {"code":"0701205013","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1478},{"year":2020,"count":1737},{"year":2024,"count":1742}]},
+    {"code":"0701205014","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1249},{"year":2020,"count":1399},{"year":2024,"count":1297}]},
+    {"code":"0701205015","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1913},{"year":2020,"count":1604},{"year":2024,"count":1680}]},
+    {"code":"0701205016","name":"Taguihon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1877},{"year":2020,"count":2091},{"year":2024,"count":2051}]},
+    {"code":"0701205017","name":"Tanday","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":809},{"year":2020,"count":912},{"year":2024,"count":890}]}
+  ]
+}

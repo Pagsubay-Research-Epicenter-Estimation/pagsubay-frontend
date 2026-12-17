@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705211000",
+  "name": "Puerto Galera",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":36606},{"year":2020,"count":41961},{"year":2024,"count":42301}],
+  "parents": [{"code":"1705200000","name":"Oriental Mindoro"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705211001","name":"Aninuan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3413},{"year":2020,"count":3199},{"year":2024,"count":3299}]},
+    {"code":"1705211002","name":"Balatero","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3778},{"year":2020,"count":5153},{"year":2024,"count":5270}]},
+    {"code":"1705211003","name":"Dulangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3335},{"year":2020,"count":3930},{"year":2024,"count":3550}]},
+    {"code":"1705211004","name":"Palangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1481},{"year":2020,"count":1606},{"year":2024,"count":1637}]},
+    {"code":"1705211005","name":"Sabang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3744},{"year":2020,"count":5025},{"year":2024,"count":4781}]},
+    {"code":"1705211006","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":812},{"year":2020,"count":821},{"year":2024,"count":675}]},
+    {"code":"1705211007","name":"San Isidro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3941},{"year":2020,"count":5236},{"year":2024,"count":5224}]},
+    {"code":"1705211008","name":"Santo Niño","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2110},{"year":2020,"count":2711},{"year":2024,"count":2838}]},
+    {"code":"1705211009","name":"Sinandigan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2337},{"year":2020,"count":1685},{"year":2024,"count":2173}]},
+    {"code":"1705211010","name":"Tabinay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3764},{"year":2020,"count":4385},{"year":2024,"count":4069}]},
+    {"code":"1705211011","name":"Villaflor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1908},{"year":2020,"count":2090},{"year":2024,"count":2661}]},
+    {"code":"1705211012","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5139},{"year":2020,"count":5329},{"year":2024,"count":5112}]},
+    {"code":"1705211013","name":"Baclayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":844},{"year":2020,"count":791},{"year":2024,"count":1012}]}
+  ]
+}

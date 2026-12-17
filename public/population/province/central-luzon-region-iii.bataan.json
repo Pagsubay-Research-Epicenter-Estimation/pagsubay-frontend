@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "0300800000",
+  "name": "Bataan",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":760650},{"year":2020,"count":853373},{"year":2024,"count":891440}],
+  "parents": [{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0300801000","name":"Abucay","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":39880},{"year":2020,"count":42984},{"year":2024,"count":44846}]},
+    {"code":"0300802000","name":"Bagac","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":26936},{"year":2020,"count":31365},{"year":2024,"count":32799}]},
+    {"code":"0300803000","name":"City of Balanga","level":"City","cityClass":"CC","incomeClass":"2nd","status":"Capital","population":[{"year":2015,"count":96061},{"year":2020,"count":104173},{"year":2024,"count":109931}]},
+    {"code":"0300804000","name":"Dinalupihan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":106371},{"year":2020,"count":118209},{"year":2024,"count":124188}]},
+    {"code":"0300805000","name":"Hermosa","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":65862},{"year":2020,"count":77443},{"year":2024,"count":80557}]},
+    {"code":"0300806000","name":"Limay","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":68071},{"year":2020,"count":78272},{"year":2024,"count":81960}]},
+    {"code":"0300807000","name":"Mariveles","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":127536},{"year":2020,"count":149879},{"year":2024,"count":156200}]},
+    {"code":"0300808000","name":"Morong","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":29901},{"year":2020,"count":35394},{"year":2024,"count":37024}]},
+    {"code":"0300809000","name":"Orani","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":66909},{"year":2020,"count":70342},{"year":2024,"count":72941}]},
+    {"code":"0300810000","name":"Orion","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":56002},{"year":2020,"count":60771},{"year":2024,"count":63044}]},
+    {"code":"0300811000","name":"Pilar","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":41823},{"year":2020,"count":46239},{"year":2024,"count":47107}]},
+    {"code":"0300812000","name":"Samal","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":35298},{"year":2020,"count":38302},{"year":2024,"count":40843}]}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804529000",
+  "name": "Toboso",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":44973}],
+  "parents": [{"code":"1804500000","name":"Negros Occidental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804529001","name":"Bandila","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3476}]},
+    {"code":"1804529002","name":"Bug-ang","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":7335}]},
+    {"code":"1804529003","name":"General Luna","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5141}]},
+    {"code":"1804529004","name":"Magticol","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2593}]},
+    {"code":"1804529005","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":8389}]},
+    {"code":"1804529006","name":"Salamanca","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":6035}]},
+    {"code":"1804529007","name":"San Isidro","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5111}]},
+    {"code":"1804529008","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2931}]},
+    {"code":"1804529009","name":"Tabun-ac","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3962}]}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102911000",
+  "name": "Lidlidda",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":4647},{"year":2020,"count":4705},{"year":2024,"count":4846}],
+  "parents": [{"code":"0102900000","name":"Ilocos Sur"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102911001","name":"Banucal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":705},{"year":2020,"count":676},{"year":2024,"count":705}]},
+    {"code":"0102911002","name":"Bequi-Walin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":550},{"year":2020,"count":555},{"year":2024,"count":591}]},
+    {"code":"0102911003","name":"Bugui","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":273},{"year":2020,"count":239},{"year":2024,"count":235}]},
+    {"code":"0102911004","name":"Calungbuyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":224},{"year":2020,"count":235},{"year":2024,"count":253}]},
+    {"code":"0102911005","name":"Carcarabasa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":401},{"year":2020,"count":432},{"year":2024,"count":413}]},
+    {"code":"0102911006","name":"Labut","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":281},{"year":2020,"count":303},{"year":2024,"count":303}]},
+    {"code":"0102911007","name":"Poblacion Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":974},{"year":2020,"count":963},{"year":2024,"count":1004}]},
+    {"code":"0102911008","name":"Poblacion Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":308},{"year":2020,"count":366},{"year":2024,"count":385}]},
+    {"code":"0102911009","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":420},{"year":2020,"count":452},{"year":2024,"count":458}]},
+    {"code":"0102911010","name":"Suysuyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":338},{"year":2020,"count":328},{"year":2024,"count":335}]},
+    {"code":"0102911011","name":"Tay-ac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":173},{"year":2020,"count":156},{"year":2024,"count":164}]}
+  ]
+}

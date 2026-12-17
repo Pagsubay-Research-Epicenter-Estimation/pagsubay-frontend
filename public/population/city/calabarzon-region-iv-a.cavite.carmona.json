@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0402104000",
+  "name": "City of Carmona",
+  "level": "City",
+  "cityClass": "CC",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":97557},{"year":2020,"count":106256},{"year":2024,"count":112140}],
+  "parents": [{"code":"0402100000","name":"Cavite"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0402104001","name":"Bancal","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":14797},{"year":2020,"count":16221},{"year":2024,"count":19544}]},
+    {"code":"0402104006","name":"Cabilang Baybay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8082},{"year":2020,"count":7736},{"year":2024,"count":7187}]},
+    {"code":"0402104008","name":"Lantic","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":19462},{"year":2020,"count":24721},{"year":2024,"count":24929}]},
+    {"code":"0402104009","name":"Mabuhay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10095},{"year":2020,"count":12714},{"year":2024,"count":16972}]},
+    {"code":"0402104010","name":"Maduya","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10857},{"year":2020,"count":10595},{"year":2024,"count":11563}]},
+    {"code":"0402104011","name":"Milagrosa","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":23521},{"year":2020,"count":23846},{"year":2024,"count":22341}]},
+    {"code":"0402104012","name":"Barangay 1","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3377},{"year":2020,"count":3138},{"year":2024,"count":2344}]},
+    {"code":"0402104013","name":"Barangay 2","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":718},{"year":2020,"count":670},{"year":2024,"count":775}]},
+    {"code":"0402104014","name":"Barangay 3","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":864},{"year":2020,"count":870},{"year":2024,"count":897}]},
+    {"code":"0402104015","name":"Barangay 4","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":661},{"year":2020,"count":650},{"year":2024,"count":612}]},
+    {"code":"0402104016","name":"Barangay 5","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":598},{"year":2020,"count":532},{"year":2024,"count":538}]},
+    {"code":"0402104017","name":"Barangay 6","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":798},{"year":2020,"count":729},{"year":2024,"count":738}]},
+    {"code":"0402104018","name":"Barangay 7","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":739},{"year":2020,"count":709},{"year":2024,"count":758}]},
+    {"code":"0402104019","name":"Barangay 8","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":2988},{"year":2020,"count":3125},{"year":2024,"count":2942}]}
+  ]
+}

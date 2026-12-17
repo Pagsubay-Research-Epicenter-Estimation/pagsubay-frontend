@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705313000",
+  "name": "Linapacan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":15668},{"year":2020,"count":16424},{"year":2024,"count":16782}],
+  "parents": [{"code":"1705300000","name":"Palawan"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705313001","name":"Barangonan","level":"Bgy","urbanRural":"Rural","oldName":"Iloc","population":[{"year":2015,"count":968},{"year":2020,"count":1028},{"year":2024,"count":1034}]},
+    {"code":"1705313002","name":"Cabunlawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":743},{"year":2020,"count":712},{"year":2024,"count":738}]},
+    {"code":"1705313003","name":"Calibangbangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1206},{"year":2020,"count":1276},{"year":2024,"count":1328}]},
+    {"code":"1705313004","name":"Decabaitot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":573},{"year":2020,"count":741},{"year":2024,"count":730}]},
+    {"code":"1705313006","name":"Maroyogroyog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1853},{"year":2020,"count":1830},{"year":2024,"count":1836}]},
+    {"code":"1705313007","name":"Nangalao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2496},{"year":2020,"count":2507},{"year":2024,"count":2517}]},
+    {"code":"1705313008","name":"New Culaylayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1287},{"year":2020,"count":1433},{"year":2024,"count":1503}]},
+    {"code":"1705313009","name":"Pical","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1451},{"year":2020,"count":1500},{"year":2024,"count":1516}]},
+    {"code":"1705313010","name":"San Miguel","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":4103},{"year":2020,"count":4327},{"year":2024,"count":4488}]},
+    {"code":"1705313011","name":"San Nicolas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":988},{"year":2020,"count":1070},{"year":2024,"count":1092}]}
+  ]
+}

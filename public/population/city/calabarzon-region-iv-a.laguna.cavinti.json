@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0403407000",
+  "name": "Cavinti",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":21702},{"year":2020,"count":23980},{"year":2024,"count":24740}],
+  "parents": [{"code":"0403400000","name":"Laguna"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0403407001","name":"Anglas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":331},{"year":2020,"count":427},{"year":2024,"count":415}]},
+    {"code":"0403407002","name":"Bangco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":159},{"year":2020,"count":175},{"year":2024,"count":174}]},
+    {"code":"0403407003","name":"Bukal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1182},{"year":2020,"count":1263},{"year":2024,"count":1298}]},
+    {"code":"0403407004","name":"Bulajo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":529},{"year":2020,"count":529},{"year":2024,"count":565}]},
+    {"code":"0403407005","name":"Cansuso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1162},{"year":2020,"count":1417},{"year":2024,"count":1429}]},
+    {"code":"0403407006","name":"Duhat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1673},{"year":2020,"count":1830},{"year":2024,"count":1980}]},
+    {"code":"0403407007","name":"Inao-Awan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":977},{"year":2020,"count":1046},{"year":2024,"count":1075}]},
+    {"code":"0403407008","name":"Kanluran Talaongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1803},{"year":2020,"count":1906},{"year":2024,"count":1890}]},
+    {"code":"0403407009","name":"Labayo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":115},{"year":2020,"count":148},{"year":2024,"count":192}]},
+    {"code":"0403407010","name":"Layasin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":579},{"year":2020,"count":630},{"year":2024,"count":647}]},
+    {"code":"0403407011","name":"Layug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":467},{"year":2020,"count":603},{"year":2024,"count":619}]},
+    {"code":"0403407012","name":"Mahipon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2097},{"year":2020,"count":2475},{"year":2024,"count":2597}]},
+    {"code":"0403407014","name":"Paowin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":820},{"year":2020,"count":890},{"year":2024,"count":987}]},
+    {"code":"0403407015","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6358},{"year":2020,"count":6696},{"year":2024,"count":6698}]},
+    {"code":"0403407016","name":"Sisilmin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":272},{"year":2020,"count":341},{"year":2024,"count":382}]},
+    {"code":"0403407017","name":"Silangan Talaongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1853},{"year":2020,"count":2024},{"year":2024,"count":2050}]},
+    {"code":"0403407018","name":"Sumucab","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":392},{"year":2020,"count":421},{"year":2024,"count":448}]},
+    {"code":"0403407019","name":"Tibatib","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":192},{"year":2020,"count":199},{"year":2024,"count":212}]},
+    {"code":"0403407020","name":"Udia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":741},{"year":2020,"count":960},{"year":2024,"count":1082}]}
+  ]
+}

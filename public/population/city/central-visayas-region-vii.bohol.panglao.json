@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701233000",
+  "name": "Panglao",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":33553},{"year":2020,"count":39839},{"year":2024,"count":41760}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701233001","name":"Bil-isan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3649},{"year":2020,"count":3988},{"year":2024,"count":3376}]},
+    {"code":"0701233002","name":"Bolod","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1906},{"year":2020,"count":2293},{"year":2024,"count":3043}]},
+    {"code":"0701233003","name":"Danao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4935},{"year":2020,"count":6201},{"year":2024,"count":7085}]},
+    {"code":"0701233004","name":"Doljo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3417},{"year":2020,"count":4110},{"year":2024,"count":4148}]},
+    {"code":"0701233005","name":"Libaong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2132},{"year":2020,"count":2590},{"year":2024,"count":2808}]},
+    {"code":"0701233006","name":"Looc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2543},{"year":2020,"count":3112},{"year":2024,"count":3367}]},
+    {"code":"0701233007","name":"Lourdes","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1544},{"year":2020,"count":1791},{"year":2024,"count":1671}]},
+    {"code":"0701233008","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5305},{"year":2020,"count":6054},{"year":2024,"count":6014}]},
+    {"code":"0701233009","name":"Tangnan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3645},{"year":2020,"count":4040},{"year":2024,"count":4815}]},
+    {"code":"0701233010","name":"Tawala","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4477},{"year":2020,"count":5660},{"year":2024,"count":5433}]}
+  ]
+}

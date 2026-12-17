@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "0205700000",
+  "name": "Quirino",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":188991},{"year":2020,"count":203828},{"year":2024,"count":210841}],
+  "parents": [{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0205701000","name":"Aglipay","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":27787},{"year":2020,"count":30714},{"year":2024,"count":31596}]},
+    {"code":"0205702000","name":"Cabarroguis","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":30582},{"year":2020,"count":33533},{"year":2024,"count":34720}]},
+    {"code":"0205703000","name":"Diffun","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":52569},{"year":2020,"count":56102},{"year":2024,"count":58254}]},
+    {"code":"0205704000","name":"Maddela","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":38499},{"year":2020,"count":40943},{"year":2024,"count":41867}]},
+    {"code":"0205705000","name":"Saguday","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":16070},{"year":2020,"count":17137},{"year":2024,"count":17863}]},
+    {"code":"0205706000","name":"Nagtipunan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":23484},{"year":2020,"count":25399},{"year":2024,"count":26541}]}
+  ]
+}

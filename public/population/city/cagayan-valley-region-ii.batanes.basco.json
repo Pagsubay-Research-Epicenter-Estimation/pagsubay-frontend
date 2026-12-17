@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "0200901000",
+  "name": "Basco",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "status": "Capital",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":8579},{"year":2020,"count":9517},{"year":2024,"count":9647}],
+  "parents": [{"code":"0200900000","name":"Batanes"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0200901001","name":"Ihubok II","level":"Bgy","urbanRural":"Urban","oldName":"Kayvaluganan","population":[{"year":2015,"count":2344},{"year":2020,"count":2626},{"year":2024,"count":2728}]},
+    {"code":"0200901002","name":"Ihubok I","level":"Bgy","urbanRural":"Urban","oldName":"Kaychanarianan","population":[{"year":2015,"count":1822},{"year":2020,"count":1768},{"year":2024,"count":1779}]},
+    {"code":"0200901003","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1969},{"year":2020,"count":2247},{"year":2024,"count":2264}]},
+    {"code":"0200901004","name":"San Joaquin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":384},{"year":2020,"count":540},{"year":2024,"count":529}]},
+    {"code":"0200901005","name":"Chanarian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":360},{"year":2020,"count":448},{"year":2024,"count":430}]},
+    {"code":"0200901006","name":"Kayhuvokan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1700},{"year":2020,"count":1888},{"year":2024,"count":1917}]}
+  ]
+}

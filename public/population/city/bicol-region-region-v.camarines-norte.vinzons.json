@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0501612000",
+  "name": "Vinzons",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":43485},{"year":2020,"count":49042},{"year":2024,"count":45173}],
+  "parents": [{"code":"0501600000","name":"Camarines Norte"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0501612001","name":"Aguit-It","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1566},{"year":2020,"count":1883},{"year":2024,"count":1847}]},
+    {"code":"0501612002","name":"Banocboc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3557},{"year":2020,"count":3961},{"year":2024,"count":3188}]},
+    {"code":"0501612004","name":"Cagbalogo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":987},{"year":2020,"count":1239},{"year":2024,"count":1090}]},
+    {"code":"0501612005","name":"Calangcawan Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4104},{"year":2020,"count":5138},{"year":2024,"count":4877}]},
+    {"code":"0501612006","name":"Calangcawan Sur","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4882},{"year":2020,"count":5436},{"year":2024,"count":5740}]},
+    {"code":"0501612007","name":"Guinacutan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3041},{"year":2020,"count":3367},{"year":2024,"count":2905}]},
+    {"code":"0501612008","name":"Mangcayo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1050},{"year":2020,"count":1172},{"year":2024,"count":1155}]},
+    {"code":"0501612009","name":"Mangcawayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1203},{"year":2020,"count":1627},{"year":2024,"count":1434}]},
+    {"code":"0501612010","name":"Manlucugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1170},{"year":2020,"count":1212},{"year":2024,"count":1039}]},
+    {"code":"0501612011","name":"Matango","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1567},{"year":2020,"count":1984},{"year":2024,"count":1533}]},
+    {"code":"0501612012","name":"Napilihan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2259},{"year":2020,"count":2474},{"year":2024,"count":2554}]},
+    {"code":"0501612013","name":"Pinagtigasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1466},{"year":2020,"count":1852},{"year":2024,"count":1657}]},
+    {"code":"0501612014","name":"Barangay I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2188},{"year":2020,"count":2218},{"year":2024,"count":1787}]},
+    {"code":"0501612015","name":"Barangay II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1870},{"year":2020,"count":1865},{"year":2024,"count":1598}]},
+    {"code":"0501612016","name":"Barangay III","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2132},{"year":2020,"count":2145},{"year":2024,"count":1885}]},
+    {"code":"0501612017","name":"Sabang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3537},{"year":2020,"count":3618},{"year":2024,"count":3615}]},
+    {"code":"0501612018","name":"Santo Domingo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4145},{"year":2020,"count":4656},{"year":2024,"count":4486}]},
+    {"code":"0501612019","name":"Singi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1295},{"year":2020,"count":1557},{"year":2024,"count":1297}]},
+    {"code":"0501612020","name":"Sula","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1466},{"year":2020,"count":1638},{"year":2024,"count":1486}]}
+  ]
+}

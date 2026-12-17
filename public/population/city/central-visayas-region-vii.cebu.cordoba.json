@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702220000",
+  "name": "Cordova",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":59712},{"year":2020,"count":70595},{"year":2024,"count":72915}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702220001","name":"Alegria","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3540},{"year":2020,"count":4461},{"year":2024,"count":4472}]},
+    {"code":"0702220002","name":"Bangbang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5287},{"year":2020,"count":6554},{"year":2024,"count":6566}]},
+    {"code":"0702220003","name":"Buagsong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3936},{"year":2020,"count":5733},{"year":2024,"count":5754}]},
+    {"code":"0702220004","name":"Catarman","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4596},{"year":2020,"count":5844},{"year":2024,"count":5868}]},
+    {"code":"0702220005","name":"Cogon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2715},{"year":2020,"count":2914},{"year":2024,"count":3055}]},
+    {"code":"0702220006","name":"Dapitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3149},{"year":2020,"count":3386},{"year":2024,"count":3050}]},
+    {"code":"0702220007","name":"Day-as","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4241},{"year":2020,"count":4892},{"year":2024,"count":4696}]},
+    {"code":"0702220008","name":"Gabi","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4713},{"year":2020,"count":6140},{"year":2024,"count":6847}]},
+    {"code":"0702220009","name":"Gilutongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1640},{"year":2020,"count":1606},{"year":2024,"count":1851}]},
+    {"code":"0702220010","name":"Ibabao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8355},{"year":2020,"count":10227},{"year":2024,"count":11725}]},
+    {"code":"0702220011","name":"Pilipog","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4273},{"year":2020,"count":4660},{"year":2024,"count":4661}]},
+    {"code":"0702220012","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9625},{"year":2020,"count":10163},{"year":2024,"count":10221}]},
+    {"code":"0702220013","name":"San Miguel","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3642},{"year":2020,"count":4015},{"year":2024,"count":4149}]}
+  ]
+}

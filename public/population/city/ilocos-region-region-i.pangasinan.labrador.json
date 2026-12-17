@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0105521000",
+  "name": "Labrador",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":23201},{"year":2020,"count":26811},{"year":2024,"count":26995}],
+  "parents": [{"code":"0105500000","name":"Pangasinan"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0105521001","name":"Bolo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3854},{"year":2020,"count":4615},{"year":2024,"count":5001}]},
+    {"code":"0105521002","name":"Bongalon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2286},{"year":2020,"count":4374},{"year":2024,"count":2696}]},
+    {"code":"0105521003","name":"Dulig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2345},{"year":2020,"count":2741},{"year":2024,"count":2988}]},
+    {"code":"0105521004","name":"Laois","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2500},{"year":2020,"count":2832},{"year":2024,"count":2860}]},
+    {"code":"0105521005","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1484},{"year":2020,"count":1659},{"year":2024,"count":1676}]},
+    {"code":"0105521006","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2505},{"year":2020,"count":2222},{"year":2024,"count":2721}]},
+    {"code":"0105521007","name":"San Gonzalo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1107},{"year":2020,"count":998},{"year":2024,"count":1495}]},
+    {"code":"0105521008","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1232},{"year":2020,"count":1310},{"year":2024,"count":1325}]},
+    {"code":"0105521009","name":"Tobuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2951},{"year":2020,"count":3231},{"year":2024,"count":3147}]},
+    {"code":"0105521010","name":"Uyong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2937},{"year":2020,"count":2829},{"year":2024,"count":3086}]}
+  ]
+}

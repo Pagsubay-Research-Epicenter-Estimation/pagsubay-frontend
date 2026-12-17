@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0304921000",
+  "name": "Peñaranda",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":29882},{"year":2020,"count":32269},{"year":2024,"count":33043}],
+  "parents": [{"code":"0304900000","name":"Nueva Ecija"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0304921001","name":"Callos","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3322},{"year":2020,"count":3509},{"year":2024,"count":3703}]},
+    {"code":"0304921003","name":"Las Piñas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3219},{"year":2020,"count":3362},{"year":2024,"count":3493}]},
+    {"code":"0304921006","name":"Poblacion I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1731},{"year":2020,"count":1823},{"year":2024,"count":1786}]},
+    {"code":"0304921007","name":"Poblacion II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1047},{"year":2020,"count":1144},{"year":2024,"count":1195}]},
+    {"code":"0304921008","name":"Poblacion III","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1139},{"year":2020,"count":1289},{"year":2024,"count":1322}]},
+    {"code":"0304921009","name":"Poblacion IV","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1617},{"year":2020,"count":1700},{"year":2024,"count":1772}]},
+    {"code":"0304921012","name":"Santo Tomas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7417},{"year":2020,"count":7705},{"year":2024,"count":7787}]},
+    {"code":"0304921013","name":"Sinasajan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4681},{"year":2020,"count":5130},{"year":2024,"count":5234}]},
+    {"code":"0304921014","name":"San Josef","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4862},{"year":2020,"count":5495},{"year":2024,"count":5552}]},
+    {"code":"0304921015","name":"San Mariano","level":"Bgy","urbanRural":"Rural","oldName":"Maugat","population":[{"year":2015,"count":847},{"year":2020,"count":1112},{"year":2024,"count":1199}]}
+  ]
+}

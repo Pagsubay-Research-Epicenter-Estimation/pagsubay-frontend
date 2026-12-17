@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0307104000",
+  "name": "Castillejos",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":64841},{"year":2020,"count":67889},{"year":2024,"count":70105}],
+  "parents": [{"code":"0307100000","name":"Zambales"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0307104001","name":"Balaybay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11064},{"year":2020,"count":10127},{"year":2024,"count":9899}]},
+    {"code":"0307104002","name":"Buenavista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":850},{"year":2020,"count":851},{"year":2024,"count":885}]},
+    {"code":"0307104003","name":"Del Pilar","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9115},{"year":2020,"count":12139},{"year":2024,"count":12596}]},
+    {"code":"0307104004","name":"Looc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1954},{"year":2020,"count":1967},{"year":2024,"count":1978}]},
+    {"code":"0307104005","name":"Magsaysay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3466},{"year":2020,"count":3673},{"year":2024,"count":3265}]},
+    {"code":"0307104006","name":"Nagbayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2978},{"year":2020,"count":3602},{"year":2024,"count":3630}]},
+    {"code":"0307104007","name":"Nagbunga","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6202},{"year":2020,"count":6962},{"year":2024,"count":7302}]},
+    {"code":"0307104008","name":"San Agustin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4545},{"year":2020,"count":4827},{"year":2024,"count":4906}]},
+    {"code":"0307104010","name":"San Jose","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3589},{"year":2020,"count":3792},{"year":2024,"count":4541}]},
+    {"code":"0307104011","name":"San Juan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":991},{"year":2020,"count":989},{"year":2024,"count":1678}]},
+    {"code":"0307104012","name":"San Nicolas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4893},{"year":2020,"count":4388},{"year":2024,"count":3828}]},
+    {"code":"0307104013","name":"San Pablo","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":11579},{"year":2020,"count":11139},{"year":2024,"count":12032}]},
+    {"code":"0307104014","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1571},{"year":2020,"count":1422},{"year":2024,"count":1675}]},
+    {"code":"0307104015","name":"Santa Maria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2044},{"year":2020,"count":2011},{"year":2024,"count":1890}]}
+  ]
+}

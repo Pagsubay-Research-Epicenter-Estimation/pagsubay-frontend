@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606721000",
+  "name": "Santa Monica",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "oldName": "Sapao",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":8808},{"year":2020,"count":9423},{"year":2024,"count":9757}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606721001","name":"Abad Santos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":602},{"year":2020,"count":751},{"year":2024,"count":848}]},
+    {"code":"1606721002","name":"Alegria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":979},{"year":2020,"count":971},{"year":2024,"count":1009}]},
+    {"code":"1606721003","name":"T. Arlan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1071},{"year":2020,"count":1003},{"year":2024,"count":917}]},
+    {"code":"1606721004","name":"Bailan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":517},{"year":2020,"count":444},{"year":2024,"count":497}]},
+    {"code":"1606721005","name":"Garcia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":440},{"year":2020,"count":498},{"year":2024,"count":515}]},
+    {"code":"1606721006","name":"Libertad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":787},{"year":2020,"count":988},{"year":2024,"count":1039}]},
+    {"code":"1606721007","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":497},{"year":2020,"count":539},{"year":2024,"count":553}]},
+    {"code":"1606721008","name":"Mabuhay","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1140},{"year":2020,"count":1349},{"year":2024,"count":1356}]},
+    {"code":"1606721009","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":658},{"year":2020,"count":675},{"year":2024,"count":723}]},
+    {"code":"1606721010","name":"Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1443},{"year":2020,"count":1497},{"year":2024,"count":1510}]},
+    {"code":"1606721012","name":"Tangbo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":674},{"year":2020,"count":708},{"year":2024,"count":790}]}
+  ]
+}

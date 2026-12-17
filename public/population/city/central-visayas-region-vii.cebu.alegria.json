@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702203000",
+  "name": "Alegria",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":23300},{"year":2020,"count":25620},{"year":2024,"count":26520}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702203001","name":"Compostela","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1510},{"year":2020,"count":1643},{"year":2024,"count":1793}]},
+    {"code":"0702203002","name":"Guadalupe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2606},{"year":2020,"count":2919},{"year":2024,"count":2763}]},
+    {"code":"0702203003","name":"Legaspi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1694},{"year":2020,"count":1893},{"year":2024,"count":2139}]},
+    {"code":"0702203004","name":"Lepanto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2102},{"year":2020,"count":2405},{"year":2024,"count":2535}]},
+    {"code":"0702203005","name":"Madridejos","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5141},{"year":2020,"count":5239},{"year":2024,"count":5347}]},
+    {"code":"0702203006","name":"Montpeller","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1408},{"year":2020,"count":1532},{"year":2024,"count":1522}]},
+    {"code":"0702203007","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2450},{"year":2020,"count":2529},{"year":2024,"count":2582}]},
+    {"code":"0702203008","name":"Santa Filomena","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3194},{"year":2020,"count":3485},{"year":2024,"count":3657}]},
+    {"code":"0702203009","name":"Valencia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3195},{"year":2020,"count":3975},{"year":2024,"count":4182}]}
+  ]
+}

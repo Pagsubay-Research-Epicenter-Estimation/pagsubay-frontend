@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0301417000",
+  "name": "Plaridel",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":107805},{"year":2020,"count":114432},{"year":2024,"count":120939}],
+  "parents": [{"code":"0301400000","name":"Bulacan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0301417001","name":"Agnaya","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2585},{"year":2020,"count":2821},{"year":2024,"count":2897}]},
+    {"code":"0301417002","name":"Bagong Silang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3322},{"year":2020,"count":4237},{"year":2024,"count":4645}]},
+    {"code":"0301417003","name":"Banga I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7030},{"year":2020,"count":5892},{"year":2024,"count":6592}]},
+    {"code":"0301417004","name":"Banga II","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9036},{"year":2020,"count":8741},{"year":2024,"count":8947}]},
+    {"code":"0301417005","name":"Bintog","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4122},{"year":2020,"count":4585},{"year":2024,"count":4988}]},
+    {"code":"0301417006","name":"Bulihan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5721},{"year":2020,"count":6755},{"year":2024,"count":7074}]},
+    {"code":"0301417007","name":"Culianin","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4130},{"year":2020,"count":6731},{"year":2024,"count":7064}]},
+    {"code":"0301417008","name":"Dampol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3183},{"year":2020,"count":3476},{"year":2024,"count":3772}]},
+    {"code":"0301417010","name":"Lagundi","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4243},{"year":2020,"count":4962},{"year":2024,"count":5065}]},
+    {"code":"0301417011","name":"Lalangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2077},{"year":2020,"count":2259},{"year":2024,"count":2398}]},
+    {"code":"0301417012","name":"Lumang Bayan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5361},{"year":2020,"count":5609},{"year":2024,"count":5836}]},
+    {"code":"0301417014","name":"Parulan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7590},{"year":2020,"count":8935},{"year":2024,"count":9207}]},
+    {"code":"0301417015","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3901},{"year":2020,"count":3878},{"year":2024,"count":3894}]},
+    {"code":"0301417016","name":"Rueda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1803},{"year":2020,"count":1821},{"year":2024,"count":1839}]},
+    {"code":"0301417017","name":"San Jose","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4448},{"year":2020,"count":5016},{"year":2024,"count":5655}]},
+    {"code":"0301417018","name":"Santa Ines","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2953},{"year":2020,"count":2922},{"year":2024,"count":3176}]},
+    {"code":"0301417019","name":"Santo Niño","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10761},{"year":2020,"count":10721},{"year":2024,"count":11136}]},
+    {"code":"0301417020","name":"Sipat","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5856},{"year":2020,"count":7822},{"year":2024,"count":8001}]},
+    {"code":"0301417021","name":"Tabang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":19683},{"year":2020,"count":17249},{"year":2024,"count":18753}]}
+  ]
+}

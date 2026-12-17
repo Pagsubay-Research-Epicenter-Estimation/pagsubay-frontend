@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0806019000",
+  "name": "Talalora",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":8057},{"year":2020,"count":7856},{"year":2024,"count":8530}],
+  "parents": [{"code":"0806000000","name":"Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0806019001","name":"Bo. Independencia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":716},{"year":2020,"count":653},{"year":2024,"count":708}]},
+    {"code":"0806019002","name":"Malaguining","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":474},{"year":2020,"count":483},{"year":2024,"count":569}]},
+    {"code":"0806019003","name":"Mallorga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":423},{"year":2020,"count":423},{"year":2024,"count":392}]},
+    {"code":"0806019004","name":"Navatas Daku","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":514},{"year":2020,"count":497},{"year":2024,"count":603}]},
+    {"code":"0806019005","name":"Navatas Guti","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":597},{"year":2020,"count":568},{"year":2024,"count":638}]},
+    {"code":"0806019006","name":"Placer","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":715},{"year":2020,"count":773},{"year":2024,"count":845}]},
+    {"code":"0806019007","name":"Poblacion Barangay 1","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1542},{"year":2020,"count":1486},{"year":2024,"count":1445}]},
+    {"code":"0806019008","name":"Poblacion Barangay 2","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1121},{"year":2020,"count":1232},{"year":2024,"count":1422}]},
+    {"code":"0806019009","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":423},{"year":2020,"count":364},{"year":2024,"count":435}]},
+    {"code":"0806019010","name":"Tatabunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1217},{"year":2020,"count":1109},{"year":2024,"count":1181}]},
+    {"code":"0806019011","name":"Victory","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":315},{"year":2020,"count":268},{"year":2024,"count":292}]}
+  ]
+}

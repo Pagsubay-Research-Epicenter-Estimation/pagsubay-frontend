@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0401033000",
+  "name": "Tingloy",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":17919},{"year":2020,"count":19215},{"year":2024,"count":15866}],
+  "parents": [{"code":"0401000000","name":"Batangas"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0401033001","name":"Corona","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":861},{"year":2020,"count":1006},{"year":2024,"count":767}]},
+    {"code":"0401033003","name":"Gamao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1062},{"year":2020,"count":1037},{"year":2024,"count":778}]},
+    {"code":"0401033004","name":"Makawayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":977},{"year":2020,"count":1155},{"year":2024,"count":834}]},
+    {"code":"0401033005","name":"Marikaban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1221},{"year":2020,"count":1241},{"year":2024,"count":1109}]},
+    {"code":"0401033006","name":"Papaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1747},{"year":2020,"count":1926},{"year":2024,"count":1698}]},
+    {"code":"0401033007","name":"Pisa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1181},{"year":2020,"count":685},{"year":2024,"count":844}]},
+    {"code":"0401033008","name":"Barangay 13","level":"Bgy","urbanRural":"Rural","oldName":"Poblacion 1","population":[{"year":2015,"count":876},{"year":2020,"count":1244},{"year":2024,"count":827}]},
+    {"code":"0401033009","name":"Barangay 14","level":"Bgy","urbanRural":"Rural","oldName":"Poblacion 2","population":[{"year":2015,"count":886},{"year":2020,"count":932},{"year":2024,"count":668}]},
+    {"code":"0401033010","name":"Barangay 15","level":"Bgy","urbanRural":"Rural","oldName":"Poblacion 3","population":[{"year":2015,"count":867},{"year":2020,"count":869},{"year":2024,"count":616}]},
+    {"code":"0401033011","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1686},{"year":2020,"count":1613},{"year":2024,"count":1284}]},
+    {"code":"0401033012","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1428},{"year":2020,"count":1454},{"year":2024,"count":1357}]},
+    {"code":"0401033013","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1916},{"year":2020,"count":2401},{"year":2024,"count":1895}]},
+    {"code":"0401033014","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":477},{"year":2020,"count":501},{"year":2024,"count":416}]},
+    {"code":"0401033015","name":"Santo Tomas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1673},{"year":2020,"count":2080},{"year":2024,"count":1850}]},
+    {"code":"0401033016","name":"Talahib","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1061},{"year":2020,"count":1071},{"year":2024,"count":923}]}
+  ]
+}

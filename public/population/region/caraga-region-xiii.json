@@ -1,0 +1,17 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600000000",
+  "name": "Region XIII (Caraga)",
+  "level": "Reg",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":2596709},{"year":2020,"count":2804788},{"year":2024,"count":2865196}],
+  "parents": [],
+  "places": [
+    {"code":"1600200000","name":"Agusan del Norte","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":354503,"remark":"excluding CITY OF BUTUAN"},{"year":2020,"count":387503,"remark":"excluding CITY OF BUTUAN"},{"year":2024,"count":404100}]},
+    {"code":"1600300000","name":"Agusan del Sur","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":700653},{"year":2020,"count":739367},{"year":2024,"count":740531}]},
+    {"code":"1606700000","name":"Surigao del Norte","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":485088},{"year":2020,"count":534636},{"year":2024,"count":565644}]},
+    {"code":"1606800000","name":"Surigao del Sur","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":592250},{"year":2020,"count":642255},{"year":2024,"count":648858}]},
+    {"code":"1608500000","name":"Dinagat Islands","level":"Prov","incomeClass":"2nd","population":[{"year":2015,"count":127152},{"year":2020,"count":128117},{"year":2024,"count":120533}]},
+    {"code":"1630400000","name":"City of Butuan","level":"City","cityClass":"HUC","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":337063},{"year":2020,"count":372910},{"year":2024,"count":385530}]}
+  ]
+}

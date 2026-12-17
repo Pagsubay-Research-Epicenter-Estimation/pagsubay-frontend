@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804601000",
+  "name": "Amlan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "oldName": "Ayuquitan",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":26566}],
+  "parents": [{"code":"1804600000","name":"Negros Oriental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804601001","name":"Bio-os","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3959}]},
+    {"code":"1804601002","name":"Jantianon","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3839}]},
+    {"code":"1804601003","name":"Jugno","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4412}]},
+    {"code":"1804601004","name":"Mag-abo","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2027}]},
+    {"code":"1804601005","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1426}]},
+    {"code":"1804601006","name":"Silab","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4033}]},
+    {"code":"1804601007","name":"Tambojangin","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2962}]},
+    {"code":"1804601008","name":"Tandayag","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3908}]}
+  ]
+}

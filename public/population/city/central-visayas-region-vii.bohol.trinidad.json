@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701244000",
+  "name": "Trinidad",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":31956},{"year":2020,"count":35119},{"year":2024,"count":37191}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701244001","name":"Banlasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1193},{"year":2020,"count":1368},{"year":2024,"count":1623}]},
+    {"code":"0701244002","name":"Bongbong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1171},{"year":2020,"count":1320},{"year":2024,"count":1426}]},
+    {"code":"0701244003","name":"Catoogan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":967},{"year":2020,"count":1059},{"year":2024,"count":970}]},
+    {"code":"0701244004","name":"Guinobatan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2038},{"year":2020,"count":2410},{"year":2024,"count":2512}]},
+    {"code":"0701244005","name":"Hinlayagan Ilaud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1134},{"year":2020,"count":1218},{"year":2024,"count":1252}]},
+    {"code":"0701244006","name":"Hinlayagan Ilaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2175},{"year":2020,"count":2449},{"year":2024,"count":1906}]},
+    {"code":"0701244007","name":"Kauswagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2401},{"year":2020,"count":2597},{"year":2024,"count":2532}]},
+    {"code":"0701244008","name":"Kinan-oan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1462},{"year":2020,"count":1644},{"year":2024,"count":1743}]},
+    {"code":"0701244009","name":"La Union","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1995},{"year":2020,"count":2142},{"year":2024,"count":2310}]},
+    {"code":"0701244010","name":"La Victoria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1611},{"year":2020,"count":1554},{"year":2024,"count":1815}]},
+    {"code":"0701244012","name":"Mabuhay Cabigohan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1211},{"year":2020,"count":1329},{"year":2024,"count":1101}]},
+    {"code":"0701244013","name":"Mahagbu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1161},{"year":2020,"count":1289},{"year":2024,"count":1644}]},
+    {"code":"0701244014","name":"Manuel M. Roxas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1138},{"year":2020,"count":1189},{"year":2024,"count":1616}]},
+    {"code":"0701244015","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3576},{"year":2020,"count":3778},{"year":2024,"count":4527}]},
+    {"code":"0701244016","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":501},{"year":2020,"count":627},{"year":2024,"count":704}]},
+    {"code":"0701244017","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1958},{"year":2020,"count":2343},{"year":2024,"count":2345}]},
+    {"code":"0701244018","name":"Santo Tomas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1100},{"year":2020,"count":1165},{"year":2024,"count":1289}]},
+    {"code":"0701244019","name":"Soom","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1991},{"year":2020,"count":2411},{"year":2024,"count":2496}]},
+    {"code":"0701244020","name":"Tagum Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1614},{"year":2020,"count":1595},{"year":2024,"count":1756}]},
+    {"code":"0701244021","name":"Tagum Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1559},{"year":2020,"count":1632},{"year":2024,"count":1624}]}
+  ]
+}

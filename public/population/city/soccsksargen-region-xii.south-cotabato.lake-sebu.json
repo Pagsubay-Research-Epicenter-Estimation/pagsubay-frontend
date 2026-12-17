@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1206319000",
+  "name": "Lake Sebu",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":87442},{"year":2020,"count":81221},{"year":2024,"count":84252}],
+  "parents": [{"code":"1206300000","name":"South Cotabato"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1206319001","name":"Bacdulong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2112},{"year":2020,"count":2138},{"year":2024,"count":2259}]},
+    {"code":"1206319002","name":"Denlag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2861},{"year":2020,"count":2693},{"year":2024,"count":2962}]},
+    {"code":"1206319003","name":"Halilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2406},{"year":2020,"count":2301},{"year":2024,"count":2501}]},
+    {"code":"1206319004","name":"Hanoon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1435},{"year":2020,"count":1170},{"year":2024,"count":1310}]},
+    {"code":"1206319005","name":"Klubi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3823},{"year":2020,"count":4221},{"year":2024,"count":4694}]},
+    {"code":"1206319006","name":"Lake Lahit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2331},{"year":2020,"count":2828},{"year":2024,"count":2903}]},
+    {"code":"1206319007","name":"Lamcade","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2758},{"year":2020,"count":2751},{"year":2024,"count":3073}]},
+    {"code":"1206319008","name":"Lamdalag","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4849},{"year":2020,"count":5120},{"year":2024,"count":5049}]},
+    {"code":"1206319009","name":"Lamfugon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6358},{"year":2020,"count":6846},{"year":2024,"count":6047}]},
+    {"code":"1206319010","name":"Lamlahak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4110},{"year":2020,"count":4422},{"year":2024,"count":4742}]},
+    {"code":"1206319011","name":"Lower Maculan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1781},{"year":2020,"count":1568},{"year":2024,"count":1512}]},
+    {"code":"1206319012","name":"Luhib","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2357},{"year":2020,"count":2033},{"year":2024,"count":3023}]},
+    {"code":"1206319013","name":"Ned","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":28490},{"year":2020,"count":18484},{"year":2024,"count":18718}]},
+    {"code":"1206319014","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7974},{"year":2020,"count":8882},{"year":2024,"count":8767}]},
+    {"code":"1206319015","name":"Siluton","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2677},{"year":2020,"count":3008},{"year":2024,"count":3773}]},
+    {"code":"1206319016","name":"Talisay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2736},{"year":2020,"count":2900},{"year":2024,"count":3082}]},
+    {"code":"1206319017","name":"Takunel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2562},{"year":2020,"count":3480},{"year":2024,"count":3050}]},
+    {"code":"1206319018","name":"Upper Maculan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2895},{"year":2020,"count":2916},{"year":2024,"count":3205}]},
+    {"code":"1206319019","name":"Tasiman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2927},{"year":2020,"count":3460},{"year":2024,"count":3582}]}
+  ]
+}

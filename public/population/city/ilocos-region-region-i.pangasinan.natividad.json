@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0105529000",
+  "name": "Natividad",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":24299},{"year":2020,"count":25771},{"year":2024,"count":26721}],
+  "parents": [{"code":"0105500000","name":"Pangasinan"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0105529001","name":"Barangobong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":792},{"year":2020,"count":838},{"year":2024,"count":959}]},
+    {"code":"0105529003","name":"Batchelor East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1298},{"year":2020,"count":1314},{"year":2024,"count":1346}]},
+    {"code":"0105529004","name":"Batchelor West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1168},{"year":2020,"count":1334},{"year":2024,"count":1456}]},
+    {"code":"0105529005","name":"Burgos","level":"Bgy","urbanRural":"Rural","oldName":"San Narciso","population":[{"year":2015,"count":943},{"year":2020,"count":1027},{"year":2024,"count":1120}]},
+    {"code":"0105529006","name":"Cacandungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1412},{"year":2020,"count":1479},{"year":2024,"count":1574}]},
+    {"code":"0105529007","name":"Calapugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1295},{"year":2020,"count":1468},{"year":2024,"count":1506}]},
+    {"code":"0105529008","name":"Canarem","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1139},{"year":2020,"count":1200},{"year":2024,"count":1232}]},
+    {"code":"0105529009","name":"Luna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1488},{"year":2020,"count":1605},{"year":2024,"count":1661}]},
+    {"code":"0105529011","name":"Poblacion East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1921},{"year":2020,"count":1929},{"year":2024,"count":1982}]},
+    {"code":"0105529012","name":"Poblacion West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1760},{"year":2020,"count":1782},{"year":2024,"count":1836}]},
+    {"code":"0105529013","name":"Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":836},{"year":2020,"count":735},{"year":2024,"count":770}]},
+    {"code":"0105529014","name":"Salud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1708},{"year":2020,"count":1704},{"year":2024,"count":1723}]},
+    {"code":"0105529015","name":"San Eugenio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1601},{"year":2020,"count":1672},{"year":2024,"count":1764}]},
+    {"code":"0105529017","name":"San Macario Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1154},{"year":2020,"count":1749},{"year":2024,"count":1358}]},
+    {"code":"0105529018","name":"San Macario Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1135},{"year":2020,"count":1305},{"year":2024,"count":1389}]},
+    {"code":"0105529019","name":"San Maximo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1569},{"year":2020,"count":1629},{"year":2024,"count":1665}]},
+    {"code":"0105529020","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2343},{"year":2020,"count":2292},{"year":2024,"count":2661}]},
+    {"code":"0105529022","name":"Silag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":737},{"year":2020,"count":709},{"year":2024,"count":719}]}
+  ]
+}

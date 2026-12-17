@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705204000",
+  "name": "Bulalacao",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "oldName": "San Pedro",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":39107},{"year":2020,"count":44366},{"year":2024,"count":46439}],
+  "parents": [{"code":"1705200000","name":"Oriental Mindoro"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705204001","name":"Bagong Sikat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":830},{"year":2020,"count":1076},{"year":2024,"count":1024}]},
+    {"code":"1705204002","name":"Balatasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2167},{"year":2020,"count":2432},{"year":2024,"count":2496}]},
+    {"code":"1705204003","name":"Benli","level":"Bgy","urbanRural":"Urban","oldName":"Mangyan Settlement","population":[{"year":2015,"count":4527},{"year":2020,"count":5818},{"year":2024,"count":5901}]},
+    {"code":"1705204005","name":"Cabugao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":995},{"year":2020,"count":1450},{"year":2024,"count":1659}]},
+    {"code":"1705204006","name":"Cambunang","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2399},{"year":2020,"count":3056},{"year":2024,"count":3037}]},
+    {"code":"1705204007","name":"Campaasan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3149},{"year":2020,"count":3228},{"year":2024,"count":3295}]},
+    {"code":"1705204008","name":"Maasin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":912},{"year":2020,"count":953},{"year":2024,"count":953}]},
+    {"code":"1705204009","name":"Maujao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3118},{"year":2020,"count":3279},{"year":2024,"count":3358}]},
+    {"code":"1705204010","name":"Milagrosa","level":"Bgy","urbanRural":"Rural","oldName":"Guiob","population":[{"year":2015,"count":2117},{"year":2020,"count":2802},{"year":2024,"count":2720}]},
+    {"code":"1705204011","name":"Nasukob","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":4419},{"year":2020,"count":3700},{"year":2024,"count":4168}]},
+    {"code":"1705204012","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3634},{"year":2020,"count":3805},{"year":2024,"count":3987}]},
+    {"code":"1705204013","name":"San Francisco","level":"Bgy","urbanRural":"Rural","oldName":"Alimawan","population":[{"year":2015,"count":778},{"year":2020,"count":887},{"year":2024,"count":1036}]},
+    {"code":"1705204014","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":563},{"year":2020,"count":615},{"year":2024,"count":597}]},
+    {"code":"1705204015","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3455},{"year":2020,"count":3730},{"year":2024,"count":4663}]},
+    {"code":"1705204017","name":"San Roque","level":"Bgy","urbanRural":"Urban","oldName":"Buyayao","population":[{"year":2015,"count":6044},{"year":2020,"count":7535},{"year":2024,"count":7545}]}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0203122000",
+  "name": "Quezon",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":25860},{"year":2020,"count":27037},{"year":2024,"count":28376}],
+  "parents": [{"code":"0203100000","name":"Isabela"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0203122001","name":"Abut","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2568},{"year":2020,"count":2476},{"year":2024,"count":2453}]},
+    {"code":"0203122002","name":"Alunan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1406},{"year":2020,"count":1501},{"year":2024,"count":1590}]},
+    {"code":"0203122003","name":"Arellano","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2877},{"year":2020,"count":2831},{"year":2024,"count":2674}]},
+    {"code":"0203122004","name":"Aurora","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":444},{"year":2020,"count":470},{"year":2024,"count":497}]},
+    {"code":"0203122005","name":"Barucboc Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3303},{"year":2020,"count":3611},{"year":2024,"count":3689}]},
+    {"code":"0203122006","name":"Estrada","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":751},{"year":2020,"count":839},{"year":2024,"count":935}]},
+    {"code":"0203122007","name":"Santos","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3192},{"year":2020,"count":3310},{"year":2024,"count":3839}]},
+    {"code":"0203122008","name":"Lepanto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1624},{"year":2020,"count":1806},{"year":2024,"count":1857}]},
+    {"code":"0203122009","name":"Mangga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":822},{"year":2020,"count":826},{"year":2024,"count":920}]},
+    {"code":"0203122010","name":"Minagbag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3326},{"year":2020,"count":3453},{"year":2024,"count":3623}]},
+    {"code":"0203122011","name":"Samonte","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1865},{"year":2020,"count":1850},{"year":2024,"count":1813}]},
+    {"code":"0203122012","name":"Turod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":915},{"year":2020,"count":1045},{"year":2024,"count":1095}]},
+    {"code":"0203122013","name":"Dunmon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":606},{"year":2020,"count":662},{"year":2024,"count":700}]},
+    {"code":"0203122014","name":"Calangigan","level":"Bgy","urbanRural":"Rural","oldName":"Calamagui","population":[{"year":2015,"count":729},{"year":2020,"count":733},{"year":2024,"count":833}]},
+    {"code":"0203122015","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1432},{"year":2020,"count":1624},{"year":2024,"count":1858}]}
+  ]
+}

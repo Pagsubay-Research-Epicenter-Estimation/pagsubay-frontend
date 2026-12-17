@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "1206504000",
+  "name": "Isulan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "status": "Capital",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":90682},{"year":2020,"count":97490},{"year":2024,"count":101455}],
+  "parents": [{"code":"1206500000","name":"Sultan Kudarat"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1206504003","name":"Bambad","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6141},{"year":2020,"count":6833},{"year":2024,"count":6626}]},
+    {"code":"1206504005","name":"Bual","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4953},{"year":2020,"count":5391},{"year":2024,"count":5619}]},
+    {"code":"1206504007","name":"D'Lotilla","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3641},{"year":2020,"count":4648},{"year":2024,"count":4943}]},
+    {"code":"1206504009","name":"Dansuli","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5796},{"year":2020,"count":5707},{"year":2024,"count":5892}]},
+    {"code":"1206504010","name":"Impao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2224},{"year":2020,"count":2652},{"year":2024,"count":2717}]},
+    {"code":"1206504011","name":"Kalawag I","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":10208},{"year":2020,"count":10568},{"year":2024,"count":11195}]},
+    {"code":"1206504012","name":"Kalawag II","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":15330},{"year":2020,"count":16769},{"year":2024,"count":17372}]},
+    {"code":"1206504013","name":"Kalawag III","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":6407},{"year":2020,"count":6045},{"year":2024,"count":5997}]},
+    {"code":"1206504016","name":"Kenram","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5256},{"year":2020,"count":6166},{"year":2024,"count":7196}]},
+    {"code":"1206504018","name":"Kudanding","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3146},{"year":2020,"count":3337},{"year":2024,"count":3514}]},
+    {"code":"1206504019","name":"Kolambog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2670},{"year":2020,"count":2817},{"year":2024,"count":2901}]},
+    {"code":"1206504020","name":"Lagandang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2615},{"year":2020,"count":3043},{"year":2024,"count":3190}]},
+    {"code":"1206504021","name":"Laguilayan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10182},{"year":2020,"count":10466},{"year":2024,"count":10623}]},
+    {"code":"1206504022","name":"Mapantig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2261},{"year":2020,"count":2428},{"year":2024,"count":2585}]},
+    {"code":"1206504024","name":"New Pangasinan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2220},{"year":2020,"count":2466},{"year":2024,"count":2527}]},
+    {"code":"1206504026","name":"Sampao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6076},{"year":2020,"count":6692},{"year":2024,"count":6985}]},
+    {"code":"1206504028","name":"Tayugo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1556},{"year":2020,"count":1462},{"year":2024,"count":1573}]}
+  ]
+}

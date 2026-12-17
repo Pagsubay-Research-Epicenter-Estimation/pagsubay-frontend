@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1380800000",
+  "name": "City of Muntinlupa",
+  "level": "City",
+  "cityClass": "HUC",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":504509},{"year":2020,"count":543445},{"year":2024,"count":552225}],
+  "parents": [{"code":"1300000000","name":"National Capital Region (NCR)"}],
+  "places": [
+    {"code":"1380800001","name":"Alabang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":63793},{"year":2020,"count":71075},{"year":2024,"count":69215}]},
+    {"code":"1380800002","name":"Bayanan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":36673},{"year":2020,"count":39150},{"year":2024,"count":38358}]},
+    {"code":"1380800003","name":"Buli","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9292},{"year":2020,"count":13341},{"year":2024,"count":14802}]},
+    {"code":"1380800004","name":"Cupang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":58331},{"year":2020,"count":57196},{"year":2024,"count":57482}]},
+    {"code":"1380800005","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":115387},{"year":2020,"count":120115},{"year":2024,"count":124554}]},
+    {"code":"1380800006","name":"Putatan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":89022},{"year":2020,"count":99725},{"year":2024,"count":102146}]},
+    {"code":"1380800007","name":"Sucat","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":57504},{"year":2020,"count":56354},{"year":2024,"count":59601}]},
+    {"code":"1380800008","name":"Tunasan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":53078},{"year":2020,"count":61374},{"year":2024,"count":63217}]},
+    {"code":"1380800009","name":"New Alabang Village","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":21429},{"year":2020,"count":25115},{"year":2024,"count":22850}]}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0804817000",
+  "name": "San Antonio",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":9058},{"year":2020,"count":8882},{"year":2024,"count":8904}],
+  "parents": [{"code":"0804800000","name":"Northern Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0804817001","name":"Burabod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":995},{"year":2020,"count":1001},{"year":2024,"count":984}]},
+    {"code":"0804817002","name":"Dalupirit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1874},{"year":2020,"count":1852},{"year":2024,"count":1875}]},
+    {"code":"0804817003","name":"Manraya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":728},{"year":2020,"count":677},{"year":2024,"count":741}]},
+    {"code":"0804817005","name":"Pilar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":716},{"year":2020,"count":690},{"year":2024,"count":650}]},
+    {"code":"0804817006","name":"Ward I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":828},{"year":2020,"count":863},{"year":2024,"count":928}]},
+    {"code":"0804817007","name":"Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":315},{"year":2020,"count":329},{"year":2024,"count":322}]},
+    {"code":"0804817008","name":"San Nicolas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":504},{"year":2020,"count":514},{"year":2024,"count":497}]},
+    {"code":"0804817009","name":"Vinisitahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":715},{"year":2020,"count":727},{"year":2024,"count":723}]},
+    {"code":"0804817010","name":"Ward II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":787},{"year":2020,"count":707},{"year":2024,"count":704}]},
+    {"code":"0804817011","name":"Ward III","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1596},{"year":2020,"count":1522},{"year":2024,"count":1480}]}
+  ]
+}

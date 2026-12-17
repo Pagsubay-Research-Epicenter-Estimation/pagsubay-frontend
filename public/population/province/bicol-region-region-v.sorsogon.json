@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0506200000",
+  "name": "Sorsogon",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":792949},{"year":2020,"count":828655},{"year":2024,"count":845066}],
+  "parents": [{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0506202000","name":"Barcelona","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":20990},{"year":2020,"count":20987},{"year":2024,"count":21911}]},
+    {"code":"0506203000","name":"Bulan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":100076},{"year":2020,"count":105190},{"year":2024,"count":106919}]},
+    {"code":"0506204000","name":"Bulusan","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":22884},{"year":2020,"count":23932},{"year":2024,"count":24152}]},
+    {"code":"0506205000","name":"Casiguran","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":32842},{"year":2020,"count":35602},{"year":2024,"count":36464}]},
+    {"code":"0506206000","name":"Castilla","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":57827},{"year":2020,"count":60635},{"year":2024,"count":61308}]},
+    {"code":"0506207000","name":"Donsol","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":49711},{"year":2020,"count":50281},{"year":2024,"count":51781}]},
+    {"code":"0506208000","name":"Gubat","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":59534},{"year":2020,"count":60294},{"year":2024,"count":61095}]},
+    {"code":"0506209000","name":"Irosin","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":56662},{"year":2020,"count":59267},{"year":2024,"count":59540}]},
+    {"code":"0506210000","name":"Juban","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":32320},{"year":2020,"count":35297},{"year":2024,"count":35978}]},
+    {"code":"0506211000","name":"Magallanes","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":37038},{"year":2020,"count":37411},{"year":2024,"count":38072}]},
+    {"code":"0506212000","name":"Matnog","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":41101},{"year":2020,"count":41989},{"year":2024,"count":42444}]},
+    {"code":"0506213000","name":"Pilar","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":74564},{"year":2020,"count":75793},{"year":2024,"count":76908}]},
+    {"code":"0506214000","name":"Prieto Diaz","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":22442},{"year":2020,"count":22644},{"year":2024,"count":23424}]},
+    {"code":"0506215000","name":"Santa Magdalena","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":16848},{"year":2020,"count":17096},{"year":2024,"count":17400}]},
+    {"code":"0506216000","name":"City of Sorsogon","level":"City","cityClass":"CC","incomeClass":"2nd","status":"Capital","population":[{"year":2015,"count":168110},{"year":2020,"count":182237},{"year":2024,"count":187670}]}
+  ]
+}

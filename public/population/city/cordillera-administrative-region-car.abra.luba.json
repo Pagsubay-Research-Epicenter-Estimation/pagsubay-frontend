@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400114000",
+  "name": "Luba",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":6339},{"year":2020,"count":6518},{"year":2024,"count":6402}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400114001","name":"Ampalioc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1296},{"year":2020,"count":1282},{"year":2024,"count":1356}]},
+    {"code":"1400114002","name":"Barit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":571},{"year":2020,"count":639},{"year":2024,"count":631}]},
+    {"code":"1400114003","name":"Gayaman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":991},{"year":2020,"count":1026},{"year":2024,"count":970}]},
+    {"code":"1400114005","name":"Lul-luno","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":385},{"year":2020,"count":388},{"year":2024,"count":393}]},
+    {"code":"1400114006","name":"Luzong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":929},{"year":2020,"count":913},{"year":2024,"count":931}]},
+    {"code":"1400114007","name":"Nagbukel-Tuquipa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":495},{"year":2020,"count":552},{"year":2024,"count":506}]},
+    {"code":"1400114008","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1102},{"year":2020,"count":1119},{"year":2024,"count":1029}]},
+    {"code":"1400114009","name":"Sabnangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":570},{"year":2020,"count":599},{"year":2024,"count":586}]}
+  ]
+}

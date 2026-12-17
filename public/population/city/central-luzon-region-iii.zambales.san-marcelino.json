@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0307111000",
+  "name": "San Marcelino",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":33665},{"year":2020,"count":37719},{"year":2024,"count":39542}],
+  "parents": [{"code":"0307100000","name":"Zambales"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0307111001","name":"Aglao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1939},{"year":2020,"count":2380},{"year":2024,"count":2431}]},
+    {"code":"0307111002","name":"Buhawen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2803},{"year":2020,"count":3256},{"year":2024,"count":3360}]},
+    {"code":"0307111003","name":"Burgos","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2060},{"year":2020,"count":2155},{"year":2024,"count":2204}]},
+    {"code":"0307111004","name":"Consuelo Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2013},{"year":2020,"count":2025},{"year":2024,"count":2036}]},
+    {"code":"0307111005","name":"Consuelo Sur","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1931},{"year":2020,"count":2053},{"year":2024,"count":2080}]},
+    {"code":"0307111006","name":"La Paz","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1236},{"year":2020,"count":1428},{"year":2024,"count":1504}]},
+    {"code":"0307111007","name":"Laoag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2900},{"year":2020,"count":3210},{"year":2024,"count":3511}]},
+    {"code":"0307111008","name":"Linasin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2544},{"year":2020,"count":3066},{"year":2024,"count":3150}]},
+    {"code":"0307111010","name":"Linusungan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1654},{"year":2020,"count":1686},{"year":2024,"count":1687}]},
+    {"code":"0307111011","name":"Lucero","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1617},{"year":2020,"count":1745},{"year":2024,"count":1788}]},
+    {"code":"0307111012","name":"Nagbunga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2129},{"year":2020,"count":2425},{"year":2024,"count":2501}]},
+    {"code":"0307111014","name":"Rizal","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":910},{"year":2020,"count":1115},{"year":2024,"count":1201}]},
+    {"code":"0307111015","name":"San Guillermo","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":883},{"year":2020,"count":716},{"year":2024,"count":714}]},
+    {"code":"0307111016","name":"San Isidro","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1931},{"year":2020,"count":2095},{"year":2024,"count":2153}]},
+    {"code":"0307111017","name":"San Rafael","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2480},{"year":2020,"count":2924},{"year":2024,"count":3382}]},
+    {"code":"0307111018","name":"Santa Fe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1839},{"year":2020,"count":2128},{"year":2024,"count":2501}]},
+    {"code":"0307111019","name":"Central","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":761},{"year":2020,"count":694},{"year":2024,"count":675}]},
+    {"code":"0307111020","name":"Rabanes","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2035},{"year":2020,"count":2618},{"year":2024,"count":2664}]}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705303000",
+  "name": "Araceli",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":14909},{"year":2020,"count":14434},{"year":2024,"count":14554}],
+  "parents": [{"code":"1705300000","name":"Palawan"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705303001","name":"Balogo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":805},{"year":2020,"count":747},{"year":2024,"count":676}]},
+    {"code":"1705303004","name":"Dagman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":868},{"year":2020,"count":791},{"year":2024,"count":840}]},
+    {"code":"1705303005","name":"Dalayawon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":474},{"year":2020,"count":495},{"year":2024,"count":476}]},
+    {"code":"1705303006","name":"Lumacad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":622},{"year":2020,"count":650},{"year":2024,"count":595}]},
+    {"code":"1705303007","name":"Madoldolon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":958},{"year":2020,"count":1060},{"year":2024,"count":1003}]},
+    {"code":"1705303008","name":"Mauringuen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1057},{"year":2020,"count":919},{"year":2024,"count":943}]},
+    {"code":"1705303009","name":"Osmeña","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":993},{"year":2020,"count":936},{"year":2024,"count":930}]},
+    {"code":"1705303010","name":"San Jose De Oro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":744},{"year":2020,"count":607},{"year":2024,"count":621}]},
+    {"code":"1705303011","name":"Sto. Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":592},{"year":2020,"count":490},{"year":2024,"count":593}]},
+    {"code":"1705303012","name":"Taloto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":559},{"year":2020,"count":537},{"year":2024,"count":511}]},
+    {"code":"1705303013","name":"Tinintinan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1591},{"year":2020,"count":1680},{"year":2024,"count":1848}]},
+    {"code":"1705303014","name":"Tudela","level":"Bgy","urbanRural":"Rural","oldName":"Calandagan","population":[{"year":2015,"count":2429},{"year":2020,"count":2325},{"year":2024,"count":2338}]},
+    {"code":"1705303015","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Centro","population":[{"year":2015,"count":3217},{"year":2020,"count":3197},{"year":2024,"count":3180}]}
+  ]
+}

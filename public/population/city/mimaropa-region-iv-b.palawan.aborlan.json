@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705301000",
+  "name": "Aborlan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":35091},{"year":2020,"count":38736},{"year":2024,"count":39972}],
+  "parents": [{"code":"1705300000","name":"Palawan"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705301001","name":"Apoaporawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":961},{"year":2020,"count":1023},{"year":2024,"count":1045}]},
+    {"code":"1705301002","name":"Apoc-apoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1257},{"year":2020,"count":1277},{"year":2024,"count":1295}]},
+    {"code":"1705301003","name":"Apurawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3403},{"year":2020,"count":4303},{"year":2024,"count":4463}]},
+    {"code":"1705301004","name":"Barake","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":888},{"year":2020,"count":992},{"year":2024,"count":1066}]},
+    {"code":"1705301005","name":"Cabigaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1951},{"year":2020,"count":2371},{"year":2024,"count":2349}]},
+    {"code":"1705301006","name":"Gogognan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":586},{"year":2020,"count":656},{"year":2024,"count":681}]},
+    {"code":"1705301007","name":"Iraan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1852},{"year":2020,"count":2164},{"year":2024,"count":2287}]},
+    {"code":"1705301008","name":"Isaub","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2466},{"year":2020,"count":2548},{"year":2024,"count":2622}]},
+    {"code":"1705301009","name":"Jose Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1371},{"year":2020,"count":1519},{"year":2024,"count":1482}]},
+    {"code":"1705301010","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1038},{"year":2020,"count":1167},{"year":2024,"count":1190}]},
+    {"code":"1705301011","name":"Magbabadil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1237},{"year":2020,"count":1349},{"year":2024,"count":1392}]},
+    {"code":"1705301012","name":"Plaridel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3297},{"year":2020,"count":3694},{"year":2024,"count":3491}]},
+    {"code":"1705301014","name":"Ramon Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2714},{"year":2020,"count":3033},{"year":2024,"count":3405}]},
+    {"code":"1705301015","name":"Sagpangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1608},{"year":2020,"count":1913},{"year":2024,"count":2121}]},
+    {"code":"1705301016","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3793},{"year":2020,"count":3623},{"year":2024,"count":3882}]},
+    {"code":"1705301017","name":"Tagpait","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1003},{"year":2020,"count":1165},{"year":2024,"count":1141}]},
+    {"code":"1705301018","name":"Tigman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1908},{"year":2020,"count":1902},{"year":2024,"count":1953}]},
+    {"code":"1705301019","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2462},{"year":2020,"count":2526},{"year":2024,"count":2519}]},
+    {"code":"1705301020","name":"Culandanum","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1296},{"year":2020,"count":1511},{"year":2024,"count":1588}]}
+  ]
+}

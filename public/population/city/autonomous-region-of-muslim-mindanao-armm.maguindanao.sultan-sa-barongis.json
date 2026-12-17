@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908823000",
+  "name": "Sultan Sa Barongis",
+  "level": "Mun",
+  "incomeClass": "3rd*",
+  "oldName": "Lambayong",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":22425},{"year":2020,"count":24476},{"year":2024,"count":27929}],
+  "parents": [{"code":"1908800000","name":"Maguindanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908823001","name":"Angkayamat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1386},{"year":2020,"count":1463},{"year":2024,"count":1595}]},
+    {"code":"1908823002","name":"Barurao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4078},{"year":2020,"count":4452},{"year":2024,"count":4761}]},
+    {"code":"1908823003","name":"Bulod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2300},{"year":2020,"count":2450},{"year":2024,"count":2879}]},
+    {"code":"1908823004","name":"Darampua","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2022},{"year":2020,"count":2355},{"year":2024,"count":2833}]},
+    {"code":"1908823005","name":"Gadungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1546},{"year":2020,"count":1614},{"year":2024,"count":1764}]},
+    {"code":"1908823006","name":"Kulambog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3135},{"year":2020,"count":3294},{"year":2024,"count":3582}]},
+    {"code":"1908823007","name":"Langgapanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":505},{"year":2020,"count":744},{"year":2024,"count":926}]},
+    {"code":"1908823008","name":"Masulot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2447},{"year":2020,"count":2524},{"year":2024,"count":2897}]},
+    {"code":"1908823009","name":"Paldong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1945},{"year":2020,"count":2087},{"year":2024,"count":2502}]},
+    {"code":"1908823010","name":"Papakan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1375},{"year":2020,"count":1479},{"year":2024,"count":1872}]},
+    {"code":"1908823011","name":"Tugal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":732},{"year":2020,"count":992},{"year":2024,"count":1178}]},
+    {"code":"1908823012","name":"Tukanakuden","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":954},{"year":2020,"count":1022},{"year":2024,"count":1140}]}
+  ]
+}

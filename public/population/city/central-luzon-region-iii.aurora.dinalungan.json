@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0307704000",
+  "name": "Dinalungan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":11322},{"year":2020,"count":12508},{"year":2024,"count":12552}],
+  "parents": [{"code":"0307700000","name":"Aurora"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0307704001","name":"Abuleg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1236},{"year":2020,"count":1293},{"year":2024,"count":1289}]},
+    {"code":"0307704002","name":"Zone I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1881},{"year":2020,"count":1553},{"year":2024,"count":1558}]},
+    {"code":"0307704003","name":"Zone II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1666},{"year":2020,"count":1848},{"year":2024,"count":1828}]},
+    {"code":"0307704004","name":"Nipoo","level":"Bgy","urbanRural":"Rural","oldName":"Bulo","population":[{"year":2015,"count":905},{"year":2020,"count":1355},{"year":2024,"count":1467}]},
+    {"code":"0307704005","name":"Dibaraybay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1292},{"year":2020,"count":1682},{"year":2024,"count":1691}]},
+    {"code":"0307704006","name":"Ditawini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":659},{"year":2020,"count":777},{"year":2024,"count":729}]},
+    {"code":"0307704007","name":"Mapalad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":763},{"year":2020,"count":952},{"year":2024,"count":976}]},
+    {"code":"0307704008","name":"Paleg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1203},{"year":2020,"count":1298},{"year":2024,"count":1293}]},
+    {"code":"0307704009","name":"Simbahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1717},{"year":2020,"count":1750},{"year":2024,"count":1721}]}
+  ]
+}

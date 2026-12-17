@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606717000",
+  "name": "Placer",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":27094},{"year":2020,"count":29616},{"year":2024,"count":30442}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606717002","name":"Amoslog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1491},{"year":2020,"count":1622},{"year":2024,"count":1631}]},
+    {"code":"1606717003","name":"Anislagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1882},{"year":2020,"count":2057},{"year":2024,"count":2182}]},
+    {"code":"1606717004","name":"Bad-as","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2160},{"year":2020,"count":2296},{"year":2024,"count":2407}]},
+    {"code":"1606717005","name":"Boyongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":665},{"year":2020,"count":682},{"year":2024,"count":708}]},
+    {"code":"1606717006","name":"Bugas-bugas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":816},{"year":2020,"count":956},{"year":2024,"count":1196}]},
+    {"code":"1606717007","name":"Central","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2783},{"year":2020,"count":2952},{"year":2024,"count":3109}]},
+    {"code":"1606717008","name":"Ellaperal","level":"Bgy","urbanRural":"Rural","oldName":"Nonok","population":[{"year":2015,"count":1244},{"year":2020,"count":1422},{"year":2024,"count":1375}]},
+    {"code":"1606717009","name":"Ipil","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1021},{"year":2020,"count":1014},{"year":2024,"count":1037}]},
+    {"code":"1606717010","name":"Lakandula","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":916},{"year":2020,"count":901},{"year":2024,"count":870}]},
+    {"code":"1606717011","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1190},{"year":2020,"count":1268},{"year":2024,"count":1310}]},
+    {"code":"1606717012","name":"Macalaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1141},{"year":2020,"count":1216},{"year":2024,"count":1311}]},
+    {"code":"1606717013","name":"Magsaysay","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":5252},{"year":2020,"count":5665},{"year":2024,"count":5429}]},
+    {"code":"1606717014","name":"Magupange","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":292},{"year":2020,"count":297},{"year":2024,"count":317}]},
+    {"code":"1606717015","name":"Pananay-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":746},{"year":2020,"count":824},{"year":2024,"count":880}]},
+    {"code":"1606717016","name":"Panhutongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":607},{"year":2020,"count":730},{"year":2024,"count":796}]},
+    {"code":"1606717017","name":"San Isidro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":552},{"year":2020,"count":553},{"year":2024,"count":558}]},
+    {"code":"1606717018","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2616},{"year":2020,"count":3174},{"year":2024,"count":3246}]},
+    {"code":"1606717019","name":"Suyoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":633},{"year":2020,"count":662},{"year":2024,"count":689}]},
+    {"code":"1606717020","name":"Tagbongabong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":649},{"year":2020,"count":736},{"year":2024,"count":778}]},
+    {"code":"1606717021","name":"Sani-sani","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":438},{"year":2020,"count":589},{"year":2024,"count":613}]}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0906610000",
+  "name": "Pata",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2024,"count":27974}],
+  "parents": [{"code":"0906600000","name":"Sulu"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0906610001","name":"Andalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":955}]},
+    {"code":"0906610003","name":"Daungdong","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2335}]},
+    {"code":"0906610004","name":"Kamawi","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1234}]},
+    {"code":"0906610005","name":"Kanjarang","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1633}]},
+    {"code":"0906610006","name":"Kayawan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":2015}]},
+    {"code":"0906610007","name":"Kiput","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1800}]},
+    {"code":"0906610008","name":"Likud","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1328}]},
+    {"code":"0906610009","name":"Luuk-tulay","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1728}]},
+    {"code":"0906610010","name":"Niog-niog","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1510}]},
+    {"code":"0906610011","name":"Patian","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1288}]},
+    {"code":"0906610012","name":"Pisak-pisak","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2160}]},
+    {"code":"0906610013","name":"Saimbangon","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5496}]},
+    {"code":"0906610014","name":"Sangkap","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2232}]},
+    {"code":"0906610015","name":"Timuddas","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2260}]}
+  ]
+}

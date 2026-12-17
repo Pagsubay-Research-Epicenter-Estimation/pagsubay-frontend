@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0201522000",
+  "name": "Sanchez Mira",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":24541},{"year":2020,"count":26164},{"year":2024,"count":26292}],
+  "parents": [{"code":"0201500000","name":"Cagayan"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0201522001","name":"Bangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1938},{"year":2020,"count":1963},{"year":2024,"count":2023}]},
+    {"code":"0201522002","name":"Callungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1734},{"year":2020,"count":2013},{"year":2024,"count":2033}]},
+    {"code":"0201522003","name":"Centro I","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":2462},{"year":2020,"count":2484},{"year":2024,"count":2415}]},
+    {"code":"0201522004","name":"Centro II","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":2333},{"year":2020,"count":2669},{"year":2024,"count":2640}]},
+    {"code":"0201522005","name":"Dacal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":743},{"year":2020,"count":800},{"year":2024,"count":815}]},
+    {"code":"0201522006","name":"Dagueray","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":727},{"year":2020,"count":819},{"year":2024,"count":804}]},
+    {"code":"0201522008","name":"Dammang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":796},{"year":2020,"count":934},{"year":2024,"count":949}]},
+    {"code":"0201522009","name":"Kittag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":247},{"year":2020,"count":332},{"year":2024,"count":279}]},
+    {"code":"0201522010","name":"Langagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2162},{"year":2020,"count":2436},{"year":2024,"count":2464}]},
+    {"code":"0201522011","name":"Magacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":851},{"year":2020,"count":875},{"year":2024,"count":816}]},
+    {"code":"0201522012","name":"Marzan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":891},{"year":2020,"count":968},{"year":2024,"count":983}]},
+    {"code":"0201522013","name":"Masisit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1712},{"year":2020,"count":1597},{"year":2024,"count":1617}]},
+    {"code":"0201522014","name":"Nagrangtayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":798},{"year":2020,"count":876},{"year":2024,"count":930}]},
+    {"code":"0201522015","name":"Namuac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3372},{"year":2020,"count":3689},{"year":2024,"count":3724}]},
+    {"code":"0201522016","name":"San Andres","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1269},{"year":2020,"count":1312},{"year":2024,"count":1317}]},
+    {"code":"0201522017","name":"Santiago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":480},{"year":2020,"count":255},{"year":2024,"count":305}]},
+    {"code":"0201522018","name":"Santor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":992},{"year":2020,"count":1071},{"year":2024,"count":1097}]},
+    {"code":"0201522019","name":"Tokitok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1034},{"year":2020,"count":1071},{"year":2024,"count":1081}]}
+  ]
+}

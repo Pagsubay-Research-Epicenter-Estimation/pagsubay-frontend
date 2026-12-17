@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0600414000",
+  "name": "Nabas",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":36435},{"year":2020,"count":40632},{"year":2024,"count":41568}],
+  "parents": [{"code":"0600400000","name":"Aklan"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0600414001","name":"Alimbo Baybay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1356},{"year":2020,"count":1520},{"year":2024,"count":1529}]},
+    {"code":"0600414002","name":"Buenasuerte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2009},{"year":2020,"count":2199},{"year":2024,"count":2204}]},
+    {"code":"0600414003","name":"Buenafortuna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1262},{"year":2020,"count":1389},{"year":2024,"count":1390}]},
+    {"code":"0600414004","name":"Buenavista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1491},{"year":2020,"count":1617},{"year":2024,"count":1688}]},
+    {"code":"0600414005","name":"Gibon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3239},{"year":2020,"count":3478},{"year":2024,"count":3588}]},
+    {"code":"0600414006","name":"Habana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1313},{"year":2020,"count":1452},{"year":2024,"count":1517}]},
+    {"code":"0600414007","name":"Laserna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2950},{"year":2020,"count":3303},{"year":2024,"count":3309}]},
+    {"code":"0600414008","name":"Libertad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1653},{"year":2020,"count":1803},{"year":2024,"count":1804}]},
+    {"code":"0600414009","name":"Magallanes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":885},{"year":2020,"count":887},{"year":2024,"count":892}]},
+    {"code":"0600414010","name":"Matabana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":854},{"year":2020,"count":980},{"year":2024,"count":993}]},
+    {"code":"0600414012","name":"Nagustan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3307},{"year":2020,"count":3849},{"year":2024,"count":3943}]},
+    {"code":"0600414013","name":"Pawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":309},{"year":2020,"count":396},{"year":2024,"count":425}]},
+    {"code":"0600414014","name":"Pinatuad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":736},{"year":2020,"count":794},{"year":2024,"count":795}]},
+    {"code":"0600414015","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2115},{"year":2020,"count":2121},{"year":2024,"count":2151}]},
+    {"code":"0600414016","name":"Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1489},{"year":2020,"count":1851},{"year":2024,"count":1906}]},
+    {"code":"0600414017","name":"Solido","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1855},{"year":2020,"count":1808},{"year":2024,"count":1814}]},
+    {"code":"0600414018","name":"Tagororoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1091},{"year":2020,"count":1177},{"year":2024,"count":1183}]},
+    {"code":"0600414019","name":"Toledo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2608},{"year":2020,"count":2922},{"year":2024,"count":2992}]},
+    {"code":"0600414020","name":"Unidos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3066},{"year":2020,"count":3454},{"year":2024,"count":3532}]},
+    {"code":"0600414021","name":"Union","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2847},{"year":2020,"count":3632},{"year":2024,"count":3913}]}
+  ]
+}

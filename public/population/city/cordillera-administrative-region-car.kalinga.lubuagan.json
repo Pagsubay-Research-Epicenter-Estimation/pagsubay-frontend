@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1403206000",
+  "name": "Lubuagan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":8733},{"year":2020,"count":9323},{"year":2024,"count":8660}],
+  "parents": [{"code":"1403200000","name":"Kalinga"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1403206001","name":"Dangoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1229},{"year":2020,"count":1337},{"year":2024,"count":1367}]},
+    {"code":"1403206002","name":"Mabilong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1419},{"year":2020,"count":1479},{"year":2024,"count":1498}]},
+    {"code":"1403206003","name":"Mabongtot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":635},{"year":2020,"count":637},{"year":2024,"count":455}]},
+    {"code":"1403206004","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1421},{"year":2020,"count":1444},{"year":2024,"count":1296}]},
+    {"code":"1403206005","name":"Tanglag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":592},{"year":2020,"count":684},{"year":2024,"count":628}]},
+    {"code":"1403206006","name":"Lower Uma","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":691},{"year":2020,"count":801},{"year":2024,"count":800}]},
+    {"code":"1403206007","name":"Upper Uma","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":728},{"year":2020,"count":850},{"year":2024,"count":719}]},
+    {"code":"1403206008","name":"Antonio Canao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":912},{"year":2020,"count":877},{"year":2024,"count":825}]},
+    {"code":"1403206009","name":"Uma del Norte","level":"Bgy","urbanRural":"Rural","oldName":"Western Luna Uma","population":[{"year":2015,"count":1106},{"year":2020,"count":1214},{"year":2024,"count":1072}]}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "edition": "Q3_2026",
+  "code": "0500000000",
+  "name": "Region V (Bicol Region)",
+  "level": "Reg",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":5796989},{"year":2020,"count":6082165},{"year":2024,"count":6064426}],
+  "parents": [],
+  "places": [
+    {"code":"0500500000","name":"Albay","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":1314826},{"year":2020,"count":1374768},{"year":2024,"count":1379398}]},
+    {"code":"0501600000","name":"Camarines Norte","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":583313},{"year":2020,"count":629699},{"year":2024,"count":604666}]},
+    {"code":"0501700000","name":"Camarines Sur","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":1952544},{"year":2020,"count":2068244},{"year":2024,"count":2063314}]},
+    {"code":"0502000000","name":"Catanduanes","level":"Prov","incomeClass":"2nd","population":[{"year":2015,"count":260964},{"year":2020,"count":271879},{"year":2024,"count":261169}]},
+    {"code":"0504100000","name":"Masbate","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":892393},{"year":2020,"count":908920},{"year":2024,"count":910813}]},
+    {"code":"0506200000","name":"Sorsogon","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":792949},{"year":2020,"count":828655},{"year":2024,"count":845066}]}
+  ]
+}

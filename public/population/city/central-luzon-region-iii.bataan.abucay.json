@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0300801000",
+  "name": "Abucay",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":39880},{"year":2020,"count":42984},{"year":2024,"count":44846}],
+  "parents": [{"code":"0300800000","name":"Bataan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0300801001","name":"Bangkal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":695},{"year":2020,"count":843},{"year":2024,"count":832}]},
+    {"code":"0300801002","name":"Calaylayan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4833},{"year":2020,"count":5627},{"year":2024,"count":5668}]},
+    {"code":"0300801003","name":"Capitangan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6742},{"year":2020,"count":7280},{"year":2024,"count":7787}]},
+    {"code":"0300801004","name":"Gabon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5405},{"year":2020,"count":5707},{"year":2024,"count":5787}]},
+    {"code":"0300801006","name":"Laon","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2303},{"year":2020,"count":2415},{"year":2024,"count":2518}]},
+    {"code":"0300801007","name":"Mabatang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9165},{"year":2020,"count":9650},{"year":2024,"count":10097}]},
+    {"code":"0300801008","name":"Omboy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3149},{"year":2020,"count":3387},{"year":2024,"count":3406}]},
+    {"code":"0300801010","name":"Salian","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3199},{"year":2020,"count":3832},{"year":2024,"count":4490}]},
+    {"code":"0300801011","name":"Wawa","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":4389},{"year":2020,"count":4243},{"year":2024,"count":4261}]}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1900708000",
+  "name": "Akbar",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":17531},{"year":2020,"count":23098},{"year":2024,"count":27911}],
+  "parents": [{"code":"1900700000","name":"Basilan"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1900708001","name":"Caddayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1090},{"year":2020,"count":1333},{"year":2024,"count":2219}]},
+    {"code":"1900708002","name":"Linongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2454},{"year":2020,"count":2682},{"year":2024,"count":3135}]},
+    {"code":"1900708003","name":"Lower Bato-bato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1823},{"year":2020,"count":2122},{"year":2024,"count":2997}]},
+    {"code":"1900708004","name":"Mangalut","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1603},{"year":2020,"count":1807},{"year":2024,"count":2120}]},
+    {"code":"1900708005","name":"Manguso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1201},{"year":2020,"count":1438},{"year":2024,"count":2015}]},
+    {"code":"1900708006","name":"Paguengan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1649},{"year":2020,"count":1829},{"year":2024,"count":2071}]},
+    {"code":"1900708007","name":"Semut","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4483},{"year":2020,"count":6626},{"year":2024,"count":7175}]},
+    {"code":"1900708008","name":"Upper Bato-bato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1093},{"year":2020,"count":2733},{"year":2024,"count":3207}]},
+    {"code":"1900708009","name":"Upper Sinangkapan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2135},{"year":2020,"count":2528},{"year":2024,"count":2972}]}
+  ]
+}

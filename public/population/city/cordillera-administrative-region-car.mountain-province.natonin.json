@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1404405000",
+  "name": "Natonin",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":10272},{"year":2020,"count":10339},{"year":2024,"count":8906}],
+  "parents": [{"code":"1404400000","name":"Mountain Province"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1404405001","name":"Alunogan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":870},{"year":2020,"count":898},{"year":2024,"count":697}]},
+    {"code":"1404405002","name":"Balangao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":953},{"year":2020,"count":945},{"year":2024,"count":771}]},
+    {"code":"1404405003","name":"Banao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":291},{"year":2020,"count":317},{"year":2024,"count":252}]},
+    {"code":"1404405004","name":"Banawal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2382},{"year":2020,"count":2298},{"year":2024,"count":1919}]},
+    {"code":"1404405005","name":"Butac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":643},{"year":2020,"count":697},{"year":2024,"count":545}]},
+    {"code":"1404405006","name":"Maducayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":326},{"year":2020,"count":257},{"year":2024,"count":236}]},
+    {"code":"1404405007","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1556},{"year":2020,"count":1510},{"year":2024,"count":1442}]},
+    {"code":"1404405008","name":"Saliok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":827},{"year":2020,"count":878},{"year":2024,"count":885}]},
+    {"code":"1404405009","name":"Sta. Isabel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":646},{"year":2020,"count":705},{"year":2024,"count":599}]},
+    {"code":"1404405010","name":"Tonglayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1103},{"year":2020,"count":1156},{"year":2024,"count":988}]},
+    {"code":"1404405011","name":"Pudo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":675},{"year":2020,"count":678},{"year":2024,"count":572}]}
+  ]
+}

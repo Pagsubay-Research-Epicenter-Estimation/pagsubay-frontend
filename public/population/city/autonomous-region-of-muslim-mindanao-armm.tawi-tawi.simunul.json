@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1907004000",
+  "name": "Simunul",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":31223},{"year":2020,"count":34245},{"year":2024,"count":35616}],
+  "parents": [{"code":"1907000000","name":"Tawi-Tawi"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1907004001","name":"Bakong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2707},{"year":2020,"count":3058},{"year":2024,"count":3252}]},
+    {"code":"1907004002","name":"Manuk Mangkaw","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3642},{"year":2020,"count":3802},{"year":2024,"count":2912}]},
+    {"code":"1907004003","name":"Mongkay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1890},{"year":2020,"count":2062},{"year":2024,"count":2343}]},
+    {"code":"1907004004","name":"Tampakan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2453},{"year":2020,"count":2754},{"year":2024,"count":2859}]},
+    {"code":"1907004005","name":"Tonggosong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1321},{"year":2020,"count":1528},{"year":2024,"count":1719}]},
+    {"code":"1907004006","name":"Tubig Indangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3463},{"year":2020,"count":3777},{"year":2024,"count":4099}]},
+    {"code":"1907004007","name":"Ubol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1525},{"year":2020,"count":1818},{"year":2024,"count":1999}]},
+    {"code":"1907004008","name":"Doh-Tong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1596},{"year":2020,"count":1775},{"year":2024,"count":1998}]},
+    {"code":"1907004009","name":"Luuk Datan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2037},{"year":2020,"count":2075},{"year":2024,"count":2330}]},
+    {"code":"1907004010","name":"Maruwa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":938},{"year":2020,"count":1049},{"year":2024,"count":1180}]},
+    {"code":"1907004011","name":"Pagasinan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1163},{"year":2020,"count":1319},{"year":2024,"count":1480}]},
+    {"code":"1907004012","name":"Panglima Mastul","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1650},{"year":2020,"count":1851},{"year":2024,"count":2010}]},
+    {"code":"1907004013","name":"Sukah-Bulan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1525},{"year":2020,"count":1774},{"year":2024,"count":2057}]},
+    {"code":"1907004014","name":"Timundon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4551},{"year":2020,"count":4802},{"year":2024,"count":4476}]},
+    {"code":"1907004015","name":"Bagid*","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":762},{"year":2020,"count":801},{"year":2024,"count":902}]}
+  ]
+}

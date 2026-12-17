@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0304907000",
+  "name": "Gabaldon",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "oldName": "Bitulok & Sabani",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":35383},{"year":2020,"count":38958},{"year":2024,"count":40223}],
+  "parents": [{"code":"0304900000","name":"Nueva Ecija"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0304907001","name":"Bagong Sikat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2725},{"year":2020,"count":2939},{"year":2024,"count":3392}]},
+    {"code":"0304907002","name":"Bagting","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3138},{"year":2020,"count":3525},{"year":2024,"count":2808}]},
+    {"code":"0304907003","name":"Bantug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1099},{"year":2020,"count":1299},{"year":2024,"count":1399}]},
+    {"code":"0304907004","name":"Bitulok","level":"Bgy","urbanRural":"Rural","oldName":"North Pob.","population":[{"year":2015,"count":2734},{"year":2020,"count":2918},{"year":2024,"count":3121}]},
+    {"code":"0304907005","name":"Bugnan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2528},{"year":2020,"count":3050},{"year":2024,"count":3138}]},
+    {"code":"0304907006","name":"Calabasa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1100},{"year":2020,"count":1110},{"year":2024,"count":1249}]},
+    {"code":"0304907007","name":"Camachile","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":510},{"year":2020,"count":573},{"year":2024,"count":695}]},
+    {"code":"0304907008","name":"Cuyapa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2063},{"year":2020,"count":1892},{"year":2024,"count":2132}]},
+    {"code":"0304907009","name":"Ligaya","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5788},{"year":2020,"count":6167},{"year":2024,"count":6532}]},
+    {"code":"0304907010","name":"Macasandal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1345},{"year":2020,"count":1552},{"year":2024,"count":1630}]},
+    {"code":"0304907011","name":"Malinao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1896},{"year":2020,"count":2531},{"year":2024,"count":2101}]},
+    {"code":"0304907012","name":"Pantoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1614},{"year":2020,"count":1837},{"year":2024,"count":2025}]},
+    {"code":"0304907013","name":"Pinamalisan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":649},{"year":2020,"count":730},{"year":2024,"count":925}]},
+    {"code":"0304907014","name":"South Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4327},{"year":2020,"count":4687},{"year":2024,"count":4761}]},
+    {"code":"0304907015","name":"Sawmill","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1476},{"year":2020,"count":1578},{"year":2024,"count":1680}]},
+    {"code":"0304907016","name":"Tagumpay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2391},{"year":2020,"count":2570},{"year":2024,"count":2635}]}
+  ]
+}

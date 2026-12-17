@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1001804000",
+  "name": "Mambajao",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "status": "Capital",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":38735},{"year":2020,"count":41094},{"year":2024,"count":41782}],
+  "parents": [{"code":"1001800000","name":"Camiguin"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1001804001","name":"Agoho","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2593},{"year":2020,"count":2944},{"year":2024,"count":2926}]},
+    {"code":"1001804002","name":"Anito","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1650},{"year":2020,"count":1758},{"year":2024,"count":1808}]},
+    {"code":"1001804003","name":"Balbagon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2790},{"year":2020,"count":2912},{"year":2024,"count":2942}]},
+    {"code":"1001804004","name":"Baylao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2673},{"year":2020,"count":3283},{"year":2024,"count":3300}]},
+    {"code":"1001804005","name":"Benhaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1081},{"year":2020,"count":1081},{"year":2024,"count":1019}]},
+    {"code":"1001804006","name":"Bug-ong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1244},{"year":2020,"count":1230},{"year":2024,"count":1439}]},
+    {"code":"1001804007","name":"Kuguita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1183},{"year":2020,"count":1100},{"year":2024,"count":1194}]},
+    {"code":"1001804008","name":"Magting","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2089},{"year":2020,"count":2314},{"year":2024,"count":2415}]},
+    {"code":"1001804009","name":"Naasag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1663},{"year":2020,"count":1638},{"year":2024,"count":1605}]},
+    {"code":"1001804010","name":"Pandan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2957},{"year":2020,"count":3206},{"year":2024,"count":3288}]},
+    {"code":"1001804011","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10623},{"year":2020,"count":11027},{"year":2024,"count":10739}]},
+    {"code":"1001804015","name":"Soro-soro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1089},{"year":2020,"count":1109},{"year":2024,"count":1139}]},
+    {"code":"1001804016","name":"Tagdo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1374},{"year":2020,"count":1530},{"year":2024,"count":1588}]},
+    {"code":"1001804017","name":"Tupsan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2619},{"year":2020,"count":2613},{"year":2024,"count":2803}]},
+    {"code":"1001804018","name":"Yumbing","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3107},{"year":2020,"count":3349},{"year":2024,"count":3577}]}
+  ]
+}

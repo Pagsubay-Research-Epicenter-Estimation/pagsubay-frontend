@@ -1,0 +1,17 @@
+{
+  "edition": "Q3_2026",
+  "code": "0200902000",
+  "name": "Itbayat",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":2867},{"year":2020,"count":3128},{"year":2024,"count":2937}],
+  "parents": [{"code":"0200900000","name":"Batanes"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0200902006","name":"Raele","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":465},{"year":2020,"count":472},{"year":2024,"count":467}]},
+    {"code":"0200902007","name":"San Rafael","level":"Bgy","urbanRural":"Rural","oldName":"Idiang","population":[{"year":2015,"count":745},{"year":2020,"count":897},{"year":2024,"count":793}]},
+    {"code":"0200902008","name":"Santa Lucia","level":"Bgy","urbanRural":"Rural","oldName":"Kauhauhasan","population":[{"year":2015,"count":422},{"year":2020,"count":438},{"year":2024,"count":448}]},
+    {"code":"0200902009","name":"Santa Maria","level":"Bgy","urbanRural":"Rural","oldName":"Marapuy","population":[{"year":2015,"count":463},{"year":2020,"count":488},{"year":2024,"count":475}]},
+    {"code":"0200902010","name":"Santa Rosa","level":"Bgy","urbanRural":"Rural","oldName":"Kaynatuan","population":[{"year":2015,"count":772},{"year":2020,"count":833},{"year":2024,"count":754}]}
+  ]
+}

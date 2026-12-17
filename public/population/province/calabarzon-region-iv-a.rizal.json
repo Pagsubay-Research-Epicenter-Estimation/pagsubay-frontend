@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405800000",
+  "name": "Rizal",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":2884227},{"year":2020,"count":3330143},{"year":2024,"count":3416541}],
+  "parents": [{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405801000","name":"Angono","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":113283},{"year":2020,"count":130494},{"year":2024,"count":134975}]},
+    {"code":"0405802000","name":"City of Antipolo","level":"City","cityClass":"CC","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":776386},{"year":2020,"count":887399},{"year":2024,"count":913712}]},
+    {"code":"0405803000","name":"Baras","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":69300},{"year":2020,"count":87637},{"year":2024,"count":91099}]},
+    {"code":"0405804000","name":"Binangonan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":282474},{"year":2020,"count":313631},{"year":2024,"count":321281}]},
+    {"code":"0405805000","name":"Cainta","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":322128},{"year":2020,"count":376933},{"year":2024,"count":386321}]},
+    {"code":"0405806000","name":"Cardona","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":49034},{"year":2020,"count":50143},{"year":2024,"count":51493}]},
+    {"code":"0405807000","name":"Jala-Jala","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":32254},{"year":2020,"count":34017},{"year":2024,"count":34901}]},
+    {"code":"0405808000","name":"Rodriguez","level":"Mun","incomeClass":"1st","oldName":"Montalban","population":[{"year":2015,"count":369222},{"year":2020,"count":443954},{"year":2024,"count":451383}]},
+    {"code":"0405809000","name":"Morong","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":58118},{"year":2020,"count":71151},{"year":2024,"count":72262}]},
+    {"code":"0405810000","name":"Pililla","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":64812},{"year":2020,"count":71535},{"year":2024,"count":72503}]},
+    {"code":"0405811000","name":"San Mateo","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":252527},{"year":2020,"count":273306},{"year":2024,"count":276449}]},
+    {"code":"0405812000","name":"Tanay","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":117830},{"year":2020,"count":139420},{"year":2024,"count":145597}]},
+    {"code":"0405813000","name":"Taytay","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":319104},{"year":2020,"count":386451},{"year":2024,"count":397111}]},
+    {"code":"0405814000","name":"Teresa","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":57755},{"year":2020,"count":64072},{"year":2024,"count":67454}]}
+  ]
+}

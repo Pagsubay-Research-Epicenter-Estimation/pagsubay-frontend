@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "0201509000",
+  "name": "Calayan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":16702},{"year":2020,"count":17410},{"year":2024,"count":18008}],
+  "parents": [{"code":"0201500000","name":"Cagayan"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0201509001","name":"Cabudadan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":888},{"year":2020,"count":793},{"year":2024,"count":783}]},
+    {"code":"0201509002","name":"Balatubat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1673},{"year":2020,"count":1787},{"year":2024,"count":1609}]},
+    {"code":"0201509003","name":"Dadao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1853},{"year":2020,"count":2042},{"year":2024,"count":2086}]},
+    {"code":"0201509004","name":"Dibay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1854},{"year":2020,"count":1659},{"year":2024,"count":1953}]},
+    {"code":"0201509005","name":"Dilam","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1690},{"year":2020,"count":1804},{"year":2024,"count":1975}]},
+    {"code":"0201509006","name":"Magsidel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1652},{"year":2020,"count":1590},{"year":2024,"count":1751}]},
+    {"code":"0201509007","name":"Naguilian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1483},{"year":2020,"count":1617},{"year":2024,"count":1878}]},
+    {"code":"0201509008","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":920},{"year":2020,"count":950},{"year":2024,"count":1164}]},
+    {"code":"0201509009","name":"Babuyan Claro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1571},{"year":2020,"count":1910},{"year":2024,"count":1704}]},
+    {"code":"0201509010","name":"Centro II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":735},{"year":2020,"count":810},{"year":2024,"count":730}]},
+    {"code":"0201509011","name":"Dalupiri","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":472},{"year":2020,"count":621},{"year":2024,"count":625}]},
+    {"code":"0201509012","name":"Minabel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1911},{"year":2020,"count":1827},{"year":2024,"count":1750}]}
+  ]
+}

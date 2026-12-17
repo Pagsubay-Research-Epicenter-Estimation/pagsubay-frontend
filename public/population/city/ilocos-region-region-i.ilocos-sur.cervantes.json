@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102908000",
+  "name": "Cervantes",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":17211},{"year":2020,"count":19449},{"year":2024,"count":20065}],
+  "parents": [{"code":"0102900000","name":"Ilocos Sur"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102908001","name":"Aluling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1286},{"year":2020,"count":1409},{"year":2024,"count":1439}]},
+    {"code":"0102908002","name":"Comillas North","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1870},{"year":2020,"count":2333},{"year":2024,"count":2256}]},
+    {"code":"0102908003","name":"Comillas South","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1834},{"year":2020,"count":2154},{"year":2024,"count":2248}]},
+    {"code":"0102908004","name":"Concepcion","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1791},{"year":2020,"count":2041},{"year":2024,"count":2152}]},
+    {"code":"0102908005","name":"Dinwede East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":564},{"year":2020,"count":739},{"year":2024,"count":777}]},
+    {"code":"0102908006","name":"Dinwede West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":686},{"year":2020,"count":827},{"year":2024,"count":720}]},
+    {"code":"0102908007","name":"Libang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1003},{"year":2020,"count":1044},{"year":2024,"count":1089}]},
+    {"code":"0102908010","name":"Pilipil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":406},{"year":2020,"count":493},{"year":2024,"count":509}]},
+    {"code":"0102908013","name":"Remedios","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1070},{"year":2020,"count":1141},{"year":2024,"count":1353}]},
+    {"code":"0102908014","name":"Rosario","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2115},{"year":2020,"count":2344},{"year":2024,"count":2540}]},
+    {"code":"0102908015","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2004},{"year":2020,"count":2148},{"year":2024,"count":2229}]},
+    {"code":"0102908016","name":"San Luis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":900},{"year":2020,"count":918},{"year":2024,"count":939}]},
+    {"code":"0102908017","name":"Malaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1682},{"year":2020,"count":1858},{"year":2024,"count":1814}]}
+  ]
+}

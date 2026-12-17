@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004211000",
+  "name": "Panaon",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":10209},{"year":2020,"count":10797},{"year":2024,"count":10891}],
+  "parents": [{"code":"1004200000","name":"Misamis Occidental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004211001","name":"Baga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":369},{"year":2020,"count":408},{"year":2024,"count":402}]},
+    {"code":"1004211002","name":"Bangko","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":309},{"year":2020,"count":327},{"year":2024,"count":318}]},
+    {"code":"1004211003","name":"Camanucan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":248},{"year":2020,"count":291},{"year":2024,"count":297}]},
+    {"code":"1004211004","name":"Dela Paz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":509},{"year":2020,"count":565},{"year":2024,"count":570}]},
+    {"code":"1004211005","name":"Lutao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":709},{"year":2020,"count":736},{"year":2024,"count":767}]},
+    {"code":"1004211006","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":212},{"year":2020,"count":228},{"year":2024,"count":229}]},
+    {"code":"1004211007","name":"Map-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":487},{"year":2020,"count":492},{"year":2024,"count":476}]},
+    {"code":"1004211008","name":"Mohon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":286},{"year":2020,"count":384},{"year":2024,"count":363}]},
+    {"code":"1004211009","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1616},{"year":2020,"count":1678},{"year":2024,"count":1701}]},
+    {"code":"1004211010","name":"Punta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1531},{"year":2020,"count":1562},{"year":2024,"count":1482}]},
+    {"code":"1004211011","name":"Salimpuno","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":596},{"year":2020,"count":616},{"year":2024,"count":661}]},
+    {"code":"1004211012","name":"San Andres","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":493},{"year":2020,"count":529},{"year":2024,"count":552}]},
+    {"code":"1004211013","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":739},{"year":2020,"count":754},{"year":2024,"count":757}]},
+    {"code":"1004211014","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":888},{"year":2020,"count":959},{"year":2024,"count":1007}]},
+    {"code":"1004211015","name":"Sumasap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":804},{"year":2020,"count":839},{"year":2024,"count":848}]},
+    {"code":"1004211016","name":"Villalin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":413},{"year":2020,"count":429},{"year":2024,"count":461}]}
+  ]
+}

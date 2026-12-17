@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606719000",
+  "name": "San Francisco",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "oldName": "Anao-aon",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":14552},{"year":2020,"count":15347},{"year":2024,"count":16004}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606719001","name":"Amontay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1060},{"year":2020,"count":1063},{"year":2024,"count":1066}]},
+    {"code":"1606719002","name":"Balite","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1835},{"year":2020,"count":1797},{"year":2024,"count":1878}]},
+    {"code":"1606719003","name":"Banbanon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1192},{"year":2020,"count":1255},{"year":2024,"count":1351}]},
+    {"code":"1606719004","name":"Diaz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1779},{"year":2020,"count":1851},{"year":2024,"count":1888}]},
+    {"code":"1606719005","name":"Honrado","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1368},{"year":2020,"count":1553},{"year":2024,"count":1706}]},
+    {"code":"1606719006","name":"Jubgan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1587},{"year":2020,"count":1761},{"year":2024,"count":1824}]},
+    {"code":"1606719007","name":"Linongganan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1003},{"year":2020,"count":1118},{"year":2024,"count":1189}]},
+    {"code":"1606719008","name":"Macopa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":776},{"year":2020,"count":815},{"year":2024,"count":838}]},
+    {"code":"1606719009","name":"Magtangale","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":843},{"year":2020,"count":882},{"year":2024,"count":929}]},
+    {"code":"1606719010","name":"Oslao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1182},{"year":2020,"count":1290},{"year":2024,"count":1311}]},
+    {"code":"1606719011","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1927},{"year":2020,"count":1962},{"year":2024,"count":2024}]}
+  ]
+}

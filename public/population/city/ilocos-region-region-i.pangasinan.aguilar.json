@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0105502000",
+  "name": "Aguilar",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":41463},{"year":2020,"count":45100},{"year":2024,"count":45363}],
+  "parents": [{"code":"0105500000","name":"Pangasinan"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0105502002","name":"Bayaoas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2048},{"year":2020,"count":2272},{"year":2024,"count":2289}]},
+    {"code":"0105502003","name":"Baybay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3455},{"year":2020,"count":3681},{"year":2024,"count":3650}]},
+    {"code":"0105502004","name":"Bocacliw","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2951},{"year":2020,"count":3362},{"year":2024,"count":3268}]},
+    {"code":"0105502006","name":"Bocboc East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2538},{"year":2020,"count":2898},{"year":2024,"count":3052}]},
+    {"code":"0105502007","name":"Bocboc West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1812},{"year":2020,"count":1971},{"year":2024,"count":2050}]},
+    {"code":"0105502008","name":"Buer","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3245},{"year":2020,"count":3394},{"year":2024,"count":3353}]},
+    {"code":"0105502009","name":"Calsib","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2609},{"year":2020,"count":2572},{"year":2024,"count":2783}]},
+    {"code":"0105502010","name":"Niñoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3810},{"year":2020,"count":4357},{"year":2024,"count":4458}]},
+    {"code":"0105502011","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3505},{"year":2020,"count":3527},{"year":2024,"count":3585}]},
+    {"code":"0105502012","name":"Pogomboa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1860},{"year":2020,"count":2125},{"year":2024,"count":2162}]},
+    {"code":"0105502013","name":"Pogonsili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2540},{"year":2020,"count":2665},{"year":2024,"count":2527}]},
+    {"code":"0105502014","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2585},{"year":2020,"count":3031},{"year":2024,"count":3125}]},
+    {"code":"0105502016","name":"Tampac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2193},{"year":2020,"count":2180},{"year":2024,"count":2117}]},
+    {"code":"0105502017","name":"Laoag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3413},{"year":2020,"count":3958},{"year":2024,"count":3821}]},
+    {"code":"0105502018","name":"Manlocboc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1273},{"year":2020,"count":1423},{"year":2024,"count":1403}]},
+    {"code":"0105502019","name":"Panacol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1626},{"year":2020,"count":1684},{"year":2024,"count":1720}]}
+  ]
+}

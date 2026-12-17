@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1403214000",
+  "name": "Tanudan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":9534},{"year":2020,"count":8746},{"year":2024,"count":11103}],
+  "parents": [{"code":"1403200000","name":"Kalinga"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1403214001","name":"Anggacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":400},{"year":2020,"count":259},{"year":2024,"count":335}]},
+    {"code":"1403214002","name":"Babbanoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":620},{"year":2020,"count":326},{"year":2024,"count":414}]},
+    {"code":"1403214003","name":"Dacalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":482},{"year":2020,"count":369},{"year":2024,"count":687}]},
+    {"code":"1403214004","name":"Gaang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":541},{"year":2020,"count":457},{"year":2024,"count":671}]},
+    {"code":"1403214005","name":"Lower Mangali","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":286},{"year":2020,"count":278},{"year":2024,"count":354}]},
+    {"code":"1403214006","name":"Lower Taloctoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":351},{"year":2020,"count":387},{"year":2024,"count":442}]},
+    {"code":"1403214007","name":"Lower Lubo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":612},{"year":2020,"count":527},{"year":2024,"count":668}]},
+    {"code":"1403214008","name":"Upper Lubo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":586},{"year":2020,"count":353},{"year":2024,"count":547}]},
+    {"code":"1403214009","name":"Mabaca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":806},{"year":2020,"count":892},{"year":2024,"count":1004}]},
+    {"code":"1403214010","name":"Pangol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":916},{"year":2020,"count":974},{"year":2024,"count":1092}]},
+    {"code":"1403214011","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":515},{"year":2020,"count":313},{"year":2024,"count":562}]},
+    {"code":"1403214013","name":"Upper Taloctoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":362},{"year":2020,"count":369},{"year":2024,"count":468}]},
+    {"code":"1403214014","name":"Anggacan Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":281},{"year":2020,"count":185},{"year":2024,"count":309}]},
+    {"code":"1403214015","name":"Dupligan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1798},{"year":2020,"count":2019},{"year":2024,"count":2191}]},
+    {"code":"1403214016","name":"Lay-asan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":602},{"year":2020,"count":757},{"year":2024,"count":941}]},
+    {"code":"1403214017","name":"Mangali Centro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":376},{"year":2020,"count":281},{"year":2024,"count":418}]}
+  ]
+}

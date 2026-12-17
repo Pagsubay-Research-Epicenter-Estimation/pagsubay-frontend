@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804624000",
+  "name": "Vallehermoso",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":42421}],
+  "parents": [{"code":"1804600000","name":"Negros Oriental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804624001","name":"Bagawines","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5828}]},
+    {"code":"1804624002","name":"Bairan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":566}]},
+    {"code":"1804624003","name":"Don Espiridion Villegas","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2104}]},
+    {"code":"1804624004","name":"Guba","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2208}]},
+    {"code":"1804624005","name":"Cabulihan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1469}]},
+    {"code":"1804624006","name":"Macapso","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1520}]},
+    {"code":"1804624007","name":"Malangsa","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2190}]},
+    {"code":"1804624008","name":"Molobolo","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2017}]},
+    {"code":"1804624009","name":"Maglahos","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1777}]},
+    {"code":"1804624010","name":"Pinocawan","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5009}]},
+    {"code":"1804624011","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5121}]},
+    {"code":"1804624012","name":"Puan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2412}]},
+    {"code":"1804624013","name":"Tabon","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3593}]},
+    {"code":"1804624014","name":"Tagbino","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4157}]},
+    {"code":"1804624015","name":"Ulay","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2450}]}
+  ]
+}

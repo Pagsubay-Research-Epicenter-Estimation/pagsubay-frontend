@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0304924000",
+  "name": "San Antonio",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":77836},{"year":2020,"count":83060},{"year":2024,"count":84958}],
+  "parents": [{"code":"0304900000","name":"Nueva Ecija"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0304924001","name":"Buliran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4205},{"year":2020,"count":4631},{"year":2024,"count":4953}]},
+    {"code":"0304924002","name":"Cama Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2778},{"year":2020,"count":2806},{"year":2024,"count":2831}]},
+    {"code":"0304924003","name":"Julo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5046},{"year":2020,"count":5082},{"year":2024,"count":5114}]},
+    {"code":"0304924004","name":"Lawang Kupang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2875},{"year":2020,"count":3152},{"year":2024,"count":3115}]},
+    {"code":"0304924005","name":"Luyos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3550},{"year":2020,"count":3744},{"year":2024,"count":3795}]},
+    {"code":"0304924006","name":"Maugat","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4971},{"year":2020,"count":5383},{"year":2024,"count":5512}]},
+    {"code":"0304924007","name":"Panabingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2904},{"year":2020,"count":2937},{"year":2024,"count":3121}]},
+    {"code":"0304924008","name":"Papaya","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7862},{"year":2020,"count":8063},{"year":2024,"count":8089}]},
+    {"code":"0304924009","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1955},{"year":2020,"count":1971},{"year":2024,"count":1985}]},
+    {"code":"0304924011","name":"San Francisco","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":14533},{"year":2020,"count":15307},{"year":2024,"count":15738}]},
+    {"code":"0304924012","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":354},{"year":2020,"count":519},{"year":2024,"count":558}]},
+    {"code":"0304924013","name":"San Mariano","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6582},{"year":2020,"count":7271},{"year":2024,"count":7213}]},
+    {"code":"0304924014","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1521},{"year":2020,"count":1782},{"year":2024,"count":1972}]},
+    {"code":"0304924015","name":"Santo Cristo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8273},{"year":2020,"count":9341},{"year":2024,"count":9528}]},
+    {"code":"0304924016","name":"Santa Barbara","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7527},{"year":2020,"count":8161},{"year":2024,"count":8515}]},
+    {"code":"0304924017","name":"Tikiw","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2900},{"year":2020,"count":2910},{"year":2024,"count":2919}]}
+  ]
+}

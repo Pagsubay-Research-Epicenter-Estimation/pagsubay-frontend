@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600208000",
+  "name": "Magallanes",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":21007},{"year":2020,"count":22293},{"year":2024,"count":22780}],
+  "parents": [{"code":"1600200000","name":"Agusan del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1600208001","name":"Buhang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3878},{"year":2020,"count":4006},{"year":2024,"count":4006}]},
+    {"code":"1600208002","name":"Caloc-an","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4369},{"year":2020,"count":5298},{"year":2024,"count":5603}]},
+    {"code":"1600208003","name":"Guiasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1467},{"year":2020,"count":1620},{"year":2024,"count":1854}]},
+    {"code":"1600208005","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1876},{"year":2020,"count":1829},{"year":2024,"count":1808}]},
+    {"code":"1600208008","name":"Taod-oy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1351},{"year":2020,"count":1238},{"year":2024,"count":1350}]},
+    {"code":"1600208009","name":"Marcos","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3639},{"year":2020,"count":3734},{"year":2024,"count":3703}]},
+    {"code":"1600208010","name":"Sto. Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1663},{"year":2020,"count":1864},{"year":2024,"count":1925}]},
+    {"code":"1600208011","name":"Sto. Rosario","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2764},{"year":2020,"count":2704},{"year":2024,"count":2531}]}
+  ]
+}

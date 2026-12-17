@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0806401000",
+  "name": "Anahawan",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":8211},{"year":2020,"count":8429},{"year":2024,"count":8766}],
+  "parents": [{"code":"0806400000","name":"Southern Leyte"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0806401001","name":"Amagusan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":626},{"year":2020,"count":610},{"year":2024,"count":610}]},
+    {"code":"0806401002","name":"Calintaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":309},{"year":2020,"count":492},{"year":2024,"count":490}]},
+    {"code":"0806401003","name":"Canlabian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":425},{"year":2020,"count":452},{"year":2024,"count":458}]},
+    {"code":"0806401004","name":"Capacuhan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":226},{"year":2020,"count":232},{"year":2024,"count":269}]},
+    {"code":"0806401006","name":"Kagingkingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":234},{"year":2020,"count":266},{"year":2024,"count":300}]},
+    {"code":"0806401007","name":"Lewing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":499},{"year":2020,"count":505},{"year":2024,"count":562}]},
+    {"code":"0806401008","name":"Lo-ok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":942},{"year":2020,"count":975},{"year":2024,"count":971}]},
+    {"code":"0806401009","name":"Mahalo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":822},{"year":2020,"count":831},{"year":2024,"count":928}]},
+    {"code":"0806401010","name":"Mainit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":255},{"year":2020,"count":212},{"year":2024,"count":296}]},
+    {"code":"0806401011","name":"Manigawong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":163},{"year":2020,"count":178},{"year":2024,"count":174}]},
+    {"code":"0806401012","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1354},{"year":2020,"count":1368},{"year":2024,"count":1474}]},
+    {"code":"0806401013","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":852},{"year":2020,"count":862},{"year":2024,"count":726}]},
+    {"code":"0806401014","name":"Tagup-on","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1009},{"year":2020,"count":1022},{"year":2024,"count":997}]},
+    {"code":"0806401015","name":"Cogon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":495},{"year":2020,"count":424},{"year":2024,"count":511}]}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102500000",
+  "name": "Davao Oriental",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":558958},{"year":2020,"count":576343},{"year":2024,"count":590042}],
+  "parents": [{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102501000","name":"Baganga","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":56241},{"year":2020,"count":58714},{"year":2024,"count":59796}]},
+    {"code":"1102502000","name":"Banaybanay","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":41117},{"year":2020,"count":44451},{"year":2024,"count":46231}]},
+    {"code":"1102503000","name":"Boston","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":13535},{"year":2020,"count":14618},{"year":2024,"count":15074}]},
+    {"code":"1102504000","name":"Caraga","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":40379},{"year":2020,"count":39704},{"year":2024,"count":39630}]},
+    {"code":"1102505000","name":"Cateel","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":40704},{"year":2020,"count":44207},{"year":2024,"count":45623}]},
+    {"code":"1102506000","name":"Governor Generoso","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":55109},{"year":2020,"count":59891},{"year":2024,"count":63695}]},
+    {"code":"1102507000","name":"Lupon","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":65785},{"year":2020,"count":66979},{"year":2024,"count":68717}]},
+    {"code":"1102508000","name":"Manay","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":42690},{"year":2020,"count":39572},{"year":2024,"count":39271}]},
+    {"code":"1102509000","name":"City of Mati","level":"City","cityClass":"CC","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":141141},{"year":2020,"count":147547},{"year":2024,"count":148672}]},
+    {"code":"1102510000","name":"San Isidro","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":36032},{"year":2020,"count":33664},{"year":2024,"count":35984}]},
+    {"code":"1102511000","name":"Tarragona","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":26225},{"year":2020,"count":26996},{"year":2024,"count":27349}]}
+  ]
+}

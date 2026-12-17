@@ -1,0 +1,15 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102807000",
+  "name": "Carasi",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":1567},{"year":2020,"count":1607},{"year":2024,"count":1775}],
+  "parents": [{"code":"0102800000","name":"Ilocos Norte"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102807001","name":"Angset","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":171},{"year":2020,"count":176},{"year":2024,"count":203}]},
+    {"code":"0102807003","name":"Barbaqueso","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":783},{"year":2020,"count":812},{"year":2024,"count":907}]},
+    {"code":"0102807004","name":"Virbira","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":613},{"year":2020,"count":619},{"year":2024,"count":665}]}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102305000",
+  "name": "Kapalong",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":76334},{"year":2020,"count":81068},{"year":2024,"count":80731}],
+  "parents": [{"code":"1102300000","name":"Davao del Norte"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102305003","name":"Semong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3788},{"year":2020,"count":3253},{"year":2024,"count":3815}]},
+    {"code":"1102305005","name":"Florida","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4268},{"year":2020,"count":4141},{"year":2024,"count":4315}]},
+    {"code":"1102305006","name":"Gabuyan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5398},{"year":2020,"count":5518},{"year":2024,"count":5565}]},
+    {"code":"1102305007","name":"Gupitan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11134},{"year":2020,"count":17878},{"year":2024,"count":15800}]},
+    {"code":"1102305008","name":"Capungagan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5146},{"year":2020,"count":5386},{"year":2024,"count":5490}]},
+    {"code":"1102305009","name":"Katipunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2840},{"year":2020,"count":2744},{"year":2024,"count":2942}]},
+    {"code":"1102305012","name":"Luna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4039},{"year":2020,"count":3885},{"year":2024,"count":3958}]},
+    {"code":"1102305013","name":"Mabantao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3526},{"year":2020,"count":3950},{"year":2024,"count":4099}]},
+    {"code":"1102305015","name":"Mamacao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1841},{"year":2020,"count":2158},{"year":2024,"count":2194}]},
+    {"code":"1102305018","name":"Pag-asa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3572},{"year":2020,"count":3626},{"year":2024,"count":3730}]},
+    {"code":"1102305021","name":"Maniki","level":"Bgy","urbanRural":"Urban","oldName":"Poblacion","population":[{"year":2015,"count":19175},{"year":2020,"count":18485},{"year":2024,"count":18539}]},
+    {"code":"1102305022","name":"Sampao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5999},{"year":2020,"count":5989},{"year":2024,"count":5913}]},
+    {"code":"1102305026","name":"Sua-on","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3544},{"year":2020,"count":2023},{"year":2024,"count":2290}]},
+    {"code":"1102305028","name":"Tiburcia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2064},{"year":2020,"count":2032},{"year":2024,"count":2081}]}
+  ]
+}

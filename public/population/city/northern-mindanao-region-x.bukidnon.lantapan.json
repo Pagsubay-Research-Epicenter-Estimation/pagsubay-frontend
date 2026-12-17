@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1001310000",
+  "name": "Lantapan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":61776},{"year":2020,"count":65974},{"year":2024,"count":68777}],
+  "parents": [{"code":"1001300000","name":"Bukidnon"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1001310001","name":"Alanib","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6436},{"year":2020,"count":6952},{"year":2024,"count":7576}]},
+    {"code":"1001310002","name":"Baclayon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1881},{"year":2020,"count":1834},{"year":2024,"count":2068}]},
+    {"code":"1001310003","name":"Balila","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3747},{"year":2020,"count":4151},{"year":2024,"count":4317}]},
+    {"code":"1001310004","name":"Bantuanon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6130},{"year":2020,"count":6102},{"year":2024,"count":6282}]},
+    {"code":"1001310005","name":"Basak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3373},{"year":2020,"count":3752},{"year":2024,"count":3867}]},
+    {"code":"1001310006","name":"Bugcaon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5412},{"year":2020,"count":5839},{"year":2024,"count":6044}]},
+    {"code":"1001310007","name":"Ka-atoan","level":"Bgy","urbanRural":"Rural","oldName":"Kaatuan","population":[{"year":2015,"count":1775},{"year":2020,"count":1738},{"year":2024,"count":2463}]},
+    {"code":"1001310008","name":"Capitan Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2156},{"year":2020,"count":2147},{"year":2024,"count":2266}]},
+    {"code":"1001310009","name":"Cawayan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2710},{"year":2020,"count":2902},{"year":2024,"count":3064}]},
+    {"code":"1001310010","name":"Kulasihan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6433},{"year":2020,"count":7010},{"year":2024,"count":6460}]},
+    {"code":"1001310011","name":"Kibangay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7867},{"year":2020,"count":8494},{"year":2024,"count":8686}]},
+    {"code":"1001310012","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8025},{"year":2020,"count":8453},{"year":2024,"count":8522}]},
+    {"code":"1001310013","name":"Songco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3737},{"year":2020,"count":4206},{"year":2024,"count":4567}]},
+    {"code":"1001310014","name":"Victory","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2094},{"year":2020,"count":2394},{"year":2024,"count":2595}]}
+  ]
+}

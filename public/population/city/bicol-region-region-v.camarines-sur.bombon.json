@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "0501704000",
+  "name": "Bombon",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":16512},{"year":2020,"count":17995},{"year":2024,"count":17346}],
+  "parents": [{"code":"0501700000","name":"Camarines Sur"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0501704001","name":"San Antonio","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4156},{"year":2020,"count":4372},{"year":2024,"count":5177}]},
+    {"code":"0501704002","name":"San Francisco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2304},{"year":2020,"count":2645},{"year":2024,"count":2182}]},
+    {"code":"0501704003","name":"San Isidro","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1249},{"year":2020,"count":1275},{"year":2024,"count":1210}]},
+    {"code":"0501704004","name":"San Jose","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1280},{"year":2020,"count":1274},{"year":2024,"count":1286}]},
+    {"code":"0501704005","name":"Pagao","level":"Bgy","urbanRural":"Rural","oldName":"San Juan","population":[{"year":2015,"count":468},{"year":2020,"count":583},{"year":2024,"count":544}]},
+    {"code":"0501704006","name":"San Roque","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2611},{"year":2020,"count":2603},{"year":2024,"count":2030}]},
+    {"code":"0501704007","name":"Siembre","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2252},{"year":2020,"count":2798},{"year":2024,"count":2148}]},
+    {"code":"0501704008","name":"Santo Domingo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2192},{"year":2020,"count":2445},{"year":2024,"count":2769}]}
+  ]
+}

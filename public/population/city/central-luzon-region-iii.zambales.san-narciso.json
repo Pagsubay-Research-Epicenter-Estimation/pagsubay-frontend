@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0307112000",
+  "name": "San Narciso",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":28360},{"year":2020,"count":30759},{"year":2024,"count":32180}],
+  "parents": [{"code":"0307100000","name":"Zambales"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0307112001","name":"Alusiis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1450},{"year":2020,"count":1484},{"year":2024,"count":1514}]},
+    {"code":"0307112002","name":"Beddeng","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3293},{"year":2020,"count":3251},{"year":2024,"count":3215}]},
+    {"code":"0307112003","name":"Candelaria","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":831},{"year":2020,"count":845},{"year":2024,"count":857}]},
+    {"code":"0307112004","name":"Dallipawen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1061},{"year":2020,"count":1016},{"year":2024,"count":1101}]},
+    {"code":"0307112005","name":"Grullo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1749},{"year":2020,"count":1891},{"year":2024,"count":2143}]},
+    {"code":"0307112006","name":"La Paz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3836},{"year":2020,"count":4322},{"year":2024,"count":4338}]},
+    {"code":"0307112007","name":"Libertad","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":489},{"year":2020,"count":548},{"year":2024,"count":559}]},
+    {"code":"0307112008","name":"Namatacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1808},{"year":2020,"count":1867},{"year":2024,"count":1920}]},
+    {"code":"0307112009","name":"Natividad","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3278},{"year":2020,"count":4237},{"year":2024,"count":4485}]},
+    {"code":"0307112010","name":"Paite","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":653},{"year":2020,"count":762},{"year":2024,"count":868}]},
+    {"code":"0307112011","name":"Patrocinio","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2291},{"year":2020,"count":2313},{"year":2024,"count":2421}]},
+    {"code":"0307112012","name":"San Jose","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":542},{"year":2020,"count":581},{"year":2024,"count":572}]},
+    {"code":"0307112013","name":"San Juan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1476},{"year":2020,"count":1516},{"year":2024,"count":1552}]},
+    {"code":"0307112014","name":"San Pascual","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1874},{"year":2020,"count":1956},{"year":2024,"count":2019}]},
+    {"code":"0307112015","name":"San Rafael","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1297},{"year":2020,"count":1302},{"year":2024,"count":1291}]},
+    {"code":"0307112016","name":"Simminublan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1822},{"year":2020,"count":2257},{"year":2024,"count":2710}]},
+    {"code":"0307112017","name":"Omaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":610},{"year":2020,"count":611},{"year":2024,"count":615}]}
+  ]
+}

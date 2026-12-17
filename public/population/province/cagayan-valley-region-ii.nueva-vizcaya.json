@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0205000000",
+  "name": "Nueva Vizcaya",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":452287},{"year":2020,"count":497432},{"year":2024,"count":530106}],
+  "parents": [{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0205001000","name":"Ambaguio","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":15250},{"year":2020,"count":15472},{"year":2024,"count":16401}]},
+    {"code":"0205002000","name":"Aritao","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":37225},{"year":2020,"count":42197},{"year":2024,"count":45000}]},
+    {"code":"0205003000","name":"Bagabag","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":35501},{"year":2020,"count":37985},{"year":2024,"count":39138}]},
+    {"code":"0205004000","name":"Bambang","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":53433},{"year":2020,"count":55789},{"year":2024,"count":60146}]},
+    {"code":"0205005000","name":"Bayombong","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":61512},{"year":2020,"count":67714},{"year":2024,"count":72890}]},
+    {"code":"0205006000","name":"Diadi","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":18122},{"year":2020,"count":19236},{"year":2024,"count":20438}]},
+    {"code":"0205007000","name":"Dupax del Norte","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":27514},{"year":2020,"count":33295},{"year":2024,"count":35509}]},
+    {"code":"0205008000","name":"Dupax del Sur","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":19111},{"year":2020,"count":21224},{"year":2024,"count":22388}]},
+    {"code":"0205009000","name":"Kasibu","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":37705},{"year":2020,"count":41776},{"year":2024,"count":46845}]},
+    {"code":"0205010000","name":"Kayapa","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":23714},{"year":2020,"count":26469},{"year":2024,"count":27865}]},
+    {"code":"0205011000","name":"Quezon","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":21056},{"year":2020,"count":24055},{"year":2024,"count":25306}]},
+    {"code":"0205012000","name":"Santa Fe","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":16180},{"year":2020,"count":18276},{"year":2024,"count":18950}]},
+    {"code":"0205013000","name":"Solano","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":59517},{"year":2020,"count":65287},{"year":2024,"count":69296}]},
+    {"code":"0205014000","name":"Villaverde","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":18507},{"year":2020,"count":20118},{"year":2024,"count":21001}]},
+    {"code":"0205015000","name":"Alfonso Castaneda","level":"Mun","incomeClass":"2nd*","population":[{"year":2015,"count":7940},{"year":2020,"count":8539},{"year":2024,"count":8933}]}
+  ]
+}

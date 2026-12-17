@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0502001000",
+  "name": "Bagamanoc",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":11551},{"year":2020,"count":11086},{"year":2024,"count":10403}],
+  "parents": [{"code":"0502000000","name":"Catanduanes"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0502001001","name":"Antipolo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":827},{"year":2020,"count":781},{"year":2024,"count":655}]},
+    {"code":"0502001002","name":"Bacak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":501},{"year":2020,"count":540},{"year":2024,"count":488}]},
+    {"code":"0502001003","name":"Bagatabao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":772},{"year":2020,"count":713},{"year":2024,"count":680}]},
+    {"code":"0502001004","name":"Bugao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":737},{"year":2020,"count":698},{"year":2024,"count":641}]},
+    {"code":"0502001005","name":"Cahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":225},{"year":2020,"count":239},{"year":2024,"count":226}]},
+    {"code":"0502001006","name":"Hinipaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":634},{"year":2020,"count":560},{"year":2024,"count":518}]},
+    {"code":"0502001007","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":654},{"year":2020,"count":604},{"year":2024,"count":592}]},
+    {"code":"0502001008","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":969},{"year":2020,"count":785},{"year":2024,"count":705}]},
+    {"code":"0502001010","name":"Quigaray","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":283},{"year":2020,"count":267},{"year":2024,"count":254}]},
+    {"code":"0502001011","name":"Quezon","level":"Bgy","urbanRural":"Rural","oldName":"Pancayanan","population":[{"year":2015,"count":341},{"year":2020,"count":350},{"year":2024,"count":333}]},
+    {"code":"0502001012","name":"Sagrada","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":873},{"year":2020,"count":865},{"year":2024,"count":811}]},
+    {"code":"0502001013","name":"Salvacion","level":"Bgy","urbanRural":"Rural","oldName":"Panuto","population":[{"year":2015,"count":626},{"year":2020,"count":644},{"year":2024,"count":481}]},
+    {"code":"0502001014","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":843},{"year":2020,"count":869},{"year":2024,"count":820}]},
+    {"code":"0502001015","name":"San Rafael","level":"Bgy","urbanRural":"Rural","oldName":"Mahantod","population":[{"year":2015,"count":588},{"year":2020,"count":583},{"year":2024,"count":967}]},
+    {"code":"0502001016","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":961},{"year":2020,"count":957},{"year":2024,"count":797}]},
+    {"code":"0502001017","name":"Santa Mesa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":288},{"year":2020,"count":259},{"year":2024,"count":225}]},
+    {"code":"0502001018","name":"Santa Teresa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":702},{"year":2020,"count":619},{"year":2024,"count":497}]},
+    {"code":"0502001019","name":"Suchan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":727},{"year":2020,"count":753},{"year":2024,"count":713}]}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908712000",
+  "name": "Talitay",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":14863},{"year":2020,"count":17463},{"year":2024,"count":19750}],
+  "parents": [{"code":"1908700000","name":"Maguindanao del Norte"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908712001","name":"Bintan","level":"Bgy","urbanRural":"Rural","oldName":"Bentan","population":[{"year":2015,"count":1669},{"year":2020,"count":1832},{"year":2024,"count":2131}]},
+    {"code":"1908712002","name":"Gadungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1345},{"year":2020,"count":1656},{"year":2024,"count":1892}]},
+    {"code":"1908712003","name":"Kiladap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1210},{"year":2020,"count":1523},{"year":2024,"count":1663}]},
+    {"code":"1908712004","name":"Kilalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1807},{"year":2020,"count":2059},{"year":2024,"count":2095}]},
+    {"code":"1908712005","name":"Kuden","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1803},{"year":2020,"count":2082},{"year":2024,"count":2441}]},
+    {"code":"1908712006","name":"Makadayon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1058},{"year":2020,"count":1262},{"year":2024,"count":1448}]},
+    {"code":"1908712007","name":"Manggay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1090},{"year":2020,"count":1261},{"year":2024,"count":1195}]},
+    {"code":"1908712008","name":"Pageda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1538},{"year":2020,"count":1977},{"year":2024,"count":2440}]},
+    {"code":"1908712009","name":"Talitay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3343},{"year":2020,"count":3811},{"year":2024,"count":4445}]}
+  ]
+}

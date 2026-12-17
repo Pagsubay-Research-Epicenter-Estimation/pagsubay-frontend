@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907204000",
+  "name": "La Libertad",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":8406},{"year":2020,"count":8119},{"year":2024,"count":7874}],
+  "parents": [{"code":"0907200000","name":"Zamboanga del Norte"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907204001","name":"El Paraiso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":929},{"year":2020,"count":838},{"year":2024,"count":779}]},
+    {"code":"0907204002","name":"La Union","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":648},{"year":2020,"count":683},{"year":2024,"count":682}]},
+    {"code":"0907204003","name":"La Victoria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":396},{"year":2020,"count":377},{"year":2024,"count":411}]},
+    {"code":"0907204004","name":"Mauswagon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1130},{"year":2020,"count":1179},{"year":2024,"count":1146}]},
+    {"code":"0907204005","name":"Mercedes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":529},{"year":2020,"count":574},{"year":2024,"count":522}]},
+    {"code":"0907204006","name":"New Argao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":339},{"year":2020,"count":330},{"year":2024,"count":310}]},
+    {"code":"0907204007","name":"New Bataan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":311},{"year":2020,"count":263},{"year":2024,"count":293}]},
+    {"code":"0907204008","name":"New Carcar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":445},{"year":2020,"count":356},{"year":2024,"count":393}]},
+    {"code":"0907204009","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1507},{"year":2020,"count":1646},{"year":2024,"count":1595}]},
+    {"code":"0907204010","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":416},{"year":2020,"count":332},{"year":2024,"count":312}]},
+    {"code":"0907204011","name":"Santa Catalina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":307},{"year":2020,"count":272},{"year":2024,"count":330}]},
+    {"code":"0907204012","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":562},{"year":2020,"count":433},{"year":2024,"count":457}]},
+    {"code":"0907204013","name":"Singaran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":887},{"year":2020,"count":836},{"year":2024,"count":644}]}
+  ]
+}

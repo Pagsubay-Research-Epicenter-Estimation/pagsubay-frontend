@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606722000",
+  "name": "Sison",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":13155},{"year":2020,"count":14290},{"year":2024,"count":14826}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606722001","name":"Biyabid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":552},{"year":2020,"count":583},{"year":2024,"count":597}]},
+    {"code":"1606722003","name":"Gacepan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":372},{"year":2020,"count":461},{"year":2024,"count":468}]},
+    {"code":"1606722004","name":"Ima","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":295},{"year":2020,"count":375},{"year":2024,"count":490}]},
+    {"code":"1606722005","name":"Lower Patag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1016},{"year":2020,"count":1098},{"year":2024,"count":1109}]},
+    {"code":"1606722006","name":"Mabuhay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2054},{"year":2020,"count":2205},{"year":2024,"count":2301}]},
+    {"code":"1606722007","name":"Mayag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1015},{"year":2020,"count":1135},{"year":2024,"count":1007}]},
+    {"code":"1606722008","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"San Pedro","population":[{"year":2015,"count":3857},{"year":2020,"count":4053},{"year":2024,"count":4227}]},
+    {"code":"1606722009","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":642},{"year":2020,"count":694},{"year":2024,"count":741}]},
+    {"code":"1606722010","name":"San Pablo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1415},{"year":2020,"count":1472},{"year":2024,"count":1623}]},
+    {"code":"1606722011","name":"Tagbayani","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":626},{"year":2020,"count":741},{"year":2024,"count":772}]},
+    {"code":"1606722012","name":"Tinogpahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":614},{"year":2020,"count":701},{"year":2024,"count":712}]},
+    {"code":"1606722013","name":"Upper Patag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":697},{"year":2020,"count":772},{"year":2024,"count":779}]}
+  ]
+}

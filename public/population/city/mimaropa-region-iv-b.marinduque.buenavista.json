@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1704002000",
+  "name": "Buenavista",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":23988},{"year":2020,"count":26043},{"year":2024,"count":24136}],
+  "parents": [{"code":"1704000000","name":"Marinduque"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1704002001","name":"Bagacay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1091},{"year":2020,"count":1094},{"year":2024,"count":1053}]},
+    {"code":"1704002002","name":"Bagtingon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1623},{"year":2020,"count":1970},{"year":2024,"count":1915}]},
+    {"code":"1704002003","name":"Bicas-bicas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":775},{"year":2020,"count":862},{"year":2024,"count":915}]},
+    {"code":"1704002004","name":"Caigangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2459},{"year":2020,"count":2613},{"year":2024,"count":2443}]},
+    {"code":"1704002005","name":"Daykitin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3011},{"year":2020,"count":3408},{"year":2024,"count":3222}]},
+    {"code":"1704002006","name":"Libas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2301},{"year":2020,"count":2450},{"year":2024,"count":1971}]},
+    {"code":"1704002007","name":"Malbog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1782},{"year":2020,"count":2110},{"year":2024,"count":2069}]},
+    {"code":"1704002011","name":"Sihi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1478},{"year":2020,"count":1403},{"year":2024,"count":1314}]},
+    {"code":"1704002012","name":"Timbo","level":"Bgy","urbanRural":"Rural","oldName":"Sanggulong","population":[{"year":2015,"count":1030},{"year":2020,"count":1010},{"year":2024,"count":1091}]},
+    {"code":"1704002013","name":"Tungib-Lipata","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2299},{"year":2020,"count":2641},{"year":2024,"count":2412}]},
+    {"code":"1704002014","name":"Yook","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3249},{"year":2020,"count":3681},{"year":2024,"count":3198}]},
+    {"code":"1704002015","name":"Barangay I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1255},{"year":2020,"count":1367},{"year":2024,"count":1231}]},
+    {"code":"1704002016","name":"Barangay II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":413},{"year":2020,"count":341},{"year":2024,"count":284}]},
+    {"code":"1704002017","name":"Barangay III","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":584},{"year":2020,"count":445},{"year":2024,"count":392}]},
+    {"code":"1704002018","name":"Barangay IV","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":638},{"year":2020,"count":648},{"year":2024,"count":626}]}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908814000",
+  "name": "Mangudadatu",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":25046},{"year":2020,"count":26203},{"year":2024,"count":28511}],
+  "parents": [{"code":"1908800000","name":"Maguindanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908814001","name":"Daladagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3216},{"year":2020,"count":3297},{"year":2024,"count":3426}]},
+    {"code":"1908814002","name":"Kalian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2663},{"year":2020,"count":3016},{"year":2024,"count":3362}]},
+    {"code":"1908814003","name":"Luayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2615},{"year":2020,"count":2787},{"year":2024,"count":2845}]},
+    {"code":"1908814004","name":"Paitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3192},{"year":2020,"count":3316},{"year":2024,"count":3379}]},
+    {"code":"1908814005","name":"Panapan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3352},{"year":2020,"count":3504},{"year":2024,"count":4018}]},
+    {"code":"1908814006","name":"Tenok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2052},{"year":2020,"count":2138},{"year":2024,"count":2195}]},
+    {"code":"1908814007","name":"Tinambulan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2326},{"year":2020,"count":2430},{"year":2024,"count":2606}]},
+    {"code":"1908814008","name":"Tumbao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5630},{"year":2020,"count":5715},{"year":2024,"count":6680}]}
+  ]
+}

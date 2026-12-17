@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1408103000",
+  "name": "Flora",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":17391},{"year":2020,"count":17944},{"year":2024,"count":18271}],
+  "parents": [{"code":"1408100000","name":"Apayao"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1408103001","name":"Allig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1635},{"year":2020,"count":1659},{"year":2024,"count":1686}]},
+    {"code":"1408103002","name":"Anninipan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1047},{"year":2020,"count":1033},{"year":2024,"count":980}]},
+    {"code":"1408103003","name":"Atok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":642},{"year":2020,"count":672},{"year":2024,"count":761}]},
+    {"code":"1408103004","name":"Bagutong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1365},{"year":2020,"count":1442},{"year":2024,"count":1439}]},
+    {"code":"1408103005","name":"Balasi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":243},{"year":2020,"count":287},{"year":2024,"count":320}]},
+    {"code":"1408103006","name":"Balluyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1429},{"year":2020,"count":1390},{"year":2024,"count":1465}]},
+    {"code":"1408103008","name":"Malayugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1294},{"year":2020,"count":1255},{"year":2024,"count":1393}]},
+    {"code":"1408103009","name":"Malubibit Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1008},{"year":2020,"count":1069},{"year":2024,"count":1009}]},
+    {"code":"1408103010","name":"Poblacion East","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2717},{"year":2020,"count":2652},{"year":2024,"count":2676}]},
+    {"code":"1408103011","name":"Tamalunog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":921},{"year":2020,"count":1015},{"year":2024,"count":1003}]},
+    {"code":"1408103012","name":"Mallig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":564},{"year":2020,"count":707},{"year":2024,"count":779}]},
+    {"code":"1408103013","name":"Malubibit Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":588},{"year":2020,"count":554},{"year":2024,"count":511}]},
+    {"code":"1408103014","name":"Poblacion West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1990},{"year":2020,"count":2129},{"year":2024,"count":2121}]},
+    {"code":"1408103015","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":714},{"year":2020,"count":734},{"year":2024,"count":660}]},
+    {"code":"1408103016","name":"Santa Maria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":998},{"year":2020,"count":1037},{"year":2024,"count":1010}]},
+    {"code":"1408103017","name":"Upper Atok","level":"Bgy","urbanRural":"Rural","oldName":"Coliman","population":[{"year":2015,"count":236},{"year":2020,"count":309},{"year":2024,"count":458}]}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701216000",
+  "name": "Cortes",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":16954},{"year":2020,"count":18344},{"year":2024,"count":18976}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701216001","name":"De la Paz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2824},{"year":2020,"count":2948},{"year":2024,"count":3084}]},
+    {"code":"0701216002","name":"Fatima","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1105},{"year":2020,"count":1154},{"year":2024,"count":1302}]},
+    {"code":"0701216003","name":"Loreto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1504},{"year":2020,"count":1542},{"year":2024,"count":1556}]},
+    {"code":"0701216004","name":"Lourdes","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1808},{"year":2020,"count":2351},{"year":2024,"count":2471}]},
+    {"code":"0701216005","name":"Malayo Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1418},{"year":2020,"count":1468},{"year":2024,"count":1514}]},
+    {"code":"0701216006","name":"Malayo Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":658},{"year":2020,"count":766},{"year":2024,"count":787}]},
+    {"code":"0701216007","name":"Monserrat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":471},{"year":2020,"count":495},{"year":2024,"count":502}]},
+    {"code":"0701216008","name":"New Lourdes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":977},{"year":2020,"count":1239},{"year":2024,"count":1273}]},
+    {"code":"0701216009","name":"Patrocinio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":741},{"year":2020,"count":855},{"year":2024,"count":945}]},
+    {"code":"0701216010","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1367},{"year":2020,"count":1334},{"year":2024,"count":1260}]},
+    {"code":"0701216011","name":"Rosario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":734},{"year":2020,"count":775},{"year":2024,"count":739}]},
+    {"code":"0701216012","name":"Salvador","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1208},{"year":2020,"count":1249},{"year":2024,"count":1249}]},
+    {"code":"0701216013","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1091},{"year":2020,"count":1093},{"year":2024,"count":1224}]},
+    {"code":"0701216014","name":"Upper de la Paz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1048},{"year":2020,"count":1075},{"year":2024,"count":1070}]}
+  ]
+}

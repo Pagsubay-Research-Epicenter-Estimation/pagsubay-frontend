@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701207000",
+  "name": "Batuan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":12767},{"year":2020,"count":13845},{"year":2024,"count":14423}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701207001","name":"Aloja","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":424},{"year":2020,"count":502},{"year":2024,"count":531}]},
+    {"code":"0701207002","name":"Cabacnitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":701},{"year":2020,"count":662},{"year":2024,"count":710}]},
+    {"code":"0701207003","name":"Cambacay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":673},{"year":2020,"count":720},{"year":2024,"count":779}]},
+    {"code":"0701207004","name":"Cantigdas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":786},{"year":2020,"count":885},{"year":2024,"count":817}]},
+    {"code":"0701207005","name":"Garcia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":476},{"year":2020,"count":585},{"year":2024,"count":573}]},
+    {"code":"0701207006","name":"Janlud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":780},{"year":2020,"count":927},{"year":2024,"count":950}]},
+    {"code":"0701207008","name":"Poblacion Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1988},{"year":2020,"count":1983},{"year":2024,"count":1980}]},
+    {"code":"0701207009","name":"Poblacion Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1313},{"year":2020,"count":1288},{"year":2024,"count":1390}]},
+    {"code":"0701207010","name":"Poblacion Vieja","level":"Bgy","urbanRural":"Rural","oldName":"Longsudaan","population":[{"year":2015,"count":899},{"year":2020,"count":1097},{"year":2024,"count":1183}]},
+    {"code":"0701207011","name":"Quezon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":609},{"year":2020,"count":652},{"year":2024,"count":810}]},
+    {"code":"0701207012","name":"Quirino","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":480},{"year":2020,"count":530},{"year":2024,"count":579}]},
+    {"code":"0701207013","name":"Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1295},{"year":2020,"count":1382},{"year":2024,"count":1453}]},
+    {"code":"0701207014","name":"Rosariohan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":929},{"year":2020,"count":1084},{"year":2024,"count":1061}]},
+    {"code":"0701207016","name":"Behind The Clouds","level":"Bgy","urbanRural":"Rural","oldName":"San Jose","population":[{"year":2015,"count":234},{"year":2020,"count":243},{"year":2024,"count":214}]},
+    {"code":"0701207017","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1180},{"year":2020,"count":1305},{"year":2024,"count":1393}]}
+  ]
+}

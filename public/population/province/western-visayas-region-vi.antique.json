@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0600600000",
+  "name": "Antique",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":582012},{"year":2020,"count":612974},{"year":2024,"count":643173}],
+  "parents": [{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0600601000","name":"Anini-Y","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":21201},{"year":2020,"count":22018},{"year":2024,"count":22713}]},
+    {"code":"0600602000","name":"Barbaza","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":22704},{"year":2020,"count":23359},{"year":2024,"count":24925}]},
+    {"code":"0600603000","name":"Belison","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":13539},{"year":2020,"count":14129},{"year":2024,"count":14433}]},
+    {"code":"0600604000","name":"Bugasong","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":33642},{"year":2020,"count":34676},{"year":2024,"count":36060}]},
+    {"code":"0600605000","name":"Caluya","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":35496},{"year":2020,"count":38908},{"year":2024,"count":42895}]},
+    {"code":"0600606000","name":"Culasi","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":41228},{"year":2020,"count":44494},{"year":2024,"count":46442}]},
+    {"code":"0600607000","name":"Tobias Fornier","level":"Mun","incomeClass":"3rd","oldName":"Dao","population":[{"year":2015,"count":33046},{"year":2020,"count":33816},{"year":2024,"count":34411}]},
+    {"code":"0600608000","name":"Hamtic","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":48592},{"year":2020,"count":52685},{"year":2024,"count":54455}]},
+    {"code":"0600609000","name":"Laua-An","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":26072},{"year":2020,"count":26580},{"year":2024,"count":28177}]},
+    {"code":"0600610000","name":"Libertad","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":16429},{"year":2020,"count":17507},{"year":2024,"count":18685}]},
+    {"code":"0600611000","name":"Pandan","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":34333},{"year":2020,"count":35965},{"year":2024,"count":37325}]},
+    {"code":"0600612000","name":"Patnongon","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":37176},{"year":2020,"count":38329},{"year":2024,"count":40070}]},
+    {"code":"0600613000","name":"San Jose","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":62534},{"year":2020,"count":65140},{"year":2024,"count":69522}]},
+    {"code":"0600614000","name":"San Remigio","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":31935},{"year":2020,"count":34045},{"year":2024,"count":36170}]},
+    {"code":"0600615000","name":"Sebaste","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":17907},{"year":2020,"count":18816},{"year":2024,"count":19365}]},
+    {"code":"0600616000","name":"Sibalom","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":60306},{"year":2020,"count":63833},{"year":2024,"count":67155}]},
+    {"code":"0600617000","name":"Tibiao","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":26748},{"year":2020,"count":28703},{"year":2024,"count":29608}]},
+    {"code":"0600618000","name":"Valderrama","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":19124},{"year":2020,"count":19971},{"year":2024,"count":20762}]}
+  ]
+}

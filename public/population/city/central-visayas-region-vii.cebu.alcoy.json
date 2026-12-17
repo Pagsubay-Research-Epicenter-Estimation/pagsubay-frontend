@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702202000",
+  "name": "Alcoy",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":16979},{"year":2020,"count":19186},{"year":2024,"count":19207}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702202001","name":"Atabay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1754},{"year":2020,"count":2323},{"year":2024,"count":2454}]},
+    {"code":"0702202002","name":"Daan-Lungsod","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1863},{"year":2020,"count":2392},{"year":2024,"count":2144}]},
+    {"code":"0702202003","name":"Guiwang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1564},{"year":2020,"count":1827},{"year":2024,"count":1448}]},
+    {"code":"0702202004","name":"Nug-as","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3289},{"year":2020,"count":3631},{"year":2024,"count":3911}]},
+    {"code":"0702202005","name":"Pasol","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1789},{"year":2020,"count":1884},{"year":2024,"count":1485}]},
+    {"code":"0702202006","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3610},{"year":2020,"count":3943},{"year":2024,"count":3705}]},
+    {"code":"0702202007","name":"Pugalo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2606},{"year":2020,"count":2669},{"year":2024,"count":3339}]},
+    {"code":"0702202008","name":"San Agustin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":504},{"year":2020,"count":517},{"year":2024,"count":721}]}
+  ]
+}

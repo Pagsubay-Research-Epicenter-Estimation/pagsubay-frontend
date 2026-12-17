@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702238000",
+  "name": "Poro",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":25212},{"year":2020,"count":26232},{"year":2024,"count":26908}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702238001","name":"Adela","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1737},{"year":2020,"count":1749},{"year":2024,"count":2011}]},
+    {"code":"0702238002","name":"Altavista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":958},{"year":2020,"count":1019},{"year":2024,"count":983}]},
+    {"code":"0702238003","name":"Cagcagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3114},{"year":2020,"count":3351},{"year":2024,"count":3339}]},
+    {"code":"0702238004","name":"Cansabusab","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":577},{"year":2020,"count":574},{"year":2024,"count":574}]},
+    {"code":"0702238005","name":"Daan Paz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":922},{"year":2020,"count":807},{"year":2024,"count":1074}]},
+    {"code":"0702238006","name":"Eastern Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1158},{"year":2020,"count":1145},{"year":2024,"count":1026}]},
+    {"code":"0702238007","name":"Esperanza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3324},{"year":2020,"count":3488},{"year":2024,"count":3469}]},
+    {"code":"0702238008","name":"Libertad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1313},{"year":2020,"count":1216},{"year":2024,"count":1239}]},
+    {"code":"0702238010","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1259},{"year":2020,"count":1328},{"year":2024,"count":1325}]},
+    {"code":"0702238011","name":"Mercedes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2585},{"year":2020,"count":2973},{"year":2024,"count":3034}]},
+    {"code":"0702238012","name":"Pagsa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1183},{"year":2020,"count":835},{"year":2024,"count":1041}]},
+    {"code":"0702238013","name":"Paz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1252},{"year":2020,"count":1297},{"year":2024,"count":1302}]},
+    {"code":"0702238014","name":"Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":871},{"year":2020,"count":786},{"year":2024,"count":836}]},
+    {"code":"0702238015","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1255},{"year":2020,"count":1375},{"year":2024,"count":1389}]},
+    {"code":"0702238016","name":"Santa Rita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":705},{"year":2020,"count":996},{"year":2024,"count":864}]},
+    {"code":"0702238018","name":"Teguis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1397},{"year":2020,"count":1765},{"year":2024,"count":1847}]},
+    {"code":"0702238019","name":"Western Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1602},{"year":2020,"count":1528},{"year":2024,"count":1555}]}
+  ]
+}

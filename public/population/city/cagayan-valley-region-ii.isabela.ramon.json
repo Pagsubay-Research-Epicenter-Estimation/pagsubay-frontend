@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0203124000",
+  "name": "Ramon",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":52707},{"year":2020,"count":56523},{"year":2024,"count":57412}],
+  "parents": [{"code":"0203100000","name":"Isabela"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0203124001","name":"Ambatali","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3537},{"year":2020,"count":3688},{"year":2024,"count":3667}]},
+    {"code":"0203124002","name":"Bantug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1211},{"year":2020,"count":1162},{"year":2024,"count":1135}]},
+    {"code":"0203124004","name":"Bugallon Norte","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5344},{"year":2020,"count":5760},{"year":2024,"count":5671}]},
+    {"code":"0203124005","name":"Burgos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2820},{"year":2020,"count":2864},{"year":2024,"count":2828}]},
+    {"code":"0203124006","name":"Nagbacalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1404},{"year":2020,"count":1355},{"year":2024,"count":1404}]},
+    {"code":"0203124007","name":"Oscariz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3345},{"year":2020,"count":3118},{"year":2024,"count":3137}]},
+    {"code":"0203124008","name":"Pabil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":841},{"year":2020,"count":823},{"year":2024,"count":828}]},
+    {"code":"0203124009","name":"Pagrang-ayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2183},{"year":2020,"count":2327},{"year":2024,"count":2325}]},
+    {"code":"0203124011","name":"Planas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2819},{"year":2020,"count":3029},{"year":2024,"count":3090}]},
+    {"code":"0203124012","name":"Purok ni Bulan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":656},{"year":2020,"count":782},{"year":2024,"count":790}]},
+    {"code":"0203124013","name":"Raniag","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5337},{"year":2020,"count":5613},{"year":2024,"count":5623}]},
+    {"code":"0203124014","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1873},{"year":2020,"count":2182},{"year":2024,"count":2151}]},
+    {"code":"0203124015","name":"San Miguel","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4884},{"year":2020,"count":5713},{"year":2024,"count":6049}]},
+    {"code":"0203124016","name":"San Sebastian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1453},{"year":2020,"count":1461},{"year":2024,"count":1438}]},
+    {"code":"0203124018","name":"Villa Beltran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":879},{"year":2020,"count":724},{"year":2024,"count":905}]},
+    {"code":"0203124019","name":"Villa Carmen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1435},{"year":2020,"count":1696},{"year":2024,"count":1686}]},
+    {"code":"0203124020","name":"Villa Marcos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":902},{"year":2020,"count":926},{"year":2024,"count":883}]},
+    {"code":"0203124021","name":"General Aguinaldo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4747},{"year":2020,"count":5965},{"year":2024,"count":6257}]},
+    {"code":"0203124022","name":"Bugallon Proper","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":7037},{"year":2020,"count":7335},{"year":2024,"count":7545}]}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0201507000",
+  "name": "Ballesteros",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":34299},{"year":2020,"count":34488},{"year":2024,"count":34562}],
+  "parents": [{"code":"0201500000","name":"Cagayan"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0201507001","name":"Ammubuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1550},{"year":2020,"count":1466},{"year":2024,"count":1529}]},
+    {"code":"0201507002","name":"Baran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":830},{"year":2020,"count":863},{"year":2024,"count":888}]},
+    {"code":"0201507003","name":"Cabaritan East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1801},{"year":2020,"count":1926},{"year":2024,"count":2021}]},
+    {"code":"0201507004","name":"Cabaritan West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2844},{"year":2020,"count":2954},{"year":2024,"count":2974}]},
+    {"code":"0201507005","name":"Cabayu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":922},{"year":2020,"count":916},{"year":2024,"count":1005}]},
+    {"code":"0201507006","name":"Cabuluan East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1115},{"year":2020,"count":1127},{"year":2024,"count":1130}]},
+    {"code":"0201507007","name":"Cabuluan West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1269},{"year":2020,"count":1341},{"year":2024,"count":1378}]},
+    {"code":"0201507008","name":"Centro East","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3960},{"year":2020,"count":4174},{"year":2024,"count":3902}]},
+    {"code":"0201507009","name":"Centro West","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2075},{"year":2020,"count":2046},{"year":2024,"count":2030}]},
+    {"code":"0201507010","name":"Fugu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2678},{"year":2020,"count":2639},{"year":2024,"count":2643}]},
+    {"code":"0201507012","name":"Mabuttal East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1359},{"year":2020,"count":1359},{"year":2024,"count":1422}]},
+    {"code":"0201507013","name":"Mabuttal West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1066},{"year":2020,"count":1097},{"year":2024,"count":1125}]},
+    {"code":"0201507014","name":"Nararagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1877},{"year":2020,"count":1822},{"year":2024,"count":1909}]},
+    {"code":"0201507015","name":"Palloc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1788},{"year":2020,"count":1800},{"year":2024,"count":1811}]},
+    {"code":"0201507017","name":"Payagan East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1755},{"year":2020,"count":1485},{"year":2024,"count":1565}]},
+    {"code":"0201507018","name":"Payagan West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":606},{"year":2020,"count":682},{"year":2024,"count":684}]},
+    {"code":"0201507019","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1447},{"year":2020,"count":1258},{"year":2024,"count":981}]},
+    {"code":"0201507020","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3649},{"year":2020,"count":3731},{"year":2024,"count":3747}]},
+    {"code":"0201507021","name":"Zitanga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1708},{"year":2020,"count":1802},{"year":2024,"count":1818}]}
+  ]
+}

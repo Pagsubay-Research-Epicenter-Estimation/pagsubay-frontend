@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0300811000",
+  "name": "Pilar",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":41823},{"year":2020,"count":46239},{"year":2024,"count":47107}],
+  "parents": [{"code":"0300800000","name":"Bataan"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0300811001","name":"Ala-uli","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4458},{"year":2020,"count":5414},{"year":2024,"count":5826}]},
+    {"code":"0300811003","name":"Bagumbayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1427},{"year":2020,"count":1466},{"year":2024,"count":1601}]},
+    {"code":"0300811005","name":"Balut I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1151},{"year":2020,"count":1315},{"year":2024,"count":1712}]},
+    {"code":"0300811006","name":"Balut II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1260},{"year":2020,"count":1302},{"year":2024,"count":1298}]},
+    {"code":"0300811007","name":"Bantan Munti","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":467},{"year":2020,"count":484},{"year":2024,"count":534}]},
+    {"code":"0300811009","name":"Burgos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1227},{"year":2020,"count":1188},{"year":2024,"count":1237}]},
+    {"code":"0300811011","name":"Del Rosario","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1847},{"year":2020,"count":2647},{"year":2024,"count":2414}]},
+    {"code":"0300811012","name":"Diwa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2491},{"year":2020,"count":2816},{"year":2024,"count":2668}]},
+    {"code":"0300811013","name":"Landing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1311},{"year":2020,"count":1316},{"year":2024,"count":1320}]},
+    {"code":"0300811014","name":"Liyang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2345},{"year":2020,"count":2728},{"year":2024,"count":2852}]},
+    {"code":"0300811016","name":"Nagwaling","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3006},{"year":2020,"count":3571},{"year":2024,"count":4209}]},
+    {"code":"0300811019","name":"Panilao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5488},{"year":2020,"count":5857},{"year":2024,"count":5438}]},
+    {"code":"0300811020","name":"Pantingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1442},{"year":2020,"count":1482},{"year":2024,"count":1518}]},
+    {"code":"0300811021","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1399},{"year":2020,"count":1311},{"year":2024,"count":1352}]},
+    {"code":"0300811022","name":"Rizal","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":847},{"year":2020,"count":1114},{"year":2024,"count":1226}]},
+    {"code":"0300811023","name":"Santa Rosa","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6942},{"year":2020,"count":7179},{"year":2024,"count":6979}]},
+    {"code":"0300811025","name":"Wakas North","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1109},{"year":2020,"count":1299},{"year":2024,"count":981}]},
+    {"code":"0300811026","name":"Wakas South","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1616},{"year":2020,"count":1461},{"year":2024,"count":1552}]},
+    {"code":"0300811027","name":"Wawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1990},{"year":2020,"count":2289},{"year":2024,"count":2390}]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804503000",
+  "name": "Binalbagan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":72594}],
+  "parents": [{"code":"1804500000","name":"Negros Occidental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804503001","name":"Amontay","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2957}]},
+    {"code":"1804503002","name":"Bagroy","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2363}]},
+    {"code":"1804503003","name":"Bi-ao","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":8390}]},
+    {"code":"1804503004","name":"Canmoros","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":4590}]},
+    {"code":"1804503005","name":"Enclaro","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":8405}]},
+    {"code":"1804503006","name":"Marina","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":1923}]},
+    {"code":"1804503007","name":"Paglaum","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":3137}]},
+    {"code":"1804503008","name":"Payao","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":10979}]},
+    {"code":"1804503009","name":"Progreso","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":4294}]},
+    {"code":"1804503010","name":"San Jose","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":4119}]},
+    {"code":"1804503011","name":"San Juan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":1819}]},
+    {"code":"1804503012","name":"San Pedro","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":4194}]},
+    {"code":"1804503013","name":"San Teodoro","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":1874}]},
+    {"code":"1804503014","name":"San Vicente","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":3003}]},
+    {"code":"1804503015","name":"Santo Rosario","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":3352}]},
+    {"code":"1804503016","name":"Santol","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":7195}]}
+  ]
+}

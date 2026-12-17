@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804517000",
+  "name": "La Castellana",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":82500}],
+  "parents": [{"code":"1804500000","name":"Negros Occidental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804517001","name":"Biaknabato","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4497}]},
+    {"code":"1804517002","name":"Cabacungan","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":8076}]},
+    {"code":"1804517004","name":"Cabagnaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4355}]},
+    {"code":"1804517005","name":"Camandag","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5902}]},
+    {"code":"1804517006","name":"Lalagsan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2771}]},
+    {"code":"1804517007","name":"Manghanoy","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":6043}]},
+    {"code":"1804517008","name":"Mansalanao","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2620}]},
+    {"code":"1804517009","name":"Masulog","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4688}]},
+    {"code":"1804517010","name":"Nato","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4028}]},
+    {"code":"1804517011","name":"Puso","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2691}]},
+    {"code":"1804517012","name":"Robles","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":21429}]},
+    {"code":"1804517013","name":"Sag-Ang","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":13774}]},
+    {"code":"1804517016","name":"Talaptap","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1626}]}
+  ]
+}

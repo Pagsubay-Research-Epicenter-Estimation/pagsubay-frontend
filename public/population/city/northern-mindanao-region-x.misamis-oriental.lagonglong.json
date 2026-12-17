@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004313000",
+  "name": "Lagonglong",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":21659},{"year":2020,"count":24190},{"year":2024,"count":25072}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004313001","name":"Banglay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":998},{"year":2020,"count":840},{"year":2024,"count":868}]},
+    {"code":"1004313002","name":"Dampil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2708},{"year":2020,"count":2946},{"year":2024,"count":3032}]},
+    {"code":"1004313003","name":"Gaston","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":790},{"year":2020,"count":883},{"year":2024,"count":803}]},
+    {"code":"1004313004","name":"Kabulawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3197},{"year":2020,"count":3546},{"year":2024,"count":3589}]},
+    {"code":"1004313005","name":"Kauswagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2812},{"year":2020,"count":3598},{"year":2024,"count":3648}]},
+    {"code":"1004313006","name":"Lumbo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2512},{"year":2020,"count":2787},{"year":2024,"count":3223}]},
+    {"code":"1004313007","name":"Manaol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":616},{"year":2020,"count":944},{"year":2024,"count":933}]},
+    {"code":"1004313008","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3862},{"year":2020,"count":4104},{"year":2024,"count":4147}]},
+    {"code":"1004313009","name":"Tabok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2150},{"year":2020,"count":2413},{"year":2024,"count":2628}]},
+    {"code":"1004313010","name":"Umagos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2014},{"year":2020,"count":2129},{"year":2024,"count":2201}]}
+  ]
+}

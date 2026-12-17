@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1001322000",
+  "name": "Cabanglasan",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":33997},{"year":2020,"count":36286},{"year":2024,"count":38365}],
+  "parents": [{"code":"1001300000","name":"Bukidnon"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1001322001","name":"Cabulohan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2179},{"year":2020,"count":2219},{"year":2024,"count":2252}]},
+    {"code":"1001322002","name":"Canangaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2764},{"year":2020,"count":2835},{"year":2024,"count":3042}]},
+    {"code":"1001322003","name":"Iba","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4000},{"year":2020,"count":4731},{"year":2024,"count":5260}]},
+    {"code":"1001322004","name":"Imbatug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2279},{"year":2020,"count":2361},{"year":2024,"count":2388}]},
+    {"code":"1001322005","name":"Lambagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1112},{"year":2020,"count":1266},{"year":2024,"count":1294}]},
+    {"code":"1001322006","name":"Mandaing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1682},{"year":2020,"count":1826},{"year":2024,"count":1863}]},
+    {"code":"1001322007","name":"Paradise","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2470},{"year":2020,"count":2626},{"year":2024,"count":2643}]},
+    {"code":"1001322008","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5928},{"year":2020,"count":7013},{"year":2024,"count":7225}]},
+    {"code":"1001322009","name":"Anlogan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1715},{"year":2020,"count":1810},{"year":2024,"count":1918}]},
+    {"code":"1001322010","name":"Capinonan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2675},{"year":2020,"count":2736},{"year":2024,"count":2788}]},
+    {"code":"1001322011","name":"Dalacutan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":614},{"year":2020,"count":515},{"year":2024,"count":589}]},
+    {"code":"1001322012","name":"Freedom","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1498},{"year":2020,"count":1343},{"year":2024,"count":1503}]},
+    {"code":"1001322013","name":"Mandahikan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2489},{"year":2020,"count":2279},{"year":2024,"count":2764}]},
+    {"code":"1001322014","name":"Mauswagon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1142},{"year":2020,"count":1282},{"year":2024,"count":1358}]},
+    {"code":"1001322015","name":"Jasaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1450},{"year":2020,"count":1444},{"year":2024,"count":1478}]}
+  ]
+}

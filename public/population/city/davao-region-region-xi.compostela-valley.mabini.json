@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1108203000",
+  "name": "Mabini",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "oldName": "Do�a Alicia",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":41102},{"year":2020,"count":43552},{"year":2024,"count":43971}],
+  "parents": [{"code":"1108200000","name":"Davao de Oro"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1108203002","name":"Cadunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4138},{"year":2020,"count":4557},{"year":2024,"count":4692}]},
+    {"code":"1108203006","name":"Pindasan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5984},{"year":2020,"count":6602},{"year":2024,"count":6630}]},
+    {"code":"1108203007","name":"Cuambog","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":6170},{"year":2020,"count":6632},{"year":2024,"count":6690}]},
+    {"code":"1108203011","name":"Tagnanan","level":"Bgy","urbanRural":"Urban","oldName":"Mampising","population":[{"year":2015,"count":5530},{"year":2020,"count":5805},{"year":2024,"count":5845}]},
+    {"code":"1108203012","name":"Anitapan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3737},{"year":2020,"count":3754},{"year":2024,"count":3769}]},
+    {"code":"1108203013","name":"Cabuyuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2580},{"year":2020,"count":2881},{"year":2024,"count":2924}]},
+    {"code":"1108203014","name":"Del Pilar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2430},{"year":2020,"count":2451},{"year":2024,"count":2493}]},
+    {"code":"1108203015","name":"Libodon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1146},{"year":2020,"count":996},{"year":2024,"count":854}]},
+    {"code":"1108203016","name":"Golden Valley","level":"Bgy","urbanRural":"Urban","oldName":"Maraut","population":[{"year":2015,"count":5386},{"year":2020,"count":5200},{"year":2024,"count":5004}]},
+    {"code":"1108203017","name":"Pangibiran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1580},{"year":2020,"count":1615},{"year":2024,"count":1704}]},
+    {"code":"1108203018","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2421},{"year":2020,"count":3059},{"year":2024,"count":3366}]}
+  ]
+}

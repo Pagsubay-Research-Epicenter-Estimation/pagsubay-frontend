@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907337000",
+  "name": "Josefina",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":11799},{"year":2020,"count":12205},{"year":2024,"count":11190}],
+  "parents": [{"code":"0907300000","name":"Zamboanga del Sur"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907337001","name":"Bogo Calabat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1170},{"year":2020,"count":1230},{"year":2024,"count":1092}]},
+    {"code":"0907337002","name":"Dawa","level":"Bgy","urbanRural":"Rural","oldName":"Diwa","population":[{"year":2015,"count":1014},{"year":2020,"count":1020},{"year":2024,"count":1009}]},
+    {"code":"0907337003","name":"Ebarle","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":507},{"year":2020,"count":515},{"year":2024,"count":358}]},
+    {"code":"0907337004","name":"Upper Bagong Tudela","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1700},{"year":2020,"count":1725},{"year":2024,"count":1589}]},
+    {"code":"0907337005","name":"Leonardo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":825},{"year":2020,"count":900},{"year":2024,"count":756}]},
+    {"code":"0907337006","name":"Litapan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":799},{"year":2020,"count":845},{"year":2024,"count":787}]},
+    {"code":"0907337007","name":"Lower Bagong Tudela","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":300},{"year":2020,"count":310},{"year":2024,"count":291}]},
+    {"code":"0907337008","name":"Mansanas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":930},{"year":2020,"count":945},{"year":2024,"count":830}]},
+    {"code":"0907337009","name":"Moradji","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":520},{"year":2020,"count":545},{"year":2024,"count":404}]},
+    {"code":"0907337010","name":"Nemeño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":507},{"year":2020,"count":533},{"year":2024,"count":495}]},
+    {"code":"0907337011","name":"Nopulan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1020},{"year":2020,"count":1070},{"year":2024,"count":1105}]},
+    {"code":"0907337012","name":"Sebukang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":447},{"year":2020,"count":460},{"year":2024,"count":445}]},
+    {"code":"0907337013","name":"Tagaytay Hill","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":241},{"year":2020,"count":245},{"year":2024,"count":250}]},
+    {"code":"0907337014","name":"Gumahan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1819},{"year":2020,"count":1862},{"year":2024,"count":1779}]}
+  ]
+}

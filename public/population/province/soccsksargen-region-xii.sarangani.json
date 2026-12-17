@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "1208000000",
+  "name": "Sarangani",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":544261},{"year":2020,"count":558946},{"year":2024,"count":580915}],
+  "parents": [{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1208001000","name":"Alabel","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":80359},{"year":2020,"count":88294},{"year":2024,"count":90120}]},
+    {"code":"1208002000","name":"Glan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":118263},{"year":2020,"count":109547},{"year":2024,"count":117017}]},
+    {"code":"1208003000","name":"Kiamba","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":61058},{"year":2020,"count":65774},{"year":2024,"count":68745}]},
+    {"code":"1208004000","name":"Maasim","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":59468},{"year":2020,"count":64940},{"year":2024,"count":67907}]},
+    {"code":"1208005000","name":"Maitum","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":44595},{"year":2020,"count":44185},{"year":2024,"count":46120}]},
+    {"code":"1208006000","name":"Malapatan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":76914},{"year":2020,"count":80741},{"year":2024,"count":82577}]},
+    {"code":"1208007000","name":"Malungon","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":103604},{"year":2020,"count":105465},{"year":2024,"count":108429}]}
+  ]
+}

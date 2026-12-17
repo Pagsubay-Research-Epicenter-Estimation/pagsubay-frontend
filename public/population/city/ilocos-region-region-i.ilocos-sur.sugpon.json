@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102931000",
+  "name": "Sugpon",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":4585},{"year":2020,"count":4930},{"year":2024,"count":4238}],
+  "parents": [{"code":"0102900000","name":"Ilocos Sur"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102931001","name":"Banga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":843},{"year":2020,"count":882},{"year":2024,"count":870}]},
+    {"code":"0102931002","name":"Caoayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":663},{"year":2020,"count":734},{"year":2024,"count":728}]},
+    {"code":"0102931004","name":"Licungan","level":"Bgy","urbanRural":"Rural","oldName":"Cullang","population":[{"year":2015,"count":525},{"year":2020,"count":628},{"year":2024,"count":615}]},
+    {"code":"0102931005","name":"Danac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":572},{"year":2020,"count":594},{"year":2024,"count":460}]},
+    {"code":"0102931007","name":"Pangotan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":374},{"year":2020,"count":374},{"year":2024,"count":296}]},
+    {"code":"0102931008","name":"Balbalayang","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1608},{"year":2020,"count":1718},{"year":2024,"count":1269}]}
+  ]
+}

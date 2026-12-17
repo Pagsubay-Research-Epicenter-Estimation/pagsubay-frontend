@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0802612000",
+  "name": "Lawaan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":12742},{"year":2020,"count":13003},{"year":2024,"count":13063}],
+  "parents": [{"code":"0802600000","name":"Eastern Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0802612001","name":"Betaog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":783},{"year":2020,"count":801},{"year":2024,"count":811}]},
+    {"code":"0802612002","name":"Bolusao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1626},{"year":2020,"count":1637},{"year":2024,"count":1711}]},
+    {"code":"0802612004","name":"Guinob-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1015},{"year":2020,"count":1036},{"year":2024,"count":1068}]},
+    {"code":"0802612005","name":"Maslog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1669},{"year":2020,"count":1622},{"year":2024,"count":1609}]},
+    {"code":"0802612010","name":"Barangay Poblacion 1","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1146},{"year":2020,"count":1085},{"year":2024,"count":1168}]},
+    {"code":"0802612011","name":"Barangay Poblacion 2","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":110},{"year":2020,"count":98},{"year":2024,"count":111}]},
+    {"code":"0802612012","name":"Barangay Poblacion 3","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":140},{"year":2020,"count":130},{"year":2024,"count":122}]},
+    {"code":"0802612013","name":"Barangay Poblacion 4","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":166},{"year":2020,"count":139},{"year":2024,"count":163}]},
+    {"code":"0802612014","name":"Barangay Poblacion 5","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":250},{"year":2020,"count":217},{"year":2024,"count":209}]},
+    {"code":"0802612015","name":"Barangay Poblacion 6","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":367},{"year":2020,"count":474},{"year":2024,"count":466}]},
+    {"code":"0802612016","name":"Barangay Poblacion 7","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":556},{"year":2020,"count":488},{"year":2024,"count":417}]},
+    {"code":"0802612017","name":"Barangay Poblacion 8","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1474},{"year":2020,"count":2042},{"year":2024,"count":1943}]},
+    {"code":"0802612018","name":"Barangay Poblacion 9","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":633},{"year":2020,"count":600},{"year":2024,"count":619}]},
+    {"code":"0802612019","name":"Barangay Poblacion 10","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1244},{"year":2020,"count":1222},{"year":2024,"count":1231}]},
+    {"code":"0802612020","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":174},{"year":2020,"count":201},{"year":2024,"count":185}]},
+    {"code":"0802612021","name":"Taguite","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1389},{"year":2020,"count":1211},{"year":2024,"count":1230}]}
+  ]
+}

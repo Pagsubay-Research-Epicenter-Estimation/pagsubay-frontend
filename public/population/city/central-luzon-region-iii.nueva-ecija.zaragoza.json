@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0304932000",
+  "name": "Zaragoza",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":49387},{"year":2020,"count":53090},{"year":2024,"count":55657}],
+  "parents": [{"code":"0304900000","name":"Nueva Ecija"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0304932001","name":"Batitang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3792},{"year":2020,"count":4241},{"year":2024,"count":4494}]},
+    {"code":"0304932003","name":"Carmen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3405},{"year":2020,"count":3623},{"year":2024,"count":3392}]},
+    {"code":"0304932004","name":"Concepcion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5534},{"year":2020,"count":5965},{"year":2024,"count":5009}]},
+    {"code":"0304932005","name":"Del Pilar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3528},{"year":2020,"count":3746},{"year":2024,"count":4561}]},
+    {"code":"0304932008","name":"General Luna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2285},{"year":2020,"count":2424},{"year":2024,"count":2423}]},
+    {"code":"0304932009","name":"H. Romero","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":757},{"year":2020,"count":860},{"year":2024,"count":767}]},
+    {"code":"0304932011","name":"Macarse","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2884},{"year":2020,"count":3211},{"year":2024,"count":3452}]},
+    {"code":"0304932012","name":"Manaul","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1271},{"year":2020,"count":1375},{"year":2024,"count":1430}]},
+    {"code":"0304932013","name":"Mayamot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1357},{"year":2020,"count":1595},{"year":2024,"count":1715}]},
+    {"code":"0304932015","name":"Pantoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1317},{"year":2020,"count":1329},{"year":2024,"count":946}]},
+    {"code":"0304932017","name":"San Vicente","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1544},{"year":2020,"count":1562},{"year":2024,"count":1621}]},
+    {"code":"0304932020","name":"San Isidro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5944},{"year":2020,"count":6130},{"year":2024,"count":7228}]},
+    {"code":"0304932021","name":"San Rafael","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1340},{"year":2020,"count":1366},{"year":2024,"count":1389}]},
+    {"code":"0304932022","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1732},{"year":2020,"count":1849},{"year":2024,"count":1924}]},
+    {"code":"0304932024","name":"Santa Lucia Old","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1759},{"year":2020,"count":1999},{"year":2024,"count":1837}]},
+    {"code":"0304932025","name":"Santa Lucia Young","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3257},{"year":2020,"count":3784},{"year":2024,"count":4020}]},
+    {"code":"0304932026","name":"Santo Rosario Old","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3228},{"year":2020,"count":3608},{"year":2024,"count":3770}]},
+    {"code":"0304932027","name":"Santo Rosario Young","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3914},{"year":2020,"count":3884},{"year":2024,"count":4710}]},
+    {"code":"0304932030","name":"Valeriana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":539},{"year":2020,"count":539},{"year":2024,"count":969}]}
+  ]
+}

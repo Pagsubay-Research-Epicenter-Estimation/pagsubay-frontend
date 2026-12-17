@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1001801000",
+  "name": "Catarman",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":16798},{"year":2020,"count":17569},{"year":2024,"count":18186}],
+  "parents": [{"code":"1001800000","name":"Camiguin"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1001801001","name":"Alga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":867},{"year":2020,"count":756},{"year":2024,"count":816}]},
+    {"code":"1001801002","name":"Bonbon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2437},{"year":2020,"count":2518},{"year":2024,"count":2513}]},
+    {"code":"1001801003","name":"Bura","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":872},{"year":2020,"count":859},{"year":2024,"count":864}]},
+    {"code":"1001801004","name":"Catibac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":902},{"year":2020,"count":920},{"year":2024,"count":940}]},
+    {"code":"1001801005","name":"Compol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1398},{"year":2020,"count":1650},{"year":2024,"count":1753}]},
+    {"code":"1001801006","name":"Lawigan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":935},{"year":2020,"count":1189},{"year":2024,"count":1312}]},
+    {"code":"1001801007","name":"Liloan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":551},{"year":2020,"count":568},{"year":2024,"count":579}]},
+    {"code":"1001801008","name":"Looc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":770},{"year":2020,"count":723},{"year":2024,"count":688}]},
+    {"code":"1001801009","name":"Mainit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1524},{"year":2020,"count":1580},{"year":2024,"count":1755}]},
+    {"code":"1001801010","name":"Manduao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":710},{"year":2020,"count":768},{"year":2024,"count":847}]},
+    {"code":"1001801011","name":"Panghiawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1030},{"year":2020,"count":1084},{"year":2024,"count":1134}]},
+    {"code":"1001801012","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2356},{"year":2020,"count":2181},{"year":2024,"count":2187}]},
+    {"code":"1001801013","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1082},{"year":2020,"count":1273},{"year":2024,"count":1211}]},
+    {"code":"1001801014","name":"Tangaro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1364},{"year":2020,"count":1500},{"year":2024,"count":1587}]}
+  ]
+}

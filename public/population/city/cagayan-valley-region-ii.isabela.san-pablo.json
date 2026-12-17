@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0203133000",
+  "name": "San Pablo",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":25384},{"year":2020,"count":26320},{"year":2024,"count":26462}],
+  "parents": [{"code":"0203100000","name":"Isabela"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0203133001","name":"Annanuman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1080},{"year":2020,"count":1157},{"year":2024,"count":1229}]},
+    {"code":"0203133002","name":"Auitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1287},{"year":2020,"count":1145},{"year":2024,"count":1187}]},
+    {"code":"0203133003","name":"Ballacayu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2242},{"year":2020,"count":2184},{"year":2024,"count":2157}]},
+    {"code":"0203133004","name":"Binguang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2443},{"year":2020,"count":2396},{"year":2024,"count":2356}]},
+    {"code":"0203133005","name":"Bungad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1918},{"year":2020,"count":2074},{"year":2024,"count":2113}]},
+    {"code":"0203133006","name":"Dalena","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2069},{"year":2020,"count":2180},{"year":2024,"count":2206}]},
+    {"code":"0203133007","name":"Caddangan/Limbauan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1614},{"year":2020,"count":1646},{"year":2024,"count":1727}]},
+    {"code":"0203133008","name":"Calamagui","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1387},{"year":2020,"count":1343},{"year":2024,"count":1274}]},
+    {"code":"0203133009","name":"Caralucud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":571},{"year":2020,"count":710},{"year":2024,"count":716}]},
+    {"code":"0203133010","name":"Guminga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":607},{"year":2020,"count":656},{"year":2024,"count":675}]},
+    {"code":"0203133011","name":"Minanga Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1090},{"year":2020,"count":1222},{"year":2024,"count":1243}]},
+    {"code":"0203133012","name":"Minanga Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1300},{"year":2020,"count":1391},{"year":2024,"count":1475}]},
+    {"code":"0203133013","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1402},{"year":2020,"count":1444},{"year":2024,"count":1446}]},
+    {"code":"0203133014","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":890},{"year":2020,"count":862},{"year":2024,"count":820}]},
+    {"code":"0203133015","name":"Simanu Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2360},{"year":2020,"count":2575},{"year":2024,"count":2580}]},
+    {"code":"0203133016","name":"Simanu Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":883},{"year":2020,"count":936},{"year":2024,"count":942}]},
+    {"code":"0203133017","name":"Tupa","level":"Bgy","urbanRural":"Rural","oldName":"San Vicente","population":[{"year":2015,"count":2241},{"year":2020,"count":2399},{"year":2024,"count":2316}]}
+  ]
+}

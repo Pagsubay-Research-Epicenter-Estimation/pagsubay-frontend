@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0906616000",
+  "name": "Panglima Estino",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "oldName": "New Panamao",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2024,"count":37157}],
+  "parents": [{"code":"0906600000","name":"Sulu"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0906616001","name":"Gagguil","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2053}]},
+    {"code":"0906616002","name":"Gata-gata","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3280}]},
+    {"code":"0906616003","name":"Kamih-Pungud","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1660}]},
+    {"code":"0906616004","name":"Lihbug Kabaw","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2100}]},
+    {"code":"0906616005","name":"Lubuk-lubuk","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2603}]},
+    {"code":"0906616006","name":"Pandakan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4017}]},
+    {"code":"0906616007","name":"Punay","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":11449}]},
+    {"code":"0906616008","name":"Tiptipon","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2190}]},
+    {"code":"0906616009","name":"Jinggan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2198}]},
+    {"code":"0906616010","name":"Likbah","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1797}]},
+    {"code":"0906616011","name":"Marsada","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1698}]},
+    {"code":"0906616012","name":"Paiksa","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2112}]}
+  ]
+}

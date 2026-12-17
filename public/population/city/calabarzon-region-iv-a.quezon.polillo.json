@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405636000",
+  "name": "Polillo",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":30582},{"year":2020,"count":31908},{"year":2024,"count":31737}],
+  "parents": [{"code":"0405600000","name":"Quezon"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405636001","name":"Anawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":953},{"year":2020,"count":1114},{"year":2024,"count":1089}]},
+    {"code":"0405636002","name":"Atulayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1549},{"year":2020,"count":1464},{"year":2024,"count":1395}]},
+    {"code":"0405636003","name":"Balesin","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1415},{"year":2020,"count":1207},{"year":2024,"count":1266}]},
+    {"code":"0405636004","name":"Bañadero","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2247},{"year":2020,"count":2154},{"year":2024,"count":2091}]},
+    {"code":"0405636005","name":"Binibitinan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1269},{"year":2020,"count":1134},{"year":2024,"count":1110}]},
+    {"code":"0405636006","name":"Bislian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1473},{"year":2020,"count":1675},{"year":2024,"count":1690}]},
+    {"code":"0405636007","name":"Bucao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":742},{"year":2020,"count":871},{"year":2024,"count":885}]},
+    {"code":"0405636008","name":"Canicanian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":950},{"year":2020,"count":960},{"year":2024,"count":973}]},
+    {"code":"0405636009","name":"Kalubakis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":887},{"year":2020,"count":1114},{"year":2024,"count":1112}]},
+    {"code":"0405636010","name":"Languyin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1946},{"year":2020,"count":2255},{"year":2024,"count":2248}]},
+    {"code":"0405636011","name":"Libjo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1387},{"year":2020,"count":1629},{"year":2024,"count":1733}]},
+    {"code":"0405636012","name":"Pamatdan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1070},{"year":2020,"count":1075},{"year":2024,"count":1117}]},
+    {"code":"0405636013","name":"Pilion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":753},{"year":2020,"count":875},{"year":2024,"count":843}]},
+    {"code":"0405636014","name":"Pinaglubayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":499},{"year":2020,"count":537},{"year":2024,"count":516}]},
+    {"code":"0405636015","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4588},{"year":2020,"count":4262},{"year":2024,"count":4151}]},
+    {"code":"0405636016","name":"Sabang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1673},{"year":2020,"count":1785},{"year":2024,"count":1727}]},
+    {"code":"0405636017","name":"Salipsip","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":630},{"year":2020,"count":683},{"year":2024,"count":711}]},
+    {"code":"0405636018","name":"Sibulan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4258},{"year":2020,"count":4602},{"year":2024,"count":4583}]},
+    {"code":"0405636019","name":"Taluong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1781},{"year":2020,"count":1946},{"year":2024,"count":1879}]},
+    {"code":"0405636020","name":"Tamulaya-Anitong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":512},{"year":2020,"count":566},{"year":2024,"count":618}]}
+  ]
+}

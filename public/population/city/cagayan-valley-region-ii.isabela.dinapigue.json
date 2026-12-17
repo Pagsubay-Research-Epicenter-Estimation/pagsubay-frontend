@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "0203110000",
+  "name": "Dinapigue",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":5005},{"year":2020,"count":5821},{"year":2024,"count":6116}],
+  "parents": [{"code":"0203100000","name":"Isabela"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0203110001","name":"Ayod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":242},{"year":2020,"count":313},{"year":2024,"count":363}]},
+    {"code":"0203110002","name":"Bucal Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":729},{"year":2020,"count":861},{"year":2024,"count":1027}]},
+    {"code":"0203110003","name":"Bucal Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":234},{"year":2020,"count":283},{"year":2024,"count":319}]},
+    {"code":"0203110004","name":"Dibulo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1135},{"year":2020,"count":1156},{"year":2024,"count":1084}]},
+    {"code":"0203110005","name":"Digumased","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2396},{"year":2020,"count":2918},{"year":2024,"count":3027}]},
+    {"code":"0203110006","name":"Dimaluade","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":269},{"year":2020,"count":290},{"year":2024,"count":296}]}
+  ]
+}

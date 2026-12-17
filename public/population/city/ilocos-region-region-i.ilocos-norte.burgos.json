@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102806000",
+  "name": "Burgos",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":9777},{"year":2020,"count":10759},{"year":2024,"count":10962}],
+  "parents": [{"code":"0102800000","name":"Ilocos Norte"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102806001","name":"Ablan Sarat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1498},{"year":2020,"count":1518},{"year":2024,"count":1583}]},
+    {"code":"0102806002","name":"Agaga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":484},{"year":2020,"count":609},{"year":2024,"count":541}]},
+    {"code":"0102806005","name":"Bayog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":721},{"year":2020,"count":773},{"year":2024,"count":784}]},
+    {"code":"0102806006","name":"Bobon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1371},{"year":2020,"count":1482},{"year":2024,"count":1733}]},
+    {"code":"0102806007","name":"Buduan","level":"Bgy","urbanRural":"Rural","oldName":"Malituek","population":[{"year":2015,"count":781},{"year":2020,"count":940},{"year":2024,"count":874}]},
+    {"code":"0102806008","name":"Nagsurot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":768},{"year":2020,"count":902},{"year":2024,"count":941}]},
+    {"code":"0102806009","name":"Paayas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":711},{"year":2020,"count":869},{"year":2024,"count":852}]},
+    {"code":"0102806010","name":"Pagali","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":655},{"year":2020,"count":776},{"year":2024,"count":783}]},
+    {"code":"0102806011","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1531},{"year":2020,"count":1468},{"year":2024,"count":1585}]},
+    {"code":"0102806013","name":"Saoit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":648},{"year":2020,"count":739},{"year":2024,"count":673}]},
+    {"code":"0102806014","name":"Tanap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":609},{"year":2020,"count":683},{"year":2024,"count":613}]}
+  ]
+}

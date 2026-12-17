@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102811000",
+  "name": "Banna",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "oldName": "Espiritu",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":19438},{"year":2020,"count":19297},{"year":2024,"count":19363}],
+  "parents": [{"code":"0102800000","name":"Ilocos Norte"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102811001","name":"Balioeg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":877},{"year":2020,"count":844},{"year":2024,"count":856}]},
+    {"code":"0102811002","name":"Bangsar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":901},{"year":2020,"count":874},{"year":2024,"count":1017}]},
+    {"code":"0102811003","name":"Barbarangay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":782},{"year":2020,"count":819},{"year":2024,"count":803}]},
+    {"code":"0102811004","name":"Bomitog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1314},{"year":2020,"count":1276},{"year":2024,"count":1325}]},
+    {"code":"0102811005","name":"Bugasi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":938},{"year":2020,"count":945},{"year":2024,"count":942}]},
+    {"code":"0102811006","name":"Caestebanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1063},{"year":2020,"count":836},{"year":2024,"count":853}]},
+    {"code":"0102811008","name":"Caribquib","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":980},{"year":2020,"count":1055},{"year":2024,"count":994}]},
+    {"code":"0102811009","name":"Catagtaguen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1270},{"year":2020,"count":1318},{"year":2024,"count":1245}]},
+    {"code":"0102811011","name":"Crispina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":984},{"year":2020,"count":955},{"year":2024,"count":986}]},
+    {"code":"0102811012","name":"Hilario","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":993},{"year":2020,"count":951},{"year":2024,"count":960}]},
+    {"code":"0102811013","name":"Imelda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":610},{"year":2020,"count":613},{"year":2024,"count":643}]},
+    {"code":"0102811014","name":"Lorenzo","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":794},{"year":2020,"count":746},{"year":2024,"count":726}]},
+    {"code":"0102811015","name":"Macayepyep","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1180},{"year":2020,"count":1054},{"year":2024,"count":995}]},
+    {"code":"0102811016","name":"Marcos","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":975},{"year":2020,"count":1048},{"year":2024,"count":1068}]},
+    {"code":"0102811017","name":"Nagpatayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":912},{"year":2020,"count":902},{"year":2024,"count":842}]},
+    {"code":"0102811018","name":"Valdez","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":969},{"year":2020,"count":1061},{"year":2024,"count":1082}]},
+    {"code":"0102811019","name":"Sinamar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1198},{"year":2020,"count":1205},{"year":2024,"count":1238}]},
+    {"code":"0102811020","name":"Tabtabagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1149},{"year":2020,"count":1148},{"year":2024,"count":1190}]},
+    {"code":"0102811021","name":"Valenciano","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":725},{"year":2020,"count":694},{"year":2024,"count":655}]},
+    {"code":"0102811022","name":"Binacag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":824},{"year":2020,"count":953},{"year":2024,"count":943}]}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "1907001000",
+  "name": "Panglima Sugala",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "oldName": "Balimbing",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":44184},{"year":2020,"count":48055},{"year":2024,"count":52657}],
+  "parents": [{"code":"1907000000","name":"Tawi-Tawi"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1907001001","name":"Balimbing Proper","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4887},{"year":2020,"count":5228},{"year":2024,"count":5565}]},
+    {"code":"1907001002","name":"Batu-batu","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3380},{"year":2020,"count":3858},{"year":2024,"count":3936}]},
+    {"code":"1907001003","name":"Buan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3795},{"year":2020,"count":4007},{"year":2024,"count":4347}]},
+    {"code":"1907001004","name":"Dungon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1850},{"year":2020,"count":2043},{"year":2024,"count":2311}]},
+    {"code":"1907001005","name":"Luuk Buntal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2056},{"year":2020,"count":2089},{"year":2024,"count":1403}]},
+    {"code":"1907001007","name":"Parangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2252},{"year":2020,"count":2494},{"year":2024,"count":2901}]},
+    {"code":"1907001008","name":"Tabunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1023},{"year":2020,"count":1265},{"year":2024,"count":1301}]},
+    {"code":"1907001009","name":"Tungbangkaw","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3037},{"year":2020,"count":3274},{"year":2024,"count":3688}]},
+    {"code":"1907001010","name":"Bauno Garing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2427},{"year":2020,"count":2693},{"year":2024,"count":3006}]},
+    {"code":"1907001011","name":"Belatan Halu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3044},{"year":2020,"count":3265},{"year":2024,"count":3455}]},
+    {"code":"1907001012","name":"Karaha","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1439},{"year":2020,"count":1584},{"year":2024,"count":5034}]},
+    {"code":"1907001013","name":"Kulape","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2236},{"year":2020,"count":2441},{"year":2024,"count":2862}]},
+    {"code":"1907001014","name":"Liyaburan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2251},{"year":2020,"count":2405},{"year":2024,"count":1737}]},
+    {"code":"1907001015","name":"Magsaggaw","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2956},{"year":2020,"count":3174},{"year":2024,"count":3441}]},
+    {"code":"1907001016","name":"Malacca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2868},{"year":2020,"count":3138},{"year":2024,"count":3363}]},
+    {"code":"1907001017","name":"Sumangday","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2172},{"year":2020,"count":2328},{"year":2024,"count":1252}]},
+    {"code":"1907001018","name":"Tundon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2511},{"year":2020,"count":2769},{"year":2024,"count":3055}]}
+  ]
+}

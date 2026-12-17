@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004316000",
+  "name": "Lugait",
+  "level": "Mun",
+  "incomeClass": "3rd*",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":19758},{"year":2020,"count":20559},{"year":2024,"count":20946}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004316001","name":"Aya-aya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1547},{"year":2020,"count":1643},{"year":2024,"count":1527}]},
+    {"code":"1004316002","name":"Betahon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1015},{"year":2020,"count":1086},{"year":2024,"count":1247}]},
+    {"code":"1004316003","name":"Biga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3293},{"year":2020,"count":3401},{"year":2024,"count":3429}]},
+    {"code":"1004316004","name":"Calangahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2436},{"year":2020,"count":2701},{"year":2024,"count":2742}]},
+    {"code":"1004316005","name":"Kaluknayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":814},{"year":2020,"count":834},{"year":2024,"count":896}]},
+    {"code":"1004316006","name":"Lower Talacogon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":916},{"year":2020,"count":1094},{"year":2024,"count":1310}]},
+    {"code":"1004316007","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8435},{"year":2020,"count":8411},{"year":2024,"count":8390}]},
+    {"code":"1004316008","name":"Upper Talacogon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1302},{"year":2020,"count":1389},{"year":2024,"count":1405}]}
+  ]
+}

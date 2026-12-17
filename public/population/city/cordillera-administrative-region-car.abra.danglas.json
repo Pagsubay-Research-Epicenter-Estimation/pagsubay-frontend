@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400106000",
+  "name": "Danglas",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":4192},{"year":2020,"count":4074},{"year":2024,"count":4372}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400106001","name":"Abaquid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":275},{"year":2020,"count":331},{"year":2024,"count":360}]},
+    {"code":"1400106003","name":"Cabaruan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":673},{"year":2020,"count":648},{"year":2024,"count":705}]},
+    {"code":"1400106004","name":"Caupasan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1359},{"year":2020,"count":1189},{"year":2024,"count":1221}]},
+    {"code":"1400106005","name":"Danglas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":357},{"year":2020,"count":396},{"year":2024,"count":399}]},
+    {"code":"1400106006","name":"Nagaparan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":803},{"year":2020,"count":827},{"year":2024,"count":904}]},
+    {"code":"1400106007","name":"Padangitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":417},{"year":2020,"count":417},{"year":2024,"count":459}]},
+    {"code":"1400106008","name":"Pangal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":308},{"year":2020,"count":266},{"year":2024,"count":324}]}
+  ]
+}

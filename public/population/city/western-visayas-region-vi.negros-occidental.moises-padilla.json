@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804519000",
+  "name": "Moises Padilla",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "oldName": "Magallon",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":44864}],
+  "parents": [{"code":"1804500000","name":"Negros Occidental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804519002","name":"Barangay 1","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":1242}]},
+    {"code":"1804519003","name":"Barangay 2","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":124}]},
+    {"code":"1804519004","name":"Barangay 3","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":440}]},
+    {"code":"1804519005","name":"Barangay 4","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":1313}]},
+    {"code":"1804519006","name":"Barangay 5","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":438}]},
+    {"code":"1804519007","name":"Barangay 6","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":976}]},
+    {"code":"1804519008","name":"Barangay 7","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":896}]},
+    {"code":"1804519009","name":"Crossing Magallon","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3717}]},
+    {"code":"1804519010","name":"Guinpana-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3579}]},
+    {"code":"1804519011","name":"Inolingan","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5166}]},
+    {"code":"1804519012","name":"Macagahay","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2404}]},
+    {"code":"1804519013","name":"Magallon Cadre","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5443}]},
+    {"code":"1804519014","name":"Montilla","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4934}]},
+    {"code":"1804519015","name":"Odiong","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4969}]},
+    {"code":"1804519016","name":"Quintin Remo","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":9223}]}
+  ]
+}

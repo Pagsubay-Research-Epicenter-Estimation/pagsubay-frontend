@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0403430000",
+  "name": "Victoria",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":39321},{"year":2020,"count":43408},{"year":2024,"count":45230}],
+  "parents": [{"code":"0403400000","name":"Laguna"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0403430001","name":"Banca-banca","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3837},{"year":2020,"count":3905},{"year":2024,"count":3966}]},
+    {"code":"0403430002","name":"Daniw","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1341},{"year":2020,"count":1615},{"year":2024,"count":1709}]},
+    {"code":"0403430003","name":"Masapang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6183},{"year":2020,"count":6781},{"year":2024,"count":6794}]},
+    {"code":"0403430004","name":"Nanhaya","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":7155},{"year":2020,"count":7275},{"year":2024,"count":7737}]},
+    {"code":"0403430005","name":"Pagalangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1434},{"year":2020,"count":1630},{"year":2024,"count":1747}]},
+    {"code":"0403430007","name":"San Benito","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3350},{"year":2020,"count":3267},{"year":2024,"count":3614}]},
+    {"code":"0403430008","name":"San Felix","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1384},{"year":2020,"count":1499},{"year":2024,"count":1536}]},
+    {"code":"0403430009","name":"San Francisco","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5608},{"year":2020,"count":6584},{"year":2024,"count":6657}]},
+    {"code":"0403430010","name":"San Roque","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":9029},{"year":2020,"count":10852},{"year":2024,"count":11470}]}
+  ]
+}

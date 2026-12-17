@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405617000",
+  "name": "General Nakar",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":29705},{"year":2020,"count":34225},{"year":2024,"count":34982}],
+  "parents": [{"code":"0405600000","name":"Quezon"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405617001","name":"Anoling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3463},{"year":2020,"count":4247},{"year":2024,"count":4767}]},
+    {"code":"0405617002","name":"Banglos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":835},{"year":2020,"count":823},{"year":2024,"count":802}]},
+    {"code":"0405617003","name":"Batangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1475},{"year":2020,"count":1530},{"year":2024,"count":1550}]},
+    {"code":"0405617004","name":"Catablingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2427},{"year":2020,"count":2833},{"year":2024,"count":2359}]},
+    {"code":"0405617005","name":"Canaway","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1482},{"year":2020,"count":1626},{"year":2024,"count":1704}]},
+    {"code":"0405617006","name":"Lumutan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1166},{"year":2020,"count":1692},{"year":2024,"count":1547}]},
+    {"code":"0405617007","name":"Mahabang Lalim","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":593},{"year":2020,"count":785},{"year":2024,"count":833}]},
+    {"code":"0405617008","name":"Maigang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":932},{"year":2020,"count":914},{"year":2024,"count":1265}]},
+    {"code":"0405617009","name":"Maligaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1089},{"year":2020,"count":1508},{"year":2024,"count":1512}]},
+    {"code":"0405617010","name":"Magsikap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1641},{"year":2020,"count":1894},{"year":2024,"count":1747}]},
+    {"code":"0405617011","name":"Minahan Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":370},{"year":2020,"count":484},{"year":2024,"count":774}]},
+    {"code":"0405617012","name":"Minahan Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1427},{"year":2020,"count":1937},{"year":2024,"count":1813}]},
+    {"code":"0405617013","name":"Pagsangahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2120},{"year":2020,"count":1733},{"year":2024,"count":1325}]},
+    {"code":"0405617014","name":"Pamplona","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1794},{"year":2020,"count":2059},{"year":2024,"count":2070}]},
+    {"code":"0405617015","name":"Pisa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1128},{"year":2020,"count":1285},{"year":2024,"count":1433}]},
+    {"code":"0405617016","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1104},{"year":2020,"count":1227},{"year":2024,"count":1326}]},
+    {"code":"0405617017","name":"Sablang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":872},{"year":2020,"count":887},{"year":2024,"count":920}]},
+    {"code":"0405617018","name":"San Marcelino","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":768},{"year":2020,"count":836},{"year":2024,"count":1087}]},
+    {"code":"0405617019","name":"Umiray","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5019},{"year":2020,"count":5925},{"year":2024,"count":6148}]}
+  ]
+}

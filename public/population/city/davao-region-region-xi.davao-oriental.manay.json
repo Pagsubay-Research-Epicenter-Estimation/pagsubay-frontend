@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102508000",
+  "name": "Manay",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":42690},{"year":2020,"count":39572},{"year":2024,"count":39271}],
+  "parents": [{"code":"1102500000","name":"Davao Oriental"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102508001","name":"Capasnan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":741},{"year":2020,"count":646},{"year":2024,"count":603}]},
+    {"code":"1102508002","name":"Cayawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1365},{"year":2020,"count":989},{"year":2024,"count":1036}]},
+    {"code":"1102508003","name":"Central","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":10265},{"year":2020,"count":9676},{"year":2024,"count":9588}]},
+    {"code":"1102508004","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":870},{"year":2020,"count":799},{"year":2024,"count":886}]},
+    {"code":"1102508006","name":"Del Pilar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1529},{"year":2020,"count":1517},{"year":2024,"count":1541}]},
+    {"code":"1102508007","name":"Guza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":919},{"year":2020,"count":779},{"year":2024,"count":707}]},
+    {"code":"1102508008","name":"Holy Cross","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4968},{"year":2020,"count":3725},{"year":2024,"count":3320}]},
+    {"code":"1102508009","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":621},{"year":2020,"count":478},{"year":2024,"count":637}]},
+    {"code":"1102508010","name":"Manreza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":768},{"year":2020,"count":719},{"year":2024,"count":712}]},
+    {"code":"1102508011","name":"Old Macopa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4344},{"year":2020,"count":3455},{"year":2024,"count":3281}]},
+    {"code":"1102508012","name":"Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1359},{"year":2020,"count":1289},{"year":2024,"count":1282}]},
+    {"code":"1102508013","name":"San Fermin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":942},{"year":2020,"count":1111},{"year":2024,"count":1069}]},
+    {"code":"1102508014","name":"San Ignacio","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6544},{"year":2020,"count":6893},{"year":2024,"count":6987}]},
+    {"code":"1102508015","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2125},{"year":2020,"count":2344},{"year":2024,"count":2555}]},
+    {"code":"1102508016","name":"New Taokanga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3174},{"year":2020,"count":2955},{"year":2024,"count":2931}]},
+    {"code":"1102508017","name":"Zaragosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1471},{"year":2020,"count":1380},{"year":2024,"count":1252}]},
+    {"code":"1102508018","name":"Lambog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":685},{"year":2020,"count":817},{"year":2024,"count":884}]}
+  ]
+}

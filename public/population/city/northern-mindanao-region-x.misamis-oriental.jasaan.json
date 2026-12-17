@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004311000",
+  "name": "Jasaan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":54478},{"year":2020,"count":57055},{"year":2024,"count":58098}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004311001","name":"Aplaya","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5816},{"year":2020,"count":6025},{"year":2024,"count":6780}]},
+    {"code":"1004311002","name":"Bobontugan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6055},{"year":2020,"count":6849},{"year":2024,"count":6652}]},
+    {"code":"1004311003","name":"Corrales","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1106},{"year":2020,"count":905},{"year":2024,"count":912}]},
+    {"code":"1004311004","name":"Danao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2793},{"year":2020,"count":2557},{"year":2024,"count":2926}]},
+    {"code":"1004311005","name":"Jampason","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2815},{"year":2020,"count":2688},{"year":2024,"count":2868}]},
+    {"code":"1004311006","name":"Kimaya","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5398},{"year":2020,"count":5810},{"year":2024,"count":5827}]},
+    {"code":"1004311007","name":"Lower Jasaan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":6055},{"year":2020,"count":5946},{"year":2024,"count":5995}]},
+    {"code":"1004311008","name":"Luz Banzon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3762},{"year":2020,"count":3678},{"year":2024,"count":3808}]},
+    {"code":"1004311009","name":"Natubo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2356},{"year":2020,"count":2716},{"year":2024,"count":2823}]},
+    {"code":"1004311010","name":"San Antonio","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6085},{"year":2020,"count":6313},{"year":2024,"count":6513}]},
+    {"code":"1004311011","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1153},{"year":2020,"count":1364},{"year":2024,"count":1372}]},
+    {"code":"1004311012","name":"San Nicolas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1679},{"year":2020,"count":1845},{"year":2024,"count":1859}]},
+    {"code":"1004311013","name":"Solana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4136},{"year":2020,"count":4566},{"year":2024,"count":4607}]},
+    {"code":"1004311014","name":"Upper Jasaan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4184},{"year":2020,"count":4328},{"year":2024,"count":4237}]},
+    {"code":"1004311015","name":"I. S. Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1085},{"year":2020,"count":1465},{"year":2024,"count":919}]}
+  ]
+}

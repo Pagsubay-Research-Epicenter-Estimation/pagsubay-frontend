@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1001316000",
+  "name": "Pangantucan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":53126},{"year":2020,"count":56580},{"year":2024,"count":60162}],
+  "parents": [{"code":"1001300000","name":"Bukidnon"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1001316001","name":"Adtuyon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4151},{"year":2020,"count":5224},{"year":2024,"count":5260}]},
+    {"code":"1001316002","name":"Bacusanon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5569},{"year":2020,"count":6163},{"year":2024,"count":6881}]},
+    {"code":"1001316003","name":"Bangahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2702},{"year":2020,"count":2754},{"year":2024,"count":2956}]},
+    {"code":"1001316004","name":"Barandias","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2673},{"year":2020,"count":2623},{"year":2024,"count":2786}]},
+    {"code":"1001316005","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":816},{"year":2020,"count":921},{"year":2024,"count":960}]},
+    {"code":"1001316006","name":"Gandingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1825},{"year":2020,"count":2013},{"year":2024,"count":2194}]},
+    {"code":"1001316007","name":"Kimanait","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3739},{"year":2020,"count":3868},{"year":2024,"count":4024}]},
+    {"code":"1001316008","name":"Kipadukan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1676},{"year":2020,"count":1491},{"year":2024,"count":1632}]},
+    {"code":"1001316009","name":"Langcataon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2065},{"year":2020,"count":2284},{"year":2024,"count":2355}]},
+    {"code":"1001316010","name":"Lantay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2266},{"year":2020,"count":2254},{"year":2024,"count":2561}]},
+    {"code":"1001316011","name":"Madaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1552},{"year":2020,"count":1530},{"year":2024,"count":1641}]},
+    {"code":"1001316012","name":"Malipayon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3042},{"year":2020,"count":3010},{"year":2024,"count":3055}]},
+    {"code":"1001316013","name":"Mendis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1401},{"year":2020,"count":1429},{"year":2024,"count":1514}]},
+    {"code":"1001316014","name":"Nabaliwa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2226},{"year":2020,"count":2427},{"year":2024,"count":2482}]},
+    {"code":"1001316015","name":"New Eden","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1177},{"year":2020,"count":1005},{"year":2024,"count":1018}]},
+    {"code":"1001316016","name":"Payad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1255},{"year":2020,"count":1123},{"year":2024,"count":1135}]},
+    {"code":"1001316017","name":"Pigtauranan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2480},{"year":2020,"count":2192},{"year":2024,"count":2652}]},
+    {"code":"1001316018","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10970},{"year":2020,"count":12722},{"year":2024,"count":13334}]},
+    {"code":"1001316019","name":"Portulin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1541},{"year":2020,"count":1547},{"year":2024,"count":1722}]}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804617000",
+  "name": "San Jose",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":22870}],
+  "parents": [{"code":"1804600000","name":"Negros Oriental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804617001","name":"Basak","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":893}]},
+    {"code":"1804617002","name":"Basiao","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":856}]},
+    {"code":"1804617004","name":"Cambaloctot","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":799}]},
+    {"code":"1804617005","name":"Cancawas","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1755}]},
+    {"code":"1804617006","name":"Janayjanay","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1084}]},
+    {"code":"1804617007","name":"Jilocon","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1885}]},
+    {"code":"1804617008","name":"Naiba","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1057}]},
+    {"code":"1804617009","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":801}]},
+    {"code":"1804617010","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1017}]},
+    {"code":"1804617011","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2585}]},
+    {"code":"1804617012","name":"Señora Ascion","level":"Bgy","urbanRural":"Rural","oldName":"Calo","population":[{"year":2024,"count":2348}]},
+    {"code":"1804617013","name":"Siapo","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2447}]},
+    {"code":"1804617014","name":"Tampi","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":2226}]},
+    {"code":"1804617015","name":"Tapon Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3117}]}
+  ]
+}

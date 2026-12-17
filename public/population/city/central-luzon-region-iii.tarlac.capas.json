@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0306904000",
+  "name": "Capas",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":140202},{"year":2020,"count":156056},{"year":2024,"count":162724}],
+  "parents": [{"code":"0306900000","name":"Tarlac"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0306904001","name":"Aranguren","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7683},{"year":2020,"count":7714},{"year":2024,"count":7877}]},
+    {"code":"0306904002","name":"Bueno","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1755},{"year":2020,"count":2059},{"year":2024,"count":2390}]},
+    {"code":"0306904003","name":"Cubcub","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3553},{"year":2020,"count":4039},{"year":2024,"count":4110}]},
+    {"code":"0306904004","name":"Cutcut 1st","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10475},{"year":2020,"count":12059},{"year":2024,"count":12251}]},
+    {"code":"0306904005","name":"Cutcut 2nd","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6885},{"year":2020,"count":8214},{"year":2024,"count":8784}]},
+    {"code":"0306904007","name":"Dolores","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6752},{"year":2020,"count":7706},{"year":2024,"count":8653}]},
+    {"code":"0306904008","name":"Estrada","level":"Bgy","urbanRural":"Rural","oldName":"Calingcuan","population":[{"year":2015,"count":3347},{"year":2020,"count":4059},{"year":2024,"count":4537}]},
+    {"code":"0306904009","name":"Lawy","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6423},{"year":2020,"count":7073},{"year":2024,"count":7242}]},
+    {"code":"0306904010","name":"Manga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1788},{"year":2020,"count":2100},{"year":2024,"count":2258}]},
+    {"code":"0306904011","name":"Manlapig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2002},{"year":2020,"count":2475},{"year":2024,"count":2581}]},
+    {"code":"0306904013","name":"O'Donnell","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":14542},{"year":2020,"count":15973},{"year":2024,"count":16070}]},
+    {"code":"0306904016","name":"Santa Lucia","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11174},{"year":2020,"count":11484},{"year":2024,"count":11536}]},
+    {"code":"0306904017","name":"Santa Rita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1819},{"year":2020,"count":2325},{"year":2024,"count":2511}]},
+    {"code":"0306904019","name":"Santo Domingo 1st","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2224},{"year":2020,"count":2419},{"year":2024,"count":2728}]},
+    {"code":"0306904020","name":"Santo Domingo 2nd","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6297},{"year":2020,"count":6933},{"year":2024,"count":7360}]},
+    {"code":"0306904021","name":"Santo Rosario","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7099},{"year":2020,"count":6991},{"year":2024,"count":7030}]},
+    {"code":"0306904022","name":"Talaga","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5584},{"year":2020,"count":6757},{"year":2024,"count":6546}]},
+    {"code":"0306904023","name":"Maruglu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2599},{"year":2020,"count":2916},{"year":2024,"count":3142}]},
+    {"code":"0306904024","name":"Santa Juliana","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7078},{"year":2020,"count":7426},{"year":2024,"count":7912}]},
+    {"code":"0306904025","name":"Cristo Rey","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":31123},{"year":2020,"count":35334},{"year":2024,"count":37206}]}
+  ]
+}

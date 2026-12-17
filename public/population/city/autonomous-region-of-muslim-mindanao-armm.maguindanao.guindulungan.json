@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908812000",
+  "name": "Guindulungan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":19911},{"year":2020,"count":24933},{"year":2024,"count":28471}],
+  "parents": [{"code":"1908800000","name":"Maguindanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908812001","name":"Ahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1002},{"year":2020,"count":1112},{"year":2024,"count":1299}]},
+    {"code":"1908812002","name":"Bagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3372},{"year":2020,"count":3574},{"year":2024,"count":3617}]},
+    {"code":"1908812003","name":"Datalpandan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1700},{"year":2020,"count":1998},{"year":2024,"count":2334}]},
+    {"code":"1908812004","name":"Kalumamis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1641},{"year":2020,"count":1872},{"year":2024,"count":2348}]},
+    {"code":"1908812005","name":"Kateman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":839},{"year":2020,"count":1091},{"year":2024,"count":1543}]},
+    {"code":"1908812006","name":"Lambayao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1392},{"year":2020,"count":2014},{"year":2024,"count":2204}]},
+    {"code":"1908812007","name":"Macasampen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2480},{"year":2020,"count":2945},{"year":2024,"count":3234}]},
+    {"code":"1908812008","name":"Muslim","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1203},{"year":2020,"count":1307},{"year":2024,"count":1620}]},
+    {"code":"1908812009","name":"Muti","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2034},{"year":2020,"count":2263},{"year":2024,"count":2449}]},
+    {"code":"1908812010","name":"Sampao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":927},{"year":2020,"count":1163},{"year":2024,"count":1318}]},
+    {"code":"1908812011","name":"Tambunan II","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3321},{"year":2020,"count":5594},{"year":2024,"count":6505}]}
+  ]
+}

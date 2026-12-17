@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0501609000",
+  "name": "San Vicente",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":10396},{"year":2020,"count":12579},{"year":2024,"count":11774}],
+  "parents": [{"code":"0501600000","name":"Camarines Norte"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0501609001","name":"Asdum","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":572},{"year":2020,"count":620},{"year":2024,"count":671}]},
+    {"code":"0501609002","name":"Cabanbanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1158},{"year":2020,"count":1427},{"year":2024,"count":1399}]},
+    {"code":"0501609003","name":"Calabagas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1169},{"year":2020,"count":1342},{"year":2024,"count":1267}]},
+    {"code":"0501609004","name":"Fabrica","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1107},{"year":2020,"count":1441},{"year":2024,"count":1455}]},
+    {"code":"0501609005","name":"Iraya Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":318},{"year":2020,"count":367},{"year":2024,"count":291}]},
+    {"code":"0501609006","name":"Man-Ogob","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2538},{"year":2020,"count":3303},{"year":2024,"count":2982}]},
+    {"code":"0501609007","name":"Poblacion District I","level":"Bgy","urbanRural":"Rural","oldName":"Silangan/Bgy. 1","population":[{"year":2015,"count":653},{"year":2020,"count":663},{"year":2024,"count":580}]},
+    {"code":"0501609008","name":"Poblacion District II","level":"Bgy","urbanRural":"Rural","oldName":"Kanluran/Bgy. 2","population":[{"year":2015,"count":909},{"year":2020,"count":884},{"year":2024,"count":756}]},
+    {"code":"0501609009","name":"San Jose","level":"Bgy","urbanRural":"Rural","oldName":"Iraya Norte","population":[{"year":2015,"count":1972},{"year":2020,"count":2532},{"year":2024,"count":2373}]}
+  ]
+}

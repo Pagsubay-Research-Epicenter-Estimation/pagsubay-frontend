@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0806400000",
+  "name": "Southern Leyte",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":421750},{"year":2020,"count":429573},{"year":2024,"count":434372}],
+  "parents": [{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0806401000","name":"Anahawan","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":8211},{"year":2020,"count":8429},{"year":2024,"count":8766}]},
+    {"code":"0806402000","name":"Bontoc","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":28905},{"year":2020,"count":29799},{"year":2024,"count":32082}]},
+    {"code":"0806403000","name":"Hinunangan","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":29976},{"year":2020,"count":29149},{"year":2024,"count":30384}]},
+    {"code":"0806404000","name":"Hinundayan","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":12285},{"year":2020,"count":12398},{"year":2024,"count":13042}]},
+    {"code":"0806405000","name":"Libagon","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":15169},{"year":2020,"count":15244},{"year":2024,"count":16146}]},
+    {"code":"0806406000","name":"Liloan","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":23981},{"year":2020,"count":24800},{"year":2024,"count":23787}]},
+    {"code":"0806407000","name":"City of Maasin","level":"City","cityClass":"CC","incomeClass":"3rd","status":"Capital","population":[{"year":2015,"count":85560},{"year":2020,"count":87446},{"year":2024,"count":85486}]},
+    {"code":"0806408000","name":"Macrohon","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":26244},{"year":2020,"count":26580},{"year":2024,"count":27276}]},
+    {"code":"0806409000","name":"Malitbog","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":22923},{"year":2020,"count":23256},{"year":2024,"count":21691}]},
+    {"code":"0806410000","name":"Padre Burgos","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":11091},{"year":2020,"count":11159},{"year":2024,"count":11515}]},
+    {"code":"0806411000","name":"Pintuyan","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":9826},{"year":2020,"count":10202},{"year":2024,"count":10930}]},
+    {"code":"0806412000","name":"Saint Bernard","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":28395},{"year":2020,"count":28414},{"year":2024,"count":28131}]},
+    {"code":"0806413000","name":"San Francisco","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":13402},{"year":2020,"count":13436},{"year":2024,"count":12897}]},
+    {"code":"0806414000","name":"San Juan","level":"Mun","incomeClass":"4th","oldName":"Cabalian","population":[{"year":2015,"count":14858},{"year":2020,"count":14912},{"year":2024,"count":15036}]},
+    {"code":"0806415000","name":"San Ricardo","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":10494},{"year":2020,"count":10500},{"year":2024,"count":10385}]},
+    {"code":"0806416000","name":"Silago","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":12775},{"year":2020,"count":13116},{"year":2024,"count":14677}]},
+    {"code":"0806417000","name":"Sogod","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":44986},{"year":2020,"count":47552},{"year":2024,"count":48815}]},
+    {"code":"0806418000","name":"Tomas Oppus","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":16608},{"year":2020,"count":16990},{"year":2024,"count":16846}]},
+    {"code":"0806419000","name":"Limasawa","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":6061},{"year":2020,"count":6191},{"year":2024,"count":6480}]}
+  ]
+}

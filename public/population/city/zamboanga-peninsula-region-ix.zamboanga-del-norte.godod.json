@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907225000",
+  "name": "Godod",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":17424},{"year":2020,"count":17510},{"year":2024,"count":18040}],
+  "parents": [{"code":"0907200000","name":"Zamboanga del Norte"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907225001","name":"Baluno","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":623},{"year":2020,"count":586},{"year":2024,"count":641}]},
+    {"code":"0907225002","name":"Banuangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1054},{"year":2020,"count":1046},{"year":2024,"count":1033}]},
+    {"code":"0907225003","name":"Bunawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1576},{"year":2020,"count":1710},{"year":2024,"count":1519}]},
+    {"code":"0907225004","name":"Dilucot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":385},{"year":2020,"count":427},{"year":2024,"count":436}]},
+    {"code":"0907225005","name":"Dipopor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":964},{"year":2020,"count":1158},{"year":2024,"count":995}]},
+    {"code":"0907225006","name":"Guisapong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":603},{"year":2020,"count":602},{"year":2024,"count":695}]},
+    {"code":"0907225007","name":"Limbonga","level":"Bgy","urbanRural":"Rural","oldName":"Limboangan","population":[{"year":2015,"count":518},{"year":2020,"count":839},{"year":2024,"count":743}]},
+    {"code":"0907225008","name":"Lomogom","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":512},{"year":2020,"count":537},{"year":2024,"count":637}]},
+    {"code":"0907225009","name":"Mauswagon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1158},{"year":2020,"count":1067},{"year":2024,"count":1096}]},
+    {"code":"0907225010","name":"Miampic","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1080},{"year":2020,"count":984},{"year":2024,"count":1008}]},
+    {"code":"0907225011","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2503},{"year":2020,"count":2222},{"year":2024,"count":2672}]},
+    {"code":"0907225012","name":"Raba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1657},{"year":2020,"count":1761},{"year":2024,"count":1784}]},
+    {"code":"0907225013","name":"Rambon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":891},{"year":2020,"count":839},{"year":2024,"count":829}]},
+    {"code":"0907225014","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1332},{"year":2020,"count":875},{"year":2024,"count":911}]},
+    {"code":"0907225015","name":"Sarawagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":587},{"year":2020,"count":681},{"year":2024,"count":744}]},
+    {"code":"0907225016","name":"Sianan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":791},{"year":2020,"count":752},{"year":2024,"count":878}]},
+    {"code":"0907225017","name":"Sioran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1190},{"year":2020,"count":1424},{"year":2024,"count":1419}]}
+  ]
+}

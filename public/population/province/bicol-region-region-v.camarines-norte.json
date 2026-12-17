@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "0501600000",
+  "name": "Camarines Norte",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":583313},{"year":2020,"count":629699},{"year":2024,"count":604666}],
+  "parents": [{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0501601000","name":"Basud","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":41017},{"year":2020,"count":45133},{"year":2024,"count":43388}]},
+    {"code":"0501602000","name":"Capalonga","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":32215},{"year":2020,"count":36223},{"year":2024,"count":32800}]},
+    {"code":"0501603000","name":"Daet","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":104799},{"year":2020,"count":111700},{"year":2024,"count":106465}]},
+    {"code":"0501604000","name":"San Lorenzo Ruiz","level":"Mun","incomeClass":"5th","oldName":"Imelda","population":[{"year":2015,"count":14063},{"year":2020,"count":15757},{"year":2024,"count":15072}]},
+    {"code":"0501605000","name":"Jose Panganiban","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":59639},{"year":2020,"count":63662},{"year":2024,"count":60626}]},
+    {"code":"0501606000","name":"Labo","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":101082},{"year":2020,"count":109245},{"year":2024,"count":108319}]},
+    {"code":"0501607000","name":"Mercedes","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":50841},{"year":2020,"count":55334},{"year":2024,"count":53702}]},
+    {"code":"0501608000","name":"Paracale","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":59149},{"year":2020,"count":60198},{"year":2024,"count":58391}]},
+    {"code":"0501609000","name":"San Vicente","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":10396},{"year":2020,"count":12579},{"year":2024,"count":11774}]},
+    {"code":"0501610000","name":"Santa Elena","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":40786},{"year":2020,"count":43582},{"year":2024,"count":42585}]},
+    {"code":"0501611000","name":"Talisay","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":25841},{"year":2020,"count":27244},{"year":2024,"count":26371}]},
+    {"code":"0501612000","name":"Vinzons","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":43485},{"year":2020,"count":49042},{"year":2024,"count":45173}]}
+  ]
+}

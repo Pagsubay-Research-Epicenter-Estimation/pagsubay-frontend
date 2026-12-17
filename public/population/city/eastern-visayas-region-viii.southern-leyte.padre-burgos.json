@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0806410000",
+  "name": "Padre Burgos",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":11091},{"year":2020,"count":11159},{"year":2024,"count":11515}],
+  "parents": [{"code":"0806400000","name":"Southern Leyte"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0806410001","name":"Buenavista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1009},{"year":2020,"count":1074},{"year":2024,"count":1065}]},
+    {"code":"0806410002","name":"Bunga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":494},{"year":2020,"count":530},{"year":2024,"count":554}]},
+    {"code":"0806410003","name":"Laca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":715},{"year":2020,"count":708},{"year":2024,"count":709}]},
+    {"code":"0806410005","name":"Lungsodaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1286},{"year":2020,"count":941},{"year":2024,"count":1051}]},
+    {"code":"0806410007","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1252},{"year":2020,"count":1188},{"year":2024,"count":1109}]},
+    {"code":"0806410010","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":873},{"year":2020,"count":1022},{"year":2024,"count":909}]},
+    {"code":"0806410011","name":"Santa Sofia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1937},{"year":2020,"count":1865},{"year":2024,"count":1890}]},
+    {"code":"0806410012","name":"Santo Rosario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":779},{"year":2020,"count":894},{"year":2024,"count":879}]},
+    {"code":"0806410014","name":"Cantutang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":990},{"year":2020,"count":1062},{"year":2024,"count":1096}]},
+    {"code":"0806410015","name":"Dinahugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":745},{"year":2020,"count":761},{"year":2024,"count":775}]},
+    {"code":"0806410016","name":"Tangkaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1011},{"year":2020,"count":1114},{"year":2024,"count":1478}]}
+  ]
+}

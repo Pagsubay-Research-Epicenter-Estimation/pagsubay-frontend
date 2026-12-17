@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400116000",
+  "name": "Manabo",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":10761},{"year":2020,"count":11611},{"year":2024,"count":11087}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400116002","name":"Catacdegan Viejo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":384},{"year":2020,"count":465},{"year":2024,"count":455}]},
+    {"code":"1400116003","name":"Luzong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1058},{"year":2020,"count":1116},{"year":2024,"count":1008}]},
+    {"code":"1400116004","name":"Ayyeng","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1602},{"year":2020,"count":1748},{"year":2024,"count":1777}]},
+    {"code":"1400116005","name":"San Jose Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":556},{"year":2020,"count":556},{"year":2024,"count":549}]},
+    {"code":"1400116006","name":"San Jose Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":537},{"year":2020,"count":563},{"year":2024,"count":525}]},
+    {"code":"1400116007","name":"San Juan Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":601},{"year":2020,"count":630},{"year":2024,"count":656}]},
+    {"code":"1400116008","name":"San Juan Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":692},{"year":2020,"count":717},{"year":2024,"count":675}]},
+    {"code":"1400116011","name":"San Ramon East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2513},{"year":2020,"count":2843},{"year":2024,"count":2676}]},
+    {"code":"1400116012","name":"San Ramon West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1814},{"year":2020,"count":1878},{"year":2024,"count":1776}]},
+    {"code":"1400116013","name":"Santo Tomas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":440},{"year":2020,"count":478},{"year":2024,"count":487}]},
+    {"code":"1400116014","name":"Catacdegan Nuevo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":564},{"year":2020,"count":617},{"year":2024,"count":503}]}
+  ]
+}

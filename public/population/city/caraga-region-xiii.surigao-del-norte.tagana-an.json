@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606725000",
+  "name": "Tagana-An",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":16428},{"year":2020,"count":17323},{"year":2024,"count":18158}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606725001","name":"Aurora","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2085},{"year":2020,"count":2120},{"year":2024,"count":2191}]},
+    {"code":"1606725002","name":"Azucena","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1490},{"year":2020,"count":1491},{"year":2024,"count":1508}]},
+    {"code":"1606725003","name":"Banban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1502},{"year":2020,"count":1518},{"year":2024,"count":1708}]},
+    {"code":"1606725004","name":"Cawilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1158},{"year":2020,"count":1186},{"year":2024,"count":1195}]},
+    {"code":"1606725005","name":"Fabio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":277},{"year":2020,"count":292},{"year":2024,"count":343}]},
+    {"code":"1606725007","name":"Himamaug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1561},{"year":2020,"count":1614},{"year":2024,"count":1813}]},
+    {"code":"1606725008","name":"Laurel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":748},{"year":2020,"count":891},{"year":2024,"count":930}]},
+    {"code":"1606725009","name":"Lower Libas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":841},{"year":2020,"count":1008},{"year":2024,"count":1079}]},
+    {"code":"1606725010","name":"Opong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":954},{"year":2020,"count":966},{"year":2024,"count":1017}]},
+    {"code":"1606725011","name":"Sampaguita","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":897},{"year":2020,"count":1018},{"year":2024,"count":1029}]},
+    {"code":"1606725012","name":"Talavera","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3047},{"year":2020,"count":3298},{"year":2024,"count":3302}]},
+    {"code":"1606725013","name":"Union","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":444},{"year":2020,"count":477},{"year":2024,"count":572}]},
+    {"code":"1606725014","name":"Upper Libas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":555},{"year":2020,"count":502},{"year":2024,"count":512}]},
+    {"code":"1606725015","name":"Patino","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":869},{"year":2020,"count":942},{"year":2024,"count":959}]}
+  ]
+}

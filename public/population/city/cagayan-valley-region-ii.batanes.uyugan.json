@@ -1,0 +1,16 @@
+{
+  "edition": "Q3_2026",
+  "code": "0200906000",
+  "name": "Uyugan",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":1297},{"year":2020,"count":1380},{"year":2024,"count":1466}],
+  "parents": [{"code":"0200900000","name":"Batanes"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0200906001","name":"Kayvaluganan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":339},{"year":2020,"count":369},{"year":2024,"count":427}]},
+    {"code":"0200906002","name":"Imnajbu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":164},{"year":2020,"count":177},{"year":2024,"count":179}]},
+    {"code":"0200906003","name":"Itbud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":482},{"year":2020,"count":530},{"year":2024,"count":531}]},
+    {"code":"0200906004","name":"Kayuganan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":312},{"year":2020,"count":304},{"year":2024,"count":329}]}
+  ]
+}

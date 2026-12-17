@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0306914000",
+  "name": "San Manuel",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":25504},{"year":2020,"count":28387},{"year":2024,"count":29693}],
+  "parents": [{"code":"0306900000","name":"Tarlac"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0306914001","name":"Colubot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1070},{"year":2020,"count":1142},{"year":2024,"count":1227}]},
+    {"code":"0306914002","name":"Lanat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2225},{"year":2020,"count":2329},{"year":2024,"count":2377}]},
+    {"code":"0306914003","name":"Legaspi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2335},{"year":2020,"count":2859},{"year":2024,"count":2816}]},
+    {"code":"0306914004","name":"Mangandingay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1206},{"year":2020,"count":1395},{"year":2024,"count":1414}]},
+    {"code":"0306914005","name":"Matarannoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":926},{"year":2020,"count":1135},{"year":2024,"count":1223}]},
+    {"code":"0306914006","name":"Pacpaco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1266},{"year":2020,"count":1418},{"year":2024,"count":1540}]},
+    {"code":"0306914007","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1417},{"year":2020,"count":1549},{"year":2024,"count":1585}]},
+    {"code":"0306914008","name":"Salcedo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2368},{"year":2020,"count":2420},{"year":2024,"count":2579}]},
+    {"code":"0306914009","name":"San Agustin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1896},{"year":2020,"count":2238},{"year":2024,"count":2360}]},
+    {"code":"0306914010","name":"San Felipe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2676},{"year":2020,"count":2930},{"year":2024,"count":3119}]},
+    {"code":"0306914011","name":"San Jacinto","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1238},{"year":2020,"count":1304},{"year":2024,"count":1365}]},
+    {"code":"0306914012","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2210},{"year":2020,"count":2447},{"year":2024,"count":2547}]},
+    {"code":"0306914013","name":"San Narciso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1443},{"year":2020,"count":1638},{"year":2024,"count":1737}]},
+    {"code":"0306914014","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1630},{"year":2020,"count":1939},{"year":2024,"count":2047}]},
+    {"code":"0306914015","name":"Santa Maria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1598},{"year":2020,"count":1644},{"year":2024,"count":1757}]}
+  ]
+}

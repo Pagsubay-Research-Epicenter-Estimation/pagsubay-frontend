@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400126000",
+  "name": "Tubo",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":5699},{"year":2020,"count":5674},{"year":2024,"count":4941}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400126001","name":"Alangtin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":552},{"year":2020,"count":571},{"year":2024,"count":480}]},
+    {"code":"1400126002","name":"Amtuagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":492},{"year":2020,"count":519},{"year":2024,"count":452}]},
+    {"code":"1400126003","name":"Dilong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":814},{"year":2020,"count":735},{"year":2024,"count":545}]},
+    {"code":"1400126004","name":"Kili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":414},{"year":2020,"count":431},{"year":2024,"count":301}]},
+    {"code":"1400126005","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Mayabo","population":[{"year":2015,"count":581},{"year":2020,"count":584},{"year":2024,"count":536}]},
+    {"code":"1400126006","name":"Supo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":762},{"year":2020,"count":779},{"year":2024,"count":756}]},
+    {"code":"1400126007","name":"Tiempo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":843},{"year":2020,"count":862},{"year":2024,"count":845}]},
+    {"code":"1400126008","name":"Tubtuba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":442},{"year":2020,"count":431},{"year":2024,"count":347}]},
+    {"code":"1400126009","name":"Wayangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":510},{"year":2020,"count":478},{"year":2024,"count":452}]},
+    {"code":"1400126010","name":"Tabacda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":289},{"year":2020,"count":284},{"year":2024,"count":227}]}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702241000",
+  "name": "San Fernando",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":66280},{"year":2020,"count":72224},{"year":2024,"count":76110}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702241002","name":"Balud","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4135},{"year":2020,"count":4950},{"year":2024,"count":4641}]},
+    {"code":"0702241003","name":"Balungag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2116},{"year":2020,"count":2324},{"year":2024,"count":2131}]},
+    {"code":"0702241005","name":"Basak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1017},{"year":2020,"count":948},{"year":2024,"count":1041}]},
+    {"code":"0702241007","name":"Bugho","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1317},{"year":2020,"count":1422},{"year":2024,"count":1553}]},
+    {"code":"0702241008","name":"Cabatbatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1933},{"year":2020,"count":2075},{"year":2024,"count":2324}]},
+    {"code":"0702241009","name":"Greenhills","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2508},{"year":2020,"count":3229},{"year":2024,"count":2628}]},
+    {"code":"0702241010","name":"Lantawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2054},{"year":2020,"count":2157},{"year":2024,"count":2354}]},
+    {"code":"0702241011","name":"Liburon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":995},{"year":2020,"count":1145},{"year":2024,"count":1113}]},
+    {"code":"0702241012","name":"Magsico","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2188},{"year":2020,"count":2430},{"year":2024,"count":2673}]},
+    {"code":"0702241013","name":"Poblacion North","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4444},{"year":2020,"count":4606},{"year":2024,"count":4063}]},
+    {"code":"0702241014","name":"Panadtaran","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5400},{"year":2020,"count":6219},{"year":2024,"count":6878}]},
+    {"code":"0702241015","name":"Pitalo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7962},{"year":2020,"count":7886},{"year":2024,"count":9579}]},
+    {"code":"0702241016","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4128},{"year":2020,"count":4538},{"year":2024,"count":4229}]},
+    {"code":"0702241017","name":"Sangat","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5910},{"year":2020,"count":6633},{"year":2024,"count":7871}]},
+    {"code":"0702241018","name":"Poblacion South","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8294},{"year":2020,"count":8948},{"year":2024,"count":8113}]},
+    {"code":"0702241019","name":"Tabionan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2147},{"year":2020,"count":2285},{"year":2024,"count":2556}]},
+    {"code":"0702241020","name":"Tananas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1706},{"year":2020,"count":1861},{"year":2024,"count":2231}]},
+    {"code":"0702241021","name":"Tinubdan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2215},{"year":2020,"count":1764},{"year":2024,"count":2575}]},
+    {"code":"0702241022","name":"Tonggo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2110},{"year":2020,"count":2479},{"year":2024,"count":2780}]},
+    {"code":"0702241023","name":"Tubod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1726},{"year":2020,"count":1767},{"year":2024,"count":1769}]},
+    {"code":"0702241024","name":"Ilaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1975},{"year":2020,"count":2558},{"year":2024,"count":3008}]}
+  ]
+}

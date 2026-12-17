@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0908314000",
+  "name": "Talusan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":29969},{"year":2020,"count":27873},{"year":2024,"count":17925}],
+  "parents": [{"code":"0908300000","name":"Zamboanga Sibugay"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0908314001","name":"Aurora","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":599},{"year":2020,"count":610},{"year":2024,"count":412}]},
+    {"code":"0908314002","name":"Baganipay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2038},{"year":2020,"count":1875},{"year":2024,"count":1233}]},
+    {"code":"0908314003","name":"Bolingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":823},{"year":2020,"count":838},{"year":2024,"count":373}]},
+    {"code":"0908314004","name":"Bualan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1167},{"year":2020,"count":1023},{"year":2024,"count":447}]},
+    {"code":"0908314005","name":"Cawilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1673},{"year":2020,"count":1735},{"year":2024,"count":853}]},
+    {"code":"0908314006","name":"Florida","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1533},{"year":2020,"count":1146},{"year":2024,"count":631}]},
+    {"code":"0908314007","name":"Kasigpitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1630},{"year":2020,"count":1597},{"year":2024,"count":606}]},
+    {"code":"0908314008","name":"Laparay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3014},{"year":2020,"count":3045},{"year":2024,"count":1805}]},
+    {"code":"0908314009","name":"Mahayahay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1130},{"year":2020,"count":1042},{"year":2024,"count":765}]},
+    {"code":"0908314010","name":"Moalboal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1774},{"year":2020,"count":1473},{"year":2024,"count":864}]},
+    {"code":"0908314011","name":"Sagay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1720},{"year":2020,"count":1543},{"year":2024,"count":1113}]},
+    {"code":"0908314012","name":"Samonte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":888},{"year":2020,"count":803},{"year":2024,"count":477}]},
+    {"code":"0908314013","name":"Poblacion","level":"Bgy","urbanRural":"Urban","oldName":"Talusan","population":[{"year":2015,"count":9919},{"year":2020,"count":9315},{"year":2024,"count":7450}]},
+    {"code":"0908314014","name":"Tuburan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2061},{"year":2020,"count":1828},{"year":2024,"count":896}]}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0201525000",
+  "name": "Santa Teresita",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":19038},{"year":2020,"count":19573},{"year":2024,"count":19476}],
+  "parents": [{"code":"0201500000","name":"Cagayan"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0201525001","name":"Alucao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1512},{"year":2020,"count":1611},{"year":2024,"count":1620}]},
+    {"code":"0201525002","name":"Buyun","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1887},{"year":2020,"count":1899},{"year":2024,"count":1921}]},
+    {"code":"0201525003","name":"Centro East","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1803},{"year":2020,"count":1838},{"year":2024,"count":1716}]},
+    {"code":"0201525004","name":"Dungeg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":623},{"year":2020,"count":619},{"year":2024,"count":621}]},
+    {"code":"0201525005","name":"Luga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1629},{"year":2020,"count":1693},{"year":2024,"count":1700}]},
+    {"code":"0201525006","name":"Masi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1188},{"year":2020,"count":1160},{"year":2024,"count":1180}]},
+    {"code":"0201525007","name":"Mission","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1707},{"year":2020,"count":1510},{"year":2024,"count":1420}]},
+    {"code":"0201525011","name":"Simpatuyo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2572},{"year":2020,"count":2671},{"year":2024,"count":2675}]},
+    {"code":"0201525012","name":"Villa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1938},{"year":2020,"count":2217},{"year":2024,"count":2252}]},
+    {"code":"0201525013","name":"Aridowen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1288},{"year":2020,"count":1327},{"year":2024,"count":1344}]},
+    {"code":"0201525014","name":"Caniugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":741},{"year":2020,"count":754},{"year":2024,"count":806}]},
+    {"code":"0201525015","name":"Centro West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1541},{"year":2020,"count":1697},{"year":2024,"count":1635}]},
+    {"code":"0201525016","name":"Simbaluca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":609},{"year":2020,"count":577},{"year":2024,"count":586}]}
+  ]
+}

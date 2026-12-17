@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0906603000",
+  "name": "Kalingalan Caluang",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2024,"count":42845}],
+  "parents": [{"code":"0906600000","name":"Sulu"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0906603002","name":"Kambing","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3553}]},
+    {"code":"0906603004","name":"Kanlagay","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3199}]},
+    {"code":"0906603010","name":"Pang","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":6239}]},
+    {"code":"0906603011","name":"Pangdan Pangdan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2781}]},
+    {"code":"0906603012","name":"Pitogo","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":10152}]},
+    {"code":"0906603013","name":"Karungdong","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":6050}]},
+    {"code":"0906603016","name":"Tunggol","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3400}]},
+    {"code":"0906603017","name":"Masjid Bayle","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3411}]},
+    {"code":"0906603018","name":"Masjid Punjungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4060}]}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1206318000",
+  "name": "Santo Niño",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":40947},{"year":2020,"count":39796},{"year":2024,"count":41026}],
+  "parents": [{"code":"1206300000","name":"South Cotabato"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1206318001","name":"Ambalgan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3930},{"year":2020,"count":3473},{"year":2024,"count":3833}]},
+    {"code":"1206318002","name":"Guinsang-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3368},{"year":2020,"count":3198},{"year":2024,"count":3218}]},
+    {"code":"1206318003","name":"Katipunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3582},{"year":2020,"count":3263},{"year":2024,"count":3285}]},
+    {"code":"1206318004","name":"Manuel Roxas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4642},{"year":2020,"count":4696},{"year":2024,"count":4766}]},
+    {"code":"1206318005","name":"Panay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4028},{"year":2020,"count":3439},{"year":2024,"count":3550}]},
+    {"code":"1206318006","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10149},{"year":2020,"count":10688},{"year":2024,"count":10855}]},
+    {"code":"1206318007","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3691},{"year":2020,"count":3517},{"year":2024,"count":3822}]},
+    {"code":"1206318008","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3476},{"year":2020,"count":3424},{"year":2024,"count":3430}]},
+    {"code":"1206318009","name":"Teresita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2495},{"year":2020,"count":2402},{"year":2024,"count":2441}]},
+    {"code":"1206318010","name":"Sajaneba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1586},{"year":2020,"count":1696},{"year":2024,"count":1826}]}
+  ]
+}

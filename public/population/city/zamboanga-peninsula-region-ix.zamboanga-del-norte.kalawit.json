@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907227000",
+  "name": "Kalawit",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":23633},{"year":2020,"count":23812},{"year":2024,"count":23381}],
+  "parents": [{"code":"0907200000","name":"Zamboanga del Norte"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907227001","name":"Batayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2885},{"year":2020,"count":2422},{"year":2024,"count":2886}]},
+    {"code":"0907227002","name":"Botong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1410},{"year":2020,"count":1260},{"year":2024,"count":1614}]},
+    {"code":"0907227003","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":730},{"year":2020,"count":762},{"year":2024,"count":884}]},
+    {"code":"0907227004","name":"Daniel Maing","level":"Bgy","urbanRural":"Rural","oldName":"Dominolog","population":[{"year":2015,"count":2507},{"year":2020,"count":2565},{"year":2024,"count":2141}]},
+    {"code":"0907227005","name":"Fatima","level":"Bgy","urbanRural":"Rural","oldName":"Lacsutan","population":[{"year":2015,"count":1215},{"year":2020,"count":1139},{"year":2024,"count":1357}]},
+    {"code":"0907227006","name":"Gatas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1296},{"year":2020,"count":1952},{"year":2024,"count":1668}]},
+    {"code":"0907227007","name":"Kalawit","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":4590},{"year":2020,"count":5091},{"year":2024,"count":4929}]},
+    {"code":"0907227008","name":"Marcelo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1067},{"year":2020,"count":946},{"year":2024,"count":864}]},
+    {"code":"0907227009","name":"New Calamba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1163},{"year":2020,"count":1235},{"year":2024,"count":1254}]},
+    {"code":"0907227010","name":"Palalian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1298},{"year":2020,"count":1269},{"year":2024,"count":1229}]},
+    {"code":"0907227011","name":"Paraiso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":777},{"year":2020,"count":914},{"year":2024,"count":733}]},
+    {"code":"0907227012","name":"Pianon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2182},{"year":2020,"count":1883},{"year":2024,"count":1498}]},
+    {"code":"0907227013","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1488},{"year":2020,"count":1499},{"year":2024,"count":1626}]},
+    {"code":"0907227014","name":"Tugop*","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1025},{"year":2020,"count":875},{"year":2024,"count":698}]}
+  ]
+}

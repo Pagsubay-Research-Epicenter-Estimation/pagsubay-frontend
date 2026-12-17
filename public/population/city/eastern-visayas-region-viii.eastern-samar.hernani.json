@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0802610000",
+  "name": "Hernani",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":8573},{"year":2020,"count":8531},{"year":2024,"count":8296}],
+  "parents": [{"code":"0802600000","name":"Eastern Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0802610001","name":"Batang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":758},{"year":2020,"count":737},{"year":2024,"count":682}]},
+    {"code":"0802610002","name":"Cacatmonan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":90},{"year":2020,"count":103},{"year":2024,"count":90}]},
+    {"code":"0802610003","name":"Garawon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":598},{"year":2020,"count":602},{"year":2024,"count":572}]},
+    {"code":"0802610004","name":"Canciledes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1105},{"year":2020,"count":1123},{"year":2024,"count":1139}]},
+    {"code":"0802610005","name":"Carmen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":896},{"year":2020,"count":895},{"year":2024,"count":862}]},
+    {"code":"0802610006","name":"Nagaja","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":530},{"year":2020,"count":547},{"year":2024,"count":666}]},
+    {"code":"0802610007","name":"Padang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1181},{"year":2020,"count":1292},{"year":2024,"count":1300}]},
+    {"code":"0802610008","name":"Barangay 1","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":291},{"year":2020,"count":291},{"year":2024,"count":244}]},
+    {"code":"0802610009","name":"Barangay 2","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":501},{"year":2020,"count":486},{"year":2024,"count":403}]},
+    {"code":"0802610010","name":"Barangay 3","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":618},{"year":2020,"count":583},{"year":2024,"count":535}]},
+    {"code":"0802610011","name":"Barangay 4","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":519},{"year":2020,"count":503},{"year":2024,"count":447}]},
+    {"code":"0802610012","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":461},{"year":2020,"count":409},{"year":2024,"count":462}]},
+    {"code":"0802610013","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1025},{"year":2020,"count":960},{"year":2024,"count":894}]}
+  ]
+}

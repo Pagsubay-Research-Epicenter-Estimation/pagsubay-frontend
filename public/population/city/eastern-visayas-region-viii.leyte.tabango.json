@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0803745000",
+  "name": "Tabango",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":34195},{"year":2020,"count":33868},{"year":2024,"count":33888}],
+  "parents": [{"code":"0803700000","name":"Leyte"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0803745002","name":"Butason I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1627},{"year":2020,"count":1665},{"year":2024,"count":1699}]},
+    {"code":"0803745003","name":"Butason II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":884},{"year":2020,"count":826},{"year":2024,"count":986}]},
+    {"code":"0803745004","name":"Campokpok","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5979},{"year":2020,"count":5832},{"year":2024,"count":5921}]},
+    {"code":"0803745005","name":"Catmon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2498},{"year":2020,"count":2416},{"year":2024,"count":2512}]},
+    {"code":"0803745006","name":"Gimarco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1683},{"year":2020,"count":1661},{"year":2024,"count":1688}]},
+    {"code":"0803745007","name":"Gibacungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1896},{"year":2020,"count":1762},{"year":2024,"count":1790}]},
+    {"code":"0803745008","name":"Inangatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4301},{"year":2020,"count":4234},{"year":2024,"count":4044}]},
+    {"code":"0803745009","name":"Manlawaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2604},{"year":2020,"count":2524},{"year":2024,"count":2495}]},
+    {"code":"0803745010","name":"Omaganhan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1855},{"year":2020,"count":2148},{"year":2024,"count":2141}]},
+    {"code":"0803745011","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6491},{"year":2020,"count":6433},{"year":2024,"count":6461}]},
+    {"code":"0803745012","name":"Santa Rosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":986},{"year":2020,"count":1116},{"year":2024,"count":947}]},
+    {"code":"0803745013","name":"Tabing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2301},{"year":2020,"count":2250},{"year":2024,"count":2146}]},
+    {"code":"0803745014","name":"Tugas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1090},{"year":2020,"count":1001},{"year":2024,"count":1058}]}
+  ]
+}

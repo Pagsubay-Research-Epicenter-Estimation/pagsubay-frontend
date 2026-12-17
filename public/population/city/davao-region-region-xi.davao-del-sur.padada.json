@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102411000",
+  "name": "Padada",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":26587},{"year":2020,"count":29878},{"year":2024,"count":29888}],
+  "parents": [{"code":"1102400000","name":"Davao del Sur"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102411001","name":"Almendras","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3845},{"year":2020,"count":3773},{"year":2024,"count":2889}]},
+    {"code":"1102411002","name":"Don Sergio Osmeña, Sr.","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":606},{"year":2020,"count":725},{"year":2024,"count":872}]},
+    {"code":"1102411003","name":"Harada Butai","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2128},{"year":2020,"count":2595},{"year":2024,"count":2869}]},
+    {"code":"1102411004","name":"Lower Katipunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":902},{"year":2020,"count":668},{"year":2024,"count":848}]},
+    {"code":"1102411005","name":"Lower Limonzo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1143},{"year":2020,"count":1707},{"year":2024,"count":1381}]},
+    {"code":"1102411006","name":"Lower Malinao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1154},{"year":2020,"count":1474},{"year":2024,"count":1498}]},
+    {"code":"1102411007","name":"N C Ordaneza District","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":2042},{"year":2020,"count":2160},{"year":2024,"count":1799}]},
+    {"code":"1102411008","name":"Northern Paligue","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1627},{"year":2020,"count":1850},{"year":2024,"count":1835}]},
+    {"code":"1102411009","name":"Palili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1104},{"year":2020,"count":1318},{"year":2024,"count":1287}]},
+    {"code":"1102411010","name":"Piape","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1512},{"year":2020,"count":1453},{"year":2024,"count":1470}]},
+    {"code":"1102411011","name":"Punta Piape","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1141},{"year":2020,"count":1390},{"year":2024,"count":1478}]},
+    {"code":"1102411012","name":"Quirino District","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1656},{"year":2020,"count":1700},{"year":2024,"count":1581}]},
+    {"code":"1102411013","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1533},{"year":2020,"count":1914},{"year":2024,"count":2103}]},
+    {"code":"1102411014","name":"Southern Paligue","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1613},{"year":2020,"count":1821},{"year":2024,"count":2373}]},
+    {"code":"1102411015","name":"Tulogan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1023},{"year":2020,"count":1056},{"year":2024,"count":1092}]},
+    {"code":"1102411016","name":"Upper Limonzo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2413},{"year":2020,"count":2958},{"year":2024,"count":3342}]},
+    {"code":"1102411017","name":"Upper Malinao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1145},{"year":2020,"count":1316},{"year":2024,"count":1171}]}
+  ]
+}

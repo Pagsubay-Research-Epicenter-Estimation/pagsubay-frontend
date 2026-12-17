@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0205705000",
+  "name": "Saguday",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":16070},{"year":2020,"count":17137},{"year":2024,"count":17863}],
+  "parents": [{"code":"0205700000","name":"Quirino"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0205705001","name":"Dibul","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1376},{"year":2020,"count":1338},{"year":2024,"count":1533}]},
+    {"code":"0205705002","name":"La Paz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2984},{"year":2020,"count":3299},{"year":2024,"count":3396}]},
+    {"code":"0205705003","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2867},{"year":2020,"count":2978},{"year":2024,"count":3251}]},
+    {"code":"0205705004","name":"Rizal","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3211},{"year":2020,"count":3336},{"year":2024,"count":3354}]},
+    {"code":"0205705005","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1405},{"year":2020,"count":1578},{"year":2024,"count":1604}]},
+    {"code":"0205705006","name":"Santo Tomas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1328},{"year":2020,"count":1469},{"year":2024,"count":1499}]},
+    {"code":"0205705007","name":"Tres Reyes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":909},{"year":2020,"count":1026},{"year":2024,"count":1056}]},
+    {"code":"0205705008","name":"Cardenas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":961},{"year":2020,"count":1060},{"year":2024,"count":1070}]},
+    {"code":"0205705009","name":"Gamis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1029},{"year":2020,"count":1053},{"year":2024,"count":1100}]}
+  ]
+}

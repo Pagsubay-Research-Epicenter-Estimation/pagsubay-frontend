@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102412000",
+  "name": "Santa Cruz",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":90987},{"year":2020,"count":101125},{"year":2024,"count":104793}],
+  "parents": [{"code":"1102400000","name":"Davao del Sur"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102412001","name":"Astorga","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12041},{"year":2020,"count":12263},{"year":2024,"count":12461}]},
+    {"code":"1102412002","name":"Bato","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6965},{"year":2020,"count":7902},{"year":2024,"count":8369}]},
+    {"code":"1102412003","name":"Coronon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8979},{"year":2020,"count":9766},{"year":2024,"count":9909}]},
+    {"code":"1102412004","name":"Darong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4576},{"year":2020,"count":5328},{"year":2024,"count":6757}]},
+    {"code":"1102412005","name":"Inawayan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6309},{"year":2020,"count":8598},{"year":2024,"count":9562}]},
+    {"code":"1102412006","name":"Jose Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1480},{"year":2020,"count":1261},{"year":2024,"count":1431}]},
+    {"code":"1102412009","name":"Matutungan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":868},{"year":2020,"count":1070},{"year":2024,"count":1232}]},
+    {"code":"1102412010","name":"Melilia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":810},{"year":2020,"count":880},{"year":2024,"count":850}]},
+    {"code":"1102412011","name":"Zone I","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":8216},{"year":2020,"count":9024},{"year":2024,"count":8424}]},
+    {"code":"1102412013","name":"Saliducon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":847},{"year":2020,"count":879},{"year":2024,"count":957}]},
+    {"code":"1102412014","name":"Sibulan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5832},{"year":2020,"count":6370},{"year":2024,"count":5936}]},
+    {"code":"1102412015","name":"Sinoron","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1383},{"year":2020,"count":1535},{"year":2024,"count":1590}]},
+    {"code":"1102412016","name":"Tagabuli","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2556},{"year":2020,"count":2895},{"year":2024,"count":3032}]},
+    {"code":"1102412017","name":"Tibolo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1314},{"year":2020,"count":1377},{"year":2024,"count":1715}]},
+    {"code":"1102412018","name":"Tuban","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6110},{"year":2020,"count":6789},{"year":2024,"count":7091}]},
+    {"code":"1102412019","name":"Zone II","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":5004},{"year":2020,"count":6089},{"year":2024,"count":6490}]},
+    {"code":"1102412020","name":"Zone III","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":11148},{"year":2020,"count":12123},{"year":2024,"count":11804}]},
+    {"code":"1102412021","name":"Zone IV","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":6549},{"year":2020,"count":6976},{"year":2024,"count":7183}]}
+  ]
+}

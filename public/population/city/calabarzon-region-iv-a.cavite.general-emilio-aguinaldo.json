@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0402107000",
+  "name": "General Emilio Aguinaldo",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":22220},{"year":2020,"count":23973},{"year":2024,"count":24264}],
+  "parents": [{"code":"0402100000","name":"Cavite"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0402107001","name":"A. Dalusag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1476},{"year":2020,"count":1521},{"year":2024,"count":1612}]},
+    {"code":"0402107002","name":"Batas Dao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":857},{"year":2020,"count":1009},{"year":2024,"count":1108}]},
+    {"code":"0402107003","name":"Castaños Cerca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2662},{"year":2020,"count":2986},{"year":2024,"count":3177}]},
+    {"code":"0402107004","name":"Castaños Lejos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2305},{"year":2020,"count":2756},{"year":2024,"count":2858}]},
+    {"code":"0402107005","name":"Kabulusan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1626},{"year":2020,"count":1963},{"year":2024,"count":1905}]},
+    {"code":"0402107006","name":"Kaymisas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1161},{"year":2020,"count":1230},{"year":2024,"count":1293}]},
+    {"code":"0402107007","name":"Kaypaaba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2046},{"year":2020,"count":2102},{"year":2024,"count":2045}]},
+    {"code":"0402107008","name":"Lumipa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1024},{"year":2020,"count":1002},{"year":2024,"count":1196}]},
+    {"code":"0402107009","name":"Narvaez","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1185},{"year":2020,"count":1486},{"year":2024,"count":1747}]},
+    {"code":"0402107010","name":"Poblacion I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1117},{"year":2020,"count":1082},{"year":2024,"count":1178}]},
+    {"code":"0402107011","name":"Tabora","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1823},{"year":2020,"count":2026},{"year":2024,"count":1990}]},
+    {"code":"0402107012","name":"Poblacion II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1950},{"year":2020,"count":1744},{"year":2024,"count":1686}]},
+    {"code":"0402107013","name":"Poblacion III","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1301},{"year":2020,"count":1270},{"year":2024,"count":1030}]},
+    {"code":"0402107014","name":"Poblacion IV","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1687},{"year":2020,"count":1796},{"year":2024,"count":1439}]}
+  ]
+}

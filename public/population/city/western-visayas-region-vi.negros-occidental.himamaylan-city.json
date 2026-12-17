@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804510000",
+  "name": "City of Himamaylan",
+  "level": "City",
+  "cityClass": "CC",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":117286}],
+  "parents": [{"code":"1804500000","name":"Negros Occidental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804510001","name":"Aguisan","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":11678}]},
+    {"code":"1804510002","name":"Buenavista","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":7636}]},
+    {"code":"1804510003","name":"Cabadiangan","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":6257}]},
+    {"code":"1804510004","name":"Cabanbanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2798}]},
+    {"code":"1804510005","name":"Carabalan","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":13639}]},
+    {"code":"1804510006","name":"Caradio-an","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":9945}]},
+    {"code":"1804510007","name":"Libacao","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5140}]},
+    {"code":"1804510008","name":"Mambagaton","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5581}]},
+    {"code":"1804510009","name":"Nabali-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3566}]},
+    {"code":"1804510010","name":"Mahalang","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5274}]},
+    {"code":"1804510011","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4174}]},
+    {"code":"1804510012","name":"Sara-et","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4195}]},
+    {"code":"1804510013","name":"Su-ay","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":8397}]},
+    {"code":"1804510014","name":"Talaban","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":8392}]},
+    {"code":"1804510015","name":"To-oy","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":4674}]},
+    {"code":"1804510016","name":"Barangay I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":1620}]},
+    {"code":"1804510017","name":"Barangay II","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":3153}]},
+    {"code":"1804510018","name":"Barangay III","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":5570}]},
+    {"code":"1804510019","name":"Barangay IV","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":5597}]}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1401106000",
+  "name": "Itogon",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":59820},{"year":2020,"count":61498},{"year":2024,"count":59736}],
+  "parents": [{"code":"1401100000","name":"Benguet"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1401106001","name":"Ampucao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11118},{"year":2020,"count":10924},{"year":2024,"count":10152}]},
+    {"code":"1401106002","name":"Dalupirip","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3058},{"year":2020,"count":2862},{"year":2024,"count":2832}]},
+    {"code":"1401106003","name":"Gumatdang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2163},{"year":2020,"count":1709},{"year":2024,"count":1794}]},
+    {"code":"1401106004","name":"Loacan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7740},{"year":2020,"count":8378},{"year":2024,"count":8416}]},
+    {"code":"1401106005","name":"Poblacion","level":"Bgy","urbanRural":"Urban","oldName":"Central","population":[{"year":2015,"count":3663},{"year":2020,"count":4221},{"year":2024,"count":4030}]},
+    {"code":"1401106006","name":"Tinongdan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3596},{"year":2020,"count":3646},{"year":2024,"count":3581}]},
+    {"code":"1401106007","name":"Tuding","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8082},{"year":2020,"count":10211},{"year":2024,"count":9987}]},
+    {"code":"1401106008","name":"Ucab","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9410},{"year":2020,"count":8751},{"year":2024,"count":8512}]},
+    {"code":"1401106009","name":"Virac","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10990},{"year":2020,"count":10796},{"year":2024,"count":10432}]}
+  ]
+}

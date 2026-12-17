@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0205014000",
+  "name": "Villaverde",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":18507},{"year":2020,"count":20118},{"year":2024,"count":21001}],
+  "parents": [{"code":"0205000000","name":"Nueva Vizcaya"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0205014001","name":"Bintawan Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2895},{"year":2020,"count":2995},{"year":2024,"count":3045}]},
+    {"code":"0205014002","name":"Ibung","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4334},{"year":2020,"count":4416},{"year":2024,"count":4470}]},
+    {"code":"0205014003","name":"Cabuluan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1658},{"year":2020,"count":1859},{"year":2024,"count":1920}]},
+    {"code":"0205014004","name":"Nagbitin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2233},{"year":2020,"count":2679},{"year":2024,"count":2735}]},
+    {"code":"0205014005","name":"Ocapon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":970},{"year":2020,"count":998},{"year":2024,"count":1231}]},
+    {"code":"0205014006","name":"Pieza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1396},{"year":2020,"count":1463},{"year":2024,"count":1524}]},
+    {"code":"0205014007","name":"Sawmill","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1577},{"year":2020,"count":1508},{"year":2024,"count":1585}]},
+    {"code":"0205014008","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Turod","population":[{"year":2015,"count":946},{"year":2020,"count":1468},{"year":2024,"count":1649}]},
+    {"code":"0205014009","name":"Bintawan Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2498},{"year":2020,"count":2732},{"year":2024,"count":2842}]}
+  ]
+}

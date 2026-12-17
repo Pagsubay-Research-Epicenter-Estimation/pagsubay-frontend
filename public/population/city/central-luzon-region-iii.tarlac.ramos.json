@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0306912000",
+  "name": "Ramos",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":21350},{"year":2020,"count":22879},{"year":2024,"count":23808}],
+  "parents": [{"code":"0306900000","name":"Tarlac"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0306912001","name":"Coral-Iloco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3538},{"year":2020,"count":4270},{"year":2024,"count":4560}]},
+    {"code":"0306912002","name":"Guiteb","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3634},{"year":2020,"count":3680},{"year":2024,"count":3830}]},
+    {"code":"0306912003","name":"Pance","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4567},{"year":2020,"count":5102},{"year":2024,"count":5335}]},
+    {"code":"0306912004","name":"Poblacion Center","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1788},{"year":2020,"count":1791},{"year":2024,"count":1794}]},
+    {"code":"0306912005","name":"Poblacion North","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1502},{"year":2020,"count":1415},{"year":2024,"count":1456}]},
+    {"code":"0306912006","name":"Poblacion South","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2395},{"year":2020,"count":2498},{"year":2024,"count":2503}]},
+    {"code":"0306912007","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":539},{"year":2020,"count":598},{"year":2024,"count":599}]},
+    {"code":"0306912008","name":"San Raymundo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1290},{"year":2020,"count":1422},{"year":2024,"count":1552}]},
+    {"code":"0306912009","name":"Toledo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2097},{"year":2020,"count":2103},{"year":2024,"count":2179}]}
+  ]
+}

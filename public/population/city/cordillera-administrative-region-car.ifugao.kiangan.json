@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1402703000",
+  "name": "Kiangan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":17048},{"year":2020,"count":17691},{"year":2024,"count":17849}],
+  "parents": [{"code":"1402700000","name":"Ifugao"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1402703001","name":"Ambabag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":832},{"year":2020,"count":944},{"year":2024,"count":1030}]},
+    {"code":"1402703004","name":"Baguinge","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2623},{"year":2020,"count":2750},{"year":2024,"count":2879}]},
+    {"code":"1402703005","name":"Bokiawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":430},{"year":2020,"count":434},{"year":2024,"count":389}]},
+    {"code":"1402703008","name":"Dalligan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":283},{"year":2020,"count":291},{"year":2024,"count":281}]},
+    {"code":"1402703009","name":"Duit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2116},{"year":2020,"count":2178},{"year":2024,"count":2221}]},
+    {"code":"1402703011","name":"Hucab","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1499},{"year":2020,"count":1758},{"year":2024,"count":1814}]},
+    {"code":"1402703012","name":"Julongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":525},{"year":2020,"count":593},{"year":2024,"count":550}]},
+    {"code":"1402703013","name":"Lingay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":348},{"year":2020,"count":259},{"year":2024,"count":308}]},
+    {"code":"1402703014","name":"Mungayang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1330},{"year":2020,"count":1406},{"year":2024,"count":1476}]},
+    {"code":"1402703015","name":"Nagacadan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":831},{"year":2020,"count":885},{"year":2024,"count":843}]},
+    {"code":"1402703017","name":"Pindongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1146},{"year":2020,"count":1206},{"year":2024,"count":1186}]},
+    {"code":"1402703018","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1720},{"year":2020,"count":1567},{"year":2024,"count":1390}]},
+    {"code":"1402703020","name":"Tuplac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1693},{"year":2020,"count":1779},{"year":2024,"count":1858}]},
+    {"code":"1402703021","name":"Bolog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1672},{"year":2020,"count":1641},{"year":2024,"count":1624}]}
+  ]
+}

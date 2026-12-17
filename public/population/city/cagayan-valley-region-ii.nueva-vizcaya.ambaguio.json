@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "0205001000",
+  "name": "Ambaguio",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":15250},{"year":2020,"count":15472},{"year":2024,"count":16401}],
+  "parents": [{"code":"0205000000","name":"Nueva Vizcaya"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0205001001","name":"Ammoweg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2110},{"year":2020,"count":2168},{"year":2024,"count":2273}]},
+    {"code":"0205001004","name":"Camandag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1540},{"year":2020,"count":1406},{"year":2024,"count":1404}]},
+    {"code":"0205001005","name":"Labang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1826},{"year":2020,"count":1959},{"year":2024,"count":2097}]},
+    {"code":"0205001006","name":"Napo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1760},{"year":2020,"count":1466},{"year":2024,"count":1626}]},
+    {"code":"0205001007","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2758},{"year":2020,"count":2953},{"year":2024,"count":3125}]},
+    {"code":"0205001008","name":"Salingsingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1366},{"year":2020,"count":1371},{"year":2024,"count":1381}]},
+    {"code":"0205001009","name":"Tiblac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2123},{"year":2020,"count":2343},{"year":2024,"count":2460}]},
+    {"code":"0205001010","name":"Dulli","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1767},{"year":2020,"count":1806},{"year":2024,"count":2035}]}
+  ]
+}

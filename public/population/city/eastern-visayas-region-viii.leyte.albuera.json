@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0803703000",
+  "name": "Albuera",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":46332},{"year":2020,"count":47151},{"year":2024,"count":47333}],
+  "parents": [{"code":"0803700000","name":"Leyte"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0803703001","name":"Antipolo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1103},{"year":2020,"count":1256},{"year":2024,"count":1248}]},
+    {"code":"0803703002","name":"Balugo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4823},{"year":2020,"count":5096},{"year":2024,"count":5447}]},
+    {"code":"0803703003","name":"Benolho","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2139},{"year":2020,"count":1929},{"year":2024,"count":1794}]},
+    {"code":"0803703004","name":"Cambalading","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2257},{"year":2020,"count":2299},{"year":2024,"count":2408}]},
+    {"code":"0803703005","name":"Damula-an","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4017},{"year":2020,"count":4113},{"year":2024,"count":4153}]},
+    {"code":"0803703006","name":"Doña Maria","level":"Bgy","urbanRural":"Rural","oldName":"Kangkuirina","population":[{"year":2015,"count":1322},{"year":2020,"count":1333},{"year":2024,"count":1388}]},
+    {"code":"0803703008","name":"Mahayag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1191},{"year":2020,"count":1173},{"year":2024,"count":1196}]},
+    {"code":"0803703009","name":"Mahayahay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1407},{"year":2020,"count":1400},{"year":2024,"count":1452}]},
+    {"code":"0803703010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9454},{"year":2020,"count":9905},{"year":2024,"count":9299}]},
+    {"code":"0803703011","name":"Salvacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":756},{"year":2020,"count":860},{"year":2024,"count":948}]},
+    {"code":"0803703012","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3966},{"year":2020,"count":3968},{"year":2024,"count":4006}]},
+    {"code":"0803703013","name":"Seguinon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2359},{"year":2020,"count":2434},{"year":2024,"count":2221}]},
+    {"code":"0803703014","name":"Sherwood","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2183},{"year":2020,"count":2098},{"year":2024,"count":2297}]},
+    {"code":"0803703015","name":"Tabgas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3145},{"year":2020,"count":3090},{"year":2024,"count":3205}]},
+    {"code":"0803703016","name":"Talisayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2950},{"year":2020,"count":2882},{"year":2024,"count":2835}]},
+    {"code":"0803703017","name":"Tinag-an","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3260},{"year":2020,"count":3315},{"year":2024,"count":3436}]}
+  ]
+}

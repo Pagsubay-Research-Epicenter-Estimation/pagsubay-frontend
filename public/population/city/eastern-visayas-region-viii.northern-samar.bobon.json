@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0804803000",
+  "name": "Bobon",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":23668},{"year":2020,"count":25964},{"year":2024,"count":27266}],
+  "parents": [{"code":"0804800000","name":"Northern Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0804803001","name":"Acerida","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1450},{"year":2020,"count":1266},{"year":2024,"count":1540}]},
+    {"code":"0804803002","name":"Arellano","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":821},{"year":2020,"count":863},{"year":2024,"count":1225}]},
+    {"code":"0804803003","name":"Balat-balud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":769},{"year":2020,"count":903},{"year":2024,"count":897}]},
+    {"code":"0804803004","name":"Dancalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2245},{"year":2020,"count":2484},{"year":2024,"count":2666}]},
+    {"code":"0804803005","name":"E. Duran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":665},{"year":2020,"count":916},{"year":2024,"count":934}]},
+    {"code":"0804803006","name":"Gen. Lucban","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1784},{"year":2020,"count":1662},{"year":2024,"count":1441}]},
+    {"code":"0804803007","name":"Jose Abad Santos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":495},{"year":2020,"count":374},{"year":2024,"count":382}]},
+    {"code":"0804803008","name":"Jose P. Laurel","level":"Bgy","urbanRural":"Rural","oldName":"Casulgan","population":[{"year":2015,"count":525},{"year":2020,"count":586},{"year":2024,"count":292}]},
+    {"code":"0804803010","name":"Magsaysay","level":"Bgy","urbanRural":"Urban","oldName":"Doce","population":[{"year":2015,"count":1571},{"year":2020,"count":1973},{"year":2024,"count":2711}]},
+    {"code":"0804803012","name":"Calantiao","level":"Bgy","urbanRural":"Rural","oldName":"Pangobi-an","population":[{"year":2015,"count":478},{"year":2020,"count":379},{"year":2024,"count":387}]},
+    {"code":"0804803013","name":"Quezon","level":"Bgy","urbanRural":"Rural","oldName":"Panicayan","population":[{"year":2015,"count":940},{"year":2020,"count":927},{"year":2024,"count":924}]},
+    {"code":"0804803014","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3263},{"year":2020,"count":3866},{"year":2024,"count":3697}]},
+    {"code":"0804803015","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1490},{"year":2020,"count":1498},{"year":2024,"count":1531}]},
+    {"code":"0804803016","name":"San Juan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":936},{"year":2020,"count":856},{"year":2024,"count":922}]},
+    {"code":"0804803018","name":"Santa Clara","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3661},{"year":2020,"count":4080},{"year":2024,"count":4147}]},
+    {"code":"0804803020","name":"Santander","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":907},{"year":2020,"count":1214},{"year":2024,"count":1219}]},
+    {"code":"0804803022","name":"Somoroy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":927},{"year":2020,"count":1200},{"year":2024,"count":1432}]},
+    {"code":"0804803024","name":"Trojello","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":741},{"year":2020,"count":917},{"year":2024,"count":919}]}
+  ]
+}

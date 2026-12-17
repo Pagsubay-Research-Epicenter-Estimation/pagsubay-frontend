@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102918000",
+  "name": "San Esteban",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":8349},{"year":2020,"count":8381},{"year":2024,"count":8621}],
+  "parents": [{"code":"0102900000","name":"Ilocos Sur"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102918001","name":"Ansad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":692},{"year":2020,"count":643},{"year":2024,"count":682}]},
+    {"code":"0102918002","name":"Apatot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1678},{"year":2020,"count":1590},{"year":2024,"count":1734}]},
+    {"code":"0102918003","name":"Bateria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":512},{"year":2020,"count":506},{"year":2024,"count":493}]},
+    {"code":"0102918004","name":"Cabaroan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":867},{"year":2020,"count":882},{"year":2024,"count":863}]},
+    {"code":"0102918005","name":"Cappa-cappa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":811},{"year":2020,"count":813},{"year":2024,"count":829}]},
+    {"code":"0102918006","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":745},{"year":2020,"count":801},{"year":2024,"count":735}]},
+    {"code":"0102918007","name":"San Nicolas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":945},{"year":2020,"count":1073},{"year":2024,"count":1100}]},
+    {"code":"0102918008","name":"San Pablo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1030},{"year":2020,"count":978},{"year":2024,"count":1006}]},
+    {"code":"0102918009","name":"San Rafael","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":659},{"year":2020,"count":721},{"year":2024,"count":808}]},
+    {"code":"0102918010","name":"Villa Quirino","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":410},{"year":2020,"count":374},{"year":2024,"count":371}]}
+  ]
+}

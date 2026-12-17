@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0600417000",
+  "name": "Tangalan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":21916},{"year":2020,"count":23704},{"year":2024,"count":24004}],
+  "parents": [{"code":"0600400000","name":"Aklan"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0600417001","name":"Afga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1612},{"year":2020,"count":1805},{"year":2024,"count":1823}]},
+    {"code":"0600417002","name":"Baybay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1597},{"year":2020,"count":1704},{"year":2024,"count":1711}]},
+    {"code":"0600417003","name":"Dapdap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1042},{"year":2020,"count":1127},{"year":2024,"count":1139}]},
+    {"code":"0600417004","name":"Dumatad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1130},{"year":2020,"count":1274},{"year":2024,"count":1306}]},
+    {"code":"0600417005","name":"Jawili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1822},{"year":2020,"count":2106},{"year":2024,"count":2139}]},
+    {"code":"0600417006","name":"Lanipga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":330},{"year":2020,"count":332},{"year":2024,"count":377}]},
+    {"code":"0600417007","name":"Napatag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":224},{"year":2020,"count":288},{"year":2024,"count":291}]},
+    {"code":"0600417008","name":"Panayakan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3116},{"year":2020,"count":3119},{"year":2024,"count":3123}]},
+    {"code":"0600417009","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1516},{"year":2020,"count":1529},{"year":2024,"count":1537}]},
+    {"code":"0600417010","name":"Pudiot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1828},{"year":2020,"count":2063},{"year":2024,"count":2076}]},
+    {"code":"0600417011","name":"Tagas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2407},{"year":2020,"count":2540},{"year":2024,"count":2633}]},
+    {"code":"0600417012","name":"Tamalagon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2609},{"year":2020,"count":2810},{"year":2024,"count":2823}]},
+    {"code":"0600417013","name":"Tamokoe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":154},{"year":2020,"count":133},{"year":2024,"count":136}]},
+    {"code":"0600417014","name":"Tondog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1955},{"year":2020,"count":2176},{"year":2024,"count":2178}]},
+    {"code":"0600417015","name":"Vivo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":574},{"year":2020,"count":698},{"year":2024,"count":712}]}
+  ]
+}

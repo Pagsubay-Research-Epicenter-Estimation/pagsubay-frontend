@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0803742000",
+  "name": "San Isidro",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":31641},{"year":2020,"count":30722},{"year":2024,"count":30792}],
+  "parents": [{"code":"0803700000","name":"Leyte"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0803742001","name":"Banat-e","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2944},{"year":2020,"count":2516},{"year":2024,"count":3113}]},
+    {"code":"0803742003","name":"Basud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2571},{"year":2020,"count":2508},{"year":2024,"count":2266}]},
+    {"code":"0803742004","name":"Bawod","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1411},{"year":2020,"count":1436},{"year":2024,"count":1128}]},
+    {"code":"0803742005","name":"Biasong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2918},{"year":2020,"count":2756},{"year":2024,"count":2795}]},
+    {"code":"0803742006","name":"Bunacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1015},{"year":2020,"count":924},{"year":2024,"count":754}]},
+    {"code":"0803742008","name":"Cabungaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1120},{"year":2020,"count":1083},{"year":2024,"count":952}]},
+    {"code":"0803742009","name":"Capiñahan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2368},{"year":2020,"count":1987},{"year":2024,"count":1800}]},
+    {"code":"0803742010","name":"Crossing","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2154},{"year":2020,"count":2428},{"year":2024,"count":2991}]},
+    {"code":"0803742011","name":"Daja-daku","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1896},{"year":2020,"count":1824},{"year":2024,"count":1859}]},
+    {"code":"0803742012","name":"Daja-diot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1643},{"year":2020,"count":1561},{"year":2024,"count":1694}]},
+    {"code":"0803742013","name":"Hacienda Maria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2032},{"year":2020,"count":2030},{"year":2024,"count":2065}]},
+    {"code":"0803742014","name":"Linao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1503},{"year":2020,"count":1706},{"year":2024,"count":1707}]},
+    {"code":"0803742015","name":"Matungao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":831},{"year":2020,"count":788},{"year":2024,"count":806}]},
+    {"code":"0803742017","name":"Paril","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1130},{"year":2020,"count":1218},{"year":2024,"count":1183}]},
+    {"code":"0803742018","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1138},{"year":2020,"count":984},{"year":2024,"count":1015}]},
+    {"code":"0803742019","name":"Taglawigan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1114},{"year":2020,"count":1134},{"year":2024,"count":1018}]},
+    {"code":"0803742020","name":"Tinago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1144},{"year":2020,"count":1139},{"year":2024,"count":1198}]},
+    {"code":"0803742021","name":"Busay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1898},{"year":2020,"count":1774},{"year":2024,"count":1408}]},
+    {"code":"0803742022","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":811},{"year":2020,"count":926},{"year":2024,"count":1040}]}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "0906606000",
+  "name": "Hadji Panglima Tahil",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "oldName": "Marunggas",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2024,"count":8441}],
+  "parents": [{"code":"0906600000","name":"Sulu"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0906606002","name":"Bubuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":980}]},
+    {"code":"0906606003","name":"Kabuukan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2592}]},
+    {"code":"0906606008","name":"Pag-asinan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1718}]},
+    {"code":"0906606012","name":"Bangas","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":2244}]},
+    {"code":"0906606015","name":"Teomabal","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":907}]}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705108000",
+  "name": "Rizal",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":38263},{"year":2020,"count":40429},{"year":2024,"count":40319}],
+  "parents": [{"code":"1705100000","name":"Occidental Mindoro"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705108001","name":"Adela","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3451},{"year":2020,"count":4199},{"year":2024,"count":3549}]},
+    {"code":"1705108002","name":"Aguas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2665},{"year":2020,"count":2527},{"year":2024,"count":2316}]},
+    {"code":"1705108003","name":"Magsikap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3240},{"year":2020,"count":3357},{"year":2024,"count":3128}]},
+    {"code":"1705108004","name":"Malawaan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5285},{"year":2020,"count":5834},{"year":2024,"count":6670}]},
+    {"code":"1705108005","name":"Pitogo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2513},{"year":2020,"count":2429},{"year":2024,"count":2420}]},
+    {"code":"1705108006","name":"Rizal","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3327},{"year":2020,"count":3226},{"year":2024,"count":3029}]},
+    {"code":"1705108007","name":"Rumbang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3524},{"year":2020,"count":3936},{"year":2024,"count":4013}]},
+    {"code":"1705108008","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2357},{"year":2020,"count":2605},{"year":2024,"count":2402}]},
+    {"code":"1705108009","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2703},{"year":2020,"count":2477},{"year":2024,"count":2488}]},
+    {"code":"1705108010","name":"Santo Niño","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3517},{"year":2020,"count":3901},{"year":2024,"count":3754}]},
+    {"code":"1705108012","name":"Manoot","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5681},{"year":2020,"count":5938},{"year":2024,"count":6550}]}
+  ]
+}

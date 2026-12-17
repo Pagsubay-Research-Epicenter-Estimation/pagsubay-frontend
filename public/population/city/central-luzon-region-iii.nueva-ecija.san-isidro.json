@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0304925000",
+  "name": "San Isidro",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":51612},{"year":2020,"count":54372},{"year":2024,"count":55108}],
+  "parents": [{"code":"0304900000","name":"Nueva Ecija"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0304925001","name":"Alua","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4989},{"year":2020,"count":5157},{"year":2024,"count":5324}]},
+    {"code":"0304925002","name":"Calaba","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5129},{"year":2020,"count":5290},{"year":2024,"count":5408}]},
+    {"code":"0304925004","name":"Malapit","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9160},{"year":2020,"count":9596},{"year":2024,"count":9553}]},
+    {"code":"0304925005","name":"Mangga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2533},{"year":2020,"count":2665},{"year":2024,"count":2969}]},
+    {"code":"0304925006","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7214},{"year":2020,"count":7464},{"year":2024,"count":7472}]},
+    {"code":"0304925008","name":"Pulo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5812},{"year":2020,"count":6021},{"year":2024,"count":5982}]},
+    {"code":"0304925010","name":"San Roque","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6745},{"year":2020,"count":7019},{"year":2024,"count":6882}]},
+    {"code":"0304925011","name":"Sto. Cristo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6177},{"year":2020,"count":6772},{"year":2024,"count":6648}]},
+    {"code":"0304925012","name":"Tabon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3853},{"year":2020,"count":4388},{"year":2024,"count":4870}]}
+  ]
+}

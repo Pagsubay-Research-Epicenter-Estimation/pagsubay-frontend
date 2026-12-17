@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705907000",
+  "name": "Looc",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":22262},{"year":2020,"count":21799},{"year":2024,"count":21964}],
+  "parents": [{"code":"1705900000","name":"Romblon"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705907001","name":"Agojo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1753},{"year":2020,"count":1699},{"year":2024,"count":1817}]},
+    {"code":"1705907002","name":"Balatucan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1088},{"year":2020,"count":1077},{"year":2024,"count":1199}]},
+    {"code":"1705907003","name":"Buenavista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1409},{"year":2020,"count":1237},{"year":2024,"count":1177}]},
+    {"code":"1705907004","name":"Camandag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2007},{"year":2020,"count":2046},{"year":2024,"count":2285}]},
+    {"code":"1705907005","name":"Guinhayaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1534},{"year":2020,"count":1582},{"year":2024,"count":1595}]},
+    {"code":"1705907006","name":"Limon Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1980},{"year":2020,"count":2065},{"year":2024,"count":1910}]},
+    {"code":"1705907007","name":"Limon Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2468},{"year":2020,"count":2134},{"year":2024,"count":1589}]},
+    {"code":"1705907008","name":"Manhac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1368},{"year":2020,"count":1262},{"year":2024,"count":1268}]},
+    {"code":"1705907009","name":"Pili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1072},{"year":2020,"count":1201},{"year":2024,"count":1649}]},
+    {"code":"1705907011","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3370},{"year":2020,"count":3270},{"year":2024,"count":3529}]},
+    {"code":"1705907012","name":"Punta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2995},{"year":2020,"count":3091},{"year":2024,"count":2918}]},
+    {"code":"1705907013","name":"Tuguis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1218},{"year":2020,"count":1135},{"year":2024,"count":1028}]}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1403200000",
+  "name": "Kalinga",
+  "level": "Prov",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":212680},{"year":2020,"count":229570},{"year":2024,"count":235391}],
+  "parents": [{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1403201000","name":"Balbalan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":12195},{"year":2020,"count":12914},{"year":2024,"count":13332}]},
+    {"code":"1403206000","name":"Lubuagan","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":8733},{"year":2020,"count":9323},{"year":2024,"count":8660}]},
+    {"code":"1403208000","name":"Pasil","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":9644},{"year":2020,"count":10577},{"year":2024,"count":10690}]},
+    {"code":"1403209000","name":"Pinukpuk","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":32026},{"year":2020,"count":34275},{"year":2024,"count":35033}]},
+    {"code":"1403211000","name":"Rizal","level":"Mun","incomeClass":"3rd","oldName":"Liwan","population":[{"year":2015,"count":17038},{"year":2020,"count":19554},{"year":2024,"count":20491}]},
+    {"code":"1403213000","name":"City of Tabuk","level":"City","cityClass":"CC","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":110642},{"year":2020,"count":121033},{"year":2024,"count":122771}]},
+    {"code":"1403214000","name":"Tanudan","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":9534},{"year":2020,"count":8746},{"year":2024,"count":11103}]},
+    {"code":"1403215000","name":"Tinglayan","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":12868},{"year":2020,"count":13148},{"year":2024,"count":13311}]}
+  ]
+}

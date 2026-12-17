@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004202000",
+  "name": "Baliangao",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":17092},{"year":2020,"count":18433},{"year":2024,"count":18500}],
+  "parents": [{"code":"1004200000","name":"Misamis Occidental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004202001","name":"Del Pilar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":830},{"year":2020,"count":879},{"year":2024,"count":847}]},
+    {"code":"1004202002","name":"Landing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1466},{"year":2020,"count":1701},{"year":2024,"count":1794}]},
+    {"code":"1004202003","name":"Lumipac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":818},{"year":2020,"count":821},{"year":2024,"count":790}]},
+    {"code":"1004202004","name":"Lusot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1703},{"year":2020,"count":1941},{"year":2024,"count":1818}]},
+    {"code":"1004202005","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1319},{"year":2020,"count":1281},{"year":2024,"count":1507}]},
+    {"code":"1004202006","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":451},{"year":2020,"count":592},{"year":2024,"count":595}]},
+    {"code":"1004202007","name":"Misom","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1772},{"year":2020,"count":1856},{"year":2024,"count":1933}]},
+    {"code":"1004202008","name":"Mitacas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":795},{"year":2020,"count":956},{"year":2024,"count":897}]},
+    {"code":"1004202009","name":"Naburos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":468},{"year":2020,"count":504},{"year":2024,"count":514}]},
+    {"code":"1004202010","name":"Northern Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":996},{"year":2020,"count":1133},{"year":2024,"count":1025}]},
+    {"code":"1004202011","name":"Punta Miray","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1601},{"year":2020,"count":1735},{"year":2024,"count":1823}]},
+    {"code":"1004202012","name":"Punta Sulong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1165},{"year":2020,"count":1217},{"year":2024,"count":1199}]},
+    {"code":"1004202013","name":"Sinian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1511},{"year":2020,"count":1513},{"year":2024,"count":1569}]},
+    {"code":"1004202014","name":"Southern Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":765},{"year":2020,"count":838},{"year":2024,"count":806}]},
+    {"code":"1004202015","name":"Tugas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1432},{"year":2020,"count":1466},{"year":2024,"count":1383}]}
+  ]
+}

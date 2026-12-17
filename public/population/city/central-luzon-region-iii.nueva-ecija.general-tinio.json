@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0304910000",
+  "name": "General Tinio",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "oldName": "Papaya",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":47865},{"year":2020,"count":55925},{"year":2024,"count":58093}],
+  "parents": [{"code":"0304900000","name":"Nueva Ecija"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0304910001","name":"Bago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3495},{"year":2020,"count":4046},{"year":2024,"count":4116}]},
+    {"code":"0304910002","name":"Concepcion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6695},{"year":2020,"count":6887},{"year":2024,"count":6589}]},
+    {"code":"0304910003","name":"Nazareth","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3599},{"year":2020,"count":5376},{"year":2024,"count":6073}]},
+    {"code":"0304910004","name":"Padolina","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4567},{"year":2020,"count":5249},{"year":2024,"count":5317}]},
+    {"code":"0304910005","name":"Pias","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6232},{"year":2020,"count":7578},{"year":2024,"count":8752}]},
+    {"code":"0304910006","name":"San Pedro","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":4015},{"year":2020,"count":5081},{"year":2024,"count":5144}]},
+    {"code":"0304910007","name":"Poblacion East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1506},{"year":2020,"count":1543},{"year":2024,"count":1548}]},
+    {"code":"0304910008","name":"Poblacion West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1751},{"year":2020,"count":2012},{"year":2024,"count":2009}]},
+    {"code":"0304910014","name":"Rio Chico","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9608},{"year":2020,"count":11240},{"year":2024,"count":11614}]},
+    {"code":"0304910015","name":"Poblacion Central","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1611},{"year":2020,"count":1778},{"year":2024,"count":1732}]},
+    {"code":"0304910016","name":"Pulong Matong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1611},{"year":2020,"count":1788},{"year":2024,"count":1759}]},
+    {"code":"0304910017","name":"Sampaguita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1788},{"year":2020,"count":1834},{"year":2024,"count":1875}]},
+    {"code":"0304910018","name":"Palale","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1387},{"year":2020,"count":1513},{"year":2024,"count":1565}]}
+  ]
+}

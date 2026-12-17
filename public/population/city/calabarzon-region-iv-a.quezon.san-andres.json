@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405640000",
+  "name": "San Andres",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":35780},{"year":2020,"count":37454},{"year":2024,"count":38407}],
+  "parents": [{"code":"0405600000","name":"Quezon"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405640001","name":"Alibihaban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1643},{"year":2020,"count":1738},{"year":2024,"count":1778}]},
+    {"code":"0405640002","name":"Camflora","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7993},{"year":2020,"count":7720},{"year":2024,"count":7653}]},
+    {"code":"0405640003","name":"Mangero","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3844},{"year":2020,"count":4784},{"year":2024,"count":5160}]},
+    {"code":"0405640004","name":"Pansoy","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6275},{"year":2020,"count":6962},{"year":2024,"count":7148}]},
+    {"code":"0405640005","name":"Tala","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4456},{"year":2020,"count":4499},{"year":2024,"count":4537}]},
+    {"code":"0405640006","name":"Talisay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5664},{"year":2020,"count":5879},{"year":2024,"count":6274}]},
+    {"code":"0405640007","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5905},{"year":2020,"count":5872},{"year":2024,"count":5857}]}
+  ]
+}

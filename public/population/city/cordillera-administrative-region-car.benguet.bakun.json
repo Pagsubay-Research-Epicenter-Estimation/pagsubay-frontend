@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "1401103000",
+  "name": "Bakun",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":15357},{"year":2020,"count":14535},{"year":2024,"count":15399}],
+  "parents": [{"code":"1401100000","name":"Benguet"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1401103001","name":"Ampusongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2625},{"year":2020,"count":2532},{"year":2024,"count":2579}]},
+    {"code":"1401103002","name":"Bagu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":820},{"year":2020,"count":758},{"year":2024,"count":654}]},
+    {"code":"1401103004","name":"Dalipey","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2392},{"year":2020,"count":2568},{"year":2024,"count":2737}]},
+    {"code":"1401103005","name":"Gambang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4367},{"year":2020,"count":3783},{"year":2024,"count":3809}]},
+    {"code":"1401103007","name":"Kayapa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1741},{"year":2020,"count":1468},{"year":2024,"count":2257}]},
+    {"code":"1401103009","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Central","population":[{"year":2015,"count":1894},{"year":2020,"count":1946},{"year":2024,"count":1873}]},
+    {"code":"1401103010","name":"Sinacbat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1518},{"year":2020,"count":1480},{"year":2024,"count":1490}]}
+  ]
+}

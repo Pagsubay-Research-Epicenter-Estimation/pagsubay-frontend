@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0502000000",
+  "name": "Catanduanes",
+  "level": "Prov",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":260964},{"year":2020,"count":271879},{"year":2024,"count":261169}],
+  "parents": [{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0502001000","name":"Bagamanoc","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":11551},{"year":2020,"count":11086},{"year":2024,"count":10403}]},
+    {"code":"0502002000","name":"Baras","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":12848},{"year":2020,"count":13484},{"year":2024,"count":12992}]},
+    {"code":"0502003000","name":"Bato","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":21279},{"year":2020,"count":21748},{"year":2024,"count":21325}]},
+    {"code":"0502004000","name":"Caramoran","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":30056},{"year":2020,"count":32114},{"year":2024,"count":30124}]},
+    {"code":"0502005000","name":"Gigmoto","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":8368},{"year":2020,"count":8712},{"year":2024,"count":8348}]},
+    {"code":"0502006000","name":"Pandan","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":20516},{"year":2020,"count":21473},{"year":2024,"count":20796}]},
+    {"code":"0502007000","name":"Panganiban","level":"Mun","incomeClass":"4th","oldName":"Payo","population":[{"year":2015,"count":9287},{"year":2020,"count":9713},{"year":2024,"count":8947}]},
+    {"code":"0502008000","name":"San Andres","level":"Mun","incomeClass":"2nd","oldName":"Calolbon","population":[{"year":2015,"count":36779},{"year":2020,"count":38480},{"year":2024,"count":37157}]},
+    {"code":"0502009000","name":"San Miguel","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":15006},{"year":2020,"count":15680},{"year":2024,"count":14578}]},
+    {"code":"0502010000","name":"Viga","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":21624},{"year":2020,"count":22869},{"year":2024,"count":21364}]},
+    {"code":"0502011000","name":"Virac","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":73650},{"year":2020,"count":76520},{"year":2024,"count":75135}]}
+  ]
+}

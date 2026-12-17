@@ -1,0 +1,17 @@
+{
+  "edition": "Q3_2026",
+  "code": "0607900000",
+  "name": "Guimaras",
+  "level": "Prov",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":174613},{"year":2020,"count":187842},{"year":2024,"count":192874}],
+  "parents": [{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0607901000","name":"Buenavista","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":50437},{"year":2020,"count":52899},{"year":2024,"count":54352}]},
+    {"code":"0607902000","name":"Jordan","level":"Mun","incomeClass":"2nd","status":"Capital","population":[{"year":2015,"count":36096},{"year":2020,"count":39566},{"year":2024,"count":40647}]},
+    {"code":"0607903000","name":"Nueva Valencia","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":39810},{"year":2020,"count":42771},{"year":2024,"count":43822}]},
+    {"code":"0607904000","name":"San Lorenzo","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":26112},{"year":2020,"count":29444},{"year":2024,"count":30266}]},
+    {"code":"0607905000","name":"Sibunag","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":22158},{"year":2020,"count":23162},{"year":2024,"count":23787}]}
+  ]
+}

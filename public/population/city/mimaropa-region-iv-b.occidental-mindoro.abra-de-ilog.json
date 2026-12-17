@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705101000",
+  "name": "Abra De Ilog",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":31306},{"year":2020,"count":35176},{"year":2024,"count":31910}],
+  "parents": [{"code":"1705100000","name":"Occidental Mindoro"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705101001","name":"Balao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3347},{"year":2020,"count":4292},{"year":2024,"count":4387}]},
+    {"code":"1705101002","name":"Cabacao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5730},{"year":2020,"count":6767},{"year":2024,"count":6009}]},
+    {"code":"1705101003","name":"Lumangbayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3527},{"year":2020,"count":4161},{"year":2024,"count":3491}]},
+    {"code":"1705101004","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2720},{"year":2020,"count":2766},{"year":2024,"count":2243}]},
+    {"code":"1705101005","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2855},{"year":2020,"count":3162},{"year":2024,"count":3025}]},
+    {"code":"1705101006","name":"Tibag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2074},{"year":2020,"count":2433},{"year":2024,"count":2057}]},
+    {"code":"1705101007","name":"Udalo","level":"Bgy","urbanRural":"Rural","oldName":"Camurong","population":[{"year":2015,"count":3944},{"year":2020,"count":4349},{"year":2024,"count":3730}]},
+    {"code":"1705101008","name":"Wawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3096},{"year":2020,"count":3211},{"year":2024,"count":2831}]},
+    {"code":"1705101009","name":"Armado","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2136},{"year":2020,"count":1991},{"year":2024,"count":2062}]},
+    {"code":"1705101010","name":"Sta. Maria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1877},{"year":2020,"count":2044},{"year":2024,"count":2075}]}
+  ]
+}

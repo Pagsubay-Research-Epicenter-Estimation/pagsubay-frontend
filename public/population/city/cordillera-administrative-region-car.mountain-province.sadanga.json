@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1404408000",
+  "name": "Sadanga",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":8799},{"year":2020,"count":8427},{"year":2024,"count":7781}],
+  "parents": [{"code":"1404400000","name":"Mountain Province"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1404408001","name":"Anabel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":910},{"year":2020,"count":851},{"year":2024,"count":734}]},
+    {"code":"1404408002","name":"Belwang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":955},{"year":2020,"count":919},{"year":2024,"count":894}]},
+    {"code":"1404408003","name":"Betwagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2324},{"year":2020,"count":2122},{"year":2024,"count":1999}]},
+    {"code":"1404408004","name":"Bekigan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":557},{"year":2020,"count":535},{"year":2024,"count":537}]},
+    {"code":"1404408005","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1597},{"year":2020,"count":1536},{"year":2024,"count":1377}]},
+    {"code":"1404408006","name":"Sacasacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":659},{"year":2020,"count":655},{"year":2024,"count":645}]},
+    {"code":"1404408007","name":"Saclit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":944},{"year":2020,"count":916},{"year":2024,"count":871}]},
+    {"code":"1404408008","name":"Demang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":853},{"year":2020,"count":893},{"year":2024,"count":724}]}
+  ]
+}

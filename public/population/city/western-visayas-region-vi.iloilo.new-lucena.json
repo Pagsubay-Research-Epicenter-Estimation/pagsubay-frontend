@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0603032000",
+  "name": "New Lucena",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":23240},{"year":2020,"count":24314},{"year":2024,"count":24785}],
+  "parents": [{"code":"0603000000","name":"Iloilo"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0603032001","name":"Baclayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2006},{"year":2020,"count":2246},{"year":2024,"count":2187}]},
+    {"code":"0603032002","name":"Badiang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1491},{"year":2020,"count":1374},{"year":2024,"count":1497}]},
+    {"code":"0603032003","name":"Balabag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":693},{"year":2020,"count":791},{"year":2024,"count":830}]},
+    {"code":"0603032004","name":"Bilidan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1743},{"year":2020,"count":1973},{"year":2024,"count":1841}]},
+    {"code":"0603032005","name":"Bita-og Gaja","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":781},{"year":2020,"count":811},{"year":2024,"count":980}]},
+    {"code":"0603032007","name":"Bololacao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1936},{"year":2020,"count":2049},{"year":2024,"count":1942}]},
+    {"code":"0603032008","name":"Burot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":375},{"year":2020,"count":357},{"year":2024,"count":464}]},
+    {"code":"0603032009","name":"Cabilauan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2487},{"year":2020,"count":2340},{"year":2024,"count":2520}]},
+    {"code":"0603032010","name":"Cabugao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":477},{"year":2020,"count":573},{"year":2024,"count":626}]},
+    {"code":"0603032012","name":"Cagban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":405},{"year":2020,"count":351},{"year":2024,"count":355}]},
+    {"code":"0603032013","name":"Calumbuyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":310},{"year":2020,"count":313},{"year":2024,"count":373}]},
+    {"code":"0603032014","name":"Damires","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1191},{"year":2020,"count":1220},{"year":2024,"count":1130}]},
+    {"code":"0603032015","name":"Dawis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1272},{"year":2020,"count":1432},{"year":2024,"count":1508}]},
+    {"code":"0603032016","name":"General Delgado","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":223},{"year":2020,"count":221},{"year":2024,"count":235}]},
+    {"code":"0603032017","name":"Guinobatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":731},{"year":2020,"count":828},{"year":2024,"count":897}]},
+    {"code":"0603032018","name":"Janipa-an Oeste","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":756},{"year":2020,"count":730},{"year":2024,"count":653}]},
+    {"code":"0603032019","name":"Jelicuon Este","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":509},{"year":2020,"count":510},{"year":2024,"count":508}]},
+    {"code":"0603032020","name":"Jelicuon Oeste","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":628},{"year":2020,"count":614},{"year":2024,"count":656}]},
+    {"code":"0603032021","name":"Pasil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1216},{"year":2020,"count":1409},{"year":2024,"count":1341}]},
+    {"code":"0603032022","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3022},{"year":2020,"count":3137},{"year":2024,"count":3075}]},
+    {"code":"0603032023","name":"Wari-wari","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":988},{"year":2020,"count":1035},{"year":2024,"count":1167}]}
+  ]
+}

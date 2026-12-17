@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0600615000",
+  "name": "Sebaste",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":17907},{"year":2020,"count":18816},{"year":2024,"count":19365}],
+  "parents": [{"code":"0600600000","name":"Antique"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0600615001","name":"Abiera","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2832},{"year":2020,"count":2938},{"year":2024,"count":2950}]},
+    {"code":"0600615002","name":"Aguila","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1427},{"year":2020,"count":1450},{"year":2024,"count":1458}]},
+    {"code":"0600615003","name":"Alegre","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":575},{"year":2020,"count":657},{"year":2024,"count":667}]},
+    {"code":"0600615004","name":"Aras-Asan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1693},{"year":2020,"count":1810},{"year":2024,"count":1847}]},
+    {"code":"0600615005","name":"Bacalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2470},{"year":2020,"count":2400},{"year":2024,"count":2427}]},
+    {"code":"0600615006","name":"Callan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1797},{"year":2020,"count":2052},{"year":2024,"count":2144}]},
+    {"code":"0600615007","name":"Nauhon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":957},{"year":2020,"count":1030},{"year":2024,"count":1327}]},
+    {"code":"0600615008","name":"P. Javier","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":269},{"year":2020,"count":321},{"year":2024,"count":331}]},
+    {"code":"0600615009","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3658},{"year":2020,"count":3882},{"year":2024,"count":3920}]},
+    {"code":"0600615010","name":"Idio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2229},{"year":2020,"count":2276},{"year":2024,"count":2294}]}
+  ]
+}

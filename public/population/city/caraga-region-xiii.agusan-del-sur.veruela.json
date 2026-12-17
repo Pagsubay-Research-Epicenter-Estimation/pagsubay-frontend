@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600313000",
+  "name": "Veruela",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":43706},{"year":2020,"count":39708},{"year":2024,"count":43085}],
+  "parents": [{"code":"1600300000","name":"Agusan del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1600313001","name":"Binongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1735},{"year":2020,"count":1520},{"year":2024,"count":1577}]},
+    {"code":"1600313002","name":"Del Monte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2375},{"year":2020,"count":1653},{"year":2024,"count":1861}]},
+    {"code":"1600313003","name":"Don Mateo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1452},{"year":2020,"count":1489},{"year":2024,"count":1441}]},
+    {"code":"1600313004","name":"La Fortuna","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6418},{"year":2020,"count":5669},{"year":2024,"count":6383}]},
+    {"code":"1600313005","name":"Limot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":973},{"year":2020,"count":1183},{"year":2024,"count":936}]},
+    {"code":"1600313006","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1628},{"year":2020,"count":1092},{"year":2024,"count":1181}]},
+    {"code":"1600313007","name":"Masayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1726},{"year":2020,"count":1495},{"year":2024,"count":1772}]},
+    {"code":"1600313008","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5891},{"year":2020,"count":5413},{"year":2024,"count":5642}]},
+    {"code":"1600313009","name":"Sampaguita","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5950},{"year":2020,"count":5667},{"year":2024,"count":5788}]},
+    {"code":"1600313010","name":"San Gabriel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2569},{"year":2020,"count":2461},{"year":2024,"count":2541}]},
+    {"code":"1600313011","name":"Santa Emelia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1483},{"year":2020,"count":1216},{"year":2024,"count":1527}]},
+    {"code":"1600313012","name":"Sinobong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3706},{"year":2020,"count":3856},{"year":2024,"count":3648}]},
+    {"code":"1600313013","name":"Anitap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":595},{"year":2020,"count":641},{"year":2024,"count":814}]},
+    {"code":"1600313014","name":"Bacay II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1085},{"year":2020,"count":985},{"year":2024,"count":1139}]},
+    {"code":"1600313015","name":"Caigangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1029},{"year":2020,"count":1174},{"year":2024,"count":1272}]},
+    {"code":"1600313016","name":"Candiis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":655},{"year":2020,"count":636},{"year":2024,"count":940}]},
+    {"code":"1600313017","name":"Katipunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":958},{"year":2020,"count":768},{"year":2024,"count":1127}]},
+    {"code":"1600313018","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1059},{"year":2020,"count":978},{"year":2024,"count":917}]},
+    {"code":"1600313019","name":"Sawagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1099},{"year":2020,"count":1160},{"year":2024,"count":1321}]},
+    {"code":"1600313020","name":"Sisimon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1320},{"year":2020,"count":652},{"year":2024,"count":1258}]}
+  ]
+}

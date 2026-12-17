@@ -1,24 +1,112 @@
 import type { RegionOption } from "@/lib/types/historical-catalog";
 
+/**
+ * Regions that have a boundary file in public/geo-locations/geojson_region,
+ * in official region order. `name` and `designation` follow each file's
+ * `region_name`; src/__tests__/location-search.test.ts checks that they match.
+ */
 export const HISTORICAL_CATALOG_REGIONS: RegionOption[] = [
-  { name: "Region I - Ilocos Region", center: [120.58, 16.08] },
-  { name: "Region II - Cagayan Valley", center: [121.77, 17.61] },
-  { name: "Region III - Central Luzon", center: [120.74, 15.48] },
-  { name: "Region IV-A - CALABARZON", center: [121.28, 14.1] },
-  { name: "Region V - Bicol Region", center: [123.41, 13.42] },
-  { name: "Region VI - Western Visayas", center: [122.54, 11.0] },
-  { name: "Region VII - Central Visayas", center: [123.89, 10.32] },
-  { name: "Region VIII - Eastern Visayas", center: [124.89, 11.24] },
-  { name: "Region IX - Zamboanga Peninsula", center: [122.08, 7.82] },
-  { name: "Region X - Northern Mindanao", center: [124.69, 8.02] },
-  { name: "Region XI - Davao Region", center: [125.6, 7.19] },
-  { name: "Region XII - SOCCSKSARGEN", center: [124.64, 6.5] },
-  { name: "Region XIII - Caraga", center: [125.74, 8.95] },
-  { name: "NCR - National Capital Region", center: [121.02, 14.6] },
-  { name: "CAR - Cordillera Administrative Region", center: [120.92, 16.75] },
   {
-    name: "BARMM - Bangsamoro Autonomous Region in Muslim Mindanao",
-    center: [124.28, 7.12],
+    id: "ilocos-region-region-i",
+    name: "Ilocos Region",
+    designation: "Region I",
+    keywords: ["Region 1"],
   },
-  { name: "NIR - Negros Island Region", center: [123.07, 10.05] },
+  {
+    id: "cagayan-valley-region-ii",
+    name: "Cagayan Valley",
+    designation: "Region II",
+    keywords: ["Region 2"],
+  },
+  {
+    id: "central-luzon-region-iii",
+    name: "Central Luzon",
+    designation: "Region III",
+    keywords: ["Region 3"],
+  },
+  {
+    id: "calabarzon-region-iv-a",
+    name: "CALABARZON",
+    designation: "Region IV-A",
+    keywords: ["Region 4-A", "4A", "IVA"],
+  },
+  {
+    id: "mimaropa-region-iv-b",
+    name: "MIMAROPA",
+    designation: "Region IV-B",
+    keywords: ["Region 4-B", "4B", "IVB"],
+  },
+  {
+    id: "bicol-region-region-v",
+    name: "Bicol Region",
+    designation: "Region V",
+    keywords: ["Region 5"],
+  },
+  {
+    id: "western-visayas-region-vi",
+    name: "Western Visayas",
+    designation: "Region VI",
+    keywords: ["Region 6"],
+  },
+  {
+    id: "central-visayas-region-vii",
+    name: "Central Visayas",
+    designation: "Region VII",
+    keywords: ["Region 7"],
+  },
+  {
+    id: "eastern-visayas-region-viii",
+    name: "Eastern Visayas",
+    designation: "Region VIII",
+    keywords: ["Region 8"],
+  },
+  {
+    id: "zamboanga-peninsula-region-ix",
+    name: "Zamboanga Peninsula",
+    designation: "Region IX",
+    keywords: ["Region 9"],
+  },
+  {
+    id: "northern-mindanao-region-x",
+    name: "Northern Mindanao",
+    designation: "Region X",
+    keywords: ["Region 10"],
+  },
+  {
+    id: "davao-region-region-xi",
+    name: "Davao Region",
+    designation: "Region XI",
+    keywords: ["Region 11"],
+  },
+  {
+    id: "soccsksargen-region-xii",
+    name: "SOCCSKSARGEN",
+    designation: "Region XII",
+    keywords: ["Region 12"],
+  },
+  {
+    id: "caraga-region-xiii",
+    name: "Caraga",
+    designation: "Region XIII",
+    keywords: ["Region 13"],
+  },
+  {
+    id: "national-capital-region",
+    name: "National Capital Region",
+    designation: "NCR",
+    keywords: ["Metro Manila"],
+  },
+  {
+    id: "cordillera-administrative-region-car",
+    name: "Cordillera Administrative Region",
+    designation: "CAR",
+    keywords: [],
+  },
+  {
+    id: "autonomous-region-of-muslim-mindanao-armm",
+    name: "Autonomous Region of Muslim Mindanao",
+    designation: "ARMM",
+    // The boundary data predates BARMM (2019); ARMM is its closest match.
+    keywords: ["BARMM", "Bangsamoro"],
+  },
 ];

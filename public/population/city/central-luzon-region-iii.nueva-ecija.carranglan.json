@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0304905000",
+  "name": "Carranglan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":41131},{"year":2020,"count":42420},{"year":2024,"count":43694}],
+  "parents": [{"code":"0304900000","name":"Nueva Ecija"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0304905001","name":"R.A.Padilla","level":"Bgy","urbanRural":"Rural","oldName":"Baluarte","population":[{"year":2015,"count":2205},{"year":2020,"count":2428},{"year":2024,"count":2537}]},
+    {"code":"0304905002","name":"Bantug","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1273},{"year":2020,"count":928},{"year":2024,"count":911}]},
+    {"code":"0304905004","name":"Bunga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3919},{"year":2020,"count":3916},{"year":2024,"count":4013}]},
+    {"code":"0304905005","name":"Burgos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3844},{"year":2020,"count":4231},{"year":2024,"count":4357}]},
+    {"code":"0304905007","name":"Capintalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2445},{"year":2020,"count":2395},{"year":2024,"count":2352}]},
+    {"code":"0304905015","name":"Joson","level":"Bgy","urbanRural":"Urban","oldName":"Digidig","population":[{"year":2015,"count":4018},{"year":2020,"count":5573},{"year":2024,"count":5813}]},
+    {"code":"0304905020","name":"General Luna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4616},{"year":2020,"count":4769},{"year":2024,"count":4832}]},
+    {"code":"0304905030","name":"Minuli","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1475},{"year":2020,"count":1788},{"year":2024,"count":1731}]},
+    {"code":"0304905041","name":"Piut","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2234},{"year":2020,"count":838},{"year":2024,"count":1342}]},
+    {"code":"0304905045","name":"Puncan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4766},{"year":2020,"count":5001},{"year":2024,"count":5070}]},
+    {"code":"0304905046","name":"Putlan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1405},{"year":2020,"count":1441},{"year":2024,"count":1347}]},
+    {"code":"0304905047","name":"Salazar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1218},{"year":2020,"count":943},{"year":2024,"count":931}]},
+    {"code":"0304905048","name":"San Agustin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2276},{"year":2020,"count":2484},{"year":2024,"count":2511}]},
+    {"code":"0304905052","name":"T. L. Padilla Pob.","level":"Bgy","urbanRural":"Rural","oldName":"Bgy. I","population":[{"year":2015,"count":1435},{"year":2020,"count":1318},{"year":2024,"count":1342}]},
+    {"code":"0304905053","name":"F. C. Otic Pob.","level":"Bgy","urbanRural":"Rural","oldName":"Bgy. II","population":[{"year":2015,"count":939},{"year":2020,"count":1096},{"year":2024,"count":1351}]},
+    {"code":"0304905054","name":"D. L. Maglanoc Pob.","level":"Bgy","urbanRural":"Rural","oldName":"Bgy.III","population":[{"year":2015,"count":1642},{"year":2020,"count":1709},{"year":2024,"count":1668}]},
+    {"code":"0304905055","name":"G. S. Rosario Pob.","level":"Bgy","urbanRural":"Rural","oldName":"Bgy. IV","population":[{"year":2015,"count":1421},{"year":2020,"count":1562},{"year":2024,"count":1586}]}
+  ]
+}

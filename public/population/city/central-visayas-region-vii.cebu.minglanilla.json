@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702232000",
+  "name": "Minglanilla",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":132135},{"year":2020,"count":151002},{"year":2024,"count":155934}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702232001","name":"Cadulawan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5321},{"year":2020,"count":6272},{"year":2024,"count":7136}]},
+    {"code":"0702232002","name":"Calajo-an","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11583},{"year":2020,"count":12958},{"year":2024,"count":13758}]},
+    {"code":"0702232003","name":"Camp 7","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2571},{"year":2020,"count":3258},{"year":2024,"count":3260}]},
+    {"code":"0702232004","name":"Camp 8","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1798},{"year":2020,"count":2294},{"year":2024,"count":2133}]},
+    {"code":"0702232005","name":"Cuanos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2809},{"year":2020,"count":3758},{"year":2024,"count":3469}]},
+    {"code":"0702232006","name":"Guindaruhan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3503},{"year":2020,"count":3881},{"year":2024,"count":4122}]},
+    {"code":"0702232007","name":"Linao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12943},{"year":2020,"count":16141},{"year":2024,"count":16180}]},
+    {"code":"0702232008","name":"Manduang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2147},{"year":2020,"count":2737},{"year":2024,"count":2880}]},
+    {"code":"0702232009","name":"Pakigne","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12644},{"year":2020,"count":14351},{"year":2024,"count":15110}]},
+    {"code":"0702232010","name":"Poblacion Ward I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2087},{"year":2020,"count":2306},{"year":2024,"count":2310}]},
+    {"code":"0702232011","name":"Poblacion Ward II","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3254},{"year":2020,"count":3559},{"year":2024,"count":3393}]},
+    {"code":"0702232012","name":"Poblacion Ward III","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2884},{"year":2020,"count":2681},{"year":2024,"count":2207}]},
+    {"code":"0702232013","name":"Poblacion Ward IV","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4767},{"year":2020,"count":4316},{"year":2024,"count":4664}]},
+    {"code":"0702232014","name":"Tubod","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5626},{"year":2020,"count":5136},{"year":2024,"count":6568}]},
+    {"code":"0702232015","name":"Tulay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11286},{"year":2020,"count":11834},{"year":2024,"count":12498}]},
+    {"code":"0702232016","name":"Tunghaan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":14187},{"year":2020,"count":16538},{"year":2024,"count":17386}]},
+    {"code":"0702232017","name":"Tungkop","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11003},{"year":2020,"count":14252},{"year":2024,"count":13585}]},
+    {"code":"0702232018","name":"Vito","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8613},{"year":2020,"count":11133},{"year":2024,"count":11521}]},
+    {"code":"0702232019","name":"Tungkil","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":13109},{"year":2020,"count":13597},{"year":2024,"count":13754}]}
+  ]
+}

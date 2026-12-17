@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702214000",
+  "name": "City of Carcar",
+  "level": "City",
+  "cityClass": "CC",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":119664},{"year":2020,"count":136453},{"year":2024,"count":140308}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702214001","name":"Bolinawan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10881},{"year":2020,"count":13499},{"year":2024,"count":14058}]},
+    {"code":"0702214002","name":"Buenavista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2662},{"year":2020,"count":3664},{"year":2024,"count":3956}]},
+    {"code":"0702214003","name":"Calidngan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3258},{"year":2020,"count":3882},{"year":2024,"count":3703}]},
+    {"code":"0702214004","name":"Can-asujan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9114},{"year":2020,"count":10870},{"year":2024,"count":11268}]},
+    {"code":"0702214005","name":"Guadalupe","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12641},{"year":2020,"count":15064},{"year":2024,"count":15247}]},
+    {"code":"0702214006","name":"Liburon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7606},{"year":2020,"count":9245},{"year":2024,"count":8734}]},
+    {"code":"0702214007","name":"Napo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6427},{"year":2020,"count":7224},{"year":2024,"count":7105}]},
+    {"code":"0702214008","name":"Ocana","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9361},{"year":2020,"count":10469},{"year":2024,"count":11183}]},
+    {"code":"0702214009","name":"Perrelos","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":14129},{"year":2020,"count":16818},{"year":2024,"count":19317}]},
+    {"code":"0702214010","name":"Valencia","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5485},{"year":2020,"count":6037},{"year":2024,"count":5631}]},
+    {"code":"0702214011","name":"Valladolid","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11523},{"year":2020,"count":12722},{"year":2024,"count":12724}]},
+    {"code":"0702214012","name":"Poblacion I","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10919},{"year":2020,"count":10525},{"year":2024,"count":9332}]},
+    {"code":"0702214013","name":"Poblacion II","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2680},{"year":2020,"count":2318},{"year":2024,"count":878}]},
+    {"code":"0702214014","name":"Poblacion III","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6898},{"year":2020,"count":7329},{"year":2024,"count":9653}]},
+    {"code":"0702214015","name":"Tuyom","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6080},{"year":2020,"count":6787},{"year":2024,"count":7519}]}
+  ]
+}

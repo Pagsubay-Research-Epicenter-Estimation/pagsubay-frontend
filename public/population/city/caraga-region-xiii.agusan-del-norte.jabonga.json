@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600205000",
+  "name": "Jabonga",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":23184},{"year":2020,"count":24855},{"year":2024,"count":25937}],
+  "parents": [{"code":"1600200000","name":"Agusan del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1600205001","name":"Baleguian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2232},{"year":2020,"count":2301},{"year":2024,"count":2434}]},
+    {"code":"1600205002","name":"Bangonay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3122},{"year":2020,"count":3361},{"year":2024,"count":3597}]},
+    {"code":"1600205003","name":"A. Beltran","level":"Bgy","urbanRural":"Rural","oldName":"Camalig","population":[{"year":2015,"count":1083},{"year":2020,"count":1077},{"year":2024,"count":1050}]},
+    {"code":"1600205004","name":"Bunga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":638},{"year":2020,"count":842},{"year":2024,"count":819}]},
+    {"code":"1600205005","name":"Colorado","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1683},{"year":2020,"count":1858},{"year":2024,"count":1995}]},
+    {"code":"1600205006","name":"Cuyago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1883},{"year":2020,"count":1949},{"year":2024,"count":1927}]},
+    {"code":"1600205007","name":"Libas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1384},{"year":2020,"count":1437},{"year":2024,"count":1432}]},
+    {"code":"1600205008","name":"Magdagooc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1482},{"year":2020,"count":1585},{"year":2024,"count":1640}]},
+    {"code":"1600205009","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1031},{"year":2020,"count":1117},{"year":2024,"count":1107}]},
+    {"code":"1600205010","name":"Maraiging","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":518},{"year":2020,"count":526},{"year":2024,"count":809}]},
+    {"code":"1600205011","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Jabonga","population":[{"year":2015,"count":3822},{"year":2020,"count":4004},{"year":2024,"count":4134}]},
+    {"code":"1600205012","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":784},{"year":2020,"count":921},{"year":2024,"count":979}]},
+    {"code":"1600205013","name":"San Pablo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1136},{"year":2020,"count":1299},{"year":2024,"count":1475}]},
+    {"code":"1600205014","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1534},{"year":2020,"count":1611},{"year":2024,"count":1564}]},
+    {"code":"1600205015","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":852},{"year":2020,"count":967},{"year":2024,"count":975}]}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907226000",
+  "name": "Leon T. Postigo",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "oldName": "Bacungan",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":26221},{"year":2020,"count":27639},{"year":2024,"count":29535}],
+  "parents": [{"code":"0907200000","name":"Zamboanga del Norte"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907226001","name":"Bacungan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":5072},{"year":2020,"count":4894},{"year":2024,"count":4946}]},
+    {"code":"0907226002","name":"Bogabongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2004},{"year":2020,"count":2247},{"year":2024,"count":2000}]},
+    {"code":"0907226003","name":"Delusom","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1478},{"year":2020,"count":1601},{"year":2024,"count":1628}]},
+    {"code":"0907226004","name":"Mangop","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":848},{"year":2020,"count":953},{"year":2024,"count":929}]},
+    {"code":"0907226005","name":"Manil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1824},{"year":2020,"count":1971},{"year":2024,"count":2020}]},
+    {"code":"0907226006","name":"Mawal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":562},{"year":2020,"count":572},{"year":2024,"count":759}]},
+    {"code":"0907226007","name":"Midatag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":650},{"year":2020,"count":663},{"year":2024,"count":794}]},
+    {"code":"0907226008","name":"Nasibac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1513},{"year":2020,"count":1604},{"year":2024,"count":1802}]},
+    {"code":"0907226009","name":"Rizon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2024},{"year":2020,"count":2354},{"year":2024,"count":2645}]},
+    {"code":"0907226010","name":"Sipacong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":868},{"year":2020,"count":886},{"year":2024,"count":1287}]},
+    {"code":"0907226011","name":"Santa Maria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1294},{"year":2020,"count":1320},{"year":2024,"count":1456}]},
+    {"code":"0907226012","name":"Talinga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2437},{"year":2020,"count":2607},{"year":2024,"count":2482}]},
+    {"code":"0907226013","name":"Tinaplan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":636},{"year":2020,"count":755},{"year":2024,"count":624}]},
+    {"code":"0907226014","name":"Tiniguiban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1092},{"year":2020,"count":1117},{"year":2024,"count":1378}]},
+    {"code":"0907226015","name":"Tinuyop","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1162},{"year":2020,"count":1184},{"year":2024,"count":1235}]},
+    {"code":"0907226016","name":"Tiogan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":935},{"year":2020,"count":992},{"year":2024,"count":1077}]},
+    {"code":"0907226017","name":"Titik","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1123},{"year":2020,"count":1216},{"year":2024,"count":1538}]},
+    {"code":"0907226018","name":"Morob","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":699},{"year":2020,"count":703},{"year":2024,"count":935}]}
+  ]
+}

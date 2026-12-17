@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1108201000",
+  "name": "Compostela",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":87474},{"year":2020,"count":89884},{"year":2024,"count":89224}],
+  "parents": [{"code":"1108200000","name":"Davao de Oro"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1108201001","name":"Bagongon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2025},{"year":2020,"count":2031},{"year":2024,"count":2036}]},
+    {"code":"1108201002","name":"Gabi","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4725},{"year":2020,"count":4968},{"year":2024,"count":5025}]},
+    {"code":"1108201003","name":"Lagab","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2904},{"year":2020,"count":3183},{"year":2024,"count":3248}]},
+    {"code":"1108201004","name":"Mangayon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4678},{"year":2020,"count":4877},{"year":2024,"count":4936}]},
+    {"code":"1108201005","name":"Mapaca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2228},{"year":2020,"count":2281},{"year":2024,"count":2329}]},
+    {"code":"1108201006","name":"Maparat","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4964},{"year":2020,"count":11281},{"year":2024,"count":11297}]},
+    {"code":"1108201007","name":"New Alegria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3695},{"year":2020,"count":4710},{"year":2024,"count":4952}]},
+    {"code":"1108201008","name":"Ngan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8348},{"year":2020,"count":8982},{"year":2024,"count":9033}]},
+    {"code":"1108201009","name":"Osmeña","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5602},{"year":2020,"count":5837},{"year":2024,"count":5880}]},
+    {"code":"1108201010","name":"Panansalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":972},{"year":2020,"count":1081},{"year":2024,"count":1448}]},
+    {"code":"1108201011","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":27261},{"year":2020,"count":22193},{"year":2024,"count":20524}]},
+    {"code":"1108201012","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4457},{"year":2020,"count":2754},{"year":2024,"count":2436}]},
+    {"code":"1108201013","name":"San Miguel","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7286},{"year":2020,"count":7639},{"year":2024,"count":7761}]},
+    {"code":"1108201014","name":"Siocon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3517},{"year":2020,"count":3724},{"year":2024,"count":3916}]},
+    {"code":"1108201015","name":"Tamia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2872},{"year":2020,"count":3062},{"year":2024,"count":3158}]},
+    {"code":"1108201016","name":"Aurora","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1940},{"year":2020,"count":1281},{"year":2024,"count":1245}]}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606711000",
+  "name": "Gigaquit",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":20864},{"year":2020,"count":21849},{"year":2024,"count":22949}],
+  "parents": [{"code":"1606700000","name":"Surigao del Norte"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606711001","name":"Alambique","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2000},{"year":2020,"count":2209},{"year":2024,"count":2213}]},
+    {"code":"1606711002","name":"Anibongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":351},{"year":2020,"count":345},{"year":2024,"count":340}]},
+    {"code":"1606711003","name":"Camam-onan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2041},{"year":2020,"count":2189},{"year":2024,"count":2594}]},
+    {"code":"1606711004","name":"Cam-boayon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":447},{"year":2020,"count":440},{"year":2024,"count":585}]},
+    {"code":"1606711005","name":"Ipil","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1683},{"year":2020,"count":1623},{"year":2024,"count":1615}]},
+    {"code":"1606711006","name":"Lahi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":826},{"year":2020,"count":800},{"year":2024,"count":830}]},
+    {"code":"1606711007","name":"Mahanub","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2930},{"year":2020,"count":3002},{"year":2024,"count":3067}]},
+    {"code":"1606711008","name":"Poniente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1674},{"year":2020,"count":1772},{"year":2024,"count":1785}]},
+    {"code":"1606711009","name":"San Antonio","level":"Bgy","urbanRural":"Rural","oldName":"Bonot","population":[{"year":2015,"count":976},{"year":2020,"count":1156},{"year":2024,"count":1255}]},
+    {"code":"1606711010","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3691},{"year":2020,"count":4028},{"year":2024,"count":4152}]},
+    {"code":"1606711011","name":"Sico-sico","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":902},{"year":2020,"count":828},{"year":2024,"count":863}]},
+    {"code":"1606711012","name":"Villaflor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1591},{"year":2020,"count":1588},{"year":2024,"count":1717}]},
+    {"code":"1606711013","name":"Villafranca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1752},{"year":2020,"count":1869},{"year":2024,"count":1933}]}
+  ]
+}

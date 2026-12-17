@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102921000",
+  "name": "San Vicente",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":12758},{"year":2020,"count":13118},{"year":2024,"count":13074}],
+  "parents": [{"code":"0102900000","name":"Ilocos Sur"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102921001","name":"Bantaoay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1768},{"year":2020,"count":1820},{"year":2024,"count":1806}]},
+    {"code":"0102921002","name":"Bayubay Norte","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1317},{"year":2020,"count":1368},{"year":2024,"count":1337}]},
+    {"code":"0102921003","name":"Bayubay Sur","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1685},{"year":2020,"count":1822},{"year":2024,"count":1782}]},
+    {"code":"0102921004","name":"Lubong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1203},{"year":2020,"count":1190},{"year":2024,"count":1225}]},
+    {"code":"0102921005","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1250},{"year":2020,"count":1252},{"year":2024,"count":1224}]},
+    {"code":"0102921006","name":"Pudoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2414},{"year":2020,"count":2278},{"year":2024,"count":2221}]},
+    {"code":"0102921007","name":"San Sebastian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3121},{"year":2020,"count":3388},{"year":2024,"count":3479}]}
+  ]
+}

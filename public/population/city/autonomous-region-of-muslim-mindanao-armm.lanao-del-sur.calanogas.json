@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1903632000",
+  "name": "Calanogas",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":13750},{"year":2020,"count":14985},{"year":2024,"count":17585}],
+  "parents": [{"code":"1903600000","name":"Lanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1903632004","name":"Bubonga Ranao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":785},{"year":2020,"count":717},{"year":2024,"count":817}]},
+    {"code":"1903632008","name":"Calalaoan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":758},{"year":2020,"count":842},{"year":2024,"count":761}]},
+    {"code":"1903632015","name":"Gas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":926},{"year":2020,"count":1006},{"year":2024,"count":1154}]},
+    {"code":"1903632018","name":"Inudaran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":542},{"year":2020,"count":602},{"year":2024,"count":853}]},
+    {"code":"1903632019","name":"Inoma","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":678},{"year":2020,"count":747},{"year":2024,"count":1080}]},
+    {"code":"1903632031","name":"Luguna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":666},{"year":2020,"count":748},{"year":2024,"count":934}]},
+    {"code":"1903632038","name":"Mimbalawag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":715},{"year":2020,"count":822},{"year":2024,"count":1001}]},
+    {"code":"1903632041","name":"Ngingir","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1203},{"year":2020,"count":1288},{"year":2024,"count":1401}]},
+    {"code":"1903632042","name":"Pagalongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":660},{"year":2020,"count":715},{"year":2024,"count":830}]},
+    {"code":"1903632043","name":"Panggawalupa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":856},{"year":2020,"count":914},{"year":2024,"count":1026}]},
+    {"code":"1903632044","name":"Pantaon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1235},{"year":2020,"count":1334},{"year":2024,"count":1604}]},
+    {"code":"1903632048","name":"Piksan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1190},{"year":2020,"count":1280},{"year":2024,"count":1451}]},
+    {"code":"1903632050","name":"Pindolonan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":681},{"year":2020,"count":757},{"year":2024,"count":758}]},
+    {"code":"1903632052","name":"Punud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":782},{"year":2020,"count":900},{"year":2024,"count":1114}]},
+    {"code":"1903632054","name":"Tagoranao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":753},{"year":2020,"count":806},{"year":2024,"count":872}]},
+    {"code":"1903632055","name":"Taliboboka","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":602},{"year":2020,"count":710},{"year":2024,"count":951}]},
+    {"code":"1903632056","name":"Tambac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":718},{"year":2020,"count":797},{"year":2024,"count":978}]}
+  ]
+}

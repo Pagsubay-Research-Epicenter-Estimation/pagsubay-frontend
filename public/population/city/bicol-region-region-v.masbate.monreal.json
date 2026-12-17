@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0504114000",
+  "name": "Monreal",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":26614},{"year":2020,"count":25164},{"year":2024,"count":25843}],
+  "parents": [{"code":"0504100000","name":"Masbate"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0504114001","name":"Cantorna","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1591},{"year":2020,"count":1491},{"year":2024,"count":963}]},
+    {"code":"0504114002","name":"Famosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1160},{"year":2020,"count":1257},{"year":2024,"count":1233}]},
+    {"code":"0504114003","name":"Macarthur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3607},{"year":2020,"count":2928},{"year":2024,"count":2562}]},
+    {"code":"0504114004","name":"Maglambong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1752},{"year":2020,"count":1675},{"year":2024,"count":2202}]},
+    {"code":"0504114005","name":"Morocborocan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1736},{"year":2020,"count":1791},{"year":2024,"count":1993}]},
+    {"code":"0504114006","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6293},{"year":2020,"count":6031},{"year":2024,"count":6642}]},
+    {"code":"0504114007","name":"Guinhadap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2527},{"year":2020,"count":2434},{"year":2024,"count":2904}]},
+    {"code":"0504114008","name":"Real","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3003},{"year":2020,"count":2979},{"year":2024,"count":2902}]},
+    {"code":"0504114009","name":"Rizal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1844},{"year":2020,"count":1797},{"year":2024,"count":1576}]},
+    {"code":"0504114010","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1271},{"year":2020,"count":1301},{"year":2024,"count":1356}]},
+    {"code":"0504114011","name":"Togoron","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1830},{"year":2020,"count":1480},{"year":2024,"count":1510}]}
+  ]
+}

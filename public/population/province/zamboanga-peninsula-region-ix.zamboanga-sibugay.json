@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0908300000",
+  "name": "Zamboanga Sibugay",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":633129},{"year":2020,"count":669840},{"year":2024,"count":661498}],
+  "parents": [{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0908301000","name":"Alicia","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":36013},{"year":2020,"count":39456},{"year":2024,"count":39484}]},
+    {"code":"0908302000","name":"Buug","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":36634},{"year":2020,"count":38425},{"year":2024,"count":38730}]},
+    {"code":"0908303000","name":"Diplahan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":32428},{"year":2020,"count":32585},{"year":2024,"count":32423}]},
+    {"code":"0908304000","name":"Imelda","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":28018},{"year":2020,"count":26020},{"year":2024,"count":29652}]},
+    {"code":"0908305000","name":"Ipil","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":74656},{"year":2020,"count":89401},{"year":2024,"count":96363}]},
+    {"code":"0908306000","name":"Kabasalan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":44336},{"year":2020,"count":46884},{"year":2024,"count":48366}]},
+    {"code":"0908307000","name":"Mabuhay","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":36870},{"year":2020,"count":37390},{"year":2024,"count":24296}]},
+    {"code":"0908308000","name":"Malangas","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":33380},{"year":2020,"count":32022},{"year":2024,"count":33194}]},
+    {"code":"0908309000","name":"Naga","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":38547},{"year":2020,"count":41743},{"year":2024,"count":42270}]},
+    {"code":"0908310000","name":"Olutanga","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":33671},{"year":2020,"count":38438},{"year":2024,"count":34124}]},
+    {"code":"0908311000","name":"Payao","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":31686},{"year":2020,"count":34952},{"year":2024,"count":33156}]},
+    {"code":"0908312000","name":"Roseller Lim","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":43646},{"year":2020,"count":43575},{"year":2024,"count":44735}]},
+    {"code":"0908313000","name":"Siay","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":41572},{"year":2020,"count":40585},{"year":2024,"count":43233}]},
+    {"code":"0908314000","name":"Talusan","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":29969},{"year":2020,"count":27873},{"year":2024,"count":17925}]},
+    {"code":"0908315000","name":"Titay","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":49673},{"year":2020,"count":53994},{"year":2024,"count":55534}]},
+    {"code":"0908316000","name":"Tungawan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":42030},{"year":2020,"count":46497},{"year":2024,"count":48013}]}
+  ]
+}

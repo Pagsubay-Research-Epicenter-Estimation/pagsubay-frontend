@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004325000",
+  "name": "Talisayan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":24505},{"year":2020,"count":25761},{"year":2024,"count":26801}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004325001","name":"Bugdang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":648},{"year":2020,"count":486},{"year":2024,"count":641}]},
+    {"code":"1004325002","name":"Calamcam","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1090},{"year":2020,"count":1072},{"year":2024,"count":1103}]},
+    {"code":"1004325003","name":"Casibole","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":299},{"year":2020,"count":299},{"year":2024,"count":310}]},
+    {"code":"1004325004","name":"Macopa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":799},{"year":2020,"count":841},{"year":2024,"count":944}]},
+    {"code":"1004325005","name":"Magkarila","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":614},{"year":2020,"count":662},{"year":2024,"count":683}]},
+    {"code":"1004325006","name":"Mahayag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":319},{"year":2020,"count":390},{"year":2024,"count":438}]},
+    {"code":"1004325007","name":"Mandahilag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1763},{"year":2020,"count":1783},{"year":2024,"count":1824}]},
+    {"code":"1004325008","name":"Mintabon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1767},{"year":2020,"count":1981},{"year":2024,"count":2034}]},
+    {"code":"1004325009","name":"Pangpangon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1192},{"year":2020,"count":1188},{"year":2024,"count":1236}]},
+    {"code":"1004325010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4899},{"year":2020,"count":5342},{"year":2024,"count":5170}]},
+    {"code":"1004325011","name":"Pook","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":966},{"year":2020,"count":1121},{"year":2024,"count":1161}]},
+    {"code":"1004325012","name":"Punta Santiago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1161},{"year":2020,"count":807},{"year":2024,"count":1155}]},
+    {"code":"1004325013","name":"Puting Balas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":954},{"year":2020,"count":1086},{"year":2024,"count":1044}]},
+    {"code":"1004325014","name":"San Jose","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3379},{"year":2020,"count":3763},{"year":2024,"count":3803}]},
+    {"code":"1004325015","name":"Santa Ines","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1818},{"year":2020,"count":1951},{"year":2024,"count":2003}]},
+    {"code":"1004325016","name":"Sibantang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":835},{"year":2020,"count":868},{"year":2024,"count":921}]},
+    {"code":"1004325017","name":"Sindangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":715},{"year":2020,"count":689},{"year":2024,"count":765}]},
+    {"code":"1004325018","name":"Tagbocboc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1287},{"year":2020,"count":1432},{"year":2024,"count":1566}]}
+  ]
+}

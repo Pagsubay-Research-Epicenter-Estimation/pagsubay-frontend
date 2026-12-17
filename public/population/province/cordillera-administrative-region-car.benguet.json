@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1401100000",
+  "name": "Benguet",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":444224,"remark":"excluding BAGUIO CITY"},{"year":2020,"count":460683,"remark":"excluding BAGUIO CITY"},{"year":2024,"count":473190}],
+  "parents": [{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "note": "Doesn't count City of Baguio: PSA counts highly urbanized cities on their own.",
+  "places": [
+    {"code":"1401101000","name":"Atok","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":19668},{"year":2020,"count":19218},{"year":2024,"count":19346}]},
+    {"code":"1401103000","name":"Bakun","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":15357},{"year":2020,"count":14535},{"year":2024,"count":15399}]},
+    {"code":"1401104000","name":"Bokod","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":13756},{"year":2020,"count":14435},{"year":2024,"count":16071}]},
+    {"code":"1401105000","name":"Buguias","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":43627},{"year":2020,"count":44877},{"year":2024,"count":45703}]},
+    {"code":"1401106000","name":"Itogon","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":59820},{"year":2020,"count":61498},{"year":2024,"count":59736}]},
+    {"code":"1401107000","name":"Kabayan","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":15260},{"year":2020,"count":15806},{"year":2024,"count":15841}]},
+    {"code":"1401108000","name":"Kapangan","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":19361},{"year":2020,"count":19297},{"year":2024,"count":20048}]},
+    {"code":"1401109000","name":"Kibungan","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":17292},{"year":2020,"count":17051},{"year":2024,"count":16884}]},
+    {"code":"1401110000","name":"La Trinidad","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":129133},{"year":2020,"count":137404},{"year":2024,"count":142925}]},
+    {"code":"1401111000","name":"Mankayan","level":"Mun","incomeClass":"2nd*","population":[{"year":2015,"count":35953},{"year":2020,"count":37233},{"year":2024,"count":38647}]},
+    {"code":"1401112000","name":"Sablan","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":11457},{"year":2020,"count":11588},{"year":2024,"count":12436}]},
+    {"code":"1401113000","name":"Tuba","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":47648},{"year":2020,"count":48312},{"year":2024,"count":49268}]},
+    {"code":"1401114000","name":"Tublay","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":17892},{"year":2020,"count":19429},{"year":2024,"count":20886}]}
+  ]
+}

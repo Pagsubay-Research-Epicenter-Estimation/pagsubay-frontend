@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705308000",
+  "name": "Cagayancillo",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":6285},{"year":2020,"count":6884},{"year":2024,"count":7164}],
+  "parents": [{"code":"1705300000","name":"Palawan"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705308001","name":"Bantayan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":390},{"year":2020,"count":421},{"year":2024,"count":409}]},
+    {"code":"1705308002","name":"Calsada","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":218},{"year":2020,"count":215},{"year":2024,"count":235}]},
+    {"code":"1705308003","name":"Convento","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":310},{"year":2020,"count":307},{"year":2024,"count":316}]},
+    {"code":"1705308004","name":"Lipot North","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":201},{"year":2020,"count":278},{"year":2024,"count":267}]},
+    {"code":"1705308005","name":"Lipot South","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":135},{"year":2020,"count":196},{"year":2024,"count":190}]},
+    {"code":"1705308006","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1432},{"year":2020,"count":1325},{"year":2024,"count":1397}]},
+    {"code":"1705308007","name":"Mampio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":679},{"year":2020,"count":827},{"year":2024,"count":875}]},
+    {"code":"1705308008","name":"Nusa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":531},{"year":2020,"count":559},{"year":2024,"count":612}]},
+    {"code":"1705308009","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":922},{"year":2020,"count":1175},{"year":2024,"count":1209}]},
+    {"code":"1705308010","name":"Tacas","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":183},{"year":2020,"count":202},{"year":2024,"count":255}]},
+    {"code":"1705308011","name":"Talaga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1111},{"year":2020,"count":1164},{"year":2024,"count":1145}]},
+    {"code":"1705308012","name":"Wahig","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":173},{"year":2020,"count":215},{"year":2024,"count":254}]}
+  ]
+}

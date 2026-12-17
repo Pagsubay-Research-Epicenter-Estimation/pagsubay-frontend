@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701223000",
+  "name": "Guindulman",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":32408},{"year":2020,"count":34104},{"year":2024,"count":34660}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701223001","name":"Basdio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1887},{"year":2020,"count":2176},{"year":2024,"count":2212}]},
+    {"code":"0701223002","name":"Bato","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1262},{"year":2020,"count":1252},{"year":2024,"count":1394}]},
+    {"code":"0701223003","name":"Bayong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1300},{"year":2020,"count":1513},{"year":2024,"count":1314}]},
+    {"code":"0701223004","name":"Biabas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1314},{"year":2020,"count":1221},{"year":2024,"count":1322}]},
+    {"code":"0701223005","name":"Bulawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1008},{"year":2020,"count":996},{"year":2024,"count":973}]},
+    {"code":"0701223006","name":"Cabantian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1549},{"year":2020,"count":1667},{"year":2024,"count":1779}]},
+    {"code":"0701223007","name":"Canhaway","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3071},{"year":2020,"count":3371},{"year":2024,"count":3591}]},
+    {"code":"0701223008","name":"Cansiwang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":851},{"year":2020,"count":738},{"year":2024,"count":782}]},
+    {"code":"0701223009","name":"Casbu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":960},{"year":2020,"count":1068},{"year":2024,"count":1047}]},
+    {"code":"0701223010","name":"Catungawan Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2095},{"year":2020,"count":2120},{"year":2024,"count":2227}]},
+    {"code":"0701223011","name":"Catungawan Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":977},{"year":2020,"count":1046},{"year":2024,"count":1165}]},
+    {"code":"0701223013","name":"Guinacot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1828},{"year":2020,"count":1977},{"year":2024,"count":2060}]},
+    {"code":"0701223014","name":"Guio-ang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2858},{"year":2020,"count":3138},{"year":2024,"count":3433}]},
+    {"code":"0701223016","name":"Lombog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1956},{"year":2020,"count":2149},{"year":2024,"count":2071}]},
+    {"code":"0701223017","name":"Mayuga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2448},{"year":2020,"count":2262},{"year":2024,"count":2363}]},
+    {"code":"0701223018","name":"Sawang","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1837},{"year":2020,"count":1963},{"year":2024,"count":1839}]},
+    {"code":"0701223019","name":"Tabajan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":2530},{"year":2020,"count":2361},{"year":2024,"count":2256}]},
+    {"code":"0701223021","name":"Tabunok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":711},{"year":2020,"count":710},{"year":2024,"count":785}]},
+    {"code":"0701223022","name":"Trinidad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1966},{"year":2020,"count":2376},{"year":2024,"count":2047}]}
+  ]
+}

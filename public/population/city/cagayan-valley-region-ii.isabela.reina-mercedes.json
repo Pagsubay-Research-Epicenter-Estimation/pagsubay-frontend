@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0203125000",
+  "name": "Reina Mercedes",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":26998},{"year":2020,"count":27900},{"year":2024,"count":28222}],
+  "parents": [{"code":"0203100000","name":"Isabela"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0203125001","name":"Banquero","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2392},{"year":2020,"count":2545},{"year":2024,"count":2560}]},
+    {"code":"0203125002","name":"Binarsang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":431},{"year":2020,"count":422},{"year":2024,"count":406}]},
+    {"code":"0203125003","name":"Cutog Grande","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1029},{"year":2020,"count":917},{"year":2024,"count":854}]},
+    {"code":"0203125004","name":"Cutog Pequeño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":548},{"year":2020,"count":643},{"year":2024,"count":665}]},
+    {"code":"0203125005","name":"Dangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2854},{"year":2020,"count":3060},{"year":2024,"count":3100}]},
+    {"code":"0203125006","name":"District I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1378},{"year":2020,"count":1241},{"year":2024,"count":1132}]},
+    {"code":"0203125007","name":"District II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2034},{"year":2020,"count":2013},{"year":2024,"count":1905}]},
+    {"code":"0203125008","name":"Labinab Grande","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":927},{"year":2020,"count":900},{"year":2024,"count":912}]},
+    {"code":"0203125009","name":"Labinab Pequeño","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1161},{"year":2020,"count":1202},{"year":2024,"count":1239}]},
+    {"code":"0203125010","name":"Mallalatang Grande","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":631},{"year":2020,"count":702},{"year":2024,"count":688}]},
+    {"code":"0203125011","name":"Mallalatang Tunggui","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":742},{"year":2020,"count":779},{"year":2024,"count":797}]},
+    {"code":"0203125012","name":"Nappaccu Grande","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1167},{"year":2020,"count":1247},{"year":2024,"count":1363}]},
+    {"code":"0203125013","name":"Nappaccu Pequeño","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1447},{"year":2020,"count":1423},{"year":2024,"count":1508}]},
+    {"code":"0203125014","name":"Sallucong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":475},{"year":2020,"count":511},{"year":2024,"count":546}]},
+    {"code":"0203125015","name":"Santor","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1401},{"year":2020,"count":1461},{"year":2024,"count":1543}]},
+    {"code":"0203125016","name":"Sinippil","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1302},{"year":2020,"count":1421},{"year":2024,"count":1464}]},
+    {"code":"0203125017","name":"Tallungan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1894},{"year":2020,"count":1878},{"year":2024,"count":1846}]},
+    {"code":"0203125019","name":"Turod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2907},{"year":2020,"count":3176},{"year":2024,"count":3308}]},
+    {"code":"0203125020","name":"Villador","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1184},{"year":2020,"count":1269},{"year":2024,"count":1338}]},
+    {"code":"0203125021","name":"Santiago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1094},{"year":2020,"count":1090},{"year":2024,"count":1048}]}
+  ]
+}

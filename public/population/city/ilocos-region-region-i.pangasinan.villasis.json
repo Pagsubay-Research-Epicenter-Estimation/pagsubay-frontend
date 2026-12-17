@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0105547000",
+  "name": "Villasis",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":62333},{"year":2020,"count":65047},{"year":2024,"count":65086}],
+  "parents": [{"code":"0105500000","name":"Pangasinan"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0105547001","name":"Amamperez","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4876},{"year":2020,"count":5358},{"year":2024,"count":5437}]},
+    {"code":"0105547002","name":"Bacag","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5914},{"year":2020,"count":6093},{"year":2024,"count":5690}]},
+    {"code":"0105547003","name":"Barangobong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3752},{"year":2020,"count":4174},{"year":2024,"count":4070}]},
+    {"code":"0105547004","name":"Barraca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2022},{"year":2020,"count":1948},{"year":2024,"count":1885}]},
+    {"code":"0105547005","name":"Capulaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3478},{"year":2020,"count":3931},{"year":2024,"count":3818}]},
+    {"code":"0105547006","name":"Caramutan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3588},{"year":2020,"count":3882},{"year":2024,"count":3749}]},
+    {"code":"0105547007","name":"La Paz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1057},{"year":2020,"count":963},{"year":2024,"count":1022}]},
+    {"code":"0105547008","name":"Labit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1284},{"year":2020,"count":1451},{"year":2024,"count":1480}]},
+    {"code":"0105547009","name":"Lipay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3694},{"year":2020,"count":3760},{"year":2024,"count":3875}]},
+    {"code":"0105547010","name":"Lomboy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1669},{"year":2020,"count":1678},{"year":2024,"count":1893}]},
+    {"code":"0105547011","name":"Piaz","level":"Bgy","urbanRural":"Urban","oldName":"Plaza","population":[{"year":2015,"count":5241},{"year":2020,"count":5553},{"year":2024,"count":5644}]},
+    {"code":"0105547012","name":"Zone V","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":784},{"year":2020,"count":1126},{"year":2024,"count":1211}]},
+    {"code":"0105547013","name":"Zone I","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1679},{"year":2020,"count":1469},{"year":2024,"count":1504}]},
+    {"code":"0105547014","name":"Zone II","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":2454},{"year":2020,"count":2506},{"year":2024,"count":2323}]},
+    {"code":"0105547015","name":"Zone III","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1141},{"year":2020,"count":1398},{"year":2024,"count":1428}]},
+    {"code":"0105547016","name":"Zone IV","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1136},{"year":2020,"count":1158},{"year":2024,"count":1185}]},
+    {"code":"0105547017","name":"Puelay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7319},{"year":2020,"count":7394},{"year":2024,"count":7249}]},
+    {"code":"0105547018","name":"San Blas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3094},{"year":2020,"count":2971},{"year":2024,"count":3091}]},
+    {"code":"0105547019","name":"San Nicolas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2166},{"year":2020,"count":1950},{"year":2024,"count":2062}]},
+    {"code":"0105547020","name":"Tombod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2322},{"year":2020,"count":2365},{"year":2024,"count":2465}]},
+    {"code":"0105547021","name":"Unzad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3663},{"year":2020,"count":3919},{"year":2024,"count":4005}]}
+  ]
+}

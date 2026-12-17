@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606806000",
+  "name": "Carmen",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":10347},{"year":2020,"count":11720},{"year":2024,"count":11859}],
+  "parents": [{"code":"1606800000","name":"Surigao del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606806001","name":"Antao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1101},{"year":2020,"count":1145},{"year":2024,"count":1079}]},
+    {"code":"1606806002","name":"Cancavan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":451},{"year":2020,"count":557},{"year":2024,"count":616}]},
+    {"code":"1606806003","name":"Carmen","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2913},{"year":2020,"count":3314},{"year":2024,"count":3229}]},
+    {"code":"1606806004","name":"Esperanza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":732},{"year":2020,"count":841},{"year":2024,"count":808}]},
+    {"code":"1606806005","name":"Puyat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1318},{"year":2020,"count":1318},{"year":2024,"count":1501}]},
+    {"code":"1606806006","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":670},{"year":2020,"count":801},{"year":2024,"count":833}]},
+    {"code":"1606806007","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":986},{"year":2020,"count":1097},{"year":2024,"count":1168}]},
+    {"code":"1606806008","name":"Hinapoyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2176},{"year":2020,"count":2647},{"year":2024,"count":2625}]}
+  ]
+}

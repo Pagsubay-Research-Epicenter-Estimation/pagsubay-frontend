@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102814000",
+  "name": "Nueva Era",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":9506},{"year":2020,"count":11968},{"year":2024,"count":13305}],
+  "parents": [{"code":"0102800000","name":"Ilocos Norte"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102814001","name":"Acnam","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":609},{"year":2020,"count":767},{"year":2024,"count":786}]},
+    {"code":"0102814002","name":"Barangobong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":370},{"year":2020,"count":443},{"year":2024,"count":579}]},
+    {"code":"0102814003","name":"Barikir","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":527},{"year":2020,"count":681},{"year":2024,"count":734}]},
+    {"code":"0102814004","name":"Bugayong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":723},{"year":2020,"count":940},{"year":2024,"count":999}]},
+    {"code":"0102814005","name":"Cabittauran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1000},{"year":2020,"count":1075},{"year":2024,"count":1220}]},
+    {"code":"0102814006","name":"Caray","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":763},{"year":2020,"count":824},{"year":2024,"count":875}]},
+    {"code":"0102814007","name":"Garnaden","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":616},{"year":2020,"count":711},{"year":2024,"count":785}]},
+    {"code":"0102814008","name":"Naguillan","level":"Bgy","urbanRural":"Rural","oldName":"Pagpag-ong","population":[{"year":2015,"count":888},{"year":2020,"count":1043},{"year":2024,"count":1164}]},
+    {"code":"0102814009","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2196},{"year":2020,"count":3206},{"year":2024,"count":3241}]},
+    {"code":"0102814010","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":962},{"year":2020,"count":1184},{"year":2024,"count":1737}]},
+    {"code":"0102814011","name":"Uguis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":852},{"year":2020,"count":1094},{"year":2024,"count":1185}]}
+  ]
+}

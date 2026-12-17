@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "1206503000",
+  "name": "Esperanza",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":66095},{"year":2020,"count":74696},{"year":2024,"count":73822}],
+  "parents": [{"code":"1206500000","name":"Sultan Kudarat"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1206503001","name":"Ala","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2805},{"year":2020,"count":2772},{"year":2024,"count":2770}]},
+    {"code":"1206503003","name":"Daladap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2904},{"year":2020,"count":2947},{"year":2024,"count":2878}]},
+    {"code":"1206503005","name":"Dukay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2782},{"year":2020,"count":2401},{"year":2024,"count":2974}]},
+    {"code":"1206503007","name":"Guiamalia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1994},{"year":2020,"count":2196},{"year":2024,"count":2354}]},
+    {"code":"1206503008","name":"Ilian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2426},{"year":2020,"count":2737},{"year":2024,"count":3606}]},
+    {"code":"1206503011","name":"Kangkong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2325},{"year":2020,"count":2187},{"year":2024,"count":2328}]},
+    {"code":"1206503016","name":"Margues","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2671},{"year":2020,"count":3974},{"year":2024,"count":3893}]},
+    {"code":"1206503018","name":"New Panay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3605},{"year":2020,"count":4068},{"year":2024,"count":3432}]},
+    {"code":"1206503020","name":"Numo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2923},{"year":2020,"count":2526},{"year":2024,"count":2131}]},
+    {"code":"1206503021","name":"Pamantingan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3901},{"year":2020,"count":4901},{"year":2024,"count":4479}]},
+    {"code":"1206503022","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7272},{"year":2020,"count":8078},{"year":2024,"count":8150}]},
+    {"code":"1206503023","name":"Sagasa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3972},{"year":2020,"count":4702},{"year":2024,"count":4467}]},
+    {"code":"1206503024","name":"Salabaca","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3528},{"year":2020,"count":4058},{"year":2024,"count":3725}]},
+    {"code":"1206503032","name":"Villamor","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2996},{"year":2020,"count":3849},{"year":2024,"count":3621}]},
+    {"code":"1206503033","name":"Laguinding","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2016},{"year":2020,"count":2528},{"year":2024,"count":2383}]},
+    {"code":"1206503034","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1239},{"year":2020,"count":1282},{"year":2024,"count":1207}]},
+    {"code":"1206503035","name":"Paitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3659},{"year":2020,"count":3963},{"year":2024,"count":4150}]},
+    {"code":"1206503036","name":"Saliao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5500},{"year":2020,"count":6153},{"year":2024,"count":6697}]},
+    {"code":"1206503037","name":"Salumping","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7577},{"year":2020,"count":9374},{"year":2024,"count":8577}]}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0603006000",
+  "name": "Banate",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":32532},{"year":2020,"count":33376},{"year":2024,"count":33790}],
+  "parents": [{"code":"0603000000","name":"Iloilo"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0603006003","name":"Alacaygan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1853},{"year":2020,"count":1973},{"year":2024,"count":1980}]},
+    {"code":"0603006005","name":"Bariga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1976},{"year":2020,"count":2034},{"year":2024,"count":2039}]},
+    {"code":"0603006006","name":"Belen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1044},{"year":2020,"count":1101},{"year":2024,"count":830}]},
+    {"code":"0603006007","name":"Bobon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":861},{"year":2020,"count":973},{"year":2024,"count":1019}]},
+    {"code":"0603006008","name":"Bularan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1296},{"year":2020,"count":1068},{"year":2024,"count":980}]},
+    {"code":"0603006010","name":"Carmelo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3741},{"year":2020,"count":3793},{"year":2024,"count":4280}]},
+    {"code":"0603006012","name":"De La Paz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2589},{"year":2020,"count":2769},{"year":2024,"count":2575}]},
+    {"code":"0603006013","name":"Dugwakan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":853},{"year":2020,"count":828},{"year":2024,"count":901}]},
+    {"code":"0603006018","name":"Juanico","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1139},{"year":2020,"count":1165},{"year":2024,"count":1178}]},
+    {"code":"0603006020","name":"Libertad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2804},{"year":2020,"count":2849},{"year":2024,"count":2945}]},
+    {"code":"0603006022","name":"Magdalo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1157},{"year":2020,"count":2436},{"year":2024,"count":3238}]},
+    {"code":"0603006023","name":"Managopaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1280},{"year":2020,"count":1338},{"year":2024,"count":1288}]},
+    {"code":"0603006024","name":"Merced","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2596},{"year":2020,"count":2646},{"year":2024,"count":2139}]},
+    {"code":"0603006025","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1789},{"year":2020,"count":1446},{"year":2024,"count":1232}]},
+    {"code":"0603006026","name":"San Salvador","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3453},{"year":2020,"count":3379},{"year":2024,"count":3433}]},
+    {"code":"0603006027","name":"Talokgangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2742},{"year":2020,"count":2365},{"year":2024,"count":2491}]},
+    {"code":"0603006028","name":"Zona Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1359},{"year":2020,"count":1213},{"year":2024,"count":1242}]},
+    {"code":"0603006029","name":"Fuentes*","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":0},{"year":2020,"count":null},{"year":2024,"count":null}]}
+  ]
+}

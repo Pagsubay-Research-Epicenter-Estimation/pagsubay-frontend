@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908701000",
+  "name": "Barira",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":30004},{"year":2020,"count":36143},{"year":2024,"count":43301}],
+  "parents": [{"code":"1908700000","name":"Maguindanao del Norte"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908701001","name":"Barira","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":5688},{"year":2020,"count":6577},{"year":2024,"count":6618}]},
+    {"code":"1908701002","name":"Bualan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1306},{"year":2020,"count":1588},{"year":2024,"count":1994}]},
+    {"code":"1908701003","name":"Gadung","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1031},{"year":2020,"count":1567},{"year":2024,"count":2601}]},
+    {"code":"1908701004","name":"Korosoyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1942},{"year":2020,"count":2069},{"year":2024,"count":2444}]},
+    {"code":"1908701005","name":"Lamin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2062},{"year":2020,"count":2185},{"year":2024,"count":2689}]},
+    {"code":"1908701006","name":"Liong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2252},{"year":2020,"count":2664},{"year":2024,"count":2758}]},
+    {"code":"1908701007","name":"Lipa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1847},{"year":2020,"count":1962},{"year":2024,"count":2393}]},
+    {"code":"1908701008","name":"Lipawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2370},{"year":2020,"count":3155},{"year":2024,"count":3960}]},
+    {"code":"1908701009","name":"Marang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1429},{"year":2020,"count":2089},{"year":2024,"count":2575}]},
+    {"code":"1908701010","name":"Minabay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1855},{"year":2020,"count":2090},{"year":2024,"count":2576}]},
+    {"code":"1908701011","name":"Nabalawag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2836},{"year":2020,"count":3252},{"year":2024,"count":4028}]},
+    {"code":"1908701012","name":"Panggao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1190},{"year":2020,"count":1373},{"year":2024,"count":1730}]},
+    {"code":"1908701013","name":"Rominimbang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1762},{"year":2020,"count":2288},{"year":2024,"count":2870}]},
+    {"code":"1908701014","name":"Togaig","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2434},{"year":2020,"count":3284},{"year":2024,"count":4065}]}
+  ]
+}

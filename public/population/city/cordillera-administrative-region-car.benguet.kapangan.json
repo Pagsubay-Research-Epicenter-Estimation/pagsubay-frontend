@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "1401108000",
+  "name": "Kapangan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":19361},{"year":2020,"count":19297},{"year":2024,"count":20048}],
+  "parents": [{"code":"1401100000","name":"Benguet"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1401108001","name":"Balakbak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1322},{"year":2020,"count":1205},{"year":2024,"count":1210}]},
+    {"code":"1401108002","name":"Beleng-Belis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":974},{"year":2020,"count":772},{"year":2024,"count":851}]},
+    {"code":"1401108003","name":"Boklaoan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":478},{"year":2020,"count":465},{"year":2024,"count":542}]},
+    {"code":"1401108004","name":"Cayapes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":817},{"year":2020,"count":849},{"year":2024,"count":942}]},
+    {"code":"1401108006","name":"Cuba","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1006},{"year":2020,"count":1018},{"year":2024,"count":1049}]},
+    {"code":"1401108008","name":"Datakan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1774},{"year":2020,"count":1883},{"year":2024,"count":1923}]},
+    {"code":"1401108009","name":"Gadang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1513},{"year":2020,"count":1378},{"year":2024,"count":1575}]},
+    {"code":"1401108010","name":"Gaswiling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":908},{"year":2020,"count":1005},{"year":2024,"count":1143}]},
+    {"code":"1401108011","name":"Labueg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1613},{"year":2020,"count":1702},{"year":2024,"count":1815}]},
+    {"code":"1401108013","name":"Paykek","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1279},{"year":2020,"count":1488},{"year":2024,"count":1342}]},
+    {"code":"1401108014","name":"Poblacion Central","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1652},{"year":2020,"count":1618},{"year":2024,"count":1618}]},
+    {"code":"1401108015","name":"Pudong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1380},{"year":2020,"count":1231},{"year":2024,"count":1346}]},
+    {"code":"1401108016","name":"Pongayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":786},{"year":2020,"count":869},{"year":2024,"count":917}]},
+    {"code":"1401108017","name":"Sagubo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1923},{"year":2020,"count":1982},{"year":2024,"count":1983}]},
+    {"code":"1401108018","name":"Taba-ao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1936},{"year":2020,"count":1832},{"year":2024,"count":1792}]}
+  ]
+}

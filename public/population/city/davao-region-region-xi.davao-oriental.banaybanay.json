@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102502000",
+  "name": "Banaybanay",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":41117},{"year":2020,"count":44451},{"year":2024,"count":46231}],
+  "parents": [{"code":"1102500000","name":"Davao Oriental"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102502001","name":"Cabangcalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1610},{"year":2020,"count":1721},{"year":2024,"count":1971}]},
+    {"code":"1102502002","name":"Caganganan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2120},{"year":2020,"count":2330},{"year":2024,"count":2468}]},
+    {"code":"1102502003","name":"Calubihan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3899},{"year":2020,"count":4170},{"year":2024,"count":4365}]},
+    {"code":"1102502004","name":"Causwagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":724},{"year":2020,"count":812},{"year":2024,"count":1085}]},
+    {"code":"1102502005","name":"Punta Linao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2958},{"year":2020,"count":3325},{"year":2024,"count":3417}]},
+    {"code":"1102502006","name":"Mahayag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1005},{"year":2020,"count":1252},{"year":2024,"count":1278}]},
+    {"code":"1102502007","name":"Maputi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4017},{"year":2020,"count":4102},{"year":2024,"count":4157}]},
+    {"code":"1102502008","name":"Mogbongcogon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2850},{"year":2020,"count":3259},{"year":2024,"count":3334}]},
+    {"code":"1102502009","name":"Panikian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2790},{"year":2020,"count":3183},{"year":2024,"count":3270}]},
+    {"code":"1102502010","name":"Pintatagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2577},{"year":2020,"count":2687},{"year":2024,"count":2692}]},
+    {"code":"1102502011","name":"Piso Proper","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2725},{"year":2020,"count":2982},{"year":2024,"count":3227}]},
+    {"code":"1102502012","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8958},{"year":2020,"count":9193},{"year":2024,"count":9223}]},
+    {"code":"1102502013","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2738},{"year":2020,"count":2994},{"year":2024,"count":3165}]},
+    {"code":"1102502014","name":"Rang-ay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2146},{"year":2020,"count":2441},{"year":2024,"count":2579}]}
+  ]
+}

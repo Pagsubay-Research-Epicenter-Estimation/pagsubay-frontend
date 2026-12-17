@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "1401110000",
+  "name": "La Trinidad",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "status": "Capital",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":129133},{"year":2020,"count":137404},{"year":2024,"count":142925}],
+  "parents": [{"code":"1401100000","name":"Benguet"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1401110001","name":"Alapang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4477},{"year":2020,"count":5241},{"year":2024,"count":4926}]},
+    {"code":"1401110002","name":"Alno","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2883},{"year":2020,"count":3252},{"year":2024,"count":3264}]},
+    {"code":"1401110003","name":"Ambiong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7149},{"year":2020,"count":8341},{"year":2024,"count":8714}]},
+    {"code":"1401110004","name":"Bahong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5188},{"year":2020,"count":5993},{"year":2024,"count":6326}]},
+    {"code":"1401110005","name":"Balili","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":18962},{"year":2020,"count":17756},{"year":2024,"count":18475}]},
+    {"code":"1401110006","name":"Beckel","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3918},{"year":2020,"count":4560},{"year":2024,"count":4248}]},
+    {"code":"1401110007","name":"Bineng","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1624},{"year":2020,"count":1802},{"year":2024,"count":1894}]},
+    {"code":"1401110008","name":"Betag","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9747},{"year":2020,"count":9297},{"year":2024,"count":10704}]},
+    {"code":"1401110009","name":"Cruz","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3721},{"year":2020,"count":3401},{"year":2024,"count":3499}]},
+    {"code":"1401110010","name":"Lubas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6159},{"year":2020,"count":7708},{"year":2024,"count":8543}]},
+    {"code":"1401110011","name":"Pico","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":23282},{"year":2020,"count":25790},{"year":2024,"count":26510}]},
+    {"code":"1401110012","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":13196},{"year":2020,"count":12685},{"year":2024,"count":12758}]},
+    {"code":"1401110013","name":"Puguis","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9038},{"year":2020,"count":10588},{"year":2024,"count":11391}]},
+    {"code":"1401110014","name":"Shilan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4833},{"year":2020,"count":5795},{"year":2024,"count":5793}]},
+    {"code":"1401110015","name":"Tawang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9014},{"year":2020,"count":8445},{"year":2024,"count":9396}]},
+    {"code":"1401110016","name":"Wangal","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5942},{"year":2020,"count":6750},{"year":2024,"count":6484}]}
+  ]
+}

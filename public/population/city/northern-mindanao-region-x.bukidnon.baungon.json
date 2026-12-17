@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1001301000",
+  "name": "Baungon",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":34336},{"year":2020,"count":37111},{"year":2024,"count":39151}],
+  "parents": [{"code":"1001300000","name":"Bukidnon"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1001301001","name":"Balintad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":539},{"year":2020,"count":654},{"year":2024,"count":660}]},
+    {"code":"1001301002","name":"Buenavista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":916},{"year":2020,"count":634},{"year":2024,"count":831}]},
+    {"code":"1001301003","name":"Danatag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2561},{"year":2020,"count":2450},{"year":2024,"count":2510}]},
+    {"code":"1001301004","name":"Kalilangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":680},{"year":2020,"count":652},{"year":2024,"count":877}]},
+    {"code":"1001301005","name":"Lacolac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":608},{"year":2020,"count":506},{"year":2024,"count":547}]},
+    {"code":"1001301006","name":"Langaon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1087},{"year":2020,"count":1246},{"year":2024,"count":1318}]},
+    {"code":"1001301007","name":"Liboran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3358},{"year":2020,"count":3428},{"year":2024,"count":3658}]},
+    {"code":"1001301008","name":"Lingating","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4175},{"year":2020,"count":4728},{"year":2024,"count":4930}]},
+    {"code":"1001301009","name":"Mabuhay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1529},{"year":2020,"count":1599},{"year":2024,"count":1487}]},
+    {"code":"1001301010","name":"Mabunga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1272},{"year":2020,"count":1285},{"year":2024,"count":1244}]},
+    {"code":"1001301011","name":"Nicdao","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2159},{"year":2020,"count":2502},{"year":2024,"count":2320}]},
+    {"code":"1001301012","name":"Imbatug","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":6363},{"year":2020,"count":7487},{"year":2024,"count":8331}]},
+    {"code":"1001301013","name":"Pualas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2524},{"year":2020,"count":3251},{"year":2024,"count":3123}]},
+    {"code":"1001301014","name":"Salimbalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3189},{"year":2020,"count":3151},{"year":2024,"count":3302}]},
+    {"code":"1001301015","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2344},{"year":2020,"count":2587},{"year":2024,"count":3059}]},
+    {"code":"1001301016","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1032},{"year":2020,"count":951},{"year":2024,"count":954}]}
+  ]
+}

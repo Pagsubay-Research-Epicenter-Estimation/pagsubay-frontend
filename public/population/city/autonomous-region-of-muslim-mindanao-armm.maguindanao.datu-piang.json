@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908807000",
+  "name": "Datu Piang",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":25600},{"year":2020,"count":28380},{"year":2024,"count":31063}],
+  "parents": [{"code":"1908800000","name":"Maguindanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908807001","name":"Alonganan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":837},{"year":2020,"count":912},{"year":2024,"count":1085}]},
+    {"code":"1908807002","name":"Ambadao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":557},{"year":2020,"count":694},{"year":2024,"count":810}]},
+    {"code":"1908807003","name":"Balanakan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":921},{"year":2020,"count":1018},{"year":2024,"count":1166}]},
+    {"code":"1908807004","name":"Balong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":654},{"year":2020,"count":692},{"year":2024,"count":793}]},
+    {"code":"1908807005","name":"Buayan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3207},{"year":2020,"count":3690},{"year":2024,"count":3935}]},
+    {"code":"1908807006","name":"Dado","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1085},{"year":2020,"count":1108},{"year":2024,"count":1323}]},
+    {"code":"1908807007","name":"Damabalas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":402},{"year":2020,"count":613},{"year":2024,"count":743}]},
+    {"code":"1908807008","name":"Duaminanga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1513},{"year":2020,"count":1579},{"year":2024,"count":1760}]},
+    {"code":"1908807009","name":"Kalipapa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":752},{"year":2020,"count":836},{"year":2024,"count":904}]},
+    {"code":"1908807010","name":"Kanguan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2706},{"year":2020,"count":2943},{"year":2024,"count":3281}]},
+    {"code":"1908807011","name":"Liong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":507},{"year":2020,"count":1090},{"year":2024,"count":1271}]},
+    {"code":"1908807012","name":"Magaslong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":881},{"year":2020,"count":932},{"year":2024,"count":1161}]},
+    {"code":"1908807013","name":"Masigay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":554},{"year":2020,"count":713},{"year":2024,"count":832}]},
+    {"code":"1908807014","name":"Montay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":512},{"year":2020,"count":654},{"year":2024,"count":798}]},
+    {"code":"1908807015","name":"Poblacion","level":"Bgy","urbanRural":"Urban","oldName":"Dulawan","population":[{"year":2015,"count":9463},{"year":2020,"count":9806},{"year":2024,"count":9900}]},
+    {"code":"1908807016","name":"Reina Regente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1049},{"year":2020,"count":1100},{"year":2024,"count":1301}]}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405601000",
+  "name": "Agdangan",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":12851},{"year":2020,"count":12764},{"year":2024,"count":13316}],
+  "parents": [{"code":"0405600000","name":"Quezon"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405601001","name":"Binagbag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1262},{"year":2020,"count":1109},{"year":2024,"count":1303}]},
+    {"code":"0405601002","name":"Dayap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":331},{"year":2020,"count":343},{"year":2024,"count":390}]},
+    {"code":"0405601003","name":"Ibabang Kinagunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1496},{"year":2020,"count":1565},{"year":2024,"count":1388}]},
+    {"code":"0405601004","name":"Ilayang Kinagunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":262},{"year":2020,"count":350},{"year":2024,"count":408}]},
+    {"code":"0405601005","name":"Kanlurang Calutan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1470},{"year":2020,"count":1467},{"year":2024,"count":1614}]},
+    {"code":"0405601006","name":"Kanlurang Maligaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":345},{"year":2020,"count":311},{"year":2024,"count":391}]},
+    {"code":"0405601008","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1102},{"year":2020,"count":1037},{"year":2024,"count":1148}]},
+    {"code":"0405601009","name":"Silangang Calutan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":829},{"year":2020,"count":978},{"year":2024,"count":994}]},
+    {"code":"0405601010","name":"Silangang Maligaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":819},{"year":2020,"count":854},{"year":2024,"count":886}]},
+    {"code":"0405601011","name":"Sildora","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1121},{"year":2020,"count":1182},{"year":2024,"count":1334}]},
+    {"code":"0405601012","name":"Poblacion I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1675},{"year":2020,"count":1578},{"year":2024,"count":1660}]},
+    {"code":"0405601013","name":"Poblacion II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2139},{"year":2020,"count":1990},{"year":2024,"count":1800}]}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0601905000",
+  "name": "Ivisan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":29055},{"year":2020,"count":31278},{"year":2024,"count":32853}],
+  "parents": [{"code":"0601900000","name":"Capiz"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0601905001","name":"Agmalobo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1005},{"year":2020,"count":1023},{"year":2024,"count":1090}]},
+    {"code":"0601905002","name":"Agustin Navarra","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1104},{"year":2020,"count":1256},{"year":2024,"count":1291}]},
+    {"code":"0601905003","name":"Balaring","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1634},{"year":2020,"count":1686},{"year":2024,"count":1696}]},
+    {"code":"0601905004","name":"Basiao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2860},{"year":2020,"count":3091},{"year":2024,"count":3146}]},
+    {"code":"0601905005","name":"Cabugao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1492},{"year":2020,"count":1599},{"year":2024,"count":1669}]},
+    {"code":"0601905006","name":"Cudian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1791},{"year":2020,"count":1890},{"year":2024,"count":2142}]},
+    {"code":"0601905007","name":"Ilaya-Ivisan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3688},{"year":2020,"count":3903},{"year":2024,"count":4089}]},
+    {"code":"0601905008","name":"Malocloc Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2409},{"year":2020,"count":2435},{"year":2024,"count":2453}]},
+    {"code":"0601905009","name":"Malocloc Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1636},{"year":2020,"count":1775},{"year":2024,"count":1826}]},
+    {"code":"0601905010","name":"Matnog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":944},{"year":2020,"count":991},{"year":2024,"count":1015}]},
+    {"code":"0601905011","name":"Mianay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2049},{"year":2020,"count":2275},{"year":2024,"count":2393}]},
+    {"code":"0601905012","name":"Ondoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2087},{"year":2020,"count":2219},{"year":2024,"count":2277}]},
+    {"code":"0601905013","name":"Poblacion Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2482},{"year":2020,"count":2676},{"year":2024,"count":2698}]},
+    {"code":"0601905014","name":"Poblacion Sur","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2613},{"year":2020,"count":2413},{"year":2024,"count":2359}]},
+    {"code":"0601905015","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1261},{"year":2020,"count":2046},{"year":2024,"count":2709}]}
+  ]
+}

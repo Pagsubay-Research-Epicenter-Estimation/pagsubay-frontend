@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0601916000",
+  "name": "Sigma",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":30134},{"year":2020,"count":31688},{"year":2024,"count":32628}],
+  "parents": [{"code":"0601900000","name":"Capiz"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0601916001","name":"Acbo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1017},{"year":2020,"count":1081},{"year":2024,"count":1109}]},
+    {"code":"0601916002","name":"Amaga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2263},{"year":2020,"count":2483},{"year":2024,"count":2608}]},
+    {"code":"0601916003","name":"Balucuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1185},{"year":2020,"count":1147},{"year":2024,"count":1245}]},
+    {"code":"0601916004","name":"Bangonbangon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1292},{"year":2020,"count":1516},{"year":2024,"count":1442}]},
+    {"code":"0601916005","name":"Capuyhan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":525},{"year":2020,"count":637},{"year":2024,"count":585}]},
+    {"code":"0601916006","name":"Cogon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1092},{"year":2020,"count":1146},{"year":2024,"count":1175}]},
+    {"code":"0601916007","name":"Dayhagon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":869},{"year":2020,"count":918},{"year":2024,"count":951}]},
+    {"code":"0601916008","name":"Guintas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":869},{"year":2020,"count":942},{"year":2024,"count":909}]},
+    {"code":"0601916009","name":"Malapad Cogon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1308},{"year":2020,"count":1439},{"year":2024,"count":1518}]},
+    {"code":"0601916010","name":"Mangoso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2483},{"year":2020,"count":2625},{"year":2024,"count":2714}]},
+    {"code":"0601916011","name":"Mansacul","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":905},{"year":2020,"count":1095},{"year":2024,"count":1074}]},
+    {"code":"0601916012","name":"Matangcong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1156},{"year":2020,"count":1263},{"year":2024,"count":1338}]},
+    {"code":"0601916013","name":"Matinabus","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1110},{"year":2020,"count":1112},{"year":2024,"count":1078}]},
+    {"code":"0601916014","name":"Mianay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3658},{"year":2020,"count":3771},{"year":2024,"count":4024}]},
+    {"code":"0601916015","name":"Oyong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1068},{"year":2020,"count":1180},{"year":2024,"count":1248}]},
+    {"code":"0601916016","name":"Pagbunitan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1313},{"year":2020,"count":1261},{"year":2024,"count":1277}]},
+    {"code":"0601916017","name":"Parian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3113},{"year":2020,"count":3323},{"year":2024,"count":3510}]},
+    {"code":"0601916018","name":"Pinamalatican","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":749},{"year":2020,"count":853},{"year":2024,"count":704}]},
+    {"code":"0601916019","name":"Poblacion Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1408},{"year":2020,"count":1221},{"year":2024,"count":1184}]},
+    {"code":"0601916020","name":"Poblacion Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1896},{"year":2020,"count":1821},{"year":2024,"count":2006}]},
+    {"code":"0601916021","name":"Tawog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":855},{"year":2020,"count":854},{"year":2024,"count":929}]}
+  ]
+}

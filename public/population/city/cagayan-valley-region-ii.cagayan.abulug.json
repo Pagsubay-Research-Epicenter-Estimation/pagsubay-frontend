@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0201501000",
+  "name": "Abulug",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":32497},{"year":2020,"count":34579},{"year":2024,"count":35347}],
+  "parents": [{"code":"0201500000","name":"Cagayan"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0201501001","name":"Alinunu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1230},{"year":2020,"count":1178},{"year":2024,"count":1626}]},
+    {"code":"0201501002","name":"Bagu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1765},{"year":2020,"count":1998},{"year":2024,"count":2086}]},
+    {"code":"0201501003","name":"Banguian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1940},{"year":2020,"count":2091},{"year":2024,"count":2124}]},
+    {"code":"0201501004","name":"Calog Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":902},{"year":2020,"count":1037},{"year":2024,"count":1149}]},
+    {"code":"0201501005","name":"Calog Sur","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2527},{"year":2020,"count":2685},{"year":2024,"count":2689}]},
+    {"code":"0201501006","name":"Canayun","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1327},{"year":2020,"count":1321},{"year":2024,"count":1280}]},
+    {"code":"0201501007","name":"Centro","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2395},{"year":2020,"count":2477},{"year":2024,"count":2484}]},
+    {"code":"0201501008","name":"Dana-Ili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1317},{"year":2020,"count":1343},{"year":2024,"count":1352}]},
+    {"code":"0201501009","name":"Guiddam","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3317},{"year":2020,"count":3762},{"year":2024,"count":3737}]},
+    {"code":"0201501010","name":"Libertad","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3874},{"year":2020,"count":3900},{"year":2024,"count":3572}]},
+    {"code":"0201501011","name":"Lucban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2800},{"year":2020,"count":3130},{"year":2024,"count":3282}]},
+    {"code":"0201501012","name":"Pinili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":645},{"year":2020,"count":741},{"year":2024,"count":754}]},
+    {"code":"0201501013","name":"Santa Filomena","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":995},{"year":2020,"count":1065},{"year":2024,"count":1043}]},
+    {"code":"0201501014","name":"Santo Tomas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1027},{"year":2020,"count":1091},{"year":2024,"count":1150}]},
+    {"code":"0201501015","name":"Siguiran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1407},{"year":2020,"count":1376},{"year":2024,"count":1385}]},
+    {"code":"0201501016","name":"Simayung","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1363},{"year":2020,"count":1507},{"year":2024,"count":1539}]},
+    {"code":"0201501017","name":"Sirit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":802},{"year":2020,"count":869},{"year":2024,"count":878}]},
+    {"code":"0201501018","name":"San Agustin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":811},{"year":2020,"count":864},{"year":2024,"count":930}]},
+    {"code":"0201501019","name":"San Julian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":680},{"year":2020,"count":622},{"year":2024,"count":693}]},
+    {"code":"0201501020","name":"Santa Rosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1373},{"year":2020,"count":1522},{"year":2024,"count":1594}]}
+  ]
+}

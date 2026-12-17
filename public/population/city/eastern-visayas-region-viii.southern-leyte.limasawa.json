@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "0806419000",
+  "name": "Limasawa",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":6061},{"year":2020,"count":6191},{"year":2024,"count":6480}],
+  "parents": [{"code":"0806400000","name":"Southern Leyte"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0806419001","name":"Cabulihan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":829},{"year":2020,"count":841},{"year":2024,"count":833}]},
+    {"code":"0806419002","name":"Lugsongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1216},{"year":2020,"count":1202},{"year":2024,"count":1292}]},
+    {"code":"0806419003","name":"Magallanes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1645},{"year":2020,"count":1812},{"year":2024,"count":1972}]},
+    {"code":"0806419004","name":"San Agustin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":625},{"year":2020,"count":599},{"year":2024,"count":640}]},
+    {"code":"0806419005","name":"San Bernardo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":556},{"year":2020,"count":536},{"year":2024,"count":543}]},
+    {"code":"0806419006","name":"Triana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1190},{"year":2020,"count":1201},{"year":2024,"count":1200}]}
+  ]
+}

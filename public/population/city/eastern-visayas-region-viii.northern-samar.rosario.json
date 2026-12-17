@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "0804816000",
+  "name": "Rosario",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":10520},{"year":2020,"count":10949},{"year":2024,"count":11726}],
+  "parents": [{"code":"0804800000","name":"Northern Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0804816001","name":"Aguada","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":277},{"year":2020,"count":332},{"year":2024,"count":405}]},
+    {"code":"0804816002","name":"Buenavista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1246},{"year":2020,"count":1155},{"year":2024,"count":1178}]},
+    {"code":"0804816003","name":"Jamoog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":553},{"year":2020,"count":540},{"year":2024,"count":603}]},
+    {"code":"0804816005","name":"Ligaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":750},{"year":2020,"count":814},{"year":2024,"count":801}]},
+    {"code":"0804816006","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":997},{"year":2020,"count":935},{"year":2024,"count":1041}]},
+    {"code":"0804816007","name":"Salhag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1715},{"year":2020,"count":1754},{"year":2024,"count":1675}]},
+    {"code":"0804816008","name":"San Lorenzo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1251},{"year":2020,"count":1425},{"year":2024,"count":1594}]},
+    {"code":"0804816009","name":"Bantolinao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":639},{"year":2020,"count":696},{"year":2024,"count":681}]},
+    {"code":"0804816010","name":"Commonwealth","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1957},{"year":2020,"count":2050},{"year":2024,"count":2313}]},
+    {"code":"0804816011","name":"Guindaulan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":877},{"year":2020,"count":910},{"year":2024,"count":980}]},
+    {"code":"0804816012","name":"Kailingan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":258},{"year":2020,"count":338},{"year":2024,"count":455}]}
+  ]
+}

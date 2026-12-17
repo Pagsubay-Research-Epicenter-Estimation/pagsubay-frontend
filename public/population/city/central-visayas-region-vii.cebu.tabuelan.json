@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702249000",
+  "name": "Tabuelan",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":25630},{"year":2020,"count":28907},{"year":2024,"count":29662}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702249001","name":"Bongon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3701},{"year":2020,"count":4171},{"year":2024,"count":4217}]},
+    {"code":"0702249005","name":"Kanlim-ao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":972},{"year":2020,"count":1054},{"year":2024,"count":1390}]},
+    {"code":"0702249006","name":"Kanluhangon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1026},{"year":2020,"count":1001},{"year":2024,"count":811}]},
+    {"code":"0702249008","name":"Kantubaon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1709},{"year":2020,"count":1970},{"year":2024,"count":1967}]},
+    {"code":"0702249010","name":"Dalid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1318},{"year":2020,"count":1732},{"year":2024,"count":2053}]},
+    {"code":"0702249013","name":"Mabunao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":947},{"year":2020,"count":1033},{"year":2024,"count":1052}]},
+    {"code":"0702249014","name":"Maravilla","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2573},{"year":2020,"count":2881},{"year":2024,"count":3054}]},
+    {"code":"0702249015","name":"Olivo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2120},{"year":2020,"count":2787},{"year":2024,"count":2997}]},
+    {"code":"0702249016","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5201},{"year":2020,"count":5416},{"year":2024,"count":5321}]},
+    {"code":"0702249017","name":"Tabunok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3531},{"year":2020,"count":3979},{"year":2024,"count":4065}]},
+    {"code":"0702249018","name":"Tigbawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2073},{"year":2020,"count":2237},{"year":2024,"count":2114}]},
+    {"code":"0702249019","name":"Villahermosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":459},{"year":2020,"count":646},{"year":2024,"count":621}]}
+  ]
+}

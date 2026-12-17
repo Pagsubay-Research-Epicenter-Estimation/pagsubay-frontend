@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705324000",
+  "name": "Sofronio Española",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":32876},{"year":2020,"count":37416},{"year":2024,"count":39371}],
+  "parents": [{"code":"1705300000","name":"Palawan"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705324001","name":"Abo-abo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2596},{"year":2020,"count":3037},{"year":2024,"count":3164}]},
+    {"code":"1705324002","name":"Iraray","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2925},{"year":2020,"count":3186},{"year":2024,"count":3194}]},
+    {"code":"1705324003","name":"Isumbo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2127},{"year":2020,"count":2457},{"year":2024,"count":2425}]},
+    {"code":"1705324004","name":"Labog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3534},{"year":2020,"count":4194},{"year":2024,"count":4255}]},
+    {"code":"1705324005","name":"Panitian","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5274},{"year":2020,"count":6187},{"year":2024,"count":6540}]},
+    {"code":"1705324006","name":"Pulot Center","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5789},{"year":2020,"count":7159},{"year":2024,"count":7234}]},
+    {"code":"1705324007","name":"Pulot Interior","level":"Bgy","urbanRural":"Rural","oldName":"Pulot II","population":[{"year":2015,"count":3060},{"year":2020,"count":3116},{"year":2024,"count":3166}]},
+    {"code":"1705324008","name":"Pulot Shore","level":"Bgy","urbanRural":"Urban","oldName":"Pulot I","population":[{"year":2015,"count":4523},{"year":2020,"count":4960},{"year":2024,"count":5025}]},
+    {"code":"1705324009","name":"Punang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3048},{"year":2020,"count":3120},{"year":2024,"count":4368}]}
+  ]
+}

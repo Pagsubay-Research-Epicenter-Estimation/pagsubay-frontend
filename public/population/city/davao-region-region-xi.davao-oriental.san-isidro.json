@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102510000",
+  "name": "San Isidro",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":36032},{"year":2020,"count":33664},{"year":2024,"count":35984}],
+  "parents": [{"code":"1102500000","name":"Davao Oriental"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102510001","name":"Baon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4453},{"year":2020,"count":3186},{"year":2024,"count":3318}]},
+    {"code":"1102510003","name":"Bitaogan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2173},{"year":2020,"count":2166},{"year":2024,"count":2459}]},
+    {"code":"1102510004","name":"Cambaleon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1067},{"year":2020,"count":1028},{"year":2024,"count":1072}]},
+    {"code":"1102510005","name":"Dugmanon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1650},{"year":2020,"count":1754},{"year":2024,"count":1782}]},
+    {"code":"1102510006","name":"Iba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1132},{"year":2020,"count":887},{"year":2024,"count":951}]},
+    {"code":"1102510007","name":"La Union","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4890},{"year":2020,"count":4487},{"year":2024,"count":5591}]},
+    {"code":"1102510008","name":"Lapu-lapu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":857},{"year":2020,"count":722},{"year":2024,"count":757}]},
+    {"code":"1102510009","name":"Maag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":955},{"year":2020,"count":945},{"year":2024,"count":872}]},
+    {"code":"1102510010","name":"Manikling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2737},{"year":2020,"count":2684},{"year":2024,"count":2812}]},
+    {"code":"1102510011","name":"Maputi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":688},{"year":2020,"count":575},{"year":2024,"count":640}]},
+    {"code":"1102510012","name":"Batobato","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":8045},{"year":2020,"count":7984},{"year":2024,"count":8382}]},
+    {"code":"1102510013","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1040},{"year":2020,"count":1029},{"year":2024,"count":932}]},
+    {"code":"1102510014","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2365},{"year":2020,"count":2447},{"year":2024,"count":2521}]},
+    {"code":"1102510015","name":"Santo Rosario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":936},{"year":2020,"count":908},{"year":2024,"count":913}]},
+    {"code":"1102510016","name":"Sudlon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":766},{"year":2020,"count":724},{"year":2024,"count":721}]},
+    {"code":"1102510017","name":"Talisay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2278},{"year":2020,"count":2138},{"year":2024,"count":2261}]}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0702233000",
+  "name": "Moalboal",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":31130},{"year":2020,"count":36930},{"year":2024,"count":37993}],
+  "parents": [{"code":"0702200000","name":"Cebu"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0702233001","name":"Agbalanga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":940},{"year":2020,"count":1065},{"year":2024,"count":1120}]},
+    {"code":"0702233002","name":"Bala","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":700},{"year":2020,"count":767},{"year":2024,"count":893}]},
+    {"code":"0702233003","name":"Balabagon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1825},{"year":2020,"count":2395},{"year":2024,"count":2208}]},
+    {"code":"0702233004","name":"Basdiot","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5949},{"year":2020,"count":6867},{"year":2024,"count":6620}]},
+    {"code":"0702233005","name":"Batadbatad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1318},{"year":2020,"count":1619},{"year":2024,"count":1508}]},
+    {"code":"0702233006","name":"Bugho","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1824},{"year":2020,"count":2088},{"year":2024,"count":2241}]},
+    {"code":"0702233007","name":"Buguil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":756},{"year":2020,"count":832},{"year":2024,"count":735}]},
+    {"code":"0702233008","name":"Busay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1309},{"year":2020,"count":1613},{"year":2024,"count":1628}]},
+    {"code":"0702233009","name":"Lanao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1424},{"year":2020,"count":1914},{"year":2024,"count":2071}]},
+    {"code":"0702233010","name":"Poblacion East","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2521},{"year":2020,"count":2911},{"year":2024,"count":3182}]},
+    {"code":"0702233011","name":"Poblacion West","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3240},{"year":2020,"count":3567},{"year":2024,"count":2998}]},
+    {"code":"0702233012","name":"Saavedra","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2881},{"year":2020,"count":3381},{"year":2024,"count":3760}]},
+    {"code":"0702233013","name":"Tomonoy","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2018},{"year":2020,"count":2634},{"year":2024,"count":3188}]},
+    {"code":"0702233014","name":"Tuble","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2012},{"year":2020,"count":2415},{"year":2024,"count":3078}]},
+    {"code":"0702233015","name":"Tunga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2413},{"year":2020,"count":2862},{"year":2024,"count":2763}]}
+  ]
+}

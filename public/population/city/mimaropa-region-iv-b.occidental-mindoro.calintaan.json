@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705102000",
+  "name": "Calintaan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":29826},{"year":2020,"count":30190},{"year":2024,"count":31088}],
+  "parents": [{"code":"1705100000","name":"Occidental Mindoro"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705102001","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3652},{"year":2020,"count":3916},{"year":2024,"count":4394}]},
+    {"code":"1705102002","name":"Iriron","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3934},{"year":2020,"count":4613},{"year":2024,"count":4742}]},
+    {"code":"1705102003","name":"Malpalon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2572},{"year":2020,"count":2274},{"year":2024,"count":2349}]},
+    {"code":"1705102004","name":"New Dagupan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5272},{"year":2020,"count":5402},{"year":2024,"count":5300}]},
+    {"code":"1705102005","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7173},{"year":2020,"count":6859},{"year":2024,"count":6681}]},
+    {"code":"1705102006","name":"Poypoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3293},{"year":2020,"count":3399},{"year":2024,"count":3605}]},
+    {"code":"1705102007","name":"Tanyag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3930},{"year":2020,"count":3727},{"year":2024,"count":4017}]}
+  ]
+}

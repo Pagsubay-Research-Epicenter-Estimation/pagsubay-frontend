@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907341000",
+  "name": "Vincenzo A. Sagun",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":23759},{"year":2020,"count":24852},{"year":2024,"count":22619}],
+  "parents": [{"code":"0907300000","name":"Zamboanga del Sur"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907341001","name":"Bui-os","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1438},{"year":2020,"count":1479},{"year":2024,"count":1467}]},
+    {"code":"0907341002","name":"Cogon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1489},{"year":2020,"count":1574},{"year":2024,"count":1322}]},
+    {"code":"0907341003","name":"Danan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2413},{"year":2020,"count":2609},{"year":2024,"count":2177}]},
+    {"code":"0907341004","name":"Kabatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4920},{"year":2020,"count":5059},{"year":2024,"count":4258}]},
+    {"code":"0907341005","name":"Kapatagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1621},{"year":2020,"count":1716},{"year":2024,"count":1460}]},
+    {"code":"0907341006","name":"Limason","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1609},{"year":2020,"count":1683},{"year":2024,"count":1881}]},
+    {"code":"0907341007","name":"Linoguayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":904},{"year":2020,"count":930},{"year":2024,"count":822}]},
+    {"code":"0907341008","name":"Lumbal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1240},{"year":2020,"count":1282},{"year":2024,"count":1477}]},
+    {"code":"0907341009","name":"Lunib","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1685},{"year":2020,"count":1714},{"year":2024,"count":1458}]},
+    {"code":"0907341010","name":"Maculay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":902},{"year":2020,"count":984},{"year":2024,"count":800}]},
+    {"code":"0907341011","name":"Maraya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1331},{"year":2020,"count":1430},{"year":2024,"count":1319}]},
+    {"code":"0907341012","name":"Sagucan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1227},{"year":2020,"count":1272},{"year":2024,"count":1078}]},
+    {"code":"0907341013","name":"Waling-waling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1768},{"year":2020,"count":1818},{"year":2024,"count":1898}]},
+    {"code":"0907341014","name":"Ambulon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1212},{"year":2020,"count":1302},{"year":2024,"count":1202}]}
+  ]
+}

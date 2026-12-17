@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0105528000",
+  "name": "Mapandan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":37059},{"year":2020,"count":38058},{"year":2024,"count":38228}],
+  "parents": [{"code":"0105500000","name":"Pangasinan"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0105528001","name":"Amanoaoac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2678},{"year":2020,"count":1636},{"year":2024,"count":1656}]},
+    {"code":"0105528002","name":"Apaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1362},{"year":2020,"count":1467},{"year":2024,"count":1650}]},
+    {"code":"0105528003","name":"Aserda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1178},{"year":2020,"count":1108},{"year":2024,"count":1414}]},
+    {"code":"0105528004","name":"Baloling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3835},{"year":2020,"count":4393},{"year":2024,"count":4238}]},
+    {"code":"0105528006","name":"Coral","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1374},{"year":2020,"count":1389},{"year":2024,"count":1405}]},
+    {"code":"0105528007","name":"Golden","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1425},{"year":2020,"count":1399},{"year":2024,"count":1432}]},
+    {"code":"0105528008","name":"Jimenez","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1831},{"year":2020,"count":1995},{"year":2024,"count":2008}]},
+    {"code":"0105528009","name":"Lambayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1616},{"year":2020,"count":1756},{"year":2024,"count":1682}]},
+    {"code":"0105528010","name":"Luyan","level":"Bgy","urbanRural":"Urban","oldName":"Luyan South","population":[{"year":2015,"count":3225},{"year":2020,"count":3730},{"year":2024,"count":3344}]},
+    {"code":"0105528012","name":"Nilombot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4215},{"year":2020,"count":4411},{"year":2024,"count":4199}]},
+    {"code":"0105528013","name":"Pias","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4619},{"year":2020,"count":4699},{"year":2024,"count":4827}]},
+    {"code":"0105528014","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3714},{"year":2020,"count":3622},{"year":2024,"count":3509}]},
+    {"code":"0105528015","name":"Primicias","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1904},{"year":2020,"count":2071},{"year":2024,"count":2218}]},
+    {"code":"0105528016","name":"Santa Maria","level":"Bgy","urbanRural":"Rural","oldName":"Luyan North","population":[{"year":2015,"count":1305},{"year":2020,"count":1270},{"year":2024,"count":1585}]},
+    {"code":"0105528018","name":"Torres","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2778},{"year":2020,"count":3112},{"year":2024,"count":3061}]}
+  ]
+}

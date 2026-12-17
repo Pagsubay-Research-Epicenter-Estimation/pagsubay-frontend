@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606811000",
+  "name": "Lianga",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":29493},{"year":2020,"count":33869},{"year":2024,"count":34213}],
+  "parents": [{"code":"1606800000","name":"Surigao del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606811001","name":"Anibongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1188},{"year":2020,"count":1340},{"year":2024,"count":1307}]},
+    {"code":"1606811002","name":"Banahao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2298},{"year":2020,"count":2514},{"year":2024,"count":2563}]},
+    {"code":"1606811003","name":"Ban-as","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1618},{"year":2020,"count":1804},{"year":2024,"count":1844}]},
+    {"code":"1606811004","name":"Baucawe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1280},{"year":2020,"count":1573},{"year":2024,"count":1697}]},
+    {"code":"1606811005","name":"Diatagon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6198},{"year":2020,"count":7792},{"year":2024,"count":7668}]},
+    {"code":"1606811006","name":"Ganayon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1068},{"year":2020,"count":1193},{"year":2024,"count":1128}]},
+    {"code":"1606811007","name":"Liatimco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1921},{"year":2020,"count":2170},{"year":2024,"count":2194}]},
+    {"code":"1606811008","name":"Manyayay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2265},{"year":2020,"count":2580},{"year":2024,"count":2466}]},
+    {"code":"1606811009","name":"Payasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1991},{"year":2020,"count":2504},{"year":2024,"count":2613}]},
+    {"code":"1606811010","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4574},{"year":2020,"count":4842},{"year":2024,"count":4996}]},
+    {"code":"1606811011","name":"Saint Christine","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2707},{"year":2020,"count":2918},{"year":2024,"count":3079}]},
+    {"code":"1606811012","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1156},{"year":2020,"count":1367},{"year":2024,"count":1412}]},
+    {"code":"1606811013","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1229},{"year":2020,"count":1272},{"year":2024,"count":1246}]}
+  ]
+}

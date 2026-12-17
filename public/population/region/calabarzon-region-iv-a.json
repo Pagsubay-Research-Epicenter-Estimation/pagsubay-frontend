@@ -1,0 +1,17 @@
+{
+  "edition": "Q3_2026",
+  "code": "0400000000",
+  "name": "Region IV-A (CALABARZON)",
+  "level": "Reg",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":14414774},{"year":2020,"count":16195042},{"year":2024,"count":16933234}],
+  "parents": [],
+  "places": [
+    {"code":"0401000000","name":"Batangas","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":2694335},{"year":2020,"count":2908494},{"year":2024,"count":2994795}]},
+    {"code":"0402100000","name":"Cavite","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":3678301},{"year":2020,"count":4344829},{"year":2024,"count":4573884}]},
+    {"code":"0403400000","name":"Laguna","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":3035081},{"year":2020,"count":3382193},{"year":2024,"count":3687345}]},
+    {"code":"0405600000","name":"Quezon","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":1856582,"remark":"excluding CITY OF LUCENA"},{"year":2020,"count":1950459,"remark":"excluding CITY OF LUCENA"},{"year":2024,"count":1980338}]},
+    {"code":"0405800000","name":"Rizal","level":"Prov","incomeClass":"1st","population":[{"year":2015,"count":2884227},{"year":2020,"count":3330143},{"year":2024,"count":3416541}]},
+    {"code":"0431200000","name":"City of Lucena","level":"City","cityClass":"HUC","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":266248},{"year":2020,"count":278924},{"year":2024,"count":280331}]}
+  ]
+}

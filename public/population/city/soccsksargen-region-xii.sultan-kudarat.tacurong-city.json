@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "1206511000",
+  "name": "City of Tacurong",
+  "level": "City",
+  "cityClass": "CC",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":98316},{"year":2020,"count":109319},{"year":2024,"count":116945}],
+  "parents": [{"code":"1206500000","name":"Sultan Kudarat"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1206511001","name":"Baras","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3135},{"year":2020,"count":3561},{"year":2024,"count":3815}]},
+    {"code":"1206511002","name":"Buenaflor","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6006},{"year":2020,"count":6972},{"year":2024,"count":7199}]},
+    {"code":"1206511003","name":"Calean","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2498},{"year":2020,"count":3456},{"year":2024,"count":3953}]},
+    {"code":"1206511004","name":"Carmen","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3377},{"year":2020,"count":4092},{"year":2024,"count":4109}]},
+    {"code":"1206511005","name":"D'Ledesma","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1356},{"year":2020,"count":1450},{"year":2024,"count":1564}]},
+    {"code":"1206511006","name":"Virginia Griño","level":"Bgy","urbanRural":"Urban","oldName":"Gansing","population":[{"year":2015,"count":6537},{"year":2020,"count":7649},{"year":2024,"count":7825}]},
+    {"code":"1206511007","name":"Kalandagan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2439},{"year":2020,"count":2984},{"year":2024,"count":3279}]},
+    {"code":"1206511008","name":"Enrique J.C. Montilla","level":"Bgy","urbanRural":"Urban","oldName":"Lower Katungal","population":[{"year":2015,"count":6264},{"year":2020,"count":7055},{"year":2024,"count":7831}]},
+    {"code":"1206511010","name":"New Isabela","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11711},{"year":2020,"count":11818},{"year":2024,"count":12361}]},
+    {"code":"1206511011","name":"New Lagao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2795},{"year":2020,"count":3683},{"year":2024,"count":4055}]},
+    {"code":"1206511012","name":"New Passi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2963},{"year":2020,"count":2967},{"year":2024,"count":3123}]},
+    {"code":"1206511013","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":16199},{"year":2020,"count":15696},{"year":2024,"count":15969}]},
+    {"code":"1206511014","name":"Rajah Nuda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3868},{"year":2020,"count":3904},{"year":2024,"count":3947}]},
+    {"code":"1206511015","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1306},{"year":2020,"count":1446},{"year":2024,"count":1507}]},
+    {"code":"1206511016","name":"San Emmanuel","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6472},{"year":2020,"count":7847},{"year":2024,"count":8462}]},
+    {"code":"1206511019","name":"San Pablo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":12722},{"year":2020,"count":14733},{"year":2024,"count":16757}]},
+    {"code":"1206511020","name":"Upper Katungal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3736},{"year":2020,"count":4609},{"year":2024,"count":4916}]},
+    {"code":"1206511021","name":"Tina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2576},{"year":2020,"count":3021},{"year":2024,"count":3622}]},
+    {"code":"1206511022","name":"San Rafael","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1113},{"year":2020,"count":999},{"year":2024,"count":1176}]},
+    {"code":"1206511023","name":"Lancheta","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1243},{"year":2020,"count":1377},{"year":2024,"count":1475}]}
+  ]
+}

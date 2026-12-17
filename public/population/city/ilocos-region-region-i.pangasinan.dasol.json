@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0105519000",
+  "name": "Dasol",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":29110},{"year":2020,"count":31355},{"year":2024,"count":31842}],
+  "parents": [{"code":"0105500000","name":"Pangasinan"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0105519001","name":"Alilao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":532},{"year":2020,"count":567},{"year":2024,"count":559}]},
+    {"code":"0105519002","name":"Amalbalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1821},{"year":2020,"count":1967},{"year":2024,"count":1968}]},
+    {"code":"0105519003","name":"Bobonot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1361},{"year":2020,"count":1620},{"year":2024,"count":1683}]},
+    {"code":"0105519004","name":"Eguia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3194},{"year":2020,"count":3114},{"year":2024,"count":3177}]},
+    {"code":"0105519005","name":"Gais-Guipe","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2502},{"year":2020,"count":2625},{"year":2024,"count":2763}]},
+    {"code":"0105519006","name":"Hermosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1652},{"year":2020,"count":1767},{"year":2024,"count":1822}]},
+    {"code":"0105519007","name":"Macalang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2025},{"year":2020,"count":1939},{"year":2024,"count":1882}]},
+    {"code":"0105519008","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":682},{"year":2020,"count":705},{"year":2024,"count":779}]},
+    {"code":"0105519010","name":"Malacapas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1046},{"year":2020,"count":1253},{"year":2024,"count":976}]},
+    {"code":"0105519011","name":"Malimpin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1392},{"year":2020,"count":1646},{"year":2024,"count":1935}]},
+    {"code":"0105519012","name":"Osmeña","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1541},{"year":2020,"count":1771},{"year":2024,"count":1738}]},
+    {"code":"0105519013","name":"Petal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1507},{"year":2020,"count":1735},{"year":2024,"count":1856}]},
+    {"code":"0105519014","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3416},{"year":2020,"count":3443},{"year":2024,"count":3546}]},
+    {"code":"0105519015","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1128},{"year":2020,"count":1392},{"year":2024,"count":1353}]},
+    {"code":"0105519016","name":"Tambac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":838},{"year":2020,"count":884},{"year":2024,"count":799}]},
+    {"code":"0105519017","name":"Tambobong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1658},{"year":2020,"count":2089},{"year":2024,"count":2089}]},
+    {"code":"0105519018","name":"Uli","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2033},{"year":2020,"count":1954},{"year":2024,"count":2069}]},
+    {"code":"0105519019","name":"Viga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":782},{"year":2020,"count":884},{"year":2024,"count":848}]}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0105506000",
+  "name": "Asingan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":57355},{"year":2020,"count":57811},{"year":2024,"count":58349}],
+  "parents": [{"code":"0105500000","name":"Pangasinan"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0105506002","name":"Ariston Este","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1162},{"year":2020,"count":1339},{"year":2024,"count":1321}]},
+    {"code":"0105506003","name":"Ariston Weste","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2958},{"year":2020,"count":3289},{"year":2024,"count":3345}]},
+    {"code":"0105506004","name":"Bantog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4421},{"year":2020,"count":4333},{"year":2024,"count":4313}]},
+    {"code":"0105506005","name":"Baro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2846},{"year":2020,"count":2684},{"year":2024,"count":2628}]},
+    {"code":"0105506006","name":"Bobonan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1402},{"year":2020,"count":1342},{"year":2024,"count":1388}]},
+    {"code":"0105506007","name":"Cabalitian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2449},{"year":2020,"count":2514},{"year":2024,"count":2663}]},
+    {"code":"0105506008","name":"Calepaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4086},{"year":2020,"count":4298},{"year":2024,"count":4230}]},
+    {"code":"0105506009","name":"Carosucan Norte","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3824},{"year":2020,"count":3888},{"year":2024,"count":3746}]},
+    {"code":"0105506010","name":"Carosucan Sur","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3255},{"year":2020,"count":3413},{"year":2024,"count":3353}]},
+    {"code":"0105506011","name":"Coldit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1746},{"year":2020,"count":1732},{"year":2024,"count":1749}]},
+    {"code":"0105506012","name":"Domanpot","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5728},{"year":2020,"count":5455},{"year":2024,"count":5618}]},
+    {"code":"0105506013","name":"Dupac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2248},{"year":2020,"count":2372},{"year":2024,"count":2423}]},
+    {"code":"0105506014","name":"Macalong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3663},{"year":2020,"count":3944},{"year":2024,"count":4044}]},
+    {"code":"0105506015","name":"Palaris","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2120},{"year":2020,"count":1877},{"year":2024,"count":2061}]},
+    {"code":"0105506016","name":"Poblacion East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2930},{"year":2020,"count":2471},{"year":2024,"count":2432}]},
+    {"code":"0105506017","name":"Poblacion West","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1570},{"year":2020,"count":1546},{"year":2024,"count":1525}]},
+    {"code":"0105506018","name":"San Vicente Este","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1354},{"year":2020,"count":1608},{"year":2024,"count":1628}]},
+    {"code":"0105506019","name":"San Vicente Weste","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2265},{"year":2020,"count":2404},{"year":2024,"count":2419}]},
+    {"code":"0105506020","name":"Sanchez","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1275},{"year":2020,"count":1192},{"year":2024,"count":1132}]},
+    {"code":"0105506021","name":"Sobol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2701},{"year":2020,"count":2530},{"year":2024,"count":2604}]},
+    {"code":"0105506022","name":"Toboy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3352},{"year":2020,"count":3580},{"year":2024,"count":3727}]}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907324000",
+  "name": "San Miguel",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":19205},{"year":2020,"count":19838},{"year":2024,"count":20037}],
+  "parents": [{"code":"0907300000","name":"Zamboanga del Sur"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907324002","name":"Betinan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1562},{"year":2020,"count":1734},{"year":2024,"count":1560}]},
+    {"code":"0907324003","name":"Bulawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":965},{"year":2020,"count":1006},{"year":2024,"count":1012}]},
+    {"code":"0907324004","name":"Calube","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":707},{"year":2020,"count":721},{"year":2024,"count":777}]},
+    {"code":"0907324005","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":524},{"year":2020,"count":567},{"year":2024,"count":600}]},
+    {"code":"0907324007","name":"Dao-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1617},{"year":2020,"count":1634},{"year":2024,"count":1607}]},
+    {"code":"0907324008","name":"Dumalian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":670},{"year":2020,"count":708},{"year":2024,"count":731}]},
+    {"code":"0907324009","name":"Fatima","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":766},{"year":2020,"count":773},{"year":2024,"count":803}]},
+    {"code":"0907324012","name":"Langilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":886},{"year":2020,"count":921},{"year":2024,"count":878}]},
+    {"code":"0907324013","name":"Lantawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":875},{"year":2020,"count":893},{"year":2024,"count":872}]},
+    {"code":"0907324014","name":"Laperian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":492},{"year":2020,"count":513},{"year":2024,"count":566}]},
+    {"code":"0907324015","name":"Libuganan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":636},{"year":2020,"count":652},{"year":2024,"count":512}]},
+    {"code":"0907324016","name":"Limonan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1937},{"year":2020,"count":2041},{"year":2024,"count":2055}]},
+    {"code":"0907324017","name":"Mati","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1677},{"year":2020,"count":1705},{"year":2024,"count":1893}]},
+    {"code":"0907324018","name":"Ocapan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":732},{"year":2020,"count":763},{"year":2024,"count":731}]},
+    {"code":"0907324019","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2769},{"year":2020,"count":2970},{"year":2024,"count":3176}]},
+    {"code":"0907324020","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":666},{"year":2020,"count":688},{"year":2024,"count":704}]},
+    {"code":"0907324021","name":"Sayog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1289},{"year":2020,"count":1102},{"year":2024,"count":1106}]},
+    {"code":"0907324022","name":"Tapian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":435},{"year":2020,"count":447},{"year":2024,"count":454}]}
+  ]
+}

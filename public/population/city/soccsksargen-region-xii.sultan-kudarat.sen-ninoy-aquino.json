@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "1206512000",
+  "name": "Sen. Ninoy Aquino",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":46882},{"year":2020,"count":47374},{"year":2024,"count":48003}],
+  "parents": [{"code":"1206500000","name":"Sultan Kudarat"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1206512001","name":"Banali","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2307},{"year":2020,"count":2220},{"year":2024,"count":2370}]},
+    {"code":"1206512002","name":"Basag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2530},{"year":2020,"count":2113},{"year":2024,"count":2006}]},
+    {"code":"1206512003","name":"Buenaflores","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2666},{"year":2020,"count":2734},{"year":2024,"count":2895}]},
+    {"code":"1206512004","name":"Bugso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4110},{"year":2020,"count":3923},{"year":2024,"count":3766}]},
+    {"code":"1206512005","name":"Buklod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1177},{"year":2020,"count":1054},{"year":2024,"count":1049}]},
+    {"code":"1206512006","name":"Gapok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1750},{"year":2020,"count":1561},{"year":2024,"count":1652}]},
+    {"code":"1206512007","name":"Kadi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1392},{"year":2020,"count":1168},{"year":2024,"count":1106}]},
+    {"code":"1206512008","name":"Kapatagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":848},{"year":2020,"count":915},{"year":2024,"count":933}]},
+    {"code":"1206512009","name":"Kiadsam","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1841},{"year":2020,"count":2084},{"year":2024,"count":2167}]},
+    {"code":"1206512010","name":"Kuden","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3957},{"year":2020,"count":4421},{"year":2024,"count":4465}]},
+    {"code":"1206512011","name":"Kulaman","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4701},{"year":2020,"count":5364},{"year":2024,"count":5479}]},
+    {"code":"1206512012","name":"Lagubang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2736},{"year":2020,"count":3038},{"year":2024,"count":2986}]},
+    {"code":"1206512013","name":"Langgal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2081},{"year":2020,"count":1945},{"year":2024,"count":1830}]},
+    {"code":"1206512014","name":"Limuhay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1180},{"year":2020,"count":1188},{"year":2024,"count":1195}]},
+    {"code":"1206512015","name":"Malegdeg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2398},{"year":2020,"count":2616},{"year":2024,"count":2823}]},
+    {"code":"1206512016","name":"Midtungok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3382},{"year":2020,"count":3789},{"year":2024,"count":3872}]},
+    {"code":"1206512017","name":"Nati","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1511},{"year":2020,"count":1418},{"year":2024,"count":1595}]},
+    {"code":"1206512018","name":"Sewod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2361},{"year":2020,"count":2196},{"year":2024,"count":2370}]},
+    {"code":"1206512019","name":"Tacupis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1200},{"year":2020,"count":1250},{"year":2024,"count":1161}]},
+    {"code":"1206512020","name":"Tinalon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2754},{"year":2020,"count":2377},{"year":2024,"count":2283}]}
+  ]
+}

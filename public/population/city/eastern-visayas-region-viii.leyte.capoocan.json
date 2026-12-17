@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0803714000",
+  "name": "Capoocan",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":33617},{"year":2020,"count":33721},{"year":2024,"count":34388}],
+  "parents": [{"code":"0803700000","name":"Leyte"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0803714001","name":"Balucanad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1621},{"year":2020,"count":1660},{"year":2024,"count":2464}]},
+    {"code":"0803714002","name":"Balud","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2835},{"year":2020,"count":2892},{"year":2024,"count":2652}]},
+    {"code":"0803714003","name":"Balugo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":369},{"year":2020,"count":286},{"year":2024,"count":306}]},
+    {"code":"0803714004","name":"Cabul-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1955},{"year":2020,"count":1920},{"year":2024,"count":1890}]},
+    {"code":"0803714006","name":"Gayad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":763},{"year":2020,"count":717},{"year":2024,"count":725}]},
+    {"code":"0803714007","name":"Culasian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2957},{"year":2020,"count":2943},{"year":2024,"count":2902}]},
+    {"code":"0803714008","name":"Guinadiongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":649},{"year":2020,"count":494},{"year":2024,"count":517}]},
+    {"code":"0803714009","name":"Lemon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2783},{"year":2020,"count":2562},{"year":2024,"count":2700}]},
+    {"code":"0803714010","name":"Libertad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1136},{"year":2020,"count":1119},{"year":2024,"count":1156}]},
+    {"code":"0803714011","name":"Manloy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":693},{"year":2020,"count":852},{"year":2024,"count":850}]},
+    {"code":"0803714012","name":"Nauguisan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":359},{"year":2020,"count":396},{"year":2024,"count":392}]},
+    {"code":"0803714014","name":"Pinamopoan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3010},{"year":2020,"count":3233},{"year":2024,"count":3329}]},
+    {"code":"0803714015","name":"Poblacion Zone I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2348},{"year":2020,"count":2386},{"year":2024,"count":2287}]},
+    {"code":"0803714016","name":"Poblacion Zone II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4731},{"year":2020,"count":4668},{"year":2024,"count":4389}]},
+    {"code":"0803714017","name":"Potot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":853},{"year":2020,"count":846},{"year":2024,"count":809}]},
+    {"code":"0803714018","name":"San Joaquin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1466},{"year":2020,"count":1723},{"year":2024,"count":1784}]},
+    {"code":"0803714019","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1289},{"year":2020,"count":1250},{"year":2024,"count":1399}]},
+    {"code":"0803714020","name":"Talairan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":943},{"year":2020,"count":856},{"year":2024,"count":884}]},
+    {"code":"0803714021","name":"Talisay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":642},{"year":2020,"count":658},{"year":2024,"count":672}]},
+    {"code":"0803714022","name":"Tolibao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":708},{"year":2020,"count":709},{"year":2024,"count":710}]},
+    {"code":"0803714023","name":"Visares","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1507},{"year":2020,"count":1551},{"year":2024,"count":1571}]}
+  ]
+}

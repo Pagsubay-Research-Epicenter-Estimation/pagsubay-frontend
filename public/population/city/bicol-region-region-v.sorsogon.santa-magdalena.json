@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0506215000",
+  "name": "Santa Magdalena",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":16848},{"year":2020,"count":17096},{"year":2024,"count":17400}],
+  "parents": [{"code":"0506200000","name":"Sorsogon"},{"code":"0500000000","name":"Region V (Bicol Region)"}],
+  "places": [
+    {"code":"0506215001","name":"La Esperanza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":475},{"year":2020,"count":514},{"year":2024,"count":473}]},
+    {"code":"0506215002","name":"Peñafrancia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":781},{"year":2020,"count":835},{"year":2024,"count":842}]},
+    {"code":"0506215003","name":"Barangay Poblacion I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1139},{"year":2020,"count":1091},{"year":2024,"count":1157}]},
+    {"code":"0506215004","name":"Barangay Poblacion II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":584},{"year":2020,"count":558},{"year":2024,"count":564}]},
+    {"code":"0506215005","name":"Barangay Poblacion III","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":792},{"year":2020,"count":846},{"year":2024,"count":826}]},
+    {"code":"0506215006","name":"Barangay Poblacion IV","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1151},{"year":2020,"count":1289},{"year":2024,"count":1262}]},
+    {"code":"0506215007","name":"Salvacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1527},{"year":2020,"count":1562},{"year":2024,"count":1593}]},
+    {"code":"0506215008","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1474},{"year":2020,"count":1510},{"year":2024,"count":1406}]},
+    {"code":"0506215009","name":"San Bartolome","level":"Bgy","urbanRural":"Rural","oldName":"Talaongan","population":[{"year":2015,"count":3037},{"year":2020,"count":2823},{"year":2024,"count":2998}]},
+    {"code":"0506215010","name":"San Eugenio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":961},{"year":2020,"count":1084},{"year":2024,"count":1133}]},
+    {"code":"0506215011","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1557},{"year":2020,"count":1581},{"year":2024,"count":1602}]},
+    {"code":"0506215012","name":"San Rafael","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1204},{"year":2020,"count":1336},{"year":2024,"count":1333}]},
+    {"code":"0506215013","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1249},{"year":2020,"count":1185},{"year":2024,"count":1228}]},
+    {"code":"0506215014","name":"San Sebastian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":917},{"year":2020,"count":882},{"year":2024,"count":983}]}
+  ]
+}

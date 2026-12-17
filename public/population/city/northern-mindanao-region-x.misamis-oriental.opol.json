@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004321000",
+  "name": "Opol",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":61503},{"year":2020,"count":66327},{"year":2024,"count":66836}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004321001","name":"Awang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1492},{"year":2020,"count":1904},{"year":2024,"count":1796}]},
+    {"code":"1004321002","name":"Bagocboc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2739},{"year":2020,"count":3268},{"year":2024,"count":3320}]},
+    {"code":"1004321003","name":"Barra","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":14665},{"year":2020,"count":14823},{"year":2024,"count":14963}]},
+    {"code":"1004321004","name":"Bonbon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3056},{"year":2020,"count":3179},{"year":2024,"count":3291}]},
+    {"code":"1004321005","name":"Cauyonan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1110},{"year":2020,"count":988},{"year":2024,"count":1074}]},
+    {"code":"1004321006","name":"Igpit","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11800},{"year":2020,"count":12902},{"year":2024,"count":11951}]},
+    {"code":"1004321007","name":"Limonda","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":726},{"year":2020,"count":784},{"year":2024,"count":1195}]},
+    {"code":"1004321008","name":"Luyongbonbon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3628},{"year":2020,"count":3171},{"year":2024,"count":3046}]},
+    {"code":"1004321009","name":"Malanang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6657},{"year":2020,"count":8404},{"year":2024,"count":9150}]},
+    {"code":"1004321011","name":"Nangcaon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":903},{"year":2020,"count":793},{"year":2024,"count":804}]},
+    {"code":"1004321013","name":"Patag","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5570},{"year":2020,"count":6618},{"year":2024,"count":7000}]},
+    {"code":"1004321014","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3558},{"year":2020,"count":3376},{"year":2024,"count":3280}]},
+    {"code":"1004321015","name":"Taboc","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3400},{"year":2020,"count":3912},{"year":2024,"count":3732}]},
+    {"code":"1004321016","name":"Tingalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2199},{"year":2020,"count":2205},{"year":2024,"count":2234}]}
+  ]
+}

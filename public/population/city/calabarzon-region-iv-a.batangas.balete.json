@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0401004000",
+  "name": "Balete",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":22661},{"year":2020,"count":24055},{"year":2024,"count":24202}],
+  "parents": [{"code":"0401000000","name":"Batangas"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0401004001","name":"Alangilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":428},{"year":2020,"count":356},{"year":2024,"count":431}]},
+    {"code":"0401004002","name":"Calawit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1028},{"year":2020,"count":null},{"year":2024,"count":null}]},
+    {"code":"0401004003","name":"Looc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2098},{"year":2020,"count":2273},{"year":2024,"count":2584}]},
+    {"code":"0401004004","name":"Magapi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2133},{"year":2020,"count":2187},{"year":2024,"count":2235}]},
+    {"code":"0401004005","name":"Makina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1757},{"year":2020,"count":3624},{"year":2024,"count":3581}]},
+    {"code":"0401004006","name":"Malabanan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4637},{"year":2020,"count":5049},{"year":2024,"count":5022}]},
+    {"code":"0401004007","name":"Paligawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2047},{"year":2020,"count":2032},{"year":2024,"count":2116}]},
+    {"code":"0401004008","name":"Palsara","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1391},{"year":2020,"count":1431},{"year":2024,"count":1467}]},
+    {"code":"0401004009","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2573},{"year":2020,"count":2289},{"year":2024,"count":2242}]},
+    {"code":"0401004010","name":"Sala","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1753},{"year":2020,"count":1735},{"year":2024,"count":1646}]},
+    {"code":"0401004011","name":"Sampalocan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1086},{"year":2020,"count":1196},{"year":2024,"count":1052}]},
+    {"code":"0401004012","name":"Solis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":712},{"year":2020,"count":790},{"year":2024,"count":984}]},
+    {"code":"0401004013","name":"San Sebastian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1018},{"year":2020,"count":1093},{"year":2024,"count":842}]}
+  ]
+}

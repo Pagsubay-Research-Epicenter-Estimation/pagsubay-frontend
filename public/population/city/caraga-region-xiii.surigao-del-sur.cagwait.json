@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606804000",
+  "name": "Cagwait",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":20384},{"year":2020,"count":21747},{"year":2024,"count":22305}],
+  "parents": [{"code":"1606800000","name":"Surigao del Sur"},{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606804001","name":"Aras-Asan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4595},{"year":2020,"count":4659},{"year":2024,"count":4693}]},
+    {"code":"1606804002","name":"Bacolod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2070},{"year":2020,"count":2168},{"year":2024,"count":2184}]},
+    {"code":"1606804003","name":"Bitaugan East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":840},{"year":2020,"count":905},{"year":2024,"count":1274}]},
+    {"code":"1606804004","name":"Bitaugan West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1536},{"year":2020,"count":1560},{"year":2024,"count":1189}]},
+    {"code":"1606804005","name":"Tawagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":500},{"year":2020,"count":562},{"year":2024,"count":582}]},
+    {"code":"1606804006","name":"Lactudan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":783},{"year":2020,"count":739},{"year":2024,"count":805}]},
+    {"code":"1606804007","name":"Mat-e","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":648},{"year":2020,"count":644},{"year":2024,"count":696}]},
+    {"code":"1606804008","name":"La Purisima","level":"Bgy","urbanRural":"Rural","oldName":"Palhe","population":[{"year":2015,"count":1319},{"year":2020,"count":1377},{"year":2024,"count":1728}]},
+    {"code":"1606804009","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1683},{"year":2020,"count":1790},{"year":2024,"count":1810}]},
+    {"code":"1606804011","name":"Unidad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3766},{"year":2020,"count":4242},{"year":2024,"count":4140}]},
+    {"code":"1606804012","name":"Tubo-tubo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2644},{"year":2020,"count":3101},{"year":2024,"count":3204}]}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1600200000",
+  "name": "Agusan del Norte",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":354503,"remark":"excluding CITY OF BUTUAN"},{"year":2020,"count":387503,"remark":"excluding CITY OF BUTUAN"},{"year":2024,"count":404100}],
+  "parents": [{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "note": "Doesn't count City of Butuan: PSA counts highly urbanized cities on their own.",
+  "places": [
+    {"code":"1600201000","name":"Buenavista","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":61614},{"year":2020,"count":68892},{"year":2024,"count":70691}]},
+    {"code":"1600203000","name":"City of Cabadbaran","level":"City","cityClass":"CC","incomeClass":"3rd","population":[{"year":2015,"count":73639},{"year":2020,"count":80354},{"year":2024,"count":82343}]},
+    {"code":"1600204000","name":"Carmen","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":20839},{"year":2020,"count":23172},{"year":2024,"count":23304}]},
+    {"code":"1600205000","name":"Jabonga","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":23184},{"year":2020,"count":24855},{"year":2024,"count":25937}]},
+    {"code":"1600206000","name":"Kitcharao","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":18659},{"year":2020,"count":21278},{"year":2024,"count":22671}]},
+    {"code":"1600207000","name":"Las Nieves","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":28414},{"year":2020,"count":30240},{"year":2024,"count":32402}]},
+    {"code":"1600208000","name":"Magallanes","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":21007},{"year":2020,"count":22293},{"year":2024,"count":22780}]},
+    {"code":"1600209000","name":"Nasipit","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":41957},{"year":2020,"count":44822},{"year":2024,"count":46382}]},
+    {"code":"1600210000","name":"Santiago","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":24200},{"year":2020,"count":28657},{"year":2024,"count":33877}]},
+    {"code":"1600211000","name":"Tubay","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":24932},{"year":2020,"count":25785},{"year":2024,"count":26463}]},
+    {"code":"1600212000","name":"Remedios T. Romualdez","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":16058},{"year":2020,"count":17155},{"year":2024,"count":17250}]}
+  ]
+}

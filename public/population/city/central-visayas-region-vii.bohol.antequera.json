@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701204000",
+  "name": "Antequera",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":14425},{"year":2020,"count":14990},{"year":2024,"count":14881}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701204001","name":"Angilan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":947},{"year":2020,"count":936},{"year":2024,"count":907}]},
+    {"code":"0701204002","name":"Bantolinao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1274},{"year":2020,"count":1271},{"year":2024,"count":1314}]},
+    {"code":"0701204003","name":"Bicahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":766},{"year":2020,"count":766},{"year":2024,"count":775}]},
+    {"code":"0701204004","name":"Bitaugan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":622},{"year":2020,"count":592},{"year":2024,"count":615}]},
+    {"code":"0701204005","name":"Bungahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":832},{"year":2020,"count":884},{"year":2024,"count":919}]},
+    {"code":"0701204007","name":"Canlaas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":650},{"year":2020,"count":757},{"year":2024,"count":698}]},
+    {"code":"0701204008","name":"Cansibuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":569},{"year":2020,"count":614},{"year":2024,"count":630}]},
+    {"code":"0701204009","name":"Can-omay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":543},{"year":2020,"count":820},{"year":2024,"count":876}]},
+    {"code":"0701204010","name":"Celing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":684},{"year":2020,"count":692},{"year":2024,"count":684}]},
+    {"code":"0701204011","name":"Danao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":473},{"year":2020,"count":489},{"year":2024,"count":590}]},
+    {"code":"0701204012","name":"Danicop","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":659},{"year":2020,"count":716},{"year":2024,"count":675}]},
+    {"code":"0701204013","name":"Mag-aso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":407},{"year":2020,"count":469},{"year":2024,"count":470}]},
+    {"code":"0701204014","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1404},{"year":2020,"count":1220},{"year":2024,"count":1061}]},
+    {"code":"0701204015","name":"Quinapon-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":283},{"year":2020,"count":258},{"year":2024,"count":281}]},
+    {"code":"0701204016","name":"Santo Rosario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":528},{"year":2020,"count":496},{"year":2024,"count":471}]},
+    {"code":"0701204017","name":"Tabuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":579},{"year":2020,"count":663},{"year":2024,"count":672}]},
+    {"code":"0701204018","name":"Tagubaas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":456},{"year":2020,"count":421},{"year":2024,"count":451}]},
+    {"code":"0701204019","name":"Tupas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":850},{"year":2020,"count":796},{"year":2024,"count":767}]},
+    {"code":"0701204020","name":"Ubojan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":450},{"year":2020,"count":552},{"year":2024,"count":501}]},
+    {"code":"0701204021","name":"Viga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":586},{"year":2020,"count":562},{"year":2024,"count":535}]},
+    {"code":"0701204022","name":"Villa Aurora","level":"Bgy","urbanRural":"Rural","oldName":"Canoc-oc","population":[{"year":2015,"count":863},{"year":2020,"count":1016},{"year":2024,"count":989}]}
+  ]
+}

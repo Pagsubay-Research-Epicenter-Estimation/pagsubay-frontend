@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0305422000",
+  "name": "Sasmuan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "oldName": "Sexmoan",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":28004},{"year":2020,"count":29076},{"year":2024,"count":32081}],
+  "parents": [{"code":"0305400000","name":"Pampanga"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0305422001","name":"Batang 1st","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":292},{"year":2020,"count":299},{"year":2024,"count":348}]},
+    {"code":"0305422002","name":"Batang 2nd","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1223},{"year":2020,"count":1222},{"year":2024,"count":1513}]},
+    {"code":"0305422004","name":"Mabuanbuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":886},{"year":2020,"count":900},{"year":2024,"count":1058}]},
+    {"code":"0305422005","name":"Malusac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2488},{"year":2020,"count":2461},{"year":2024,"count":2604}]},
+    {"code":"0305422006","name":"Sta. Lucia","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3490},{"year":2020,"count":3538},{"year":2024,"count":3688}]},
+    {"code":"0305422007","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2317},{"year":2020,"count":2539},{"year":2024,"count":3079}]},
+    {"code":"0305422008","name":"San Nicolas 1st","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2625},{"year":2020,"count":2687},{"year":2024,"count":2745}]},
+    {"code":"0305422009","name":"San Nicolas 2nd","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3065},{"year":2020,"count":1678},{"year":2024,"count":3886}]},
+    {"code":"0305422010","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3210},{"year":2020,"count":5111},{"year":2024,"count":4144}]},
+    {"code":"0305422011","name":"Santa Monica","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3829},{"year":2020,"count":3961},{"year":2024,"count":4035}]},
+    {"code":"0305422012","name":"Santo Tomas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3206},{"year":2020,"count":3227},{"year":2024,"count":3344}]},
+    {"code":"0305422013","name":"Sebitanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1373},{"year":2020,"count":1453},{"year":2024,"count":1637}]}
+  ]
+}

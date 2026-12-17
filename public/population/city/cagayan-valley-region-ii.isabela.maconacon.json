@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0203117000",
+  "name": "Maconacon",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":4253},{"year":2020,"count":3977},{"year":2024,"count":4252}],
+  "parents": [{"code":"0203100000","name":"Isabela"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0203117001","name":"Diana","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":165},{"year":2020,"count":192},{"year":2024,"count":262}]},
+    {"code":"0203117002","name":"Eleanor","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":244},{"year":2020,"count":234},{"year":2024,"count":247}]},
+    {"code":"0203117003","name":"Fely","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":813},{"year":2020,"count":825},{"year":2024,"count":997}]},
+    {"code":"0203117004","name":"Lita","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":292},{"year":2020,"count":294},{"year":2024,"count":308}]},
+    {"code":"0203117005","name":"Reina Mercedes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":646},{"year":2020,"count":483},{"year":2024,"count":568}]},
+    {"code":"0203117006","name":"Minanga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":535},{"year":2020,"count":442},{"year":2024,"count":386}]},
+    {"code":"0203117007","name":"Malasin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":558},{"year":2020,"count":613},{"year":2024,"count":623}]},
+    {"code":"0203117008","name":"Canadam","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":227},{"year":2020,"count":150},{"year":2024,"count":185}]},
+    {"code":"0203117009","name":"Aplaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":338},{"year":2020,"count":365},{"year":2024,"count":390}]},
+    {"code":"0203117010","name":"Santa Marina","level":"Bgy","urbanRural":"Rural","oldName":"Dianggo","population":[{"year":2015,"count":435},{"year":2020,"count":379},{"year":2024,"count":286}]}
+  ]
+}

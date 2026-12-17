@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "0607904000",
+  "name": "San Lorenzo",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":26112},{"year":2020,"count":29444},{"year":2024,"count":30266}],
+  "parents": [{"code":"0607900000","name":"Guimaras"},{"code":"0600000000","name":"Region VI (Western Visayas)"}],
+  "places": [
+    {"code":"0607904001","name":"Aguilar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1868},{"year":2020,"count":1879},{"year":2024,"count":1708}]},
+    {"code":"0607904002","name":"Cabano","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4917},{"year":2020,"count":5795},{"year":2024,"count":5880}]},
+    {"code":"0607904003","name":"Cabungahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1341},{"year":2020,"count":1464},{"year":2024,"count":1486}]},
+    {"code":"0607904004","name":"Constancia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3416},{"year":2020,"count":3769},{"year":2024,"count":4068}]},
+    {"code":"0607904005","name":"Gaban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2253},{"year":2020,"count":2524},{"year":2024,"count":2554}]},
+    {"code":"0607904006","name":"Igcawayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1246},{"year":2020,"count":1447},{"year":2024,"count":1337}]},
+    {"code":"0607904007","name":"M. Chavez","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2803},{"year":2020,"count":3469},{"year":2024,"count":3500}]},
+    {"code":"0607904008","name":"San Enrique","level":"Bgy","urbanRural":"Rural","oldName":"Lebas","population":[{"year":2015,"count":2051},{"year":2020,"count":2251},{"year":2024,"count":2224}]},
+    {"code":"0607904009","name":"Sapal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1547},{"year":2020,"count":1777},{"year":2024,"count":1832}]},
+    {"code":"0607904010","name":"Sebario","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1603},{"year":2020,"count":1720},{"year":2024,"count":1764}]},
+    {"code":"0607904011","name":"Suclaran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1934},{"year":2020,"count":2010},{"year":2024,"count":2103}]},
+    {"code":"0607904012","name":"Tamborong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1133},{"year":2020,"count":1339},{"year":2024,"count":1810}]}
+  ]
+}

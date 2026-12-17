@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "0906604000",
+  "name": "Luuk",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2024,"count":44741}],
+  "parents": [{"code":"0906600000","name":"Sulu"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0906604004","name":"Bual","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2638}]},
+    {"code":"0906604007","name":"Kan-Bulak","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2420}]},
+    {"code":"0906604008","name":"Kan-Mindus","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3361}]},
+    {"code":"0906604012","name":"Lambago","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3038}]},
+    {"code":"0906604013","name":"Lianutan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3191}]},
+    {"code":"0906604014","name":"Lingah","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2000}]},
+    {"code":"0906604015","name":"Mananti","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2774}]},
+    {"code":"0906604021","name":"Tubig-Puti","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":13540}]},
+    {"code":"0906604024","name":"Tandu-Bato","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3362}]},
+    {"code":"0906604028","name":"Tulayan Island","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3050}]},
+    {"code":"0906604029","name":"Guimbaun","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":2009}]},
+    {"code":"0906604030","name":"Niog-niog","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3358}]}
+  ]
+}

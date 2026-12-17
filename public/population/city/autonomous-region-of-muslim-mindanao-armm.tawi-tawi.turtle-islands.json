@@ -1,0 +1,14 @@
+{
+  "edition": "Q3_2026",
+  "code": "1907008000",
+  "name": "Turtle Islands",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":4727},{"year":2020,"count":5683},{"year":2024,"count":7665}],
+  "parents": [{"code":"1907000000","name":"Tawi-Tawi"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1907008001","name":"Taganak Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3376},{"year":2020,"count":4207},{"year":2024,"count":6177}]},
+    {"code":"1907008002","name":"Likud Bakkao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1351},{"year":2020,"count":1476},{"year":2024,"count":1488}]}
+  ]
+}

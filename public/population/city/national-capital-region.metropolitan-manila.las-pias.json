@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "1380200000",
+  "name": "City of Las Piñas",
+  "level": "City",
+  "cityClass": "HUC",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":588894},{"year":2020,"count":606293},{"year":2024,"count":615549}],
+  "parents": [{"code":"1300000000","name":"National Capital Region (NCR)"}],
+  "places": [
+    {"code":"1380200001","name":"Almanza Uno","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":30405},{"year":2020,"count":36232},{"year":2024,"count":33683}]},
+    {"code":"1380200002","name":"Daniel Fajardo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10425},{"year":2020,"count":10629},{"year":2024,"count":10719}]},
+    {"code":"1380200003","name":"Elias Aldana","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10402},{"year":2020,"count":10275},{"year":2024,"count":11758}]},
+    {"code":"1380200004","name":"Ilaya","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6055},{"year":2020,"count":7103},{"year":2024,"count":7287}]},
+    {"code":"1380200005","name":"Manuyo Uno","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":15405},{"year":2020,"count":14794},{"year":2024,"count":13908}]},
+    {"code":"1380200006","name":"Pamplona Uno","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":18577},{"year":2020,"count":19085},{"year":2024,"count":19658}]},
+    {"code":"1380200007","name":"Pulang Lupa Uno","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":31401},{"year":2020,"count":38405},{"year":2024,"count":36908}]},
+    {"code":"1380200008","name":"Talon Uno","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":34821},{"year":2020,"count":42505},{"year":2024,"count":42677}]},
+    {"code":"1380200009","name":"Zapote","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":20771},{"year":2020,"count":20851},{"year":2024,"count":19994}]},
+    {"code":"1380200010","name":"Almanza Dos","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":37595},{"year":2020,"count":37432},{"year":2024,"count":36679}]},
+    {"code":"1380200011","name":"B. F. International Village","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":77264},{"year":2020,"count":81739},{"year":2024,"count":80621}]},
+    {"code":"1380200012","name":"Manuyo Dos","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":37007},{"year":2020,"count":44351},{"year":2024,"count":51459}]},
+    {"code":"1380200013","name":"Pamplona Dos","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10765},{"year":2020,"count":9141},{"year":2024,"count":11443}]},
+    {"code":"1380200014","name":"Pamplona Tres","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":35612},{"year":2020,"count":35098},{"year":2024,"count":37234}]},
+    {"code":"1380200015","name":"Pilar","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":31459},{"year":2020,"count":29780},{"year":2024,"count":31420}]},
+    {"code":"1380200016","name":"Pulang Lupa Dos","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":33171},{"year":2020,"count":32485},{"year":2024,"count":32788}]},
+    {"code":"1380200017","name":"Talon Dos","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":53091},{"year":2020,"count":43978},{"year":2024,"count":44452}]},
+    {"code":"1380200018","name":"Talon Tres","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":27874},{"year":2020,"count":32963},{"year":2024,"count":33192}]},
+    {"code":"1380200019","name":"Talon Kuatro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":21420},{"year":2020,"count":20763},{"year":2024,"count":17656}]},
+    {"code":"1380200020","name":"Talon Singko","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":45374},{"year":2020,"count":38684},{"year":2024,"count":42013}]}
+  ]
+}

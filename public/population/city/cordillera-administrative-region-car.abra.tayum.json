@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400124000",
+  "name": "Tayum",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":14467},{"year":2020,"count":14869},{"year":2024,"count":14808}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400124001","name":"Bagalay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":987},{"year":2020,"count":1026},{"year":2024,"count":1023}]},
+    {"code":"1400124002","name":"Basbasa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":892},{"year":2020,"count":852},{"year":2024,"count":884}]},
+    {"code":"1400124003","name":"Budac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1268},{"year":2020,"count":1387},{"year":2024,"count":1243}]},
+    {"code":"1400124004","name":"Bumagcat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":764},{"year":2020,"count":830},{"year":2024,"count":842}]},
+    {"code":"1400124005","name":"Cabaroan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1263},{"year":2020,"count":1365},{"year":2024,"count":1374}]},
+    {"code":"1400124006","name":"Deet","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":929},{"year":2020,"count":973},{"year":2024,"count":904}]},
+    {"code":"1400124007","name":"Gaddani","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1455},{"year":2020,"count":1573},{"year":2024,"count":1714}]},
+    {"code":"1400124008","name":"Patucannay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1521},{"year":2020,"count":1445},{"year":2024,"count":1396}]},
+    {"code":"1400124009","name":"Pias","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1205},{"year":2020,"count":1169},{"year":2024,"count":1256}]},
+    {"code":"1400124010","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2672},{"year":2020,"count":2676},{"year":2024,"count":2634}]},
+    {"code":"1400124011","name":"Velasco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1511},{"year":2020,"count":1573},{"year":2024,"count":1538}]}
+  ]
+}

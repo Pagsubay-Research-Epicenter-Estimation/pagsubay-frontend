@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0907222000",
+  "name": "Jose Dalman",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "oldName": "Ponot",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":27388},{"year":2020,"count":28881},{"year":2024,"count":27951}],
+  "parents": [{"code":"0907200000","name":"Zamboanga del Norte"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0907222001","name":"Dinasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1676},{"year":2020,"count":1970},{"year":2024,"count":1614}]},
+    {"code":"0907222002","name":"Madalag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1943},{"year":2020,"count":2241},{"year":2024,"count":1990}]},
+    {"code":"0907222003","name":"Manawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1160},{"year":2020,"count":1151},{"year":2024,"count":1113}]},
+    {"code":"0907222004","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Ponot","population":[{"year":2015,"count":4742},{"year":2020,"count":5046},{"year":2024,"count":4565}]},
+    {"code":"0907222005","name":"Siparok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2670},{"year":2020,"count":2902},{"year":2024,"count":2854}]},
+    {"code":"0907222006","name":"Tabon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2676},{"year":2020,"count":2890},{"year":2024,"count":3103}]},
+    {"code":"0907222007","name":"Tamil","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2217},{"year":2020,"count":2429},{"year":2024,"count":2358}]},
+    {"code":"0907222008","name":"Balatakan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1126},{"year":2020,"count":1303},{"year":2024,"count":1092}]},
+    {"code":"0907222009","name":"Bitoon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":761},{"year":2020,"count":754},{"year":2024,"count":749}]},
+    {"code":"0907222010","name":"Ilihan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":656},{"year":2020,"count":788},{"year":2024,"count":933}]},
+    {"code":"0907222011","name":"Labakid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1178},{"year":2020,"count":1178},{"year":2024,"count":1407}]},
+    {"code":"0907222012","name":"Lipay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1017},{"year":2020,"count":998},{"year":2024,"count":978}]},
+    {"code":"0907222013","name":"Litalip","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":927},{"year":2020,"count":926},{"year":2024,"count":926}]},
+    {"code":"0907222014","name":"Lopero","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":444},{"year":2020,"count":479},{"year":2024,"count":541}]},
+    {"code":"0907222015","name":"Lumanping","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1241},{"year":2020,"count":1057},{"year":2024,"count":947}]},
+    {"code":"0907222016","name":"Marupay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":832},{"year":2020,"count":641},{"year":2024,"count":915}]},
+    {"code":"0907222017","name":"Sigamok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":958},{"year":2020,"count":973},{"year":2024,"count":837}]},
+    {"code":"0907222018","name":"Tamarok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1164},{"year":2020,"count":1155},{"year":2024,"count":1029}]}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0802602000",
+  "name": "Balangiga",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":14085},{"year":2020,"count":14341},{"year":2024,"count":14473}],
+  "parents": [{"code":"0802600000","name":"Eastern Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0802602001","name":"Bacjao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":569},{"year":2020,"count":623},{"year":2024,"count":615}]},
+    {"code":"0802602002","name":"Cag-olango","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":426},{"year":2020,"count":405},{"year":2024,"count":412}]},
+    {"code":"0802602003","name":"Cansumangcay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":984},{"year":2020,"count":990},{"year":2024,"count":1869}]},
+    {"code":"0802602004","name":"Guinmaayohan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1418},{"year":2020,"count":1379},{"year":2024,"count":1301}]},
+    {"code":"0802602005","name":"Barangay Poblacion I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1823},{"year":2020,"count":1878},{"year":2024,"count":1812}]},
+    {"code":"0802602006","name":"Barangay Poblacion II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":513},{"year":2020,"count":522},{"year":2024,"count":468}]},
+    {"code":"0802602007","name":"Barangay Poblacion III","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1008},{"year":2020,"count":1140},{"year":2024,"count":984}]},
+    {"code":"0802602008","name":"Barangay Poblacion IV","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":442},{"year":2020,"count":401},{"year":2024,"count":356}]},
+    {"code":"0802602009","name":"Barangay Poblacion V","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":757},{"year":2020,"count":654},{"year":2024,"count":557}]},
+    {"code":"0802602010","name":"Barangay Poblacion VI","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1927},{"year":2020,"count":1880},{"year":2024,"count":1651}]},
+    {"code":"0802602011","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2059},{"year":2020,"count":2214},{"year":2024,"count":2133}]},
+    {"code":"0802602012","name":"Santa Rosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1984},{"year":2020,"count":2082},{"year":2024,"count":2183}]},
+    {"code":"0802602013","name":"Maybunga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":175},{"year":2020,"count":173},{"year":2024,"count":132}]}
+  ]
+}

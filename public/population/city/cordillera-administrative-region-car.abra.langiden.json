@@ -1,0 +1,18 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400112000",
+  "name": "Langiden",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":3198},{"year":2020,"count":3576},{"year":2024,"count":3457}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400112001","name":"Baac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":354},{"year":2020,"count":368},{"year":2024,"count":336}]},
+    {"code":"1400112004","name":"Dalayap","level":"Bgy","urbanRural":"Rural","oldName":"Nalaas","population":[{"year":2015,"count":457},{"year":2020,"count":529},{"year":2024,"count":464}]},
+    {"code":"1400112005","name":"Mabungtot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":467},{"year":2020,"count":553},{"year":2024,"count":483}]},
+    {"code":"1400112006","name":"Malapaao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":723},{"year":2020,"count":834},{"year":2024,"count":830}]},
+    {"code":"1400112007","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":414},{"year":2020,"count":412},{"year":2024,"count":480}]},
+    {"code":"1400112008","name":"Quillat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":783},{"year":2020,"count":880},{"year":2024,"count":864}]}
+  ]
+}

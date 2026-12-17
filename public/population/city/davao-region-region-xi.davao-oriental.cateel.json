@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102505000",
+  "name": "Cateel",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":40704},{"year":2020,"count":44207},{"year":2024,"count":45623}],
+  "parents": [{"code":"1102500000","name":"Davao Oriental"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102505001","name":"Abijod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2024},{"year":2020,"count":2086},{"year":2024,"count":2152}]},
+    {"code":"1102505002","name":"Alegria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1761},{"year":2020,"count":1849},{"year":2024,"count":1854}]},
+    {"code":"1102505003","name":"Aliwagwag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1407},{"year":2020,"count":1340},{"year":2024,"count":1365}]},
+    {"code":"1102505004","name":"Aragon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2007},{"year":2020,"count":2200},{"year":2024,"count":2458}]},
+    {"code":"1102505005","name":"Baybay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":871},{"year":2020,"count":887},{"year":2024,"count":901}]},
+    {"code":"1102505009","name":"Maglahus","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1567},{"year":2020,"count":1449},{"year":2024,"count":1221}]},
+    {"code":"1102505010","name":"Mainit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1993},{"year":2020,"count":2069},{"year":2024,"count":2133}]},
+    {"code":"1102505011","name":"Malibago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2029},{"year":2020,"count":2649},{"year":2024,"count":2703}]},
+    {"code":"1102505012","name":"San Alfonso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3838},{"year":2020,"count":3979},{"year":2024,"count":4068}]},
+    {"code":"1102505013","name":"San Antonio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3530},{"year":2020,"count":4262},{"year":2024,"count":4458}]},
+    {"code":"1102505014","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1067},{"year":2020,"count":993},{"year":2024,"count":1091}]},
+    {"code":"1102505015","name":"San Rafael","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2876},{"year":2020,"count":3106},{"year":2024,"count":3290}]},
+    {"code":"1102505016","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":800},{"year":2020,"count":896},{"year":2024,"count":933}]},
+    {"code":"1102505017","name":"Santa Filomena","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1478},{"year":2020,"count":1516},{"year":2024,"count":1537}]},
+    {"code":"1102505018","name":"Taytayan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4783},{"year":2020,"count":5862},{"year":2024,"count":6130}]},
+    {"code":"1102505019","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8673},{"year":2020,"count":9064},{"year":2024,"count":9329}]}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400117000",
+  "name": "Peñarrubia",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":6640},{"year":2020,"count":6951},{"year":2024,"count":7003}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400117001","name":"Dumayco","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1210},{"year":2020,"count":1179},{"year":2024,"count":1147}]},
+    {"code":"1400117002","name":"Lusuac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":962},{"year":2020,"count":1121},{"year":2024,"count":1170}]},
+    {"code":"1400117003","name":"Namarabar","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":628},{"year":2020,"count":675},{"year":2024,"count":635}]},
+    {"code":"1400117004","name":"Patiao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":656},{"year":2020,"count":738},{"year":2024,"count":737}]},
+    {"code":"1400117005","name":"Malamsit","level":"Bgy","urbanRural":"Rural","oldName":"Pau-Malamsit","population":[{"year":2015,"count":618},{"year":2020,"count":675},{"year":2024,"count":705}]},
+    {"code":"1400117006","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":995},{"year":2020,"count":924},{"year":2024,"count":872}]},
+    {"code":"1400117007","name":"Riang","level":"Bgy","urbanRural":"Rural","oldName":"Tiang","population":[{"year":2015,"count":753},{"year":2020,"count":793},{"year":2024,"count":888}]},
+    {"code":"1400117008","name":"Santa Rosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":384},{"year":2020,"count":375},{"year":2024,"count":417}]},
+    {"code":"1400117009","name":"Tattawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":434},{"year":2020,"count":471},{"year":2024,"count":432}]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0304922000",
+  "name": "Quezon",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":40592},{"year":2020,"count":41845},{"year":2024,"count":42621}],
+  "parents": [{"code":"0304900000","name":"Nueva Ecija"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0304922001","name":"Bertese","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4827},{"year":2020,"count":4792},{"year":2024,"count":4830}]},
+    {"code":"0304922004","name":"Doña Lucia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2329},{"year":2020,"count":2506},{"year":2024,"count":2096}]},
+    {"code":"0304922005","name":"Dulong Bayan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4458},{"year":2020,"count":4687},{"year":2024,"count":6274}]},
+    {"code":"0304922006","name":"Ilog Baliwag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3624},{"year":2020,"count":3771},{"year":2024,"count":3714}]},
+    {"code":"0304922010","name":"Barangay I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1487},{"year":2020,"count":1531},{"year":2024,"count":919}]},
+    {"code":"0304922011","name":"Barangay II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":705},{"year":2020,"count":686},{"year":2024,"count":1394}]},
+    {"code":"0304922012","name":"Pulong Bahay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1739},{"year":2020,"count":1760},{"year":2024,"count":954}]},
+    {"code":"0304922013","name":"San Alejandro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3486},{"year":2020,"count":3308},{"year":2024,"count":3436}]},
+    {"code":"0304922014","name":"San Andres I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2027},{"year":2020,"count":2255},{"year":2024,"count":2657}]},
+    {"code":"0304922015","name":"San Andres II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1793},{"year":2020,"count":1823},{"year":2024,"count":1610}]},
+    {"code":"0304922017","name":"San Manuel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1800},{"year":2020,"count":1963},{"year":2024,"count":1795}]},
+    {"code":"0304922018","name":"Santa Clara","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2401},{"year":2020,"count":2262},{"year":2024,"count":2692}]},
+    {"code":"0304922019","name":"Santa Rita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3868},{"year":2020,"count":4107},{"year":2024,"count":4083}]},
+    {"code":"0304922020","name":"Santo Cristo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1185},{"year":2020,"count":1269},{"year":2024,"count":1488}]},
+    {"code":"0304922022","name":"Santo Tomas Feria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2111},{"year":2020,"count":2203},{"year":2024,"count":2080}]},
+    {"code":"0304922024","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2752},{"year":2020,"count":2922},{"year":2024,"count":2599}]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405615000",
+  "name": "Dolores",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":28891},{"year":2020,"count":32514},{"year":2024,"count":32645}],
+  "parents": [{"code":"0405600000","name":"Quezon"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405615001","name":"Antonino","level":"Bgy","urbanRural":"Rural","oldName":"Ayusan","population":[{"year":2015,"count":972},{"year":2020,"count":1434},{"year":2024,"count":1376}]},
+    {"code":"0405615002","name":"Bagong Anyo","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1044},{"year":2020,"count":1108},{"year":2024,"count":1116}]},
+    {"code":"0405615003","name":"Bayanihan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":490},{"year":2020,"count":537},{"year":2024,"count":581}]},
+    {"code":"0405615004","name":"Bulakin I","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2673},{"year":2020,"count":3046},{"year":2024,"count":2950}]},
+    {"code":"0405615005","name":"Bungoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3433},{"year":2020,"count":4109},{"year":2024,"count":3638}]},
+    {"code":"0405615006","name":"Cabatang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":328},{"year":2020,"count":386},{"year":2024,"count":362}]},
+    {"code":"0405615007","name":"Dagatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3238},{"year":2020,"count":3459},{"year":2024,"count":3695}]},
+    {"code":"0405615008","name":"Kinabuhayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1111},{"year":2020,"count":1296},{"year":2024,"count":1344}]},
+    {"code":"0405615009","name":"Maligaya","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":629},{"year":2020,"count":636},{"year":2024,"count":586}]},
+    {"code":"0405615010","name":"Manggahan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1386},{"year":2020,"count":1539},{"year":2024,"count":1787}]},
+    {"code":"0405615011","name":"Pinagdanlayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2817},{"year":2020,"count":2739},{"year":2024,"count":2760}]},
+    {"code":"0405615012","name":"Putol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1375},{"year":2020,"count":1499},{"year":2024,"count":1359}]},
+    {"code":"0405615013","name":"San Mateo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1713},{"year":2020,"count":1920},{"year":2024,"count":2057}]},
+    {"code":"0405615014","name":"Santa Lucia","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4651},{"year":2020,"count":5463},{"year":2024,"count":5836}]},
+    {"code":"0405615015","name":"Silanganan","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":854},{"year":2020,"count":844},{"year":2024,"count":770}]},
+    {"code":"0405615016","name":"Bulakin II","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2177},{"year":2020,"count":2499},{"year":2024,"count":2428}]}
+  ]
+}

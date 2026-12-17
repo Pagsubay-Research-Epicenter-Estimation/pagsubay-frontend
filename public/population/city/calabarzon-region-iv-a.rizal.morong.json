@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405809000",
+  "name": "Morong",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":58118},{"year":2020,"count":71151},{"year":2024,"count":72262}],
+  "parents": [{"code":"0405800000","name":"Rizal"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405809001","name":"Bombongan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3684},{"year":2020,"count":3888},{"year":2024,"count":4003}]},
+    {"code":"0405809002","name":"Can-Cal-Lan","level":"Bgy","urbanRural":"Rural","oldName":"Caniogan-Calero-Lanang","population":[{"year":2015,"count":4714},{"year":2020,"count":4917},{"year":2024,"count":4931}]},
+    {"code":"0405809003","name":"Lagundi","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9665},{"year":2020,"count":10076},{"year":2024,"count":10126}]},
+    {"code":"0405809004","name":"Maybancal","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8725},{"year":2020,"count":17979},{"year":2024,"count":18224}]},
+    {"code":"0405809005","name":"San Guillermo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9722},{"year":2020,"count":12758},{"year":2024,"count":13089}]},
+    {"code":"0405809006","name":"San Jose","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":4333},{"year":2020,"count":4293},{"year":2024,"count":4419}]},
+    {"code":"0405809007","name":"San Juan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":10715},{"year":2020,"count":11184},{"year":2024,"count":11258}]},
+    {"code":"0405809008","name":"San Pedro","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":6560},{"year":2020,"count":6056},{"year":2024,"count":6212}]}
+  ]
+}

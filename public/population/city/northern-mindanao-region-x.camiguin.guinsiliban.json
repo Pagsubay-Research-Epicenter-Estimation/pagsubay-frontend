@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "1001802000",
+  "name": "Guinsiliban",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":6281},{"year":2020,"count":6685},{"year":2024,"count":6827}],
+  "parents": [{"code":"1001800000","name":"Camiguin"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1001802001","name":"Butay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":384},{"year":2020,"count":439},{"year":2024,"count":453}]},
+    {"code":"1001802002","name":"Cabuan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1220},{"year":2020,"count":1361},{"year":2024,"count":1393}]},
+    {"code":"1001802003","name":"Cantaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":409},{"year":2020,"count":438},{"year":2024,"count":462}]},
+    {"code":"1001802004","name":"Liong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1290},{"year":2020,"count":1371},{"year":2024,"count":1434}]},
+    {"code":"1001802005","name":"Maac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":979},{"year":2020,"count":995},{"year":2024,"count":980}]},
+    {"code":"1001802006","name":"North Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1169},{"year":2020,"count":1142},{"year":2024,"count":1119}]},
+    {"code":"1001802007","name":"South Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":830},{"year":2020,"count":939},{"year":2024,"count":986}]}
+  ]
+}

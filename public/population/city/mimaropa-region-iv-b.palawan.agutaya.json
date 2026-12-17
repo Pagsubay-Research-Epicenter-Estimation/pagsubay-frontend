@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705302000",
+  "name": "Agutaya",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":12545},{"year":2020,"count":12867},{"year":2024,"count":13351}],
+  "parents": [{"code":"1705300000","name":"Palawan"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705302002","name":"Algeciras","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4584},{"year":2020,"count":4955},{"year":2024,"count":4760}]},
+    {"code":"1705302003","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3813},{"year":2020,"count":3431},{"year":2024,"count":3933}]},
+    {"code":"1705302004","name":"Diit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1064},{"year":2020,"count":1231},{"year":2024,"count":1298}]},
+    {"code":"1705302005","name":"Maracanao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":309},{"year":2020,"count":312},{"year":2024,"count":305}]},
+    {"code":"1705302006","name":"Matarawis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":349},{"year":2020,"count":359},{"year":2024,"count":382}]},
+    {"code":"1705302007","name":"Abagat","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":387},{"year":2020,"count":415},{"year":2024,"count":441}]},
+    {"code":"1705302008","name":"Bangcal","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":265},{"year":2020,"count":267},{"year":2024,"count":250}]},
+    {"code":"1705302009","name":"Cambian","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":397},{"year":2020,"count":415},{"year":2024,"count":456}]},
+    {"code":"1705302010","name":"Villafria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":516},{"year":2020,"count":598},{"year":2024,"count":591}]},
+    {"code":"1705302011","name":"Villasol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":861},{"year":2020,"count":884},{"year":2024,"count":935}]}
+  ]
+}

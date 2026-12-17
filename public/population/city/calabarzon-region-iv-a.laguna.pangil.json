@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "0403421000",
+  "name": "Pangil",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":24274},{"year":2020,"count":25026},{"year":2024,"count":25318}],
+  "parents": [{"code":"0403400000","name":"Laguna"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0403421001","name":"Balian","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6014},{"year":2020,"count":6435},{"year":2024,"count":6530}]},
+    {"code":"0403421002","name":"Dambo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2228},{"year":2020,"count":2338},{"year":2024,"count":2355}]},
+    {"code":"0403421003","name":"Galalan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":709},{"year":2020,"count":1161},{"year":2024,"count":1248}]},
+    {"code":"0403421004","name":"Isla","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3016},{"year":2020,"count":2875},{"year":2024,"count":2851}]},
+    {"code":"0403421005","name":"Mabato-Azufre","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1654},{"year":2020,"count":1562},{"year":2024,"count":1571}]},
+    {"code":"0403421006","name":"Natividad","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2720},{"year":2020,"count":2567},{"year":2024,"count":2529}]},
+    {"code":"0403421007","name":"San Jose","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1387},{"year":2020,"count":1314},{"year":2024,"count":1253}]},
+    {"code":"0403421008","name":"Sulib","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6546},{"year":2020,"count":6774},{"year":2024,"count":6981}]}
+  ]
+}

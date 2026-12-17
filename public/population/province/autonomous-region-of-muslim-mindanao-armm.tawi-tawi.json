@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1907000000",
+  "name": "Tawi-Tawi",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":390715},{"year":2020,"count":440276},{"year":2024,"count":482645}],
+  "parents": [{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1907001000","name":"Panglima Sugala","level":"Mun","incomeClass":"1st","oldName":"Balimbing","population":[{"year":2015,"count":44184},{"year":2020,"count":48055},{"year":2024,"count":52657}]},
+    {"code":"1907002000","name":"Bongao","level":"Mun","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":100527},{"year":2020,"count":116118},{"year":2024,"count":131887}]},
+    {"code":"1907003000","name":"Mapun","level":"Mun","incomeClass":"3rd","oldName":"Cagayan de Tawi-Tawi","population":[{"year":2015,"count":26597},{"year":2020,"count":30038},{"year":2024,"count":29218}]},
+    {"code":"1907004000","name":"Simunul","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":31223},{"year":2020,"count":34245},{"year":2024,"count":35616}]},
+    {"code":"1907005000","name":"Sitangkai","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":33334},{"year":2020,"count":37319},{"year":2024,"count":42172}]},
+    {"code":"1907006000","name":"South Ubian","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":25935},{"year":2020,"count":29583},{"year":2024,"count":31942}]},
+    {"code":"1907007000","name":"Tandubas","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":29390},{"year":2020,"count":34316},{"year":2024,"count":34702}]},
+    {"code":"1907008000","name":"Turtle Islands","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":4727},{"year":2020,"count":5683},{"year":2024,"count":7665}]},
+    {"code":"1907009000","name":"Languyan","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":33494},{"year":2020,"count":37096},{"year":2024,"count":41587}]},
+    {"code":"1907010000","name":"Sapa-Sapa","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":30917},{"year":2020,"count":33580},{"year":2024,"count":37129}]},
+    {"code":"1907011000","name":"Sibutu","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":30387},{"year":2020,"count":34243},{"year":2024,"count":38070}]}
+  ]
+}

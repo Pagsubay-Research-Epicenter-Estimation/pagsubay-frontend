@@ -1,0 +1,26 @@
+{
+  "edition": "Q3_2026",
+  "code": "0105516000",
+  "name": "Burgos",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":21637},{"year":2020,"count":23749},{"year":2024,"count":23240}],
+  "parents": [{"code":"0105500000","name":"Pangasinan"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0105516001","name":"Anapao","level":"Bgy","urbanRural":"Rural","oldName":"Bur Anapac","population":[{"year":2015,"count":476},{"year":2020,"count":564},{"year":2024,"count":509}]},
+    {"code":"0105516003","name":"Cacayasen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1559},{"year":2020,"count":1709},{"year":2024,"count":1815}]},
+    {"code":"0105516004","name":"Concordia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1133},{"year":2020,"count":1296},{"year":2024,"count":1226}]},
+    {"code":"0105516005","name":"Ilio-ilio","level":"Bgy","urbanRural":"Rural","oldName":"Iliw-iliw","population":[{"year":2015,"count":2275},{"year":2020,"count":2509},{"year":2024,"count":2405}]},
+    {"code":"0105516006","name":"Papallasen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1718},{"year":2020,"count":1952},{"year":2024,"count":1868}]},
+    {"code":"0105516007","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3180},{"year":2020,"count":3463},{"year":2024,"count":3196}]},
+    {"code":"0105516008","name":"Pogoruac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2405},{"year":2020,"count":2525},{"year":2024,"count":2449}]},
+    {"code":"0105516009","name":"Don Matias","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1438},{"year":2020,"count":1912},{"year":2024,"count":1974}]},
+    {"code":"0105516010","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1088},{"year":2020,"count":1166},{"year":2024,"count":1160}]},
+    {"code":"0105516011","name":"San Pascual","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1491},{"year":2020,"count":1600},{"year":2024,"count":1790}]},
+    {"code":"0105516012","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":910},{"year":2020,"count":957},{"year":2024,"count":1108}]},
+    {"code":"0105516013","name":"Sapa Grande","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1321},{"year":2020,"count":1372},{"year":2024,"count":1225}]},
+    {"code":"0105516014","name":"Sapa Pequeña","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":970},{"year":2020,"count":1067},{"year":2024,"count":968}]},
+    {"code":"0105516015","name":"Tambacan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1673},{"year":2020,"count":1657},{"year":2024,"count":1547}]}
+  ]
+}

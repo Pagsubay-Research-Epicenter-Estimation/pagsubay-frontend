@@ -1,0 +1,31 @@
+{
+  "edition": "Q3_2026",
+  "code": "0908304000",
+  "name": "Imelda",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":28018},{"year":2020,"count":26020},{"year":2024,"count":29652}],
+  "parents": [{"code":"0908300000","name":"Zamboanga Sibugay"},{"code":"0900000000","name":"Region IX (Zamboanga Peninsula)"}],
+  "places": [
+    {"code":"0908304001","name":"Lower Baluran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1633},{"year":2020,"count":1726},{"year":2024,"count":2019}]},
+    {"code":"0908304002","name":"Baluyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":476},{"year":2020,"count":553},{"year":2024,"count":569}]},
+    {"code":"0908304003","name":"Cana-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":871},{"year":2020,"count":904},{"year":2024,"count":936}]},
+    {"code":"0908304004","name":"Dumpoc","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":935},{"year":2020,"count":971},{"year":2024,"count":1023}]},
+    {"code":"0908304005","name":"Gandiangan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2062},{"year":2020,"count":2228},{"year":2024,"count":2363}]},
+    {"code":"0908304006","name":"Israel","level":"Bgy","urbanRural":"Rural","oldName":"Balian Israel","population":[{"year":2015,"count":1032},{"year":2020,"count":754},{"year":2024,"count":656}]},
+    {"code":"0908304007","name":"La Victoria","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2030},{"year":2020,"count":1641},{"year":2024,"count":1795}]},
+    {"code":"0908304008","name":"Lumpanac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":978},{"year":2020,"count":996},{"year":2024,"count":1302}]},
+    {"code":"0908304009","name":"Little Baguio","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2740},{"year":2020,"count":1667},{"year":2024,"count":1606}]},
+    {"code":"0908304010","name":"Lumbog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1081},{"year":2020,"count":1097},{"year":2024,"count":1289}]},
+    {"code":"0908304011","name":"Mali Little Baguio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":662},{"year":2020,"count":412},{"year":2024,"count":329}]},
+    {"code":"0908304012","name":"Poblacion","level":"Bgy","urbanRural":"Urban","oldName":"Santa Fe","population":[{"year":2015,"count":6597},{"year":2020,"count":5195},{"year":2024,"count":5329}]},
+    {"code":"0908304013","name":"San Jose","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2129},{"year":2020,"count":2789},{"year":2024,"count":3229}]},
+    {"code":"0908304014","name":"Santa Barbara","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1657},{"year":2020,"count":1797},{"year":2024,"count":1858}]},
+    {"code":"0908304015","name":"Balugo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1262},{"year":2020,"count":1230},{"year":2024,"count":1330}]},
+    {"code":"0908304016","name":"Balungisan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":512},{"year":2020,"count":576},{"year":2024,"count":549}]},
+    {"code":"0908304017","name":"Pulawan","level":"Bgy","urbanRural":"Rural","oldName":"Mt. View","population":[{"year":2015,"count":750},{"year":2020,"count":798},{"year":2024,"count":843}]},
+    {"code":"0908304018","name":"Upper Baluran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":611},{"year":2020,"count":686},{"year":2024,"count":722}]},
+    {"code":"0908304019","name":"Guintolan","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":1905}]}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102300000",
+  "name": "Davao del Norte",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":1016332},{"year":2020,"count":1125057},{"year":2024,"count":1143931}],
+  "parents": [{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102301000","name":"Asuncion","level":"Mun","incomeClass":"1st","oldName":"Saug","population":[{"year":2015,"count":59322},{"year":2020,"count":61893},{"year":2024,"count":62929}]},
+    {"code":"1102303000","name":"Carmen","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":74679},{"year":2020,"count":82018},{"year":2024,"count":85423}]},
+    {"code":"1102305000","name":"Kapalong","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":76334},{"year":2020,"count":81068},{"year":2024,"count":80731}]},
+    {"code":"1102314000","name":"New Corella","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":54844},{"year":2020,"count":57913},{"year":2024,"count":60454}]},
+    {"code":"1102315000","name":"City of Panabo","level":"City","cityClass":"CC","incomeClass":"1st","population":[{"year":2015,"count":184599},{"year":2020,"count":209230},{"year":2024,"count":211242}]},
+    {"code":"1102317000","name":"Island Garden City of Samal","level":"City","cityClass":"CC","incomeClass":"2nd","population":[{"year":2015,"count":104123},{"year":2020,"count":116771},{"year":2024,"count":119701}]},
+    {"code":"1102318000","name":"Santo Tomas","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":118750},{"year":2020,"count":128667},{"year":2024,"count":131100}]},
+    {"code":"1102319000","name":"City of Tagum","level":"City","cityClass":"CC","incomeClass":"1st","status":"Capital","population":[{"year":2015,"count":259444},{"year":2020,"count":296202},{"year":2024,"count":300042}]},
+    {"code":"1102322000","name":"Talaingod","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":27482},{"year":2020,"count":28333},{"year":2024,"count":28665}]},
+    {"code":"1102323000","name":"Braulio E. Dujali","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":30104},{"year":2020,"count":35729},{"year":2024,"count":36092}]},
+    {"code":"1102324000","name":"Sawata","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":26651},{"year":2020,"count":27233},{"year":2024,"count":27552}]}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "edition": "Q3_2026",
+  "code": "0802608000",
+  "name": "Giporlos",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":13308},{"year":2020,"count":13117},{"year":2024,"count":12974}],
+  "parents": [{"code":"0802600000","name":"Eastern Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0802608001","name":"Barangay 1","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1470},{"year":2020,"count":1551},{"year":2024,"count":2032}]},
+    {"code":"0802608002","name":"Barangay 2","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":485},{"year":2020,"count":457},{"year":2024,"count":403}]},
+    {"code":"0802608003","name":"Barangay 3","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":326},{"year":2020,"count":317},{"year":2024,"count":313}]},
+    {"code":"0802608004","name":"Barangay 4","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":385},{"year":2020,"count":357},{"year":2024,"count":328}]},
+    {"code":"0802608005","name":"Barangay 5","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1525},{"year":2020,"count":1553},{"year":2024,"count":1424}]},
+    {"code":"0802608006","name":"Barangay 6","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":522},{"year":2020,"count":490},{"year":2024,"count":481}]},
+    {"code":"0802608007","name":"Barangay 7","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1427},{"year":2020,"count":1481},{"year":2024,"count":1366}]},
+    {"code":"0802608008","name":"Biga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":730},{"year":2020,"count":806},{"year":2024,"count":839}]},
+    {"code":"0802608009","name":"Coticot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1280},{"year":2020,"count":1120},{"year":2024,"count":1151}]},
+    {"code":"0802608010","name":"Gigoso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":794},{"year":2020,"count":787},{"year":2024,"count":791}]},
+    {"code":"0802608011","name":"Huknan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":476},{"year":2020,"count":514},{"year":2024,"count":381}]},
+    {"code":"0802608012","name":"Parina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":767},{"year":2020,"count":759},{"year":2024,"count":743}]},
+    {"code":"0802608013","name":"Paya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":761},{"year":2020,"count":751},{"year":2024,"count":683}]},
+    {"code":"0802608015","name":"President Roxas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":371},{"year":2020,"count":323},{"year":2024,"count":378}]},
+    {"code":"0802608017","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":179},{"year":2020,"count":135},{"year":2024,"count":133}]},
+    {"code":"0802608018","name":"Santa Cruz","level":"Bgy","urbanRural":"Rural","oldName":"Cansingkol","population":[{"year":2015,"count":223},{"year":2020,"count":203},{"year":2024,"count":189}]},
+    {"code":"0802608019","name":"Barangay 8","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":664},{"year":2020,"count":646},{"year":2024,"count":518}]},
+    {"code":"0802608020","name":"San Isidro","level":"Bgy","urbanRural":"Rural","oldName":"Malabag","population":[{"year":2015,"count":923},{"year":2020,"count":867},{"year":2024,"count":821}]}
+  ]
+}

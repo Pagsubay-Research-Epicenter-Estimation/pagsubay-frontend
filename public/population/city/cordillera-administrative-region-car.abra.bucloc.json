@@ -1,0 +1,16 @@
+{
+  "edition": "Q3_2026",
+  "code": "1400104000",
+  "name": "Bucloc",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":2501},{"year":2020,"count":2395},{"year":2024,"count":2264}],
+  "parents": [{"code":"1400100000","name":"Abra"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1400104001","name":"Ducligan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":582},{"year":2020,"count":559},{"year":2024,"count":520}]},
+    {"code":"1400104002","name":"Labaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":681},{"year":2020,"count":644},{"year":2024,"count":558}]},
+    {"code":"1400104003","name":"Lingey","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":672},{"year":2020,"count":690},{"year":2024,"count":700}]},
+    {"code":"1400104004","name":"Lamao","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":566},{"year":2020,"count":502},{"year":2024,"count":486}]}
+  ]
+}

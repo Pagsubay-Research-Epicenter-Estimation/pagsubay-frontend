@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "0804804000",
+  "name": "Capul",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":12679},{"year":2020,"count":12323},{"year":2024,"count":12127}],
+  "parents": [{"code":"0804800000","name":"Northern Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0804804001","name":"Aguin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":962},{"year":2020,"count":789},{"year":2024,"count":947}]},
+    {"code":"0804804003","name":"Jubang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":591},{"year":2020,"count":561},{"year":2024,"count":570}]},
+    {"code":"0804804004","name":"Landusan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1473},{"year":2020,"count":1358},{"year":2024,"count":1116}]},
+    {"code":"0804804005","name":"Oson","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":842},{"year":2020,"count":797},{"year":2024,"count":799}]},
+    {"code":"0804804006","name":"Poblacion Barangay 1","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":683},{"year":2020,"count":723},{"year":2024,"count":693}]},
+    {"code":"0804804007","name":"Poblacion Barangay 2","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":566},{"year":2020,"count":512},{"year":2024,"count":506}]},
+    {"code":"0804804008","name":"Poblacion Barangay 3","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":567},{"year":2020,"count":499},{"year":2024,"count":497}]},
+    {"code":"0804804009","name":"Poblacion Barangay 4","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":522},{"year":2020,"count":514},{"year":2024,"count":451}]},
+    {"code":"0804804010","name":"Poblacion Barangay 5","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2725},{"year":2020,"count":2726},{"year":2024,"count":2759}]},
+    {"code":"0804804011","name":"Sagaosawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":275},{"year":2020,"count":282},{"year":2024,"count":338}]},
+    {"code":"0804804012","name":"San Luis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2040},{"year":2020,"count":2088},{"year":2024,"count":1951}]},
+    {"code":"0804804013","name":"Sawang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1433},{"year":2020,"count":1474},{"year":2024,"count":1500}]}
+  ]
+}

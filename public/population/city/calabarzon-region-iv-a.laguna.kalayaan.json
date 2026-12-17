@@ -1,0 +1,15 @@
+{
+  "edition": "Q3_2026",
+  "code": "0403409000",
+  "name": "Kalayaan",
+  "level": "Mun",
+  "incomeClass": "3rd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":23269},{"year":2020,"count":24755},{"year":2024,"count":25243}],
+  "parents": [{"code":"0403400000","name":"Laguna"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0403409001","name":"Longos","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6070},{"year":2020,"count":6830},{"year":2024,"count":6848}]},
+    {"code":"0403409002","name":"San Antonio","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10651},{"year":2020,"count":11263},{"year":2024,"count":11411}]},
+    {"code":"0403409003","name":"San Juan","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":6548},{"year":2020,"count":6662},{"year":2024,"count":6984}]}
+  ]
+}

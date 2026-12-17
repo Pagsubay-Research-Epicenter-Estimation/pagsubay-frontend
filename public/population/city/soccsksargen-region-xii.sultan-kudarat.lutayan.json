@@ -1,0 +1,23 @@
+{
+  "edition": "Q3_2026",
+  "code": "1206507000",
+  "name": "Lutayan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":63029},{"year":2020,"count":65644},{"year":2024,"count":65425}],
+  "parents": [{"code":"1206500000","name":"Sultan Kudarat"},{"code":"1200000000","name":"Region XII (SOCCSKSARGEN)"}],
+  "places": [
+    {"code":"1206507001","name":"Antong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3589},{"year":2020,"count":3858},{"year":2024,"count":4283}]},
+    {"code":"1206507002","name":"Bayasong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4077},{"year":2020,"count":3978},{"year":2024,"count":3939}]},
+    {"code":"1206507003","name":"Blingkong","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6794},{"year":2020,"count":6958},{"year":2024,"count":6873}]},
+    {"code":"1206507004","name":"Lutayan Proper","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10702},{"year":2020,"count":10850},{"year":2024,"count":8974}]},
+    {"code":"1206507005","name":"Maindang","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4728},{"year":2020,"count":5001},{"year":2024,"count":5065}]},
+    {"code":"1206507006","name":"Mamali","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6780},{"year":2020,"count":7200},{"year":2024,"count":7412}]},
+    {"code":"1206507007","name":"Manili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3593},{"year":2020,"count":3628},{"year":2024,"count":4052}]},
+    {"code":"1206507008","name":"Sampao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3978},{"year":2020,"count":4107},{"year":2024,"count":4344}]},
+    {"code":"1206507009","name":"Sisiman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4673},{"year":2020,"count":4874},{"year":2024,"count":4805}]},
+    {"code":"1206507010","name":"Tamnag","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":8824},{"year":2020,"count":9073},{"year":2024,"count":9133}]},
+    {"code":"1206507011","name":"Palavilla","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5291},{"year":2020,"count":6117},{"year":2024,"count":6545}]}
+  ]
+}

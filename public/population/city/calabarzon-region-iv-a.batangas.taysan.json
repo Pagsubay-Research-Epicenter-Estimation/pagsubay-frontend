@@ -1,0 +1,32 @@
+{
+  "edition": "Q3_2026",
+  "code": "0401032000",
+  "name": "Taysan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":38007},{"year":2020,"count":40146},{"year":2024,"count":41332}],
+  "parents": [{"code":"0401000000","name":"Batangas"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0401032001","name":"Bacao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":918},{"year":2020,"count":914},{"year":2024,"count":911}]},
+    {"code":"0401032002","name":"Bilogo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2252},{"year":2020,"count":2449},{"year":2024,"count":2372}]},
+    {"code":"0401032003","name":"Bukal","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1554},{"year":2020,"count":1652},{"year":2024,"count":1910}]},
+    {"code":"0401032004","name":"Dagatan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3078},{"year":2020,"count":3712},{"year":2024,"count":3823}]},
+    {"code":"0401032005","name":"Guinhawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1327},{"year":2020,"count":1395},{"year":2024,"count":1435}]},
+    {"code":"0401032006","name":"Laurel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1739},{"year":2020,"count":1934},{"year":2024,"count":1900}]},
+    {"code":"0401032007","name":"Mabayabas","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2264},{"year":2020,"count":2417},{"year":2024,"count":2331}]},
+    {"code":"0401032008","name":"Mahanadiong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1908},{"year":2020,"count":2253},{"year":2024,"count":2945}]},
+    {"code":"0401032009","name":"Mapulo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3084},{"year":2020,"count":3404},{"year":2024,"count":3345}]},
+    {"code":"0401032010","name":"Mataas Na Lupa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1452},{"year":2020,"count":1497},{"year":2024,"count":1568}]},
+    {"code":"0401032011","name":"Pag-Asa","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2468},{"year":2020,"count":2496},{"year":2024,"count":2515}]},
+    {"code":"0401032012","name":"Panghayaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1286},{"year":2020,"count":1306},{"year":2024,"count":1427}]},
+    {"code":"0401032013","name":"Piña","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1525},{"year":2020,"count":1701},{"year":2024,"count":1562}]},
+    {"code":"0401032014","name":"Pinagbayanan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2625},{"year":2020,"count":2225},{"year":2024,"count":2475}]},
+    {"code":"0401032015","name":"Poblacion East","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":846},{"year":2020,"count":872},{"year":2024,"count":498}]},
+    {"code":"0401032016","name":"Poblacion West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":976},{"year":2020,"count":897},{"year":2024,"count":767}]},
+    {"code":"0401032017","name":"San Isidro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2581},{"year":2020,"count":2758},{"year":2024,"count":2771}]},
+    {"code":"0401032018","name":"San Marcelino","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1807},{"year":2020,"count":1917},{"year":2024,"count":2089}]},
+    {"code":"0401032019","name":"Santo Niño","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2501},{"year":2020,"count":2513},{"year":2024,"count":2602}]},
+    {"code":"0401032020","name":"Tilambo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1816},{"year":2020,"count":1834},{"year":2024,"count":2086}]}
+  ]
+}

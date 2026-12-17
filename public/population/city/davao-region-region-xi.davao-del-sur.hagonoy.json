@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "1102404000",
+  "name": "Hagonoy",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":53309},{"year":2020,"count":56919},{"year":2024,"count":58689}],
+  "parents": [{"code":"1102400000","name":"Davao del Sur"},{"code":"1100000000","name":"Region XI (Davao Region)"}],
+  "places": [
+    {"code":"1102404002","name":"Balutakay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3359},{"year":2020,"count":3138},{"year":2024,"count":3220}]},
+    {"code":"1102404005","name":"Clib","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":682},{"year":2020,"count":817},{"year":2024,"count":760}]},
+    {"code":"1102404006","name":"Guihing Aplaya","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3110},{"year":2020,"count":3164},{"year":2024,"count":3430}]},
+    {"code":"1102404007","name":"Guihing","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":10845},{"year":2020,"count":11439},{"year":2024,"count":11585}]},
+    {"code":"1102404008","name":"Hagonoy Crossing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3155},{"year":2020,"count":3452},{"year":2024,"count":3484}]},
+    {"code":"1102404009","name":"Kibuaya","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":1787},{"year":2020,"count":1998},{"year":2024,"count":2273}]},
+    {"code":"1102404010","name":"La Union","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":687},{"year":2020,"count":754},{"year":2024,"count":758}]},
+    {"code":"1102404011","name":"Lanuro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1188},{"year":2020,"count":1226},{"year":2024,"count":1442}]},
+    {"code":"1102404012","name":"Lapulabao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1900},{"year":2020,"count":1990},{"year":2024,"count":1910}]},
+    {"code":"1102404013","name":"Leling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2721},{"year":2020,"count":3178},{"year":2024,"count":3223}]},
+    {"code":"1102404014","name":"Mahayahay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1882},{"year":2020,"count":1989},{"year":2024,"count":2115}]},
+    {"code":"1102404017","name":"Malabang Damsite","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1014},{"year":2020,"count":1142},{"year":2024,"count":1018}]},
+    {"code":"1102404018","name":"Maliit Digos","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":940},{"year":2020,"count":1022},{"year":2024,"count":1132}]},
+    {"code":"1102404019","name":"New Quezon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":954},{"year":2020,"count":990},{"year":2024,"count":998}]},
+    {"code":"1102404020","name":"Paligue","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2713},{"year":2020,"count":3236},{"year":2024,"count":3426}]},
+    {"code":"1102404021","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4437},{"year":2020,"count":4487},{"year":2024,"count":4555}]},
+    {"code":"1102404022","name":"Sacub","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2721},{"year":2020,"count":3032},{"year":2024,"count":3100}]},
+    {"code":"1102404023","name":"San Guillermo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1063},{"year":2020,"count":1107},{"year":2024,"count":1084}]},
+    {"code":"1102404024","name":"San Isidro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1593},{"year":2020,"count":1777},{"year":2024,"count":1886}]},
+    {"code":"1102404025","name":"Sinayawan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4847},{"year":2020,"count":5080},{"year":2024,"count":5197}]},
+    {"code":"1102404026","name":"Tologan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1711},{"year":2020,"count":1901},{"year":2024,"count":2093}]}
+  ]
+}

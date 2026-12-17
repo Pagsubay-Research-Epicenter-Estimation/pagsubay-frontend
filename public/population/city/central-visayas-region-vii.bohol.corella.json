@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701215000",
+  "name": "Corella",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":8479},{"year":2020,"count":9479},{"year":2024,"count":9889}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701215001","name":"Anislag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1434},{"year":2020,"count":1564},{"year":2024,"count":1623}]},
+    {"code":"0701215002","name":"Canangca-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":952},{"year":2020,"count":1034},{"year":2024,"count":1025}]},
+    {"code":"0701215003","name":"Canapnapan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":902},{"year":2020,"count":940},{"year":2024,"count":1040}]},
+    {"code":"0701215004","name":"Cancatac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":943},{"year":2020,"count":1081},{"year":2024,"count":1145}]},
+    {"code":"0701215005","name":"Pandol","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":713},{"year":2020,"count":802},{"year":2024,"count":854}]},
+    {"code":"0701215006","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1260},{"year":2020,"count":1332},{"year":2024,"count":1386}]},
+    {"code":"0701215007","name":"Sambog","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1498},{"year":2020,"count":1896},{"year":2024,"count":1965}]},
+    {"code":"0701215008","name":"Tanday","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":777},{"year":2020,"count":830},{"year":2024,"count":851}]}
+  ]
+}

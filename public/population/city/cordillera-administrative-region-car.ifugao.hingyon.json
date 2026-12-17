@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1402709000",
+  "name": "Hingyon",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":9227},{"year":2020,"count":9930},{"year":2024,"count":9966}],
+  "parents": [{"code":"1402700000","name":"Ifugao"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1402709001","name":"Anao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":351},{"year":2020,"count":352},{"year":2024,"count":386}]},
+    {"code":"1402709002","name":"Bangtinon","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":344},{"year":2020,"count":392},{"year":2024,"count":430}]},
+    {"code":"1402709003","name":"Bitu","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":520},{"year":2020,"count":575},{"year":2024,"count":569}]},
+    {"code":"1402709004","name":"Cababuyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":606},{"year":2020,"count":672},{"year":2024,"count":634}]},
+    {"code":"1402709005","name":"Mompolia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1171},{"year":2020,"count":1264},{"year":2024,"count":1279}]},
+    {"code":"1402709006","name":"Namulditan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":912},{"year":2020,"count":1006},{"year":2024,"count":994}]},
+    {"code":"1402709007","name":"O-ong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1571},{"year":2020,"count":1514},{"year":2024,"count":1497}]},
+    {"code":"1402709008","name":"Piwong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1174},{"year":2020,"count":1241},{"year":2024,"count":1249}]},
+    {"code":"1402709009","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Hingyon","population":[{"year":2015,"count":820},{"year":2020,"count":969},{"year":2024,"count":1027}]},
+    {"code":"1402709010","name":"Ubuag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":290},{"year":2020,"count":369},{"year":2024,"count":345}]},
+    {"code":"1402709011","name":"Umalbong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":633},{"year":2020,"count":742},{"year":2024,"count":723}]},
+    {"code":"1402709012","name":"Northern Cababuyan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":835},{"year":2020,"count":834},{"year":2024,"count":833}]}
+  ]
+}

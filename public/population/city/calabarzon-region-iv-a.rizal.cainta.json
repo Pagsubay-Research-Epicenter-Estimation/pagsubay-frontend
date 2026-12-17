@@ -1,0 +1,19 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405805000",
+  "name": "Cainta",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":322128},{"year":2020,"count":376933},{"year":2024,"count":386321}],
+  "parents": [{"code":"0405800000","name":"Rizal"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405805014","name":"San Andres","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":95838},{"year":2020,"count":120548},{"year":2024,"count":122983}]},
+    {"code":"0405805015","name":"San Isidro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":69377},{"year":2020,"count":86723},{"year":2024,"count":89533}]},
+    {"code":"0405805016","name":"San Juan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":98849},{"year":2020,"count":104132},{"year":2024,"count":106450}]},
+    {"code":"0405805017","name":"San Roque","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":8817},{"year":2020,"count":10289},{"year":2024,"count":10704}]},
+    {"code":"0405805018","name":"Santa Rosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1627},{"year":2020,"count":1619},{"year":2024,"count":1776}]},
+    {"code":"0405805019","name":"Santo Niño","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6113},{"year":2020,"count":6377},{"year":2024,"count":6349}]},
+    {"code":"0405805020","name":"Santo Domingo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":41507},{"year":2020,"count":47245},{"year":2024,"count":48526}]}
+  ]
+}

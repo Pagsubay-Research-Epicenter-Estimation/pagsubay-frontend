@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0205003000",
+  "name": "Bagabag",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":35501},{"year":2020,"count":37985},{"year":2024,"count":39138}],
+  "parents": [{"code":"0205000000","name":"Nueva Vizcaya"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0205003001","name":"Bakir","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1008},{"year":2020,"count":974},{"year":2024,"count":1054}]},
+    {"code":"0205003002","name":"Baretbet","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4846},{"year":2020,"count":5253},{"year":2024,"count":5280}]},
+    {"code":"0205003003","name":"Careb","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2241},{"year":2020,"count":2302},{"year":2024,"count":2379}]},
+    {"code":"0205003004","name":"Lantap","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2593},{"year":2020,"count":2763},{"year":2024,"count":2769}]},
+    {"code":"0205003005","name":"Murong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2711},{"year":2020,"count":2864},{"year":2024,"count":2901}]},
+    {"code":"0205003006","name":"Nangalisan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1297},{"year":2020,"count":1441},{"year":2024,"count":1690}]},
+    {"code":"0205003007","name":"Paniki","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1858},{"year":2020,"count":1980},{"year":2024,"count":2035}]},
+    {"code":"0205003008","name":"Pogonsino","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1656},{"year":2020,"count":1913},{"year":2024,"count":1992}]},
+    {"code":"0205003009","name":"San Geronimo","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":1546},{"year":2020,"count":1338},{"year":2024,"count":1360}]},
+    {"code":"0205003010","name":"San Pedro","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2171},{"year":2020,"count":2238},{"year":2024,"count":2260}]},
+    {"code":"0205003011","name":"Sta. Cruz","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":931},{"year":2020,"count":1072},{"year":2024,"count":1095}]},
+    {"code":"0205003012","name":"Sta. Lucia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2635},{"year":2020,"count":2932},{"year":2024,"count":2962}]},
+    {"code":"0205003014","name":"Tuao North","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1717},{"year":2020,"count":2051},{"year":2024,"count":2072}]},
+    {"code":"0205003015","name":"Villa Coloma","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2739},{"year":2020,"count":3055},{"year":2024,"count":3119}]},
+    {"code":"0205003016","name":"Quirino","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1526},{"year":2020,"count":1307},{"year":2024,"count":1575}]},
+    {"code":"0205003017","name":"Villaros","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1629},{"year":2020,"count":1852},{"year":2024,"count":1920}]},
+    {"code":"0205003018","name":"Tuao South","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2397},{"year":2020,"count":2650},{"year":2024,"count":2675}]}
+  ]
+}

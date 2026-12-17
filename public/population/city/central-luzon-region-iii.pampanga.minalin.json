@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0305414000",
+  "name": "Minalin",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":47713},{"year":2020,"count":48380},{"year":2024,"count":50126}],
+  "parents": [{"code":"0305400000","name":"Pampanga"},{"code":"0300000000","name":"Region III (Central Luzon)"}],
+  "places": [
+    {"code":"0305414001","name":"Bulac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1015},{"year":2020,"count":1036},{"year":2024,"count":1055}]},
+    {"code":"0305414002","name":"Dawe","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1224},{"year":2020,"count":1072},{"year":2024,"count":1743}]},
+    {"code":"0305414003","name":"Lourdes","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6088},{"year":2020,"count":6862},{"year":2024,"count":6951}]},
+    {"code":"0305414004","name":"Maniango","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2108},{"year":2020,"count":2077},{"year":2024,"count":1738}]},
+    {"code":"0305414006","name":"San Francisco 1st","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1838},{"year":2020,"count":1949},{"year":2024,"count":2052}]},
+    {"code":"0305414007","name":"San Francisco 2nd","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1228},{"year":2020,"count":1183},{"year":2024,"count":1389}]},
+    {"code":"0305414008","name":"San Isidro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4748},{"year":2020,"count":6007},{"year":2024,"count":5890}]},
+    {"code":"0305414009","name":"San Nicolas","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3245},{"year":2020,"count":2972},{"year":2024,"count":3184}]},
+    {"code":"0305414010","name":"San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2677},{"year":2020,"count":2534},{"year":2024,"count":2588}]},
+    {"code":"0305414011","name":"Sta. Catalina","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2319},{"year":2020,"count":2695},{"year":2024,"count":2872}]},
+    {"code":"0305414012","name":"Sta. Maria","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6159},{"year":2020,"count":5798},{"year":2024,"count":5807}]},
+    {"code":"0305414013","name":"Sta. Rita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4530},{"year":2020,"count":4516},{"year":2024,"count":4882}]},
+    {"code":"0305414014","name":"Sto. Domingo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5689},{"year":2020,"count":5432},{"year":2024,"count":5756}]},
+    {"code":"0305414015","name":"Sto. Rosario","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3166},{"year":2020,"count":3041},{"year":2024,"count":3119}]},
+    {"code":"0305414016","name":"Saplad","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1679},{"year":2020,"count":1206},{"year":2024,"count":1100}]}
+  ]
+}

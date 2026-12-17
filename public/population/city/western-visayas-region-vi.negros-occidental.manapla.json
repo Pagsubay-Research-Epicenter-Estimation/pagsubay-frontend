@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1804518000",
+  "name": "Manapla",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Visayas",
+  "population": [{"year":2024,"count":55882}],
+  "parents": [{"code":"1804500000","name":"Negros Occidental"},{"code":"1800000000","name":"Negros Island Region (NIR)"}],
+  "places": [
+    {"code":"1804518001","name":"Chambery","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3028}]},
+    {"code":"1804518002","name":"Barangay I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":2172}]},
+    {"code":"1804518003","name":"Barangay I-A","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2024,"count":4280}]},
+    {"code":"1804518004","name":"Barangay I-B","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":1260}]},
+    {"code":"1804518005","name":"Barangay II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":1474}]},
+    {"code":"1804518006","name":"Barangay II-A","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2024,"count":919}]},
+    {"code":"1804518007","name":"Punta Mesa","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":7537}]},
+    {"code":"1804518008","name":"Punta Salong","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":5994}]},
+    {"code":"1804518009","name":"Purisima","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":9391}]},
+    {"code":"1804518010","name":"San Pablo","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":8832}]},
+    {"code":"1804518011","name":"Santa Teresa","level":"Bgy","urbanRural":"Rural","population":[{"year":2024,"count":3834}]},
+    {"code":"1804518012","name":"Tortosa","level":"Bgy","urbanRural":"Urban","population":[{"year":2024,"count":7161}]}
+  ]
+}

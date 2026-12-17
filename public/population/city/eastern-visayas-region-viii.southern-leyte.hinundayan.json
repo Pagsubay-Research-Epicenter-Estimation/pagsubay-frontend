@@ -1,0 +1,29 @@
+{
+  "edition": "Q3_2026",
+  "code": "0806404000",
+  "name": "Hinundayan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":12285},{"year":2020,"count":12398},{"year":2024,"count":13042}],
+  "parents": [{"code":"0806400000","name":"Southern Leyte"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0806404001","name":"Amaga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":299},{"year":2020,"count":281},{"year":2024,"count":307}]},
+    {"code":"0806404002","name":"Ambao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":892},{"year":2020,"count":967},{"year":2024,"count":980}]},
+    {"code":"0806404003","name":"An-an","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":562},{"year":2020,"count":526},{"year":2024,"count":526}]},
+    {"code":"0806404004","name":"Baculod","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1013},{"year":2020,"count":1191},{"year":2024,"count":1156}]},
+    {"code":"0806404005","name":"Biasong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":742},{"year":2020,"count":753},{"year":2024,"count":851}]},
+    {"code":"0806404006","name":"Bugho","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":893},{"year":2020,"count":897},{"year":2024,"count":976}]},
+    {"code":"0806404007","name":"Cabulisan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":283},{"year":2020,"count":313},{"year":2024,"count":355}]},
+    {"code":"0806404008","name":"District I","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":680},{"year":2020,"count":626},{"year":2024,"count":635}]},
+    {"code":"0806404009","name":"District II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":943},{"year":2020,"count":826},{"year":2024,"count":873}]},
+    {"code":"0806404010","name":"District III","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1069},{"year":2020,"count":915},{"year":2024,"count":899}]},
+    {"code":"0806404011","name":"Hubasan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":577},{"year":2020,"count":578},{"year":2024,"count":569}]},
+    {"code":"0806404012","name":"Cat-iwing","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":440},{"year":2020,"count":585},{"year":2024,"count":614}]},
+    {"code":"0806404013","name":"Lungsodaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1296},{"year":2020,"count":1247},{"year":2024,"count":1236}]},
+    {"code":"0806404014","name":"Navalita","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":675},{"year":2020,"count":754},{"year":2024,"count":911}]},
+    {"code":"0806404015","name":"Plaridel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":345},{"year":2020,"count":358},{"year":2024,"count":361}]},
+    {"code":"0806404016","name":"Sabang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":617},{"year":2020,"count":674},{"year":2024,"count":747}]},
+    {"code":"0806404017","name":"Sagbok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":959},{"year":2020,"count":907},{"year":2024,"count":1046}]}
+  ]
+}

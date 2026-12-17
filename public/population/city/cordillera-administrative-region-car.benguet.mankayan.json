@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1401111000",
+  "name": "Mankayan",
+  "level": "Mun",
+  "incomeClass": "2nd*",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":35953},{"year":2020,"count":37233},{"year":2024,"count":38647}],
+  "parents": [{"code":"1401100000","name":"Benguet"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1401111001","name":"Balili","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6537},{"year":2020,"count":8547},{"year":2024,"count":8757}]},
+    {"code":"1401111002","name":"Bedbed","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1058},{"year":2020,"count":1113},{"year":2024,"count":1135}]},
+    {"code":"1401111003","name":"Bulalacao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3205},{"year":2020,"count":3362},{"year":2024,"count":3127}]},
+    {"code":"1401111004","name":"Cabiten","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2129},{"year":2020,"count":2128},{"year":2024,"count":2440}]},
+    {"code":"1401111005","name":"Colalo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1268},{"year":2020,"count":1632},{"year":2024,"count":1711}]},
+    {"code":"1401111006","name":"Guinaoang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2249},{"year":2020,"count":2212},{"year":2024,"count":2113}]},
+    {"code":"1401111008","name":"Paco","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5744},{"year":2020,"count":4844},{"year":2024,"count":4744}]},
+    {"code":"1401111009","name":"Palasaan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2358},{"year":2020,"count":2971},{"year":2024,"count":3138}]},
+    {"code":"1401111010","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2572},{"year":2020,"count":2196},{"year":2024,"count":2330}]},
+    {"code":"1401111011","name":"Sapid","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3218},{"year":2020,"count":2878},{"year":2024,"count":3398}]},
+    {"code":"1401111012","name":"Tabio","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3855},{"year":2020,"count":3566},{"year":2024,"count":3557}]},
+    {"code":"1401111013","name":"Taneg","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1760},{"year":2020,"count":1784},{"year":2024,"count":2197}]}
+  ]
+}

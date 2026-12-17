@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "1606700000",
+  "name": "Surigao del Norte",
+  "level": "Prov",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":485088},{"year":2020,"count":534636},{"year":2024,"count":565644}],
+  "parents": [{"code":"1600000000","name":"Region XIII (Caraga)"}],
+  "places": [
+    {"code":"1606701000","name":"Alegria","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":16011},{"year":2020,"count":16184},{"year":2024,"count":17846}]},
+    {"code":"1606702000","name":"Bacuag","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":14486},{"year":2020,"count":14881},{"year":2024,"count":17076}]},
+    {"code":"1606704000","name":"Burgos","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":4034},{"year":2020,"count":4185},{"year":2024,"count":4399}]},
+    {"code":"1606706000","name":"Claver","level":"Mun","incomeClass":"1st","population":[{"year":2015,"count":32773},{"year":2020,"count":36033},{"year":2024,"count":39882}]},
+    {"code":"1606707000","name":"Dapa","level":"Mun","incomeClass":"2nd","population":[{"year":2015,"count":23787},{"year":2020,"count":29006},{"year":2024,"count":31392}]},
+    {"code":"1606708000","name":"Del Carmen","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":18392},{"year":2020,"count":20127},{"year":2024,"count":20786}]},
+    {"code":"1606710000","name":"General Luna","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":16771},{"year":2020,"count":22853},{"year":2024,"count":25208}]},
+    {"code":"1606711000","name":"Gigaquit","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":20864},{"year":2020,"count":21849},{"year":2024,"count":22949}]},
+    {"code":"1606714000","name":"Mainit","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":26741},{"year":2020,"count":28019},{"year":2024,"count":29205}]},
+    {"code":"1606715000","name":"Malimono","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":18054},{"year":2020,"count":18852},{"year":2024,"count":19442}]},
+    {"code":"1606716000","name":"Pilar","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":9752},{"year":2020,"count":10374},{"year":2024,"count":11135}]},
+    {"code":"1606717000","name":"Placer","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":27094},{"year":2020,"count":29616},{"year":2024,"count":30442}]},
+    {"code":"1606718000","name":"San Benito","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":5404},{"year":2020,"count":5663},{"year":2024,"count":5880}]},
+    {"code":"1606719000","name":"San Francisco","level":"Mun","incomeClass":"4th","oldName":"Anao-aon","population":[{"year":2015,"count":14552},{"year":2020,"count":15347},{"year":2024,"count":16004}]},
+    {"code":"1606720000","name":"San Isidro","level":"Mun","incomeClass":"5th","population":[{"year":2015,"count":7325},{"year":2020,"count":8519},{"year":2024,"count":8813}]},
+    {"code":"1606721000","name":"Santa Monica","level":"Mun","incomeClass":"5th","oldName":"Sapao","population":[{"year":2015,"count":8808},{"year":2020,"count":9423},{"year":2024,"count":9757}]},
+    {"code":"1606722000","name":"Sison","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":13155},{"year":2020,"count":14290},{"year":2024,"count":14826}]},
+    {"code":"1606723000","name":"Socorro","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":22314},{"year":2020,"count":25942},{"year":2024,"count":28436}]},
+    {"code":"1606724000","name":"City of Surigao","level":"City","cityClass":"CC","incomeClass":"2nd","status":"Capital","population":[{"year":2015,"count":154137},{"year":2020,"count":171107},{"year":2024,"count":177333}]},
+    {"code":"1606725000","name":"Tagana-An","level":"Mun","incomeClass":"3rd","population":[{"year":2015,"count":16428},{"year":2020,"count":17323},{"year":2024,"count":18158}]},
+    {"code":"1606727000","name":"Tubod","level":"Mun","incomeClass":"4th","population":[{"year":2015,"count":14206},{"year":2020,"count":15043},{"year":2024,"count":16675}]}
+  ]
+}

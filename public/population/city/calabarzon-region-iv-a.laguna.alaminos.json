@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0403401000",
+  "name": "Alaminos",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":47859},{"year":2020,"count":51619},{"year":2024,"count":53589}],
+  "parents": [{"code":"0403400000","name":"Laguna"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0403401001","name":"Del Carmen","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1150},{"year":2020,"count":1186},{"year":2024,"count":1185}]},
+    {"code":"0403401002","name":"Palma","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2512},{"year":2020,"count":3052},{"year":2024,"count":3071}]},
+    {"code":"0403401003","name":"Barangay I","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":3366},{"year":2020,"count":3796},{"year":2024,"count":2519}]},
+    {"code":"0403401004","name":"Barangay II","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":2804},{"year":2020,"count":2220},{"year":2024,"count":2571}]},
+    {"code":"0403401005","name":"Barangay III","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":2675},{"year":2020,"count":2741},{"year":2024,"count":3690}]},
+    {"code":"0403401006","name":"Barangay IV","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3388},{"year":2020,"count":3254},{"year":2024,"count":3367}]},
+    {"code":"0403401007","name":"San Agustin","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5675},{"year":2020,"count":6235},{"year":2024,"count":6279}]},
+    {"code":"0403401008","name":"San Andres","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3298},{"year":2020,"count":4473},{"year":2024,"count":4709}]},
+    {"code":"0403401009","name":"San Benito","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6280},{"year":2020,"count":6655},{"year":2024,"count":6306}]},
+    {"code":"0403401010","name":"San Gregorio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3315},{"year":2020,"count":3504},{"year":2024,"count":3522}]},
+    {"code":"0403401011","name":"San Ildefonso","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2821},{"year":2020,"count":3035},{"year":2024,"count":3054}]},
+    {"code":"0403401012","name":"San Juan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3108},{"year":2020,"count":3543},{"year":2024,"count":4870}]},
+    {"code":"0403401013","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2033},{"year":2020,"count":2145},{"year":2024,"count":2228}]},
+    {"code":"0403401014","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2235},{"year":2020,"count":2283},{"year":2024,"count":2443}]},
+    {"code":"0403401015","name":"Santa Rosa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3199},{"year":2020,"count":3497},{"year":2024,"count":3775}]}
+  ]
+}

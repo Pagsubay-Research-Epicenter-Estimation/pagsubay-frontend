@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1001319000",
+  "name": "Sumilao",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":27660},{"year":2020,"count":29531},{"year":2024,"count":31094}],
+  "parents": [{"code":"1001300000","name":"Bukidnon"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1001319001","name":"Kisolon","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":11532},{"year":2020,"count":12306},{"year":2024,"count":12420}]},
+    {"code":"1001319002","name":"Kulasi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":635},{"year":2020,"count":617},{"year":2024,"count":641}]},
+    {"code":"1001319003","name":"Licoan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":858},{"year":2020,"count":976},{"year":2024,"count":1067}]},
+    {"code":"1001319004","name":"Lupiagan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":809},{"year":2020,"count":978},{"year":2024,"count":985}]},
+    {"code":"1001319005","name":"Ocasion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":619},{"year":2020,"count":735},{"year":2024,"count":783}]},
+    {"code":"1001319006","name":"Puntian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1566},{"year":2020,"count":1642},{"year":2024,"count":1736}]},
+    {"code":"1001319007","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1264},{"year":2020,"count":1380},{"year":2024,"count":1490}]},
+    {"code":"1001319008","name":"San Vicente","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3139},{"year":2020,"count":3301},{"year":2024,"count":3968}]},
+    {"code":"1001319009","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4705},{"year":2020,"count":4927},{"year":2024,"count":5130}]},
+    {"code":"1001319010","name":"Vista Villa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2533},{"year":2020,"count":2669},{"year":2024,"count":2874}]}
+  ]
+}

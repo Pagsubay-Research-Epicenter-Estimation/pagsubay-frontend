@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "1401104000",
+  "name": "Bokod",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":13756},{"year":2020,"count":14435},{"year":2024,"count":16071}],
+  "parents": [{"code":"1401100000","name":"Benguet"},{"code":"1400000000","name":"Cordillera Administrative Region (CAR)"}],
+  "places": [
+    {"code":"1401104001","name":"Ambuklao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3167},{"year":2020,"count":3301},{"year":2024,"count":3670}]},
+    {"code":"1401104002","name":"Bila","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1405},{"year":2020,"count":1484},{"year":2024,"count":1642}]},
+    {"code":"1401104003","name":"Bobok-Bisal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1254},{"year":2020,"count":1246},{"year":2024,"count":1263}]},
+    {"code":"1401104004","name":"Daklan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1824},{"year":2020,"count":1748},{"year":2024,"count":1889}]},
+    {"code":"1401104005","name":"Ekip","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":834},{"year":2020,"count":962},{"year":2024,"count":1108}]},
+    {"code":"1401104006","name":"Karao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":989},{"year":2020,"count":1111},{"year":2024,"count":1409}]},
+    {"code":"1401104007","name":"Nawal","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":581},{"year":2020,"count":605},{"year":2024,"count":770}]},
+    {"code":"1401104008","name":"Pito","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1092},{"year":2020,"count":1065},{"year":2024,"count":1301}]},
+    {"code":"1401104009","name":"Poblacion","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":2036},{"year":2020,"count":2314},{"year":2024,"count":2408}]},
+    {"code":"1401104010","name":"Tikey","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":574},{"year":2020,"count":599},{"year":2024,"count":611}]}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "edition": "Q3_2026",
+  "code": "0802611000",
+  "name": "Jipapad",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":7885},{"year":2020,"count":8439},{"year":2024,"count":8726}],
+  "parents": [{"code":"0802600000","name":"Eastern Samar"},{"code":"0800000000","name":"Region VIII (Eastern Visayas)"}],
+  "places": [
+    {"code":"0802611001","name":"Agsaman","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":548},{"year":2020,"count":598},{"year":2024,"count":568}]},
+    {"code":"0802611007","name":"Cagmanaba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":955},{"year":2020,"count":927},{"year":2024,"count":923}]},
+    {"code":"0802611009","name":"Dorillo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":297},{"year":2020,"count":239},{"year":2024,"count":261}]},
+    {"code":"0802611012","name":"Jewaran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":272},{"year":2020,"count":298},{"year":2024,"count":354}]},
+    {"code":"0802611013","name":"Mabuhay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":463},{"year":2020,"count":527},{"year":2024,"count":626}]},
+    {"code":"0802611014","name":"Magsaysay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":303},{"year":2020,"count":330},{"year":2024,"count":379}]},
+    {"code":"0802611015","name":"Barangay 1","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":797},{"year":2020,"count":789},{"year":2024,"count":806}]},
+    {"code":"0802611016","name":"Barangay 2","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":463},{"year":2020,"count":490},{"year":2024,"count":431}]},
+    {"code":"0802611017","name":"Barangay 3","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":911},{"year":2020,"count":1141},{"year":2024,"count":1121}]},
+    {"code":"0802611018","name":"Barangay 4","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1625},{"year":2020,"count":1725},{"year":2024,"count":1790}]},
+    {"code":"0802611019","name":"Recare","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":427},{"year":2020,"count":460},{"year":2024,"count":476}]},
+    {"code":"0802611020","name":"Roxas","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":231},{"year":2020,"count":295},{"year":2024,"count":327}]},
+    {"code":"0802611021","name":"San Roque","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":593},{"year":2020,"count":620},{"year":2024,"count":664}]}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "edition": "Q3_2026",
+  "code": "0102923000",
+  "name": "Santa Catalina",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":13945},{"year":2020,"count":14493},{"year":2024,"count":14319}],
+  "parents": [{"code":"0102900000","name":"Ilocos Sur"},{"code":"0100000000","name":"Region I (Ilocos Region)"}],
+  "places": [
+    {"code":"0102923001","name":"Cabaroan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1294},{"year":2020,"count":1362},{"year":2024,"count":1391}]},
+    {"code":"0102923002","name":"Cabittaogan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2621},{"year":2020,"count":2490},{"year":2024,"count":2446}]},
+    {"code":"0102923003","name":"Cabuloan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1374},{"year":2020,"count":1408},{"year":2024,"count":1392}]},
+    {"code":"0102923004","name":"Pangada","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":804},{"year":2020,"count":902},{"year":2024,"count":884}]},
+    {"code":"0102923005","name":"Paratong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1154},{"year":2020,"count":1206},{"year":2024,"count":1168}]},
+    {"code":"0102923006","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1439},{"year":2020,"count":1435},{"year":2024,"count":1411}]},
+    {"code":"0102923007","name":"Sinabaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1237},{"year":2020,"count":1379},{"year":2024,"count":1326}]},
+    {"code":"0102923008","name":"Subec","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1181},{"year":2020,"count":1168},{"year":2024,"count":1160}]},
+    {"code":"0102923009","name":"Tamorong","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2841},{"year":2020,"count":3143},{"year":2024,"count":3141}]}
+  ]
+}

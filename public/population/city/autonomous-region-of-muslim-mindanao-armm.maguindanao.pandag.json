@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908818000",
+  "name": "Pandag",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":25057},{"year":2020,"count":26356},{"year":2024,"count":29244}],
+  "parents": [{"code":"1908800000","name":"Maguindanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908818001","name":"Kabuling","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4072},{"year":2020,"count":4185},{"year":2024,"count":4216}]},
+    {"code":"1908818002","name":"Kayaga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4103},{"year":2020,"count":4393},{"year":2024,"count":4414}]},
+    {"code":"1908818003","name":"Kayupo","level":"Bgy","urbanRural":"Rural","oldName":"Cuyapo","population":[{"year":2015,"count":1898},{"year":2020,"count":1990},{"year":2024,"count":2465}]},
+    {"code":"1908818004","name":"Lepak","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2602},{"year":2020,"count":2713},{"year":2024,"count":2907}]},
+    {"code":"1908818005","name":"Lower Dilag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2158},{"year":2020,"count":2291},{"year":2024,"count":3900}]},
+    {"code":"1908818006","name":"Malangit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4376},{"year":2020,"count":4587},{"year":2024,"count":4684}]},
+    {"code":"1908818007","name":"Pandag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3028},{"year":2020,"count":3298},{"year":2024,"count":3398}]},
+    {"code":"1908818008","name":"Upper Dilag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2820},{"year":2020,"count":2899},{"year":2024,"count":3260}]}
+  ]
+}

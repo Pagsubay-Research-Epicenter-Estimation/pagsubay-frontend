@@ -1,0 +1,27 @@
+{
+  "edition": "Q3_2026",
+  "code": "0701248000",
+  "name": "Bien Unido",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Visayas",
+  "population": [{"year":2015,"count":27115},{"year":2020,"count":26666},{"year":2024,"count":26278}],
+  "parents": [{"code":"0701200000","name":"Bohol"},{"code":"0700000000","name":"Region VII (Central Visayas)"}],
+  "places": [
+    {"code":"0701248001","name":"Bilangbilangan Dako","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1960},{"year":2020,"count":1854},{"year":2024,"count":1655}]},
+    {"code":"0701248002","name":"Bilangbilangan Diot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":818},{"year":2020,"count":735},{"year":2024,"count":619}]},
+    {"code":"0701248003","name":"Hingotanan East","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2143},{"year":2020,"count":1987},{"year":2024,"count":1997}]},
+    {"code":"0701248004","name":"Hingotanan West","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1986},{"year":2020,"count":1667},{"year":2024,"count":1321}]},
+    {"code":"0701248005","name":"Liberty","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":998},{"year":2020,"count":1059},{"year":2024,"count":1096}]},
+    {"code":"0701248006","name":"Malingin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1691},{"year":2020,"count":1567},{"year":2024,"count":1426}]},
+    {"code":"0701248007","name":"Mandawa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2385},{"year":2020,"count":2602},{"year":2024,"count":2659}]},
+    {"code":"0701248008","name":"Maomawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1671},{"year":2020,"count":1521},{"year":2024,"count":1473}]},
+    {"code":"0701248009","name":"Nueva Esperanza","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2527},{"year":2020,"count":2671},{"year":2024,"count":2780}]},
+    {"code":"0701248010","name":"Nueva Estrella","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1638},{"year":2020,"count":1818},{"year":2024,"count":1946}]},
+    {"code":"0701248011","name":"Pinamgo","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2344},{"year":2020,"count":2230},{"year":2024,"count":2203}]},
+    {"code":"0701248012","name":"Poblacion","level":"Bgy","urbanRural":"Rural","oldName":"Bien Unido","population":[{"year":2015,"count":3273},{"year":2020,"count":3265},{"year":2024,"count":3373}]},
+    {"code":"0701248013","name":"Puerto San Pedro","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1144},{"year":2020,"count":1162},{"year":2024,"count":1189}]},
+    {"code":"0701248014","name":"Sagasa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1483},{"year":2020,"count":1468},{"year":2024,"count":1380}]},
+    {"code":"0701248015","name":"Tuboran","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1054},{"year":2020,"count":1060},{"year":2024,"count":1161}]}
+  ]
+}

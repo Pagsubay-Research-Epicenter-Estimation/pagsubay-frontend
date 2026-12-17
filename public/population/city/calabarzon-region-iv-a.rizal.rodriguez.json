@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405808000",
+  "name": "Rodriguez",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "oldName": "Montalban",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":369222},{"year":2020,"count":443954},{"year":2024,"count":451383}],
+  "parents": [{"code":"0405800000","name":"Rizal"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405808001","name":"Balite","level":"Bgy","urbanRural":"Urban","status":"Pob.","population":[{"year":2015,"count":9983},{"year":2020,"count":8533},{"year":2024,"count":8302}]},
+    {"code":"0405808002","name":"Burgos","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":44100},{"year":2020,"count":51444},{"year":2024,"count":50396}]},
+    {"code":"0405808003","name":"Geronimo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5554},{"year":2020,"count":6764},{"year":2024,"count":6829}]},
+    {"code":"0405808004","name":"Macabud","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":9707},{"year":2020,"count":10727},{"year":2024,"count":10657}]},
+    {"code":"0405808005","name":"Manggahan","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":13913},{"year":2020,"count":17851},{"year":2024,"count":18394}]},
+    {"code":"0405808006","name":"Mascap","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4699},{"year":2020,"count":4708},{"year":2024,"count":5436}]},
+    {"code":"0405808007","name":"Puray","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3921},{"year":2020,"count":3708},{"year":2024,"count":3683}]},
+    {"code":"0405808008","name":"Rosario","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":7244},{"year":2020,"count":6866},{"year":2024,"count":6521}]},
+    {"code":"0405808009","name":"San Isidro","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":117277},{"year":2020,"count":159612},{"year":2024,"count":164822}]},
+    {"code":"0405808010","name":"San Jose","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":124868},{"year":2020,"count":141819},{"year":2024,"count":143031}]},
+    {"code":"0405808011","name":"San Rafael","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":27956},{"year":2020,"count":31922},{"year":2024,"count":33312}]}
+  ]
+}

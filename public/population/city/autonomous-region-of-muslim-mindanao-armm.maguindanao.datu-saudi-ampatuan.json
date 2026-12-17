@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1908809000",
+  "name": "Datu Saudi Ampatuan",
+  "level": "Mun",
+  "incomeClass": "4th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":26427},{"year":2020,"count":31060},{"year":2024,"count":33374}],
+  "parents": [{"code":"1908800000","name":"Maguindanao del Sur"},{"code":"1900000000","name":"Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)"}],
+  "places": [
+    {"code":"1908809001","name":"Dapiawan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3012},{"year":2020,"count":4084},{"year":2024,"count":4147}]},
+    {"code":"1908809002","name":"Elian","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3086},{"year":2020,"count":3575},{"year":2024,"count":3661}]},
+    {"code":"1908809003","name":"Gawang","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2155},{"year":2020,"count":2586},{"year":2024,"count":2770}]},
+    {"code":"1908809004","name":"Kabengi","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2041},{"year":2020,"count":2425},{"year":2024,"count":2595}]},
+    {"code":"1908809005","name":"Kitango","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5483},{"year":2020,"count":6139},{"year":2024,"count":6408}]},
+    {"code":"1908809006","name":"Kitapok","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3986},{"year":2020,"count":4096},{"year":2024,"count":4194}]},
+    {"code":"1908809007","name":"Madia","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3024},{"year":2020,"count":3564},{"year":2024,"count":3585}]},
+    {"code":"1908809008","name":"Salbu","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3640},{"year":2020,"count":4591},{"year":2024,"count":6014}]}
+  ]
+}

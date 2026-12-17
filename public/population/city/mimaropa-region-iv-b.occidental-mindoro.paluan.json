@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705107000",
+  "name": "Paluan",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":16025},{"year":2020,"count":18566},{"year":2024,"count":19461}],
+  "parents": [{"code":"1705100000","name":"Occidental Mindoro"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705107001","name":"Alipaoy","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1635},{"year":2020,"count":2269},{"year":2024,"count":2555}]},
+    {"code":"1705107002","name":"Harrison","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3461},{"year":2020,"count":4751},{"year":2024,"count":5267}]},
+    {"code":"1705107003","name":"Lumangbayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":809},{"year":2020,"count":715},{"year":2024,"count":625}]},
+    {"code":"1705107004","name":"Mananao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1895},{"year":2020,"count":1774},{"year":2024,"count":1808}]},
+    {"code":"1705107005","name":"Marikit","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1596},{"year":2020,"count":1850},{"year":2024,"count":2076}]},
+    {"code":"1705107006","name":"Mapalad Pob.","level":"Bgy","urbanRural":"Rural","oldName":"Bgy 1","population":[{"year":2015,"count":1789},{"year":2020,"count":1961},{"year":2024,"count":1698}]},
+    {"code":"1705107007","name":"Handang Tumulong Pob.","level":"Bgy","urbanRural":"Rural","oldName":"Bgy 2","population":[{"year":2015,"count":442},{"year":2020,"count":330},{"year":2024,"count":322}]},
+    {"code":"1705107008","name":"Silahis Ng Pag-Asa Pob.","level":"Bgy","urbanRural":"Rural","oldName":"Bgy 3","population":[{"year":2015,"count":533},{"year":2020,"count":443},{"year":2024,"count":476}]},
+    {"code":"1705107009","name":"Pag-Asa Ng Bayan Pob.","level":"Bgy","urbanRural":"Rural","oldName":"Bgy 4","population":[{"year":2015,"count":372},{"year":2020,"count":379},{"year":2024,"count":333}]},
+    {"code":"1705107010","name":"Bagong Silang Pob.","level":"Bgy","urbanRural":"Rural","oldName":"Bgy 5","population":[{"year":2015,"count":250},{"year":2020,"count":182},{"year":2024,"count":110}]},
+    {"code":"1705107011","name":"San Jose Pob.","level":"Bgy","urbanRural":"Rural","oldName":"Bgy 6","population":[{"year":2015,"count":631},{"year":2020,"count":588},{"year":2024,"count":460}]},
+    {"code":"1705107012","name":"Tubili","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2612},{"year":2020,"count":3324},{"year":2024,"count":3731}]}
+  ]
+}

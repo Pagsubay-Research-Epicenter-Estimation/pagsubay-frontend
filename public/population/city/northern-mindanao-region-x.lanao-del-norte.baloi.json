@@ -1,0 +1,33 @@
+{
+  "edition": "Q3_2026",
+  "code": "1003502000",
+  "name": "Baloi",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":58383},{"year":2020,"count":68465},{"year":2024,"count":74003}],
+  "parents": [{"code":"1003500000","name":"Lanao del Norte"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1003502001","name":"Abaga","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2990},{"year":2020,"count":3907},{"year":2024,"count":4081}]},
+    {"code":"1003502002","name":"Adapun-Ali","level":"Bgy","urbanRural":"Rural","oldName":"Dariat","population":[{"year":2015,"count":2041},{"year":2020,"count":2601},{"year":2024,"count":2739}]},
+    {"code":"1003502003","name":"Angandog","level":"Bgy","urbanRural":"Rural","oldName":"Bulao","population":[{"year":2015,"count":1420},{"year":2020,"count":1516},{"year":2024,"count":1607}]},
+    {"code":"1003502004","name":"Angayen","level":"Bgy","urbanRural":"Rural","oldName":"Balut","population":[{"year":2015,"count":2035},{"year":2020,"count":2298},{"year":2024,"count":2447}]},
+    {"code":"1003502005","name":"Bangko","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1780},{"year":2020,"count":2072},{"year":2024,"count":2126}]},
+    {"code":"1003502006","name":"Batolacongan","level":"Bgy","urbanRural":"Rural","oldName":"Basagad","population":[{"year":2015,"count":2146},{"year":2020,"count":2502},{"year":2024,"count":2595}]},
+    {"code":"1003502007","name":"Buenavista","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1512},{"year":2020,"count":1686},{"year":2024,"count":1825}]},
+    {"code":"1003502009","name":"Cadayonan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1811},{"year":2020,"count":2170},{"year":2024,"count":2291}]},
+    {"code":"1003502012","name":"Landa","level":"Bgy","urbanRural":"Rural","oldName":"Gadongan","population":[{"year":2015,"count":2824},{"year":2020,"count":3275},{"year":2024,"count":3492}]},
+    {"code":"1003502013","name":"Lumbac","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2231},{"year":2020,"count":2375},{"year":2024,"count":2410}]},
+    {"code":"1003502014","name":"Mamaanun","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2517},{"year":2020,"count":2612},{"year":2024,"count":2768}]},
+    {"code":"1003502015","name":"Maria-Cristina","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6485},{"year":2020,"count":7122},{"year":2024,"count":8292}]},
+    {"code":"1003502016","name":"Matampay","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2374},{"year":2020,"count":2781},{"year":2024,"count":2973}]},
+    {"code":"1003502017","name":"Nangka","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3420},{"year":2020,"count":4752},{"year":2024,"count":5478}]},
+    {"code":"1003502019","name":"Pacalundo","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5608},{"year":2020,"count":5795},{"year":2024,"count":6115}]},
+    {"code":"1003502022","name":"Poblacion East","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4789},{"year":2020,"count":6595},{"year":2024,"count":7234}]},
+    {"code":"1003502023","name":"Poblacion West","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":5278},{"year":2020,"count":6078},{"year":2024,"count":6635}]},
+    {"code":"1003502025","name":"Sandor","level":"Bgy","urbanRural":"Rural","oldName":"Daduan","population":[{"year":2015,"count":1519},{"year":2020,"count":1963},{"year":2024,"count":2113}]},
+    {"code":"1003502026","name":"Sangcad","level":"Bgy","urbanRural":"Rural","oldName":"Cormatan","population":[{"year":2015,"count":1555},{"year":2020,"count":1754},{"year":2024,"count":1896}]},
+    {"code":"1003502027","name":"Sarip-Alawi","level":"Bgy","urbanRural":"Rural","oldName":"Payawan","population":[{"year":2015,"count":2584},{"year":2020,"count":3230},{"year":2024,"count":3421}]},
+    {"code":"1003502028","name":"Sigayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1464},{"year":2020,"count":1381},{"year":2024,"count":1465}]}
+  ]
+}

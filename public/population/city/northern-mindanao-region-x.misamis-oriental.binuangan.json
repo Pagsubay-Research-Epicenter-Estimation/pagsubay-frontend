@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1004304000",
+  "name": "Binuangan",
+  "level": "Mun",
+  "incomeClass": "5th",
+  "islandGroup": "Mindanao",
+  "population": [{"year":2015,"count":7515},{"year":2020,"count":7441},{"year":2024,"count":8293}],
+  "parents": [{"code":"1004300000","name":"Misamis Oriental"},{"code":"1000000000","name":"Region X (Northern Mindanao)"}],
+  "places": [
+    {"code":"1004304001","name":"Dampias","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1217},{"year":2020,"count":1024},{"year":2024,"count":1320}]},
+    {"code":"1004304002","name":"Kitamban","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":550},{"year":2020,"count":569},{"year":2024,"count":649}]},
+    {"code":"1004304003","name":"Kitambis","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":389},{"year":2020,"count":418},{"year":2024,"count":589}]},
+    {"code":"1004304004","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1170},{"year":2020,"count":1128},{"year":2024,"count":1154}]},
+    {"code":"1004304005","name":"Mosangot","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1384},{"year":2020,"count":1373},{"year":2024,"count":1396}]},
+    {"code":"1004304006","name":"Nabataan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":301},{"year":2020,"count":285},{"year":2024,"count":360}]},
+    {"code":"1004304007","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1952},{"year":2020,"count":2085},{"year":2024,"count":2239}]},
+    {"code":"1004304008","name":"Valdeconcha","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":552},{"year":2020,"count":559},{"year":2024,"count":586}]}
+  ]
+}

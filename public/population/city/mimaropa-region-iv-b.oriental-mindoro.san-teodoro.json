@@ -1,0 +1,20 @@
+{
+  "edition": "Q3_2026",
+  "code": "1705213000",
+  "name": "San Teodoro",
+  "level": "Mun",
+  "incomeClass": "2nd",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":17904},{"year":2020,"count":19121},{"year":2024,"count":19650}],
+  "parents": [{"code":"1705200000","name":"Oriental Mindoro"},{"code":"1700000000","name":"MIMAROPA Region"}],
+  "places": [
+    {"code":"1705213001","name":"Bigaan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2071},{"year":2020,"count":2453},{"year":2024,"count":2744}]},
+    {"code":"1705213002","name":"Calangatan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2256},{"year":2020,"count":2725},{"year":2024,"count":2168}]},
+    {"code":"1705213003","name":"Calsapa","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2506},{"year":2020,"count":2535},{"year":2024,"count":2595}]},
+    {"code":"1705213004","name":"Ilag","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1800},{"year":2020,"count":1686},{"year":2024,"count":1890}]},
+    {"code":"1705213005","name":"Lumangbayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2720},{"year":2020,"count":2579},{"year":2024,"count":2972}]},
+    {"code":"1705213006","name":"Tacligan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2321},{"year":2020,"count":2527},{"year":2024,"count":2803}]},
+    {"code":"1705213007","name":"Poblacion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1868},{"year":2020,"count":1557},{"year":2024,"count":1939}]},
+    {"code":"1705213008","name":"Caagutayan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2362},{"year":2020,"count":3059},{"year":2024,"count":2539}]}
+  ]
+}

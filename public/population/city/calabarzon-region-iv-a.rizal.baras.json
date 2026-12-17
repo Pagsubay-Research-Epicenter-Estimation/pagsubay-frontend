@@ -1,0 +1,22 @@
+{
+  "edition": "Q3_2026",
+  "code": "0405803000",
+  "name": "Baras",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":69300},{"year":2020,"count":87637},{"year":2024,"count":91099}],
+  "parents": [{"code":"0405800000","name":"Rizal"},{"code":"0400000000","name":"Region IV-A (CALABARZON)"}],
+  "places": [
+    {"code":"0405803001","name":"Evangelista","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":4386},{"year":2020,"count":4245},{"year":2024,"count":4249}]},
+    {"code":"0405803002","name":"Rizal","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":3003},{"year":2020,"count":1943},{"year":2024,"count":2451}]},
+    {"code":"0405803003","name":"San Jose","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3174},{"year":2020,"count":5106},{"year":2024,"count":5328}]},
+    {"code":"0405803004","name":"San Salvador","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":6310},{"year":2020,"count":11476},{"year":2024,"count":12724}]},
+    {"code":"0405803005","name":"Santiago","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":3920},{"year":2020,"count":4141},{"year":2024,"count":4204}]},
+    {"code":"0405803006","name":"Concepcion","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1293},{"year":2020,"count":1144},{"year":2024,"count":1413}]},
+    {"code":"0405803007","name":"San Juan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":4506},{"year":2020,"count":4838},{"year":2024,"count":4970}]},
+    {"code":"0405803008","name":"San Miguel","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1418},{"year":2020,"count":1278},{"year":2024,"count":1301}]},
+    {"code":"0405803009","name":"Mabini","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2532},{"year":2020,"count":2857},{"year":2024,"count":2925}]},
+    {"code":"0405803010","name":"Pinugay","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":38758},{"year":2020,"count":50609},{"year":2024,"count":51534}]}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "edition": "Q3_2026",
+  "code": "0205011000",
+  "name": "Quezon",
+  "level": "Mun",
+  "incomeClass": "1st",
+  "islandGroup": "Luzon",
+  "population": [{"year":2015,"count":21056},{"year":2020,"count":24055},{"year":2024,"count":25306}],
+  "parents": [{"code":"0205000000","name":"Nueva Vizcaya"},{"code":"0200000000","name":"Region II (Cagayan Valley)"}],
+  "places": [
+    {"code":"0205011001","name":"Aurora","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1578},{"year":2020,"count":1628},{"year":2024,"count":1642}]},
+    {"code":"0205011002","name":"Baresbes","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1419},{"year":2020,"count":1681},{"year":2024,"count":1716}]},
+    {"code":"0205011003","name":"Buliwao","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2723},{"year":2020,"count":2970},{"year":2024,"count":3043}]},
+    {"code":"0205011004","name":"Bonifacio","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":855},{"year":2020,"count":920},{"year":2024,"count":981}]},
+    {"code":"0205011005","name":"Calaocan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1090},{"year":2020,"count":942},{"year":2024,"count":1240}]},
+    {"code":"0205011006","name":"Caliat","level":"Bgy","urbanRural":"Rural","status":"Pob.","population":[{"year":2015,"count":1875},{"year":2020,"count":1998},{"year":2024,"count":2223}]},
+    {"code":"0205011007","name":"Darubba","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1581},{"year":2020,"count":1808},{"year":2024,"count":1947}]},
+    {"code":"0205011008","name":"Maddiangat","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":2353},{"year":2020,"count":2426},{"year":2024,"count":2451}]},
+    {"code":"0205011009","name":"Nalubbunan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1604},{"year":2020,"count":1675},{"year":2024,"count":1701}]},
+    {"code":"0205011010","name":"Runruno","level":"Bgy","urbanRural":"Urban","population":[{"year":2015,"count":3771},{"year":2020,"count":5548},{"year":2024,"count":5594}]},
+    {"code":"0205011011","name":"Maasin","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":953},{"year":2020,"count":1124},{"year":2024,"count":1358}]},
+    {"code":"0205011012","name":"Dagupan","level":"Bgy","urbanRural":"Rural","population":[{"year":2015,"count":1254},{"year":2020,"count":1335},{"year":2024,"count":1410}]}
+  ]
+}
