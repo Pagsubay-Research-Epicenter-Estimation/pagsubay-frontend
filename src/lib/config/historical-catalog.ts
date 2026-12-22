@@ -61,3 +61,6 @@ export const HISTORICAL_CATALOG_MAPLIBRE = {
   /** Closest zoom when fitting a searched location, so small cities show well. */
   boundaryMaxZoom: 13,
 };
+
+/** First year in the earthquake catalog CSV (2016_2026_master_mag5_plus.csv). */
+export const HISTORICAL_CATALOG_FIRST_YEAR = 2016;

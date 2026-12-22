@@ -11,11 +11,18 @@ import {
   type PointLike,
 } from "maplibre-gl";
 import type { FeatureCollection, GeoJsonProperties } from "geojson";
-import { MapPin, LocateFixed, Layers } from "lucide-react";
+import {
+  ChevronLeft,
+  ChevronRight,
+  Layers,
+  LocateFixed,
+  MapPin,
+} from "lucide-react";
 import { toast } from "sonner";
 import { RadiusDropdown } from "@/components/features/radiusdropdown";
 import { LocationSearch } from "@/components/features/locationSearch";
 import { MapControlField } from "@/components/features/mapControlField";
+import { MonthFilter } from "@/components/features/monthFilter";
 import IntensityReportPanel from "@/components/features/intensityReportPanel";
 import PlaceInfoPanel from "@/components/features/placeInfoPanel";
 import {
@@ -24,7 +31,7 @@ import {
   HISTORICAL_CATALOG_MAPLIBRE as MAP_SETTINGS,
 } from "@/lib/config/historical-catalog";
 import { HISTORICAL_CATALOG_LOCATIONS } from "@/data/locations";
-import { MOCK_EPICENTER_REPORTS } from "@/data/mock-epicenter-reports";
+import { useEarthquakeReports } from "@/lib/queries/earthquake-report-queries";
 import { useLocationBoundary } from "@/lib/hooks/use-location-boundary";
 import { metersFromRadius } from "@/lib/maps/radius";
 import { getBounds, getInteriorPoint, radiusCircle } from "@/lib/maps/geometry";
@@ -34,10 +41,8 @@ import {
   describeFault,
 } from "@/lib/maps/active-faults";
 import { formatLocationLabel } from "@/lib/maps/location-search";
-import type {
-  EpicenterReport,
-  LocationOption,
-} from "@/lib/types/historical-catalog";
+import type { LocationOption } from "@/lib/types/historical-catalog";
+import type { EarthquakeReportSummary } from "@/lib/types/earthquake-report";
 
 const EMPTY: FeatureCollection = { type: "FeatureCollection", features: [] };
 
@@ -57,16 +62,22 @@ const PIN_SVG =
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="white" stroke-width="1.8" aria-hidden="true" class="size-full"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7" fill="white" stroke="currentColor"/></svg>';
 
 /**
- * A report's pin: a button, so it can be reached with the keyboard too.
- * aria-pressed marks the selected report, which is drawn bigger and darker.
+ * An epicenter's red pin, one per event ID. It's a button, so the keyboard can
+ * reach it too. aria-pressed marks the selected one, drawn bigger and darker.
  */
-function createReportMarker(report: EpicenterReport, onSelect: () => void) {
+function createEpicenterMarker(
+  report: EarthquakeReportSummary,
+  onSelect: () => void,
+) {
   const element = document.createElement("button");
   element.type = "button";
   element.dataset.reportId = report.id;
   element.className =
-    "block size-[34px] cursor-pointer text-[#fde047] aria-pressed:z-10 aria-pressed:size-[50px] aria-pressed:text-[#facc15] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pagsubay-sky-600";
-  element.setAttribute("aria-label", `Report ${report.id}, ${report.location}`);
+    "block size-[34px] cursor-pointer text-[#ef4444] aria-pressed:z-10 aria-pressed:size-[50px] aria-pressed:text-[#b91c1c] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pagsubay-sky-600";
+  element.setAttribute(
+    "aria-label",
+    `Earthquake ${report.eventId}, magnitude ${report.magnitude}, ${report.location}`,
+  );
   element.setAttribute("aria-pressed", "false");
   element.innerHTML = PIN_SVG;
   element.addEventListener("click", onSelect);
@@ -75,6 +86,15 @@ function createReportMarker(report: EpicenterReport, onSelect: () => void) {
     report.longitude,
     report.latitude,
   ]);
+}
+
+/** "2025-09" → "Sep 2025". */
+function formatMonth(month: string) {
+  const [year, monthNumber] = month.split("-").map(Number);
+  return new Date(year, monthNumber - 1).toLocaleDateString("en-PH", {
+    month: "short",
+    year: "numeric",
+  });
 }
 
 /**
@@ -196,6 +216,12 @@ export default function HistoricalCatalogMapLibre({
   const [selectedReportId, setSelectedReportId] = useState<string | null>(null);
   /** Whether the searched place's PSA details are shown, after a click on it. */
   const [isPlaceInfoOpen, setIsPlaceInfoOpen] = useState(false);
+  /** The radius sent to the API. It changes on Confirm or a new location, not while typing. */
+  const [searchRadiusMeters, setSearchRadiusMeters] = useState(
+    INITIAL_RADIUS_METERS,
+  );
+  /** The month shown, "YYYY-MM". Undefined means the latest month with earthquakes. */
+  const [month, setMonth] = useState<string>();
   const { boundary, status: boundaryStatus } =
     useLocationBoundary(selectedLocation);
 
@@ -203,13 +229,39 @@ export default function HistoricalCatalogMapLibre({
     () => metersFromRadius(radius.value, radius.unit),
     [radius],
   );
-  const selectedReportIndex = MOCK_EPICENTER_REPORTS.findIndex(
+  /** The circle's center, [longitude, latitude], inside the searched location. */
+  const circleCenter = useMemo(
+    () => (boundary ? getInteriorPoint(boundary) : null),
+    [boundary],
+  );
+  const filters = useMemo(
+    () =>
+      circleCenter
+        ? {
+            longitude: circleCenter[0],
+            latitude: circleCenter[1],
+            radiusKm: searchRadiusMeters / 1000,
+            month,
+          }
+        : { month },
+    [circleCenter, searchRadiusMeters, month],
+  );
+  const {
+    data: reportPage,
+    isFetching: isLoadingReports,
+    error: reportsError,
+  } = useEarthquakeReports(filters, circleCenter !== null);
+  /** One pin per event ID. Entries without one (approved submissions) are left out. */
+  const epicenters = useMemo(
+    () => (reportPage?.data ?? []).filter((report) => report.eventId !== null),
+    [reportPage],
+  );
+  const pagination = reportPage?.pagination;
+  const selectedReportIndex = epicenters.findIndex(
     (report) => report.id === selectedReportId,
   );
   const selectedReport =
-    selectedReportIndex >= 0
-      ? MOCK_EPICENTER_REPORTS[selectedReportIndex]
-      : null;
+    selectedReportIndex >= 0 ? epicenters[selectedReportIndex] : null;
 
   const fitToCircle = useCallback(() => {
     const map = mapRef.current;
@@ -256,14 +308,6 @@ export default function HistoricalCatalogMapLibre({
     map.touchZoomRotate.disableRotation();
     map.keyboard.disableRotation();
     mapRef.current = map;
-
-    // One side panel at a time: a report's replaces the place's details.
-    const markers = MOCK_EPICENTER_REPORTS.map((report) =>
-      createReportMarker(report, () => {
-        setSelectedReportId(report.id);
-        setIsPlaceInfoOpen(false);
-      }).addTo(map),
-    );
 
     map.on("load", () => {
       if (mapRef.current !== map) return;
@@ -334,7 +378,6 @@ export default function HistoricalCatalogMapLibre({
     return () => {
       cancelAnimationFrame(radiusAnimationRef.current);
       faultPopup.remove();
-      markers.forEach((marker) => marker.remove());
       map.remove();
       mapRef.current = null;
       setLoadedMap(null);
@@ -397,6 +440,23 @@ export default function HistoricalCatalogMapLibre({
     fitToCircle();
   }, [fitToCircle, loadedMap, radiusMeters]);
 
+  // One red pin per epicenter in this month and area, redrawn when results change.
+  // One side panel at a time: a pin's report replaces the place's details.
+  useEffect(() => {
+    if (!loadedMap) return;
+    const markers = epicenters.map((report) =>
+      createEpicenterMarker(report, () => {
+        setSelectedReportId(report.id);
+        setIsPlaceInfoOpen(false);
+      }).addTo(loadedMap),
+    );
+    return () => markers.forEach((marker) => marker.remove());
+  }, [loadedMap, epicenters]);
+
+  useEffect(() => {
+    if (reportsError) toast.error(reportsError.message);
+  }, [reportsError]);
+
   useEffect(() => {
     mapElementRef.current
       ?.querySelectorAll<HTMLElement>("[data-report-id]")
@@ -406,15 +466,14 @@ export default function HistoricalCatalogMapLibre({
           String(element.dataset.reportId === selectedReportId),
         );
       });
-  }, [selectedReportId]);
+  }, [selectedReportId, epicenters]);
 
   const selectReportByOffset = (offset: number) => {
     if (selectedReportIndex < 0) return;
 
     const nextIndex =
-      (selectedReportIndex + offset + MOCK_EPICENTER_REPORTS.length) %
-      MOCK_EPICENTER_REPORTS.length;
-    setSelectedReportId(MOCK_EPICENTER_REPORTS[nextIndex].id);
+      (selectedReportIndex + offset + epicenters.length) % epicenters.length;
+    setSelectedReportId(epicenters[nextIndex].id);
   };
 
   return (
@@ -429,22 +488,21 @@ export default function HistoricalCatalogMapLibre({
         </div>
 
         {/*
-          The title card, then the search controls, wrapping below it when the
-          map is too narrow for one row. The controls are pulled up by their
-          labels' height (-mt-5), so the boxes' top edges line up with the
-          card's and the labels sit above them; the taller row gap (gap-y-8)
-          keeps those labels clear of the card when the controls wrap. Only
-          the cards themselves take clicks; the space around them is left to
-          the map.
+          The title card, then the search controls beside it. On wide screens
+          (lg) they stay on one row, with the labels' tops in line with the
+          card's top edge. On narrow screens the controls wrap below the card,
+          pulled up by their labels' height (-mt-5) with a taller row gap
+          (gap-y-8) to keep the labels clear of it. Only the cards themselves
+          take clicks; the space around them is left to the map.
         */}
         <div
           ref={controlsRef}
-          className="pointer-events-none absolute left-5 right-20 top-5 z-10 flex flex-wrap items-start gap-x-3 gap-y-8 *:pointer-events-auto"
+          className="pointer-events-none absolute inset-x-5 top-5 z-10 flex flex-wrap items-start lg:flex-nowrap lg:[&>*:first-child]:shrink-0 gap-x-3 gap-y-8 *:pointer-events-auto"
         >
           {header}
 
-          <div className="-mt-5 flex w-[min(91vw,680px)] flex-col gap-3 lg:w-[680px] lg:flex-row lg:items-end">
-            <MapControlField label="Location" className="w-full lg:w-[340px]">
+          <div className="-mt-5 flex w-[min(91vw,680px)] lg:mt-0 flex-col gap-3 lg:w-auto lg:min-w-0 lg:max-w-[760px] lg:flex-1 lg:flex-row lg:flex-wrap lg:items-end">
+            <MapControlField label="Location" className="w-full lg:w-auto lg:min-w-[160px] lg:flex-1">
               <LocationSearch
                 locations={HISTORICAL_CATALOG_LOCATIONS}
                 value={selectedLocation}
@@ -452,12 +510,15 @@ export default function HistoricalCatalogMapLibre({
                   // A new place's details wait for a click on it.
                   setSelectedLocation(location);
                   setIsPlaceInfoOpen(false);
+                  setSearchRadiusMeters(radiusMeters);
+                  setMonth(undefined);
+                  setSelectedReportId(null);
                 }}
                 isLoading={boundaryStatus === "loading"}
               />
             </MapControlField>
 
-            <MapControlField label="Radius" className="w-full lg:w-[150px]">
+            <MapControlField label="Radius" className="w-full lg:w-[150px] lg:shrink-0">
               <RadiusDropdown
                 defaultValue={DEFAULT_HISTORICAL_CATALOG_RADIUS.value}
                 defaultUnit={DEFAULT_HISTORICAL_CATALOG_RADIUS.unit}
@@ -471,24 +532,40 @@ export default function HistoricalCatalogMapLibre({
               />
             </MapControlField>
 
+            <MapControlField label="Month" className="w-full lg:w-[170px] lg:shrink-0">
+              <MonthFilter
+                value={pagination?.month ?? null}
+                disabled={!pagination}
+                onChange={(nextMonth) => {
+                  setMonth(nextMonth);
+                  setSelectedReportId(null);
+                }}
+              />
+            </MapControlField>
+
             <button
               type="button"
-              className="inline-flex h-10 shrink-0 items-center justify-center gap-2 rounded-md bg-pagsubay-sky-600 px-6 text-sm font-semibold text-white shadow-lg transition hover:bg-pagsubay-sky-700"
-              onClick={() => fitToCircle()}
+              className="inline-flex h-10 shrink-0 items-center justify-center gap-2 rounded-md bg-pagsubay-sky-600 px-6 text-sm font-semibold text-white shadow-lg transition hover:bg-pagsubay-sky-700 lg:px-4"
+              onClick={() => {
+                fitToCircle();
+                setSearchRadiusMeters(radiusMeters);
+                setMonth(undefined);
+                setSelectedReportId(null);
+              }}
             >
               <LocateFixed className="size-4" />
               Confirm
             </button>
           </div>
-        </div>
 
-        <button
-          type="button"
-          className="absolute right-5 top-5 z-10 inline-flex size-10 items-center justify-center rounded-full bg-white/95 text-pagsubay-slate-700 shadow-md ring-1 ring-pagsubay-slate-200"
-          aria-label="Current map location"
-        >
-          <MapPin className="size-5" />
-        </button>
+          <button
+            type="button"
+            className="ml-auto inline-flex shrink-0 size-10 items-center justify-center rounded-full bg-white/95 text-pagsubay-slate-700 shadow-md ring-1 ring-pagsubay-slate-200"
+            aria-label="Current map location"
+          >
+            <MapPin className="size-5" />
+          </button>
+        </div>
 
         <button
           type="button"
@@ -497,13 +574,49 @@ export default function HistoricalCatalogMapLibre({
         >
           <Layers className="size-5" />
         </button>
+
+        {circleCenter && (
+          <div className="absolute bottom-5 left-1/2 z-10 flex -translate-x-1/2 items-center overflow-hidden rounded-md bg-white/95 text-sm text-pagsubay-slate-700 shadow-md ring-1 ring-pagsubay-slate-200">
+            <button
+              type="button"
+              disabled={!pagination?.previousMonth || isLoadingReports}
+              onClick={() => {
+                setMonth(pagination?.previousMonth ?? undefined);
+                setSelectedReportId(null);
+              }}
+              className="flex size-10 items-center justify-center hover:bg-pagsubay-slate-100 disabled:opacity-40"
+              aria-label="Previous month"
+            >
+              <ChevronLeft className="size-4" />
+            </button>
+            <span className="min-w-44 px-3 text-center" aria-live="polite">
+              {isLoadingReports
+                ? "Loading…"
+                : pagination?.month
+                  ? `${formatMonth(pagination.month)} · ${epicenters.length} earthquake${epicenters.length === 1 ? "" : "s"}`
+                  : "No earthquakes in this area"}
+            </span>
+            <button
+              type="button"
+              disabled={!pagination?.nextMonth || isLoadingReports}
+              onClick={() => {
+                setMonth(pagination?.nextMonth ?? undefined);
+                setSelectedReportId(null);
+              }}
+              className="flex size-10 items-center justify-center hover:bg-pagsubay-slate-100 disabled:opacity-40"
+              aria-label="Next month"
+            >
+              <ChevronRight className="size-4" />
+            </button>
+          </div>
+        )}
       </div>
 
       {selectedReport ? (
         <IntensityReportPanel
           report={selectedReport}
           currentIndex={selectedReportIndex}
-          totalReports={MOCK_EPICENTER_REPORTS.length}
+          totalReports={epicenters.length}
           onPrevious={() => selectReportByOffset(-1)}
           onNext={() => selectReportByOffset(1)}
         />
