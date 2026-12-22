@@ -7,7 +7,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { HISTORICAL_CATALOG_FIRST_YEAR } from "@/lib/config/historical-catalog";
+import { HISTORICAL_CATALOG_FIRST_YEAR, getCurrentCatalogMonth } from "@/lib/config/historical-catalog";
 
 const MONTH_NAMES = [
   "Jan", "Feb", "Mar", "Apr", "May", "Jun",
@@ -15,20 +15,20 @@ const MONTH_NAMES = [
 ];
 
 type MonthFilterProps = {
-  /** The month the map shows, "YYYY-MM", or null before the first load. */
-  value: string | null;
+  /** The month the map shows, "YYYY-MM". */
+  value: string;
   onChange: (month: string) => void;
   disabled?: boolean;
 };
 
 /** Two dropdowns, month and year, that together pick one "YYYY-MM". */
 export function MonthFilter({ value, onChange, disabled }: MonthFilterProps) {
-  const lastYear = new Date().getFullYear();
+  const lastYear = Number(getCurrentCatalogMonth().slice(0, 4));
   const years = Array.from(
     { length: lastYear - HISTORICAL_CATALOG_FIRST_YEAR + 1 },
     (_, index) => String(lastYear - index),
   );
-  const [year = String(lastYear), month = "01"] = value?.split("-") ?? [];
+  const [year, month] = value.split("-");
 
   return (
     <div className="flex h-full">

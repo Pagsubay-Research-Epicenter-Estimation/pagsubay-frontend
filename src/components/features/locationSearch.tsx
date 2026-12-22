@@ -39,17 +39,18 @@ export function LocationSearch({
 }: LocationSearchProps) {
   const anchorRef = useComboboxAnchor();
   const search = useMemo(() => createLocationSearch(locations), [locations]);
-  // Listed when the search box is opened before anything is typed.
-  const regions = useMemo(() => search(""), [search]);
   const [query, setQuery] = useState(() =>
     value ? formatLocationLabel(value) : "",
   );
-  const matches = useMemo(() => search(query), [search, query]);
+  const matches = useMemo(
+    () => search(value && query === formatLocationLabel(value) ? "" : query),
+    [search, query, value],
+  );
 
   return (
     <div ref={anchorRef} className={cn("h-full w-full", className)}>
       <Combobox
-        items={regions}
+        items={locations}
         filteredItems={matches}
         value={value}
         onValueChange={onLocationChange}
@@ -59,8 +60,8 @@ export function LocationSearch({
         autoHighlight
       >
         <ComboboxInput
-          placeholder="Search a region, province or city"
-          aria-label="Search locations"
+          placeholder="Search a region"
+          aria-label="Search regions"
           showClear
           className="h-full w-full rounded-md border-0 shadow-none [&_input]:font-medium [&_input]:text-pagsubay-slate-700"
         >
@@ -70,7 +71,7 @@ export function LocationSearch({
         </ComboboxInput>
 
         <ComboboxContent anchor={anchorRef}>
-          <ComboboxEmpty>No place matches &ldquo;{query.trim()}&rdquo;.</ComboboxEmpty>
+          <ComboboxEmpty>No region matches &ldquo;{query.trim()}&rdquo;.</ComboboxEmpty>
           <ComboboxList>
             {(location: LocationOption) => (
               <ComboboxItem

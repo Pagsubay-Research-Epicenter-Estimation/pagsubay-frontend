@@ -69,6 +69,9 @@ export const HISTORICAL_CATALOG_LOCATIONS: LocationOption[] =
     return [region, ...places];
   });
 
+export const HISTORICAL_CATALOG_REGION_LOCATIONS =
+  HISTORICAL_CATALOG_LOCATIONS.filter((location) => location.level === "region");
+
 const BOUNDARY_FILES: Record<LocationLevel, { folder: string; suffix: string }> = {
   region: { folder: "geojson_region", suffix: ".any.any.any.geo.json" },
   province: { folder: "geojson_province", suffix: ".any.any.geo.json" },

@@ -26,14 +26,18 @@ import { MonthFilter } from "@/components/features/monthFilter";
 import IntensityReportPanel from "@/components/features/intensityReportPanel";
 import PlaceInfoPanel from "@/components/features/placeInfoPanel";
 import {
-  DEFAULT_HISTORICAL_CATALOG_LOCATION,
-  DEFAULT_HISTORICAL_CATALOG_RADIUS,
+  HISTORICAL_CATALOG_RADIUS_LIMITS,
   HISTORICAL_CATALOG_MAPLIBRE as MAP_SETTINGS,
 } from "@/lib/config/historical-catalog";
-import { HISTORICAL_CATALOG_LOCATIONS } from "@/data/locations";
+import { HISTORICAL_CATALOG_REGION_LOCATIONS } from "@/data/locations";
 import { useEarthquakeReports } from "@/lib/queries/earthquake-report-queries";
 import { useLocationBoundary } from "@/lib/hooks/use-location-boundary";
 import { metersFromRadius } from "@/lib/maps/radius";
+import {
+  isCatalogMonth,
+  loadCatalogFilters,
+  saveCatalogFilters,
+} from "@/lib/maps/historical-catalog-filters";
 import { getBounds, getInteriorPoint, radiusCircle } from "@/lib/maps/geometry";
 import {
   ACTIVE_FAULTS_CLICK_LAYER,
@@ -49,21 +53,12 @@ const EMPTY: FeatureCollection = { type: "FeatureCollection", features: [] };
 /** The searched place's highlight, which opens its details when clicked. */
 const BOUNDARY_FILL_LAYER = "boundary-fill";
 
-const INITIAL_RADIUS_METERS = metersFromRadius(
-  DEFAULT_HISTORICAL_CATALOG_RADIUS.value,
-  DEFAULT_HISTORICAL_CATALOG_RADIUS.unit,
-);
-
 const FIT_DURATION_MS = 700;
 const RADIUS_ANIMATION_MS = 520;
 
-// The OpenLayers map's pin, coloured by its button's text colour.
-const PIN_SVG =
-  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="white" stroke-width="1.8" aria-hidden="true" class="size-full"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7" fill="white" stroke="currentColor"/></svg>';
-
 /**
- * An epicenter's red pin, one per event ID. It's a button, so the keyboard can
- * reach it too. aria-pressed marks the selected one, drawn bigger and darker.
+ * A red circle centered on the epicenter, following PHIVOLCS bulletin maps.
+ * aria-pressed keeps the selection indicator in sync with the report panel.
  */
 function createEpicenterMarker(
   report: EarthquakeReportSummary,
@@ -73,16 +68,19 @@ function createEpicenterMarker(
   element.type = "button";
   element.dataset.reportId = report.id;
   element.className =
-    "block size-[34px] cursor-pointer text-[#ef4444] aria-pressed:z-10 aria-pressed:size-[50px] aria-pressed:text-[#b91c1c] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pagsubay-sky-600";
+    "group grid size-8 cursor-pointer place-items-center rounded-full aria-pressed:z-[1] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pagsubay-sky-600";
   element.setAttribute(
     "aria-label",
     `Earthquake ${report.eventId}, magnitude ${report.magnitude}, ${report.location}`,
   );
   element.setAttribute("aria-pressed", "false");
-  element.innerHTML = PIN_SVG;
+  element.innerHTML = `
+    <span aria-hidden="true" class="pointer-events-none col-start-1 row-start-1 hidden size-5 animate-ping rounded-full bg-pagsubay-red-600/35 [animation-duration:1.8s] motion-safe:group-aria-pressed:block"></span>
+    <span aria-hidden="true" class="pointer-events-none col-start-1 row-start-1 size-[18px] rounded-full bg-pagsubay-red-600 shadow-sm group-aria-pressed:bg-pagsubay-red-700"></span>
+  `;
   element.addEventListener("click", onSelect);
 
-  return new Marker({ element, anchor: "bottom" }).setLngLat([
+  return new Marker({ element, anchor: "center" }).setLngLat([
     report.longitude,
     report.latitude,
   ]);
@@ -197,6 +195,11 @@ type HistoricalCatalogMapLibreProps = {
 export default function HistoricalCatalogMapLibre({
   header,
 }: HistoricalCatalogMapLibreProps) {
+  const [initialFilters] = useState(loadCatalogFilters);
+  const initialRadiusMeters = metersFromRadius(
+    initialFilters.appliedRadius.value,
+    initialFilters.appliedRadius.unit,
+  );
   const mapElementRef = useRef<HTMLDivElement | null>(null);
   /** The title card and search controls drawn over the top of the map. */
   const controlsRef = useRef<HTMLDivElement | null>(null);
@@ -204,30 +207,30 @@ export default function HistoricalCatalogMapLibre({
   /** Where the radius circle is drawn: inside the searched location. */
   const circleCenterRef = useRef<[number, number] | null>(null);
   /** The radius the circle has, or is animating towards. */
-  const lastRadiusRef = useRef(INITIAL_RADIUS_METERS);
+  const lastRadiusRef = useRef(initialRadiusMeters);
   /** The radius the circle is drawn at right now, mid-animation included. */
-  const drawnRadiusRef = useRef(INITIAL_RADIUS_METERS);
+  const drawnRadiusRef = useRef(initialRadiusMeters);
   const radiusAnimationRef = useRef(0);
   /** The map, once its style has loaded and the layers above are added. */
   const [loadedMap, setLoadedMap] = useState<MapLibreMap | null>(null);
-  const [selectedLocation, setSelectedLocation] =
-    useState<LocationOption | null>(DEFAULT_HISTORICAL_CATALOG_LOCATION);
-  const [radius, setRadius] = useState(DEFAULT_HISTORICAL_CATALOG_RADIUS);
+  const [selectedLocation, setSelectedLocation] = useState<LocationOption | null>(
+    () => HISTORICAL_CATALOG_REGION_LOCATIONS.find(
+      (location) => location.id === initialFilters.locationId,
+    ) ?? null,
+  );
+  const [radius, setRadius] = useState(initialFilters.radius);
   const [selectedReportId, setSelectedReportId] = useState<string | null>(null);
   /** Whether the searched place's PSA details are shown, after a click on it. */
   const [isPlaceInfoOpen, setIsPlaceInfoOpen] = useState(false);
-  /** The radius sent to the API. It changes on Confirm or a new location, not while typing. */
-  const [searchRadiusMeters, setSearchRadiusMeters] = useState(
-    INITIAL_RADIUS_METERS,
-  );
-  /** The month shown, "YYYY-MM". Undefined means the latest month with earthquakes. */
-  const [month, setMonth] = useState<string>();
+  /** The radius drawn on the map and sent to the API, applied on Confirm or a new location. */
+  const [appliedRadius, setAppliedRadius] = useState(initialFilters.appliedRadius);
+  const [month, setMonth] = useState(initialFilters.month);
   const { boundary, status: boundaryStatus } =
     useLocationBoundary(selectedLocation);
 
   const radiusMeters = useMemo(
-    () => metersFromRadius(radius.value, radius.unit),
-    [radius],
+    () => metersFromRadius(appliedRadius.value, appliedRadius.unit),
+    [appliedRadius],
   );
   /** The circle's center, [longitude, latitude], inside the searched location. */
   const circleCenter = useMemo(
@@ -240,21 +243,23 @@ export default function HistoricalCatalogMapLibre({
         ? {
             longitude: circleCenter[0],
             latitude: circleCenter[1],
-            radiusKm: searchRadiusMeters / 1000,
+            radiusKm: radiusMeters / 1000,
             month,
           }
         : { month },
-    [circleCenter, searchRadiusMeters, month],
+    [circleCenter, radiusMeters, month],
   );
   const {
     data: reportPage,
     isFetching: isLoadingReports,
     error: reportsError,
   } = useEarthquakeReports(filters, circleCenter !== null);
-  /** One pin per event ID. Entries without one (approved submissions) are left out. */
+  /** One marker per event ID. Entries without one (approved submissions) are left out. */
   const epicenters = useMemo(
-    () => (reportPage?.data ?? []).filter((report) => report.eventId !== null),
-    [reportPage],
+    () => circleCenter
+      ? (reportPage?.data ?? []).filter((report) => report.eventId !== null)
+      : [],
+    [circleCenter, reportPage],
   );
   const pagination = reportPage?.pagination;
   const selectedReportIndex = epicenters.findIndex(
@@ -262,6 +267,15 @@ export default function HistoricalCatalogMapLibre({
   );
   const selectedReport =
     selectedReportIndex >= 0 ? epicenters[selectedReportIndex] : null;
+
+  useEffect(() => {
+    saveCatalogFilters({
+      locationId: selectedLocation?.id ?? null,
+      radius,
+      appliedRadius,
+      month,
+    });
+  }, [selectedLocation, radius, appliedRadius, month]);
 
   const fitToCircle = useCallback(() => {
     const map = mapRef.current;
@@ -349,8 +363,8 @@ export default function HistoricalCatalogMapLibre({
 
     // Clicking a fault shows its name. Clicking the searched place, drawn as
     // the highlight, closes that and shows the place's details instead of
-    // the report. Clicking anywhere else closes all three. Clicks on pins
-    // reach the map too, and are left to the pins.
+    // the report. Clicking anywhere else closes all three. Clicks on markers
+    // reach the map too, and are handled by their buttons.
     map.on("click", (event) => {
       const target = event.originalEvent.target;
       if (target instanceof Element && target.closest(".maplibregl-marker")) {
@@ -388,16 +402,29 @@ export default function HistoricalCatalogMapLibre({
     if (!loadedMap) return;
 
     loadedMap.getSource<GeoJSONSource>("boundary")?.setData(boundary ?? EMPTY);
-    if (!boundary) return;
+    if (!boundary || !circleCenter) {
+      cancelAnimationFrame(radiusAnimationRef.current);
+      circleCenterRef.current = null;
+      drawnRadiusRef.current = lastRadiusRef.current;
+      loadedMap.getSource<GeoJSONSource>("radius")?.setData(EMPTY);
+      return;
+    }
 
-    circleCenterRef.current = getInteriorPoint(boundary);
-    drawRadiusCircle(loadedMap, circleCenterRef.current, drawnRadiusRef.current);
-    loadedMap.fitBounds(getBounds(boundary), {
+    circleCenterRef.current = circleCenter;
+    const [west, south, east, north] = getBounds(boundary);
+    const [circleWest, circleSouth, circleEast, circleNorth] = getBounds(
+      radiusCircle(circleCenter, lastRadiusRef.current),
+    );
+    drawRadiusCircle(loadedMap, circleCenter, drawnRadiusRef.current);
+    loadedMap.fitBounds([
+      Math.min(west, circleWest), Math.min(south, circleSouth),
+      Math.max(east, circleEast), Math.max(north, circleNorth),
+    ], {
       padding: fitPadding(loadedMap, controlsRef.current),
       maxZoom: MAP_SETTINGS.boundaryMaxZoom,
       duration: FIT_DURATION_MS,
     });
-  }, [loadedMap, boundary]);
+  }, [loadedMap, boundary, circleCenter]);
 
   useEffect(() => {
     if (boundaryStatus !== "error" || !selectedLocation) return;
@@ -440,8 +467,8 @@ export default function HistoricalCatalogMapLibre({
     fitToCircle();
   }, [fitToCircle, loadedMap, radiusMeters]);
 
-  // One red pin per epicenter in this month and area, redrawn when results change.
-  // One side panel at a time: a pin's report replaces the place's details.
+  // One red circle per epicenter in this month and area, redrawn when results change.
+  // One side panel at a time: an epicenter's report replaces the place's details.
   useEffect(() => {
     if (!loadedMap) return;
     const markers = epicenters.map((report) =>
@@ -466,7 +493,7 @@ export default function HistoricalCatalogMapLibre({
           String(element.dataset.reportId === selectedReportId),
         );
       });
-  }, [selectedReportId, epicenters]);
+  }, [loadedMap, selectedReportId, epicenters]);
 
   const selectReportByOffset = (offset: number) => {
     if (selectedReportIndex < 0) return;
@@ -474,6 +501,12 @@ export default function HistoricalCatalogMapLibre({
     const nextIndex =
       (selectedReportIndex + offset + epicenters.length) % epicenters.length;
     setSelectedReportId(epicenters[nextIndex].id);
+  };
+
+  const selectMonth = (nextMonth: string | null | undefined) => {
+    if (!isCatalogMonth(nextMonth)) return;
+    setMonth(nextMonth);
+    setSelectedReportId(null);
   };
 
   return (
@@ -502,16 +535,15 @@ export default function HistoricalCatalogMapLibre({
           {header}
 
           <div className="-mt-5 flex w-[min(91vw,680px)] lg:mt-0 flex-col gap-3 lg:w-auto lg:min-w-0 lg:max-w-[760px] lg:flex-1 lg:flex-row lg:flex-wrap lg:items-end">
-            <MapControlField label="Location" className="w-full lg:w-auto lg:min-w-[160px] lg:flex-1">
+            <MapControlField label="Region" className="w-full lg:w-auto lg:min-w-[160px] lg:flex-1">
               <LocationSearch
-                locations={HISTORICAL_CATALOG_LOCATIONS}
+                locations={HISTORICAL_CATALOG_REGION_LOCATIONS}
                 value={selectedLocation}
                 onLocationChange={(location) => {
                   // A new place's details wait for a click on it.
                   setSelectedLocation(location);
                   setIsPlaceInfoOpen(false);
-                  setSearchRadiusMeters(radiusMeters);
-                  setMonth(undefined);
+                  setAppliedRadius(radius);
                   setSelectedReportId(null);
                 }}
                 isLoading={boundaryStatus === "loading"}
@@ -520,11 +552,11 @@ export default function HistoricalCatalogMapLibre({
 
             <MapControlField label="Radius" className="w-full lg:w-[150px] lg:shrink-0">
               <RadiusDropdown
-                defaultValue={DEFAULT_HISTORICAL_CATALOG_RADIUS.value}
-                defaultUnit={DEFAULT_HISTORICAL_CATALOG_RADIUS.unit}
+                defaultValue={initialFilters.radius.value}
+                defaultUnit={initialFilters.radius.unit}
                 label=""
-                min={1}
-                max={500}
+                min={HISTORICAL_CATALOG_RADIUS_LIMITS.min}
+                max={HISTORICAL_CATALOG_RADIUS_LIMITS.max}
                 className="h-full"
                 controlClassName="h-full border-0 shadow-none"
                 stepperClassName="border-l-0"
@@ -534,21 +566,20 @@ export default function HistoricalCatalogMapLibre({
 
             <MapControlField label="Month" className="w-full lg:w-[170px] lg:shrink-0">
               <MonthFilter
-                value={month ?? pagination?.month ?? null}
-                onChange={(nextMonth) => {
-                  setMonth(nextMonth);
-                  setSelectedReportId(null);
-                }}
+                value={month}
+                onChange={selectMonth}
               />
             </MapControlField>
 
             <button
               type="button"
-              className="inline-flex h-10 shrink-0 items-center justify-center gap-2 rounded-md bg-pagsubay-sky-600 px-6 text-sm font-semibold text-white shadow-lg transition hover:bg-pagsubay-sky-700 lg:px-4"
+              disabled={!circleCenter}
+              className="inline-flex h-10 shrink-0 items-center justify-center gap-2 rounded-md bg-pagsubay-sky-600 px-6 text-sm font-semibold text-white shadow-lg transition hover:bg-pagsubay-sky-700 disabled:opacity-50 lg:px-4"
               onClick={() => {
-                fitToCircle();
-                setSearchRadiusMeters(radiusMeters);
-                setMonth(undefined);
+                if (metersFromRadius(radius.value, radius.unit) === radiusMeters) {
+                  fitToCircle();
+                }
+                setAppliedRadius(radius);
                 setSelectedReportId(null);
               }}
             >
@@ -578,11 +609,8 @@ export default function HistoricalCatalogMapLibre({
           <div className="absolute bottom-5 left-1/2 z-10 flex -translate-x-1/2 items-center overflow-hidden rounded-md bg-white/95 text-sm text-pagsubay-slate-700 shadow-md ring-1 ring-pagsubay-slate-200">
             <button
               type="button"
-              disabled={!pagination?.previousMonth || isLoadingReports}
-              onClick={() => {
-                setMonth(pagination?.previousMonth ?? undefined);
-                setSelectedReportId(null);
-              }}
+              disabled={!isCatalogMonth(pagination?.previousMonth) || isLoadingReports}
+              onClick={() => selectMonth(pagination?.previousMonth)}
               className="flex size-10 items-center justify-center hover:bg-pagsubay-slate-100 disabled:opacity-40"
               aria-label="Previous month"
             >
@@ -591,17 +619,14 @@ export default function HistoricalCatalogMapLibre({
             <span className="min-w-44 px-3 text-center" aria-live="polite">
               {isLoadingReports
                 ? "Loading…"
-                : pagination?.month
-                  ? `${formatMonth(pagination.month)} · ${epicenters.length} earthquake${epicenters.length === 1 ? "" : "s"}`
-                  : "No earthquakes in this area"}
+                : reportsError
+                  ? "Unable to load earthquakes"
+                  : `${formatMonth(month)} · ${epicenters.length} earthquake${epicenters.length === 1 ? "" : "s"}`}
             </span>
             <button
               type="button"
-              disabled={!pagination?.nextMonth || isLoadingReports}
-              onClick={() => {
-                setMonth(pagination?.nextMonth ?? undefined);
-                setSelectedReportId(null);
-              }}
+              disabled={!isCatalogMonth(pagination?.nextMonth) || isLoadingReports}
+              onClick={() => selectMonth(pagination?.nextMonth)}
               className="flex size-10 items-center justify-center hover:bg-pagsubay-slate-100 disabled:opacity-40"
               aria-label="Next month"
             >

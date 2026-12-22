@@ -2,6 +2,7 @@ import {
   fetchEarthquakeReport,
   fetchEarthquakeReports,
 } from '../lib/services/earthquake-report-service';
+import { getCurrentCatalogMonth } from '../lib/config/historical-catalog';
 
 describe('earthquake report service', () => {
   const originalFetch = global.fetch;
@@ -27,10 +28,20 @@ describe('earthquake report service', () => {
     });
   });
 
-  it('leaves out filters that are not set', async () => {
+  it('defaults to the current Philippine month when no date is set', async () => {
     fetchMock.mockResolvedValue(json(emptyPage));
     await fetchEarthquakeReports({ month: undefined });
-    expect(new URL(fetchMock.mock.calls[0][0]).search).toBe('');
+    expect(Object.fromEntries(new URL(fetchMock.mock.calls[0][0]).searchParams)).toEqual({
+      month: getCurrentCatalogMonth(),
+    });
+  });
+
+  it('preserves an explicit date range', async () => {
+    fetchMock.mockResolvedValue(json(emptyPage));
+    await fetchEarthquakeReports({ startDate: '2025-09-01', endDate: '2025-09-30' });
+    expect(Object.fromEntries(new URL(fetchMock.mock.calls[0][0]).searchParams)).toEqual({
+      startDate: '2025-09-01', endDate: '2025-09-30',
+    });
   });
 
   it('unwraps one earthquake from data', async () => {

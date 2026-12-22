@@ -1,4 +1,5 @@
 import { API_BASE_URL } from "@/lib/config/api";
+import { getCurrentCatalogMonth } from "@/lib/config/historical-catalog";
 import { apiFetch } from "@/lib/request";
 import type {
   EarthquakeReportDetail,
@@ -29,6 +30,9 @@ export async function fetchEarthquakeReports(
   const params = new URLSearchParams();
   for (const [key, value] of Object.entries(filters)) {
     if (value !== undefined && value !== "") params.set(key, String(value));
+  }
+  if (!params.has("month") && !params.has("startDate") && !params.has("endDate")) {
+    params.set("month", getCurrentCatalogMonth());
   }
   const query = params.toString();
 

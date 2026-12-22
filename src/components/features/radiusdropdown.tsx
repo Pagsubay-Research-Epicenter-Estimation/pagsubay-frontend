@@ -60,7 +60,7 @@ export function RadiusDropdown({
 }: RadiusDropdownProps) {
   const [inputValue, setInputValue] = useState<string>(String(defaultValue))
   const [unit, setUnit] = useState<RadiusUnit>(defaultUnit)
-  const inputRef = useRef<HTMLInputElement>(null)
+  const lastValidValue = useRef(defaultValue)
 
   // Parse the current number, returns null if invalid
   const getParsedValue = (raw: string): number | null => {
@@ -80,34 +80,27 @@ export function RadiusDropdown({
   }
 
   const handleInputBlur = () => {
-    const parsed = getParsedValue(inputValue)
-    if (parsed === null) {
-      // Reset to last valid or default
-      setInputValue(String(defaultValue))
-      return
-    }
-    const formatted = Number.isInteger(parsed) ? String(parsed) : String(parsed)
-    setInputValue(formatted)
-    onRadiusChange?.(parsed, unit)
+    commitRadius(getParsedValue(inputValue) ?? lastValidValue.current, unit)
+  }
+
+  const commitRadius = (value: number, nextUnit: RadiusUnit) => {
+    lastValidValue.current = value
+    setInputValue(String(value))
+    onRadiusChange?.(value, nextUnit)
   }
 
   const handleUnitChange = (newUnit: RadiusUnit) => {
     setUnit(newUnit)
-    const parsed = getParsedValue(inputValue)
-    if (parsed !== null) {
-      onRadiusChange?.(parsed, newUnit)
-    }
+    commitRadius(getParsedValue(inputValue) ?? lastValidValue.current, newUnit)
   }
 
   const handleStep = (direction: "up" | "down") => {
-    const current = getParsedValue(inputValue) ?? 0
+    const current = getParsedValue(inputValue) ?? lastValidValue.current
     let next = direction === "up" ? current + step : current - step
     next = Math.max(min, next)
     next = Math.min(max, next)
     // Keep decimal formatting consistent
-    const formatted = Number.isInteger(next) ? String(next) : String(parseFloat(next.toFixed(10)))
-    setInputValue(formatted)
-    onRadiusChange?.(next, unit)
+    commitRadius(Number(next.toFixed(10)), unit)
   }
 
   const isValid = getParsedValue(inputValue) !== null
@@ -131,18 +124,21 @@ export function RadiusDropdown({
       >
         {/* Number Input */}
         <input
-          ref={inputRef}
           type="text"
           inputMode="decimal"
           value={inputValue}
           onChange={handleInputChange}
           onBlur={handleInputBlur}
+          onKeyDown={(event) => {
+            if (event.key === "Enter") event.currentTarget.blur()
+          }}
           className={cn(
             "h-full min-w-0 flex-1 bg-transparent px-3 text-sm font-medium text-pagsubay-slate-900 placeholder:text-pagsubay-slate-400 outline-none",
             inputClassName,
           )}
           placeholder="Enter radius"
           aria-label="Radius value"
+          aria-invalid={!isValid}
         />
 
         {/* Divider */}

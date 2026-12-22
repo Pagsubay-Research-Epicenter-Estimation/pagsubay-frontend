@@ -1,6 +1,6 @@
 "use client";
 
-import { keepPreviousData, useQuery } from "@tanstack/react-query";
+import { useQuery } from "@tanstack/react-query";
 import {
   fetchEarthquakeReport,
   fetchEarthquakeReports,
@@ -24,7 +24,6 @@ export function useEarthquakeReports(
     queryKey: earthquakeReportKeys.list(filters),
     queryFn: ({ signal }) => fetchEarthquakeReports(filters, signal),
     enabled,
-    placeholderData: keepPreviousData,
     staleTime: 5 * 60_000,
   });
 }
