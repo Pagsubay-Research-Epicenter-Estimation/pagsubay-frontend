@@ -534,8 +534,7 @@ export default function HistoricalCatalogMapLibre({
 
             <MapControlField label="Month" className="w-full lg:w-[170px] lg:shrink-0">
               <MonthFilter
-                value={pagination?.month ?? null}
-                disabled={!pagination}
+                value={month ?? pagination?.month ?? null}
                 onChange={(nextMonth) => {
                   setMonth(nextMonth);
                   setSelectedReportId(null);
