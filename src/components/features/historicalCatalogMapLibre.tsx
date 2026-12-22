@@ -8,10 +8,12 @@ import {
   Popup,
   setWorkerUrl,
   type GeoJSONSource,
+  type JumpToOptions,
   type PointLike,
 } from "maplibre-gl";
 import type { FeatureCollection, GeoJsonProperties } from "geojson";
 import {
+  ArrowLeft,
   ChevronLeft,
   ChevronRight,
   Layers,
@@ -24,6 +26,7 @@ import { LocationSearch } from "@/components/features/locationSearch";
 import { MapControlField } from "@/components/features/mapControlField";
 import { MonthFilter } from "@/components/features/monthFilter";
 import IntensityReportPanel from "@/components/features/intensityReportPanel";
+import IntensityMapExplorer from "@/components/features/intensityMapExplorer";
 import PlaceInfoPanel from "@/components/features/placeInfoPanel";
 import {
   HISTORICAL_CATALOG_RADIUS_LIMITS,
@@ -46,12 +49,13 @@ import {
 } from "@/lib/maps/active-faults";
 import { formatLocationLabel } from "@/lib/maps/location-search";
 import type { LocationOption } from "@/lib/types/historical-catalog";
-import type { EarthquakeReportSummary } from "@/lib/types/earthquake-report";
+import type { EarthquakeReportSummary, IntensityObservation } from "@/lib/types/earthquake-report";
 
 const EMPTY: FeatureCollection = { type: "FeatureCollection", features: [] };
 
 /** The searched place's highlight, which opens its details when clicked. */
 const BOUNDARY_FILL_LAYER = "boundary-fill";
+const CATALOG_AREA_LAYERS = [BOUNDARY_FILL_LAYER, "boundary-outline", "radius-fill", "radius-outline"];
 
 const FIT_DURATION_MS = 700;
 const RADIUS_ANIMATION_MS = 520;
@@ -192,6 +196,12 @@ type HistoricalCatalogMapLibreProps = {
   header?: React.ReactNode;
 };
 
+type IntensityExploration = {
+  report: EarthquakeReportSummary;
+  observations: IntensityObservation[];
+  catalogCamera: JumpToOptions;
+};
+
 export default function HistoricalCatalogMapLibre({
   header,
 }: HistoricalCatalogMapLibreProps) {
@@ -204,6 +214,8 @@ export default function HistoricalCatalogMapLibre({
   /** The title card and search controls drawn over the top of the map. */
   const controlsRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
+  const faultPopupRef = useRef<Popup | null>(null);
+  const exploringRef = useRef(false);
   /** Where the radius circle is drawn: inside the searched location. */
   const circleCenterRef = useRef<[number, number] | null>(null);
   /** The radius the circle has, or is animating towards. */
@@ -220,6 +232,7 @@ export default function HistoricalCatalogMapLibre({
   );
   const [radius, setRadius] = useState(initialFilters.radius);
   const [selectedReportId, setSelectedReportId] = useState<string | null>(null);
+  const [exploration, setExploration] = useState<IntensityExploration | null>(null);
   /** Whether the searched place's PSA details are shown, after a click on it. */
   const [isPlaceInfoOpen, setIsPlaceInfoOpen] = useState(false);
   /** The radius drawn on the map and sent to the API, applied on Confirm or a new location. */
@@ -267,6 +280,10 @@ export default function HistoricalCatalogMapLibre({
   );
   const selectedReport =
     selectedReportIndex >= 0 ? epicenters[selectedReportIndex] : null;
+  const displayedEpicenters = useMemo(
+    () => exploration ? [exploration.report] : epicenters,
+    [exploration, epicenters],
+  );
 
   useEffect(() => {
     saveCatalogFilters({
@@ -345,6 +362,10 @@ export default function HistoricalCatalogMapLibre({
     // place's details. One check for both, so leaving a fault that lies
     // inside the place keeps the pointer.
     map.on("mousemove", (event) => {
+      if (exploringRef.current) {
+        map.getCanvas().style.cursor = "";
+        return;
+      }
       const clickable = clickableFeaturesAt(event.point, [
         ACTIVE_FAULTS_CLICK_LAYER,
         BOUNDARY_FILL_LAYER,
@@ -360,12 +381,14 @@ export default function HistoricalCatalogMapLibre({
       offset: 8,
       maxWidth: "280px",
     });
+    faultPopupRef.current = faultPopup;
 
     // Clicking a fault shows its name. Clicking the searched place, drawn as
     // the highlight, closes that and shows the place's details instead of
     // the report. Clicking anywhere else closes all three. Clicks on markers
     // reach the map too, and are handled by their buttons.
     map.on("click", (event) => {
+      if (exploringRef.current) return;
       const target = event.originalEvent.target;
       if (target instanceof Element && target.closest(".maplibregl-marker")) {
         return;
@@ -392,11 +415,19 @@ export default function HistoricalCatalogMapLibre({
     return () => {
       cancelAnimationFrame(radiusAnimationRef.current);
       faultPopup.remove();
+      faultPopupRef.current = null;
       map.remove();
       mapRef.current = null;
       setLoadedMap(null);
     };
   }, []);
+
+  useEffect(() => {
+    if (!loadedMap) return;
+    for (const layer of CATALOG_AREA_LAYERS) {
+      loadedMap.setLayoutProperty(layer, "visibility", exploration ? "none" : "visible");
+    }
+  }, [loadedMap, exploration]);
 
   useEffect(() => {
     if (!loadedMap) return;
@@ -471,14 +502,14 @@ export default function HistoricalCatalogMapLibre({
   // One side panel at a time: an epicenter's report replaces the place's details.
   useEffect(() => {
     if (!loadedMap) return;
-    const markers = epicenters.map((report) =>
+    const markers = displayedEpicenters.map((report) =>
       createEpicenterMarker(report, () => {
         setSelectedReportId(report.id);
         setIsPlaceInfoOpen(false);
       }).addTo(loadedMap),
     );
     return () => markers.forEach((marker) => marker.remove());
-  }, [loadedMap, epicenters]);
+  }, [loadedMap, displayedEpicenters]);
 
   useEffect(() => {
     if (reportsError) toast.error(reportsError.message);
@@ -493,7 +524,7 @@ export default function HistoricalCatalogMapLibre({
           String(element.dataset.reportId === selectedReportId),
         );
       });
-  }, [loadedMap, selectedReportId, epicenters]);
+  }, [loadedMap, selectedReportId, displayedEpicenters]);
 
   const selectReportByOffset = (offset: number) => {
     if (selectedReportIndex < 0) return;
@@ -509,9 +540,37 @@ export default function HistoricalCatalogMapLibre({
     setSelectedReportId(null);
   };
 
+  const exploreIntensities = (observations: IntensityObservation[]) => {
+    const map = loadedMap;
+    if (!map || !selectedReport || observations.length === 0) return;
+    map.stop();
+    faultPopupRef.current?.remove();
+    exploringRef.current = true;
+    setExploration({
+      report: selectedReport,
+      observations,
+      catalogCamera: {
+        center: map.getCenter(),
+        zoom: map.getZoom(),
+        bearing: map.getBearing(),
+        pitch: map.getPitch(),
+        padding: map.getPadding(),
+      },
+    });
+  };
+
+  const backToCatalog = () => {
+    if (!exploration || !loadedMap) return;
+    loadedMap.stop();
+    loadedMap.jumpTo(exploration.catalogCamera);
+    exploringRef.current = false;
+    setSelectedReportId(exploration.report.id);
+    setExploration(null);
+  };
+
   return (
-    <section className="flex h-full overflow-hidden bg-white">
-      <div className="relative min-h-0 flex-1">
+    <section className="flex h-full flex-col overflow-hidden bg-white lg:flex-row">
+      <div className="relative min-h-0 min-w-0 flex-1">
         {/*
           MapLibre's stylesheet makes the map element position: relative, and
           beats Tailwind classes on it, so a wrapper does the positioning.
@@ -530,7 +589,7 @@ export default function HistoricalCatalogMapLibre({
         */}
         <div
           ref={controlsRef}
-          className="pointer-events-none absolute inset-x-5 top-5 z-10 flex flex-wrap items-start lg:flex-nowrap lg:[&>*:first-child]:shrink-0 gap-x-3 gap-y-8 *:pointer-events-auto"
+          className={`pointer-events-none absolute inset-x-5 top-5 z-10 flex-wrap items-start lg:flex-nowrap lg:[&>*:first-child]:shrink-0 gap-x-3 gap-y-8 *:pointer-events-auto ${exploration ? "hidden" : "flex"}`}
         >
           {header}
 
@@ -597,6 +656,23 @@ export default function HistoricalCatalogMapLibre({
           </button>
         </div>
 
+        {exploration && (
+          <div className="absolute left-5 top-5 z-10 flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              onClick={backToCatalog}
+              className="inline-flex h-10 items-center justify-center gap-2 rounded-md bg-white px-4 text-sm font-semibold text-pagsubay-slate-800 shadow-md hover:bg-pagsubay-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pagsubay-sky-600"
+            >
+              <ArrowLeft className="size-4" />
+              Back to Catalog
+            </button>
+            <span className="flex h-10 items-center gap-2 rounded-md bg-white px-3 text-xs font-medium text-pagsubay-slate-700 shadow-md">
+              <span className="size-3 rounded-full bg-pagsubay-red-600" aria-hidden="true" />
+              Epicenter
+            </span>
+          </div>
+        )}
+
         <button
           type="button"
           className="absolute bottom-5 left-5 z-10 inline-flex size-10 items-center justify-center rounded-md bg-pagsubay-sky-600 text-white shadow-md"
@@ -605,7 +681,7 @@ export default function HistoricalCatalogMapLibre({
           <Layers className="size-5" />
         </button>
 
-        {circleCenter && (
+        {!exploration && circleCenter && (
           <div className="absolute bottom-5 left-1/2 z-10 flex -translate-x-1/2 items-center overflow-hidden rounded-md bg-white/95 text-sm text-pagsubay-slate-700 shadow-md ring-1 ring-pagsubay-slate-200">
             <button
               type="button"
@@ -636,20 +712,31 @@ export default function HistoricalCatalogMapLibre({
         )}
       </div>
 
-      {selectedReport ? (
-        <IntensityReportPanel
-          report={selectedReport}
-          currentIndex={selectedReportIndex}
-          totalReports={epicenters.length}
-          onPrevious={() => selectReportByOffset(-1)}
-          onNext={() => selectReportByOffset(1)}
-        />
-      ) : isPlaceInfoOpen && selectedLocation ? (
-        <PlaceInfoPanel
-          location={selectedLocation}
-          onClose={() => setIsPlaceInfoOpen(false)}
-        />
-      ) : null}
+      {(exploration || selectedReport || (isPlaceInfoOpen && selectedLocation)) && (
+        <div className="h-[45%] min-h-0 shrink-0 lg:h-full lg:w-[330px]">
+          {exploration && loadedMap ? (
+            <IntensityMapExplorer
+              map={loadedMap}
+              report={exploration.report}
+              observations={exploration.observations}
+            />
+          ) : selectedReport ? (
+            <IntensityReportPanel
+              report={selectedReport}
+              currentIndex={selectedReportIndex}
+              totalReports={epicenters.length}
+              onPrevious={() => selectReportByOffset(-1)}
+              onNext={() => selectReportByOffset(1)}
+              onExplore={exploreIntensities}
+            />
+          ) : isPlaceInfoOpen && selectedLocation ? (
+            <PlaceInfoPanel
+              location={selectedLocation}
+              onClose={() => setIsPlaceInfoOpen(false)}
+            />
+          ) : null}
+        </div>
+      )}
     </section>
   );
 }

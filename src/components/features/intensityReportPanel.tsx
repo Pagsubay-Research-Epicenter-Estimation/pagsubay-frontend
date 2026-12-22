@@ -1,8 +1,9 @@
 "use client";
 
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight, Map } from "lucide-react";
 import { useEarthquakeReport } from "@/lib/queries/earthquake-report-queries";
-import type { EarthquakeReportSummary } from "@/lib/types/earthquake-report";
+import { intensityLevel } from "@/lib/maps/intensity-observations";
+import type { EarthquakeReportSummary, IntensityObservation } from "@/lib/types/earthquake-report";
 
 type IntensityReportPanelProps = {
   /** The selected epicenter, from GET /earthquake-reports. */
@@ -11,6 +12,7 @@ type IntensityReportPanelProps = {
   totalReports: number;
   onPrevious: () => void;
   onNext: () => void;
+  onExplore: (observations: IntensityObservation[]) => void;
 };
 
 function ReportMetric({
@@ -45,6 +47,7 @@ export default function IntensityReportPanel({
   totalReports,
   onPrevious,
   onNext,
+  onExplore,
 }: IntensityReportPanelProps) {
   // GET /earthquake-reports/:id: depth, place names and felt reports.
   const { data: detail, isLoading, error } = useEarthquakeReport(report.id);
@@ -83,6 +86,16 @@ export default function IntensityReportPanel({
         </div>
       </div>
 
+      <button
+        type="button"
+        disabled={observations.length === 0 || isLoading}
+        onClick={() => onExplore(observations)}
+        className="mx-5 mt-4 inline-flex min-h-9 shrink-0 items-center justify-center gap-2 rounded-md bg-pagsubay-sky-600 px-3 text-sm font-semibold text-white hover:bg-pagsubay-sky-700 disabled:opacity-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pagsubay-sky-600"
+      >
+        <Map className="size-4" />
+        Explore Intensity Map
+      </button>
+
       <div className="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto px-5 py-5">
         <ReportMetric label="Event ID" value={report.eventId ?? "None"} />
         <ReportMetric label="Epicenter location" value={report.location} />
@@ -115,19 +128,22 @@ export default function IntensityReportPanel({
             </p>
           ) : (
             <ul className="mt-1 divide-y divide-pagsubay-slate-200 rounded-md bg-white">
-              {observations.map((observation) => (
-                <li
-                  key={observation.id}
-                  className="flex items-center justify-between gap-3 px-3 py-2 text-xs"
-                >
-                  <span className="text-pagsubay-slate-900">
-                    {observation.location ?? "Unknown place"}
-                  </span>
-                  <span className="shrink-0 font-semibold text-pagsubay-slate-800">
-                    {observation.reportedIntensity}
-                  </span>
-                </li>
-              ))}
+              {observations.map((observation) => {
+                const { label } = intensityLevel(observation.reportedIntensity);
+                return (
+                  <li
+                    key={observation.id}
+                    className="flex items-center justify-between gap-3 px-3 py-2 text-xs"
+                  >
+                    <span className="text-pagsubay-slate-900">
+                      {observation.location ?? "Unknown place"}
+                    </span>
+                    <span className="shrink-0 font-normal text-pagsubay-slate-800">
+                      {label === "Unknown" ? observation.reportedIntensity ?? "Unknown" : label}
+                    </span>
+                  </li>
+                );
+              })}
             </ul>
           )}
         </div>
