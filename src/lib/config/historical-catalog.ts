@@ -1,12 +1,11 @@
-import { HISTORICAL_CATALOG_LOCATIONS } from "@/data/locations";
+import { HISTORICAL_CATALOG_REGION_LOCATIONS } from "@/data/locations";
 import type { RadiusUnit } from "@/lib/types/historical-catalog";
 
 /**
- * Location selected when the map opens: any id from HISTORICAL_CATALOG_LOCATIONS
- * (region, province or city). Set to null to start with an empty search.
+ * Region selected when the map opens. Set to null to start with an empty search.
  */
 export const DEFAULT_HISTORICAL_CATALOG_LOCATION =
-  HISTORICAL_CATALOG_LOCATIONS.find(
+  HISTORICAL_CATALOG_REGION_LOCATIONS.find(
     (location) => location.id === "calabarzon-region-iv-a",
   ) ?? null;
 
@@ -20,6 +19,8 @@ export const DEFAULT_HISTORICAL_CATALOG_RADIUS = {
   value: 15,
   unit: "km" as RadiusUnit,
 };
+
+export const HISTORICAL_CATALOG_RADIUS_LIMITS = { min: 1, max: 500 };
 
 export const HISTORICAL_CATALOG_FIT_OPTIONS = {
   padding: [110, 90, 90, 330] as [number, number, number, number],
@@ -61,3 +62,18 @@ export const HISTORICAL_CATALOG_MAPLIBRE = {
   /** Closest zoom when fitting a searched location, so small cities show well. */
   boundaryMaxZoom: 13,
 };
+
+/** First year in the earthquake catalog CSV (2016_2026_master_mag5_plus.csv). */
+export const HISTORICAL_CATALOG_FIRST_YEAR = 2016;
+
+/** The current calendar month in Philippine time, in API format. */
+export function getCurrentCatalogMonth() {
+  const parts = new Intl.DateTimeFormat("en-PH", {
+    timeZone: "Asia/Manila",
+    year: "numeric",
+    month: "2-digit",
+  }).formatToParts(new Date());
+  const year = parts.find((part) => part.type === "year")?.value;
+  const month = parts.find((part) => part.type === "month")?.value;
+  return `${year}-${month}`;
+}
