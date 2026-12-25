@@ -49,3 +49,23 @@ export function groupIntensityObservations(observations: IntensityObservation[])
 
   return groups.filter((group) => group.observations.length > 0);
 }
+
+/** Match the backend's accepted numeric and Roman intensity values. */
+export function estimationIntensity(value: string | null): number {
+  const text = value?.trim().toUpperCase() ?? "";
+  return /^(?:[1-9]|10)$/.test(text)
+    ? Number(text)
+    : LEVELS.findIndex((level) => level.label === text) + 1;
+}
+
+/** Use the same coordinate identity as the backend's station deduplication. */
+export function observationCoordinateKey(observation: IntensityObservation): string | null {
+  const coordinates = observationCoordinates(observation);
+  if (!coordinates) return null;
+  const [longitude, latitude] = coordinates;
+  return `${latitude},${longitude === 180 ? -180 : longitude}`;
+}
+
+export function countDistinctReportingLocations(observations: IntensityObservation[]): number {
+  return new Set(observations.map(observationCoordinateKey).filter((key) => key !== null)).size;
+}

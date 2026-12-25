@@ -199,6 +199,7 @@ type HistoricalCatalogMapLibreProps = {
 type IntensityExploration = {
   report: EarthquakeReportSummary;
   observations: IntensityObservation[];
+  startEstimation: boolean;
   catalogCamera: JumpToOptions;
 };
 
@@ -540,15 +541,16 @@ export default function HistoricalCatalogMapLibre({
     setSelectedReportId(null);
   };
 
-  const exploreIntensities = (observations: IntensityObservation[]) => {
+  const exploreIntensities = (observations: IntensityObservation[], startEstimation = false) => {
     const map = loadedMap;
-    if (!map || !selectedReport || observations.length === 0) return;
+    if (!map || !selectedReport || (!startEstimation && observations.length === 0)) return;
     map.stop();
     faultPopupRef.current?.remove();
     exploringRef.current = true;
     setExploration({
       report: selectedReport,
       observations,
+      startEstimation,
       catalogCamera: {
         center: map.getCenter(),
         zoom: map.getZoom(),
@@ -668,7 +670,7 @@ export default function HistoricalCatalogMapLibre({
             </button>
             <span className="flex h-10 items-center gap-2 rounded-md bg-white px-3 text-xs font-medium text-pagsubay-slate-700 shadow-md">
               <span className="size-3 rounded-full bg-pagsubay-red-600" aria-hidden="true" />
-              Epicenter
+              Published epicenter
             </span>
           </div>
         )}
@@ -716,9 +718,11 @@ export default function HistoricalCatalogMapLibre({
         <div className="h-[45%] min-h-0 shrink-0 lg:h-full lg:w-[330px]">
           {exploration && loadedMap ? (
             <IntensityMapExplorer
+              key={exploration.report.id}
               map={loadedMap}
               report={exploration.report}
               observations={exploration.observations}
+              startEstimation={exploration.startEstimation}
             />
           ) : selectedReport ? (
             <IntensityReportPanel

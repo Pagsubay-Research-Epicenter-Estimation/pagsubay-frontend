@@ -1,6 +1,6 @@
 "use client";
 
-import { ChevronLeft, ChevronRight, Map } from "lucide-react";
+import { ChevronLeft, ChevronRight, Crosshair, Map } from "lucide-react";
 import { useEarthquakeReport } from "@/lib/queries/earthquake-report-queries";
 import { intensityLevel } from "@/lib/maps/intensity-observations";
 import type { EarthquakeReportSummary, IntensityObservation } from "@/lib/types/earthquake-report";
@@ -12,7 +12,7 @@ type IntensityReportPanelProps = {
   totalReports: number;
   onPrevious: () => void;
   onNext: () => void;
-  onExplore: (observations: IntensityObservation[]) => void;
+  onExplore: (observations: IntensityObservation[], startEstimation?: boolean) => void;
 };
 
 function ReportMetric({
@@ -94,6 +94,15 @@ export default function IntensityReportPanel({
       >
         <Map className="size-4" />
         Explore Intensity Map
+      </button>
+      <button
+        type="button"
+        disabled={!detail || isLoading}
+        onClick={() => onExplore(observations, true)}
+        className="mx-5 mt-2 inline-flex min-h-9 shrink-0 items-center justify-center gap-2 rounded-md border border-pagsubay-sky-600 bg-white px-3 text-sm font-semibold text-pagsubay-sky-700 hover:bg-pagsubay-slate-200 disabled:opacity-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pagsubay-sky-600"
+      >
+        <Crosshair className="size-4" />
+        Estimate Epicenter
       </button>
 
       <div className="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto px-5 py-5">

@@ -5,6 +5,7 @@ import type {
   EarthquakeReportDetail,
   EarthquakeReportFilters,
   EarthquakeReportListResponse,
+  EpicenterEstimate,
 } from "@/lib/types/earthquake-report";
 
 type ApiError = {
@@ -59,5 +60,30 @@ export async function fetchEarthquakeReport(
     throw await toError(response, "Unable to load this earthquake. Please try again.");
   }
   const result = (await response.json()) as { data: EarthquakeReportDetail };
+  return result.data;
+}
+
+/** Calculate an estimate for one reported intensity of one database event. */
+export async function estimateEpicenter(
+  id: string,
+  intensity: number,
+  signal?: AbortSignal,
+): Promise<EpicenterEstimate> {
+  const response = await apiFetch(
+    `${API_BASE_URL}/earthquake-reports/${encodeURIComponent(id)}/epicenter-estimates`,
+    {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ intensity }),
+      signal,
+    },
+  );
+  if (response.status === 401) {
+    throw new Error("Your session has expired. Please sign in again.");
+  }
+  if (!response.ok) {
+    throw await toError(response, "Unable to estimate the epicenter. Please try again.");
+  }
+  const result = (await response.json()) as { data: EpicenterEstimate };
   return result.data;
 }

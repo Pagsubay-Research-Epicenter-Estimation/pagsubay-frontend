@@ -1,4 +1,6 @@
 import {
+  countDistinctReportingLocations,
+  estimationIntensity,
   groupIntensityObservations,
   intensityLevel,
   observationCoordinates,
@@ -32,5 +34,24 @@ describe("intensity map observations", () => {
     expect(observationCoordinates({ ...report, latitude: null })).toBeNull();
     expect(observationCoordinates({ ...report, longitude: NaN })).toBeNull();
     expect(observationCoordinates({ ...report, latitude: 91 })).toBeNull();
+  });
+
+  it("matches the backend's accepted estimation intensities", () => {
+    expect(estimationIntensity(" vi ")).toBe(6);
+    expect(estimationIntensity("10")).toBe(10);
+    expect(estimationIntensity("5.0")).toBe(0);
+    expect(estimationIntensity("Intensity V")).toBe(0);
+  });
+
+  it("counts distinct coordinate pairs, excluding missing locations and duplicate stations", () => {
+    const report = observation("a", "V");
+    expect(countDistinctReportingLocations([
+      report,
+      { ...report, id: "b", location: "Another name" },
+      { ...report, id: "c", latitude: null },
+      { ...report, id: "d", longitude: 180 },
+      { ...report, id: "e", longitude: -180 },
+      { ...report, id: "f", latitude: 8 },
+    ])).toBe(3);
   });
 });

@@ -64,3 +64,47 @@ export type EarthquakeReportDetail = {
   region: string | null;
   intensityObservations: IntensityObservation[];
 };
+
+export type EpicenterCoordinates = {
+  h: number; // Latitude
+  k: number; // Longitude
+};
+
+export type EpicenterRadiusStats = {
+  min_deg: number;
+  min_km: number;
+  max_deg: number;
+  max_km: number;
+  mean_deg: number;
+  std_deg: number;
+  mean_km: number;
+  std_km: number;
+  radii: { station_id: string; radius_deg: number; radius_km: number }[];
+};
+
+export type EpicenterCalculation = {
+  id: string;
+  timestamp: string;
+  status: string;
+  n_stations: number;
+  measured_epicenter: { x: number; y: number };
+  initial_epicenter: EpicenterCoordinates;
+  initial_epicenter_std: EpicenterCoordinates;
+  initial_radii_stats: EpicenterRadiusStats;
+  measured_radii_deg: number[];
+  measured_radii_std_deg: number;
+  distance_to_measured_epicenter_km: number;
+  absolute_d_deg: number;
+  outlier_stations: string[];
+  recalculated_epicenter?: EpicenterCoordinates | null;
+  recalculated_epicenter_std?: EpicenterCoordinates | null;
+  recalculated_radii_stats?: EpicenterRadiusStats | null;
+  recalculated_distance_to_measured_epicenter_km?: number | null;
+};
+
+export type EpicenterEstimate = {
+  earthquakeEntryId: string;
+  intensity: number;
+  calculation: EpicenterCalculation;
+  pdf: { filename: string; mimeType: string; base64: string };
+};

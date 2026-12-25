@@ -1,4 +1,5 @@
 import {
+  estimateEpicenter,
   fetchEarthquakeReport,
   fetchEarthquakeReports,
 } from '../lib/services/earthquake-report-service';
@@ -56,5 +57,36 @@ describe('earthquake report service', () => {
     await expect(fetchEarthquakeReports({ month: '2025-13' })).rejects.toThrow(
       'month must be in YYYY-MM format',
     );
+  });
+
+  it('posts a single intensity to the selected database ID using the authenticated client', async () => {
+    const estimate = { earthquakeEntryId: 'db/id', intensity: 5, calculation: {}, pdf: { filename: 'report.pdf', mimeType: 'application/pdf', base64: 'JVBERg==' } };
+    fetchMock.mockResolvedValue(json({ data: estimate }));
+    const controller = new AbortController();
+    await expect(estimateEpicenter('db/id', 5, controller.signal)).resolves.toEqual(estimate);
+    const [url, init] = fetchMock.mock.calls[0];
+    expect(new URL(url).pathname).toBe('/earthquake-reports/db%2Fid/epicenter-estimates');
+    expect(init).toMatchObject({
+      method: 'POST',
+      credentials: 'include',
+      cache: 'no-store',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ intensity: 5 }),
+      signal: controller.signal,
+    });
+  });
+
+  it('returns the computation failure message without retrying the POST', async () => {
+    fetchMock.mockResolvedValue(json({ message: 'At least 3 distinct locations are required.' }, 422));
+    await expect(estimateEpicenter('db-id', 5)).rejects.toThrow('At least 3 distinct locations are required.');
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+  });
+
+  it('reports an expired session when authentication cannot be refreshed', async () => {
+    fetchMock.mockImplementation(async () => json({ message: 'Unauthorized' }, 401));
+    await expect(estimateEpicenter('db-id', 5)).rejects.toThrow('Your session has expired. Please sign in again.');
+    expect(fetchMock.mock.calls.map(([url]) => new URL(url).pathname)).toEqual([
+      '/earthquake-reports/db-id/epicenter-estimates', '/auth/me', '/auth/refresh',
+    ]);
   });
 });
