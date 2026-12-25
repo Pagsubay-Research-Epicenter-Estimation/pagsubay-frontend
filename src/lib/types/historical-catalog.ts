@@ -41,18 +41,3 @@ export type LocationOption = {
    */
   hasBoundary: boolean;
 };
-
-export type EpicenterReportStatus = "Pending" | "Approved";
-
-export type EpicenterReport = {
-  id: string;
-  location: string;
-  timestamp: string;
-  latitude: number;
-  longitude: number;
-  depthKm: number;
-  magnitude: number;
-  notes: string;
-  submittedBy: string;
-  status: EpicenterReportStatus;
-};
