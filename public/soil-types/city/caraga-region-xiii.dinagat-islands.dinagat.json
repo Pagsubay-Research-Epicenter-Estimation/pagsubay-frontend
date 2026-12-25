@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Dinagat clay loam","series":"Dinagat","zone":"Highlands","group":"clay-loam","percent":91.4}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":91.4}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":91.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 8.6
+}

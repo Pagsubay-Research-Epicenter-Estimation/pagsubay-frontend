@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Alaminos soil (undifferentiated)","series":"Alaminos","zone":"Uplands","group":"other","percent":60.1},
+    {"description":"Bani clay","series":"Bani","zone":"Uplands","group":"clay","percent":19.9},
+    {"description":"Alaminos loam","series":"Alaminos","zone":"Uplands","group":"loam","percent":18.8},
+    {"description":"Alaminos sandy loam","series":"Alaminos","zone":"Uplands","group":"sandy-loam","percent":1.2}
+  ],
+  "groups": [
+    {"group":"other","percent":60.1},
+    {"group":"clay","percent":19.9},
+    {"group":"loam","percent":18.8},
+    {"group":"sandy-loam","percent":1.2}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

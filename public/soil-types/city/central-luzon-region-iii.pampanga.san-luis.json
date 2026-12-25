@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Bigaa clay loam","series":"Bigaa","zone":"Lowlands","group":"clay-loam","percent":26.7},
+    {"description":"Candaba silt loam","series":"Candaba","zone":"Lowlands","group":"loam","percent":25.4},
+    {"description":"Candaba clay loam","series":"Candaba","zone":"Lowlands","group":"clay-loam","percent":20.6},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":19.1},
+    {"description":"Prensa silt loam","series":"Prensa","zone":"Lowlands","group":"loam","percent":5.9}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"loam","percent":50.4},
+    {"group":"clay-loam","percent":47.4}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":97.8}
+  ],
+  "waterPercent": 2.2,
+  "unmappedPercent": 0
+}

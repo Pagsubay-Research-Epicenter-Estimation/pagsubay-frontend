@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Camansa clay","series":"Camansa","zone":"Highlands","group":"clay","percent":44.2},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":25.3},
+    {"description":"Mambutay sandy loam","series":"Mambutay","zone":"Lowlands","group":"sandy-loam","percent":15.3},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":12},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":3.3}
+  ],
+  "groups": [
+    {"group":"clay","percent":44.2},
+    {"group":"mountain","percent":25.3},
+    {"group":"sandy-loam","percent":15.3},
+    {"group":"clay-loam","percent":12},
+    {"group":"loam","percent":3.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":69.4},
+    {"zone":"Lowlands","percent":30.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

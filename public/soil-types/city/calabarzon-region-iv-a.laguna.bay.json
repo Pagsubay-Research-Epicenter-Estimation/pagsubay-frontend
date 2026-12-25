@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Calumpang clay","series":"Calumpang","zone":"Lowlands","group":"clay","percent":32.5},
+    {"description":"Macolod soil (undifferentiated)","series":"Macolod","zone":"Highlands","group":"other","percent":25.2},
+    {"description":"Lipa loam","series":"Lipa","zone":"Uplands","group":"loam","percent":16.2},
+    {"description":"Macolod clay loam (steep phase)","series":"Macolod","zone":"Highlands","group":"clay-loam","percent":13.8},
+    {"description":"Macolod clay loam","series":"Macolod","zone":"Highlands","group":"clay-loam","percent":4.3},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":3.9}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"clay","percent":32.5},
+    {"group":"other","percent":25.2},
+    {"group":"clay-loam","percent":18.1},
+    {"group":"loam","percent":16.3},
+    {"group":"wet","percent":3.9}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":43.3},
+    {"zone":"Lowlands","percent":36.5},
+    {"zone":"Uplands","percent":16.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.9
+}

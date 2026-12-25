@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":50.4},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":40.9},
+    {"description":"Obando very fine sand","series":"Obando","zone":"Lowlands","group":"sand","percent":4.9},
+    {"description":"Quingua sand","series":"Quingua","zone":"Lowlands","group":"sand","percent":3.8}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"loam","percent":50.4},
+    {"group":"clay-loam","percent":40.9},
+    {"group":"sand","percent":8.7}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

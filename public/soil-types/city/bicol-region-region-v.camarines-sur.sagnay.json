@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Tigaon clay","series":"Tigaon","zone":"Highlands","group":"clay","percent":85.8},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":5.6},
+    {"description":"Macolod sandy loam","series":"Macolod","zone":"Highlands","group":"sandy-loam","percent":5.1}
+  ],
+  "groups": [
+    {"group":"clay","percent":85.8},
+    {"group":"loam","percent":5.6},
+    {"group":"sandy-loam","percent":5.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":90.9},
+    {"zone":"Lowlands","percent":5.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.4
+}

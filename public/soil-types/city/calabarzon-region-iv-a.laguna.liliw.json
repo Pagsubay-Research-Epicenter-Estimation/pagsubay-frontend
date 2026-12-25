@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":35.6},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":26.5},
+    {"description":"Macolod clay loam","series":"Macolod","zone":"Highlands","group":"clay-loam","percent":22.4},
+    {"description":"Lipa loam","series":"Lipa","zone":"Uplands","group":"loam","percent":15.6}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":57.9},
+    {"group":"mountain","percent":26.5},
+    {"group":"loam","percent":15.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":84.4},
+    {"zone":"Uplands","percent":15.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

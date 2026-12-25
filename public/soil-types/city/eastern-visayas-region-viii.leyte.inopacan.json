@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":80.3},
+    {"description":"Maasin clay","series":"Maasin","zone":"Uplands","group":"clay","percent":14},
+    {"description":"Umingan clay loam","series":"Umingan","zone":"Lowlands","group":"clay-loam","percent":3.8}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"mountain","percent":80.3},
+    {"group":"clay","percent":14},
+    {"group":"clay-loam","percent":3.8}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":80.3},
+    {"zone":"Uplands","percent":14},
+    {"zone":"Lowlands","percent":3.8}
+  ],
+  "waterPercent": 0.7,
+  "unmappedPercent": 1.1
+}

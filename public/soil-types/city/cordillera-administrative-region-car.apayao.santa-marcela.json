@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Toran silty clay","series":"Toran","zone":"Lowlands","group":"clay","percent":33.7},
+    {"description":"Quingua silty clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":20.8},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":18.1},
+    {"description":"Alaminos clay loam","series":"Alaminos","zone":"Uplands","group":"clay-loam","percent":12},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":9.3},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":4.1},
+    {"description":"Bantay clay loam","series":"Bantay","zone":"Uplands","group":"clay-loam","percent":0.7},
+    {"description":"Riverwash","series":"Riverwash","zone":"Lowlands","group":"sand","percent":0.6}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"clay-loam","percent":42.9},
+    {"group":"clay","percent":33.7},
+    {"group":"loam","percent":22.2},
+    {"group":"sand","percent":0.6}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":86.6},
+    {"zone":"Uplands","percent":12.7}
+  ],
+  "waterPercent": 0.7,
+  "unmappedPercent": 0
+}

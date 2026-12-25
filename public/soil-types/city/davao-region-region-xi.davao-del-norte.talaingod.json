@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Camasan sandy clay loam","series":"Camansa","zone":"Highlands","group":"clay-loam","percent":64},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":36}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":64},
+    {"group":"mountain","percent":36}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

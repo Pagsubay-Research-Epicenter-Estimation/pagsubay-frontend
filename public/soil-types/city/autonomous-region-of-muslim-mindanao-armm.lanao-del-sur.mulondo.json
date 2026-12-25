@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Adtuyon clay loam","series":"Adtuyon","zone":"Uplands","group":"clay-loam","percent":46.3},
+    {"description":"Rugnan clay loam","series":"Rugnan","zone":"Lowlands","group":"clay-loam","percent":43.9},
+    {"description":"Bog deep","series":"Bog deep","zone":"Lowlands","group":"wet","percent":4.2},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":0.8}
+  ],
+  "otherSoils": {"count":1,"percent":0.2},
+  "groups": [
+    {"group":"clay-loam","percent":90.2},
+    {"group":"wet","percent":4.2},
+    {"group":"mountain","percent":0.8},
+    {"group":"loam","percent":0.2}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":48.4},
+    {"zone":"Uplands","percent":46.3},
+    {"zone":"Highlands","percent":0.8}
+  ],
+  "waterPercent": 4.6,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Alimodian sandy loam","series":"Alimodian","zone":"Highlands","group":"sandy-loam","percent":51.5},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":18},
+    {"description":"Castilla clay","series":"Castilla","zone":"Uplands","group":"clay","percent":11.3},
+    {"description":"Polillo sandy clay loam","series":"Polillo","zone":"Lowlands","group":"clay-loam","percent":9.5},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":4.3}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":51.5},
+    {"group":"mountain","percent":18},
+    {"group":"clay","percent":11.3},
+    {"group":"clay-loam","percent":9.5},
+    {"group":"wet","percent":4.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":69.6},
+    {"zone":"Lowlands","percent":13.8},
+    {"zone":"Uplands","percent":11.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 5.3
+}

@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Catbalogan clay loam","series":"Catbalogan","zone":"Highlands","group":"clay-loam","percent":43.8},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":27.6},
+    {"description":"San Manuel sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":14},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":6.3}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":50.1},
+    {"group":"mountain","percent":27.6},
+    {"group":"sandy-loam","percent":14}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":71.4},
+    {"zone":"Lowlands","percent":20.3}
+  ],
+  "waterPercent": 1.3,
+  "unmappedPercent": 7
+}

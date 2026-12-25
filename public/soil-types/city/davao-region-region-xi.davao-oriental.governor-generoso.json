@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Malalag loam","series":"Malalag","zone":"Uplands","group":"loam","percent":88.3},
+    {"description":"San Manuel silty clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":9.7}
+  ],
+  "groups": [
+    {"group":"loam","percent":88.3},
+    {"group":"clay-loam","percent":9.7}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":88.3},
+    {"zone":"Lowlands","percent":9.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 2
+}

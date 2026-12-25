@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Casiguran clay loam","series":"Casiguran","zone":"Uplands","group":"clay-loam","percent":63.6},
+    {"description":"Bascaran clay","series":"Bascaran","zone":"Lowlands","group":"clay","percent":25.5},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":5.8},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":2.2},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":1.2}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"clay-loam","percent":63.6},
+    {"group":"clay","percent":27.7},
+    {"group":"wet","percent":5.8},
+    {"group":"sand","percent":1.2},
+    {"group":"sandy-loam","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":65.8},
+    {"zone":"Lowlands","percent":32.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.4
+}

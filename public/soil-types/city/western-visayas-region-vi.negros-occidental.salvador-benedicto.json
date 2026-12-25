@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":63.4},
+    {"description":"Guimbalaon loam","series":"Guimbalaon","zone":"Uplands","group":"loam","percent":36.6}
+  ],
+  "groups": [
+    {"group":"mountain","percent":63.4},
+    {"group":"loam","percent":36.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":63.4},
+    {"zone":"Uplands","percent":36.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

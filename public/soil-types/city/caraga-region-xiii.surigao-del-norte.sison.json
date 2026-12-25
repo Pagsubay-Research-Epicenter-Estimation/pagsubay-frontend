@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Sison clay loam","series":"Sison","zone":"Highlands","group":"clay-loam","percent":75.9},
+    {"description":"Malimono clay loam","series":"Malimono","zone":"Highlands","group":"clay-loam","percent":14.7},
+    {"description":"Anao-aon silty clay","series":"Anao-aon","zone":"Lowlands","group":"clay","percent":5.1},
+    {"description":"Bad-as sandy loam","series":"Bad-as","zone":"Highlands","group":"sandy-loam","percent":3.1},
+    {"description":"Kabatohan loam","series":"Kabatohan","zone":"Highlands","group":"loam","percent":1.1}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":90.6},
+    {"group":"clay","percent":5.1},
+    {"group":"sandy-loam","percent":3.1},
+    {"group":"loam","percent":1.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":94.9},
+    {"zone":"Lowlands","percent":5.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

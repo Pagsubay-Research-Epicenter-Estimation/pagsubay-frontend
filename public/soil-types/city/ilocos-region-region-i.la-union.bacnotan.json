@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":50.8},
+    {"description":"Bauang clay","series":"Bauang","zone":"Highlands","group":"clay","percent":34.5},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":6.6},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":4.8}
+  ],
+  "otherSoils": {"count":1,"percent":0.5},
+  "groups": [
+    {"group":"loam","percent":50.8},
+    {"group":"clay","percent":41},
+    {"group":"sand","percent":4.8},
+    {"group":"clay-loam","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":55.6},
+    {"zone":"Highlands","percent":34.5},
+    {"zone":"Uplands","percent":7.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 2.9
+}

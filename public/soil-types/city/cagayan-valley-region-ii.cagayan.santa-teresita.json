@@ -1,0 +1,24 @@
+{
+  "soils": [
+    {"description":"Alaminos clay loam","series":"Alaminos","zone":"Uplands","group":"clay-loam","percent":58},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":14},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":11.6},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":5.7},
+    {"description":"Toran silty clay","series":"Toran","zone":"Lowlands","group":"clay","percent":5.4},
+    {"description":"Buguey loamy sand","series":"Buguey","zone":"Lowlands","group":"sand","percent":5.4}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":69.6},
+    {"group":"wet","percent":14},
+    {"group":"mountain","percent":5.7},
+    {"group":"clay","percent":5.4},
+    {"group":"sand","percent":5.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":58},
+    {"zone":"Lowlands","percent":36.3},
+    {"zone":"Highlands","percent":5.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Paete clay loam","series":"Paete","zone":"Highlands","group":"clay-loam","percent":85.4},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":5.2},
+    {"description":"Siari silty clay","series":"Siari","zone":"Uplands","group":"clay","percent":3.5},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":3.1},
+    {"description":"Faraon clay loam","series":"Faraon","zone":"Uplands","group":"clay-loam","percent":1.6}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":86.9},
+    {"group":"mountain","percent":5.2},
+    {"group":"clay","percent":3.5},
+    {"group":"loam","percent":3.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":90.6},
+    {"zone":"Uplands","percent":5.1},
+    {"zone":"Lowlands","percent":3.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.3
+}

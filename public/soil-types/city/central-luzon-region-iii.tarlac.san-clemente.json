@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Tarlac soils","series":"Tarlac","zone":"Uplands","group":"other","percent":41.6},
+    {"description":"Tarlac clay loam lowland phase","series":"Tarlac","zone":"Uplands","group":"clay-loam","percent":29.2},
+    {"description":"Tarlac clay loam","series":"Tarlac","zone":"Uplands","group":"clay-loam","percent":27.2},
+    {"description":"San Manuel sand","series":"San Manuel","zone":"Lowlands","group":"sand","percent":1.8}
+  ],
+  "otherSoils": {"count":1,"percent":0.2},
+  "groups": [
+    {"group":"clay-loam","percent":56.4},
+    {"group":"other","percent":41.6},
+    {"group":"sand","percent":1.8},
+    {"group":"sandy-loam","percent":0.2}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":98},
+    {"zone":"Lowlands","percent":2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

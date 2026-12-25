@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Antipolo–Alimodian–Luisiana complex","series":"Antipolo","zone":"Highlands","group":"other","percent":58.2},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":31.9}
+  ],
+  "groups": [
+    {"group":"other","percent":58.2},
+    {"group":"mountain","percent":31.9}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":90.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 9.8
+}

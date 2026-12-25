@@ -1,0 +1,31 @@
+{
+  "soils": [
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":47.8},
+    {"description":"Calumpang silty clay loam","series":"Calumpang","zone":"Lowlands","group":"clay-loam","percent":15.3},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":7.2},
+    {"description":"Bulacan clay loam","series":"Bulacan","zone":"Uplands","group":"clay-loam","percent":6.8},
+    {"description":"Buguey loamy sand","series":"Buguey","zone":"Lowlands","group":"sand","percent":5.4},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":5},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":3.3},
+    {"description":"San Manuel sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":2.7},
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":2.6},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1.6},
+    {"description":"Calumpang clay","series":"Calumpang","zone":"Lowlands","group":"clay","percent":0.8}
+  ],
+  "groups": [
+    {"group":"loam","percent":54.9},
+    {"group":"clay-loam","percent":24.7},
+    {"group":"sand","percent":8.7},
+    {"group":"mountain","percent":5},
+    {"group":"sandy-loam","percent":2.7},
+    {"group":"wet","percent":1.6},
+    {"group":"clay","percent":0.8}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":84},
+    {"zone":"Highlands","percent":7.7},
+    {"zone":"Uplands","percent":6.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.6
+}

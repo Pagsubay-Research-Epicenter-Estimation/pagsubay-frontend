@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Binidayan silt loam","series":"Binidayan","zone":"Lowlands","group":"loam","percent":54},
+    {"description":"Adtuyon La Castellana complex","series":"Adtuyon","zone":"Uplands","group":"other","percent":34.5},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":2.9}
+  ],
+  "groups": [
+    {"group":"loam","percent":54},
+    {"group":"other","percent":34.5},
+    {"group":"mountain","percent":2.9}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":54},
+    {"zone":"Uplands","percent":34.5},
+    {"zone":"Highlands","percent":2.9}
+  ],
+  "waterPercent": 8.6,
+  "unmappedPercent": 0
+}

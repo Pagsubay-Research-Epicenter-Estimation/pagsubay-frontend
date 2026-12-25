@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Adtuyon loam","series":"Adtuyon","zone":"Uplands","group":"loam","percent":97}
+  ],
+  "groups": [
+    {"group":"loam","percent":97}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":97}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3
+}

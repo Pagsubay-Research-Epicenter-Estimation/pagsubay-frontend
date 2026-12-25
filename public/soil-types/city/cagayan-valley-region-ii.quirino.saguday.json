@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Alaminos clay loam","series":"Alaminos","zone":"Uplands","group":"clay-loam","percent":68.4},
+    {"description":"Cauayan sandy loam","series":"Cauayan","zone":"Uplands","group":"sandy-loam","percent":12.5},
+    {"description":"Cauayan clay loam","series":"Cauayan","zone":"Uplands","group":"clay-loam","percent":11.2},
+    {"description":"Rugao clay","series":"Rugao","zone":"Uplands","group":"clay","percent":4.4},
+    {"description":"Cauayan clay","series":"Cauayan","zone":"Uplands","group":"clay","percent":3.2}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"clay-loam","percent":79.9},
+    {"group":"sandy-loam","percent":12.5},
+    {"group":"clay","percent":7.6}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

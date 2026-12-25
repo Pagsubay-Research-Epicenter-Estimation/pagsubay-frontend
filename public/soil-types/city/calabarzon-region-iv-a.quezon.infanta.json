@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":41},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":37.3},
+    {"description":"Antipolo sandy clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":13.9}
+  ],
+  "groups": [
+    {"group":"loam","percent":41},
+    {"group":"wet","percent":37.3},
+    {"group":"clay","percent":13.9}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":78.3},
+    {"zone":"Highlands","percent":13.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 7.8
+}

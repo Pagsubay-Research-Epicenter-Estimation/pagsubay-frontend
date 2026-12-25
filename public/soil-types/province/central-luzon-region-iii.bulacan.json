@@ -1,0 +1,33 @@
+{
+  "soils": [
+    {"description":"Novaliches loam","series":"Novaliches","zone":"Highlands","group":"loam","percent":20.8},
+    {"description":"Sibul clay (undifferentiated)","series":"Sibul","zone":"Uplands","group":"clay","percent":15.8},
+    {"description":"Sibul clay","series":"Sibul","zone":"Uplands","group":"clay","percent":10.4},
+    {"description":"Novaliches clay loam","series":"Novaliches","zone":"Highlands","group":"clay-loam","percent":9.1},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":8.2},
+    {"description":"Prensa clay loam","series":"Prensa","zone":"Lowlands","group":"clay-loam","percent":6.4},
+    {"description":"Bigaa clay loam","series":"Bigaa","zone":"Lowlands","group":"clay-loam","percent":5},
+    {"description":"Buenavista sandy clay loam","series":"Buenavista","zone":"Highlands","group":"clay-loam","percent":4.6},
+    {"description":"Buenavista silt loam","series":"Buenavista","zone":"Highlands","group":"loam","percent":4.2},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":3.7},
+    {"description":"Prensa silty clay loam","series":"Prensa","zone":"Lowlands","group":"clay-loam","percent":3.1},
+    {"description":"Bantog clay loam","series":"Bantog","zone":"Lowlands","group":"clay-loam","percent":2.5}
+  ],
+  "otherSoils": {"count":6,"percent":4.3},
+  "groups": [
+    {"group":"loam","percent":34},
+    {"group":"clay-loam","percent":32.1},
+    {"group":"clay","percent":26.2},
+    {"group":"wet","percent":3.7},
+    {"group":"mountain","percent":1.1},
+    {"group":"sandy-loam","percent":0.5},
+    {"group":"other","percent":0.4}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":41.6},
+    {"zone":"Lowlands","percent":29.5},
+    {"zone":"Uplands","percent":27}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 2
+}

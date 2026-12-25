@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Bulacan clay loam","series":"Bulacan","zone":"Uplands","group":"clay-loam","percent":60.8}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":60.8}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":60.8}
+  ],
+  "waterPercent": 1.2,
+  "unmappedPercent": 38.1
+}

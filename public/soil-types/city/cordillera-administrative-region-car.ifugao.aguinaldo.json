@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":69.4},
+    {"description":"Mayoyao clay loam","series":"Mayoyao","zone":"Uplands","group":"clay-loam","percent":30.2}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"mountain","percent":69.4},
+    {"group":"clay-loam","percent":30.2},
+    {"group":"clay","percent":0.4}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":69.4},
+    {"zone":"Uplands","percent":30.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

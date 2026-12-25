@@ -1,0 +1,27 @@
+{
+  "soils": [
+    {"description":"Banhigan clay loam","series":"Banhigan","zone":"Highlands","group":"clay-loam","percent":80.3},
+    {"description":"Mogpog silt loam","series":"Mogpog","zone":"Lowlands","group":"loam","percent":6.3},
+    {"description":"Gasan loamy sand","series":"Gasan","zone":"Lowlands","group":"sand","percent":4.2},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":3.8},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":1.4},
+    {"description":"Gasan clay loam","series":"Gasan","zone":"Lowlands","group":"clay-loam","percent":1.1},
+    {"description":"Laylay sandy loam","series":"Laylay","zone":"Lowlands","group":"sandy-loam","percent":0.8}
+  ],
+  "otherSoils": {"count":2,"percent":0.6},
+  "groups": [
+    {"group":"clay-loam","percent":81.7},
+    {"group":"loam","percent":6.3},
+    {"group":"sand","percent":5.6},
+    {"group":"clay","percent":3.8},
+    {"group":"sandy-loam","percent":0.8},
+    {"group":"wet","percent":0.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":80.3},
+    {"zone":"Lowlands","percent":14},
+    {"zone":"Uplands","percent":4.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.5
+}

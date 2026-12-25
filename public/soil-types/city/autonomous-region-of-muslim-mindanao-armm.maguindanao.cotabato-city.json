@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Tamontaka clay","series":"Tamontaka","zone":"Lowlands","group":"clay","percent":86.5},
+    {"description":"Pilar silt loam","series":"Pilar","zone":"Lowlands","group":"loam","percent":8.8},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":3.3}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"clay","percent":89.8},
+    {"group":"loam","percent":8.8},
+    {"group":"wet","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":95.6},
+    {"zone":"Uplands","percent":3.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.1
+}

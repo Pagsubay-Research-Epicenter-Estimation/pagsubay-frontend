@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Ibaan clay loam","series":"Ibaan","zone":"Uplands","group":"clay-loam","percent":57},
+    {"description":"Guadalupe clay loam","series":"Guadalupe","zone":"Uplands","group":"clay-loam","percent":21.1},
+    {"description":"Macolod clay loam","series":"Macolod","zone":"Highlands","group":"clay-loam","percent":14.8},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":3.4},
+    {"description":"Buguey loamy sand","series":"Buguey","zone":"Lowlands","group":"sand","percent":2.8}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":92.9},
+    {"group":"wet","percent":3.4},
+    {"group":"sand","percent":2.8}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":78.2},
+    {"zone":"Highlands","percent":14.8},
+    {"zone":"Lowlands","percent":6.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.8
+}

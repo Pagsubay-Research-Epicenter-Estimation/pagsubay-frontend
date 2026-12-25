@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Guinaoang sandy loam","series":"Guinaoang","zone":"Highlands","group":"sandy-loam","percent":49.3},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":33.1},
+    {"description":"Cervantes loam","series":"Cervantes","zone":"Highlands","group":"loam","percent":15.6},
+    {"description":"Balili loam gravelly phase","series":"Balili","zone":"Highlands","group":"loam","percent":2}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":49.3},
+    {"group":"mountain","percent":33.1},
+    {"group":"loam","percent":17.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Rough stony land","series":"Rough stony land","zone":"Highlands","group":"mountain","percent":56.3},
+    {"description":"Bauang clay","series":"Bauang","zone":"Highlands","group":"clay","percent":32.2},
+    {"description":"Sevilla sandy clay loam","series":"Sevilla","zone":"Uplands","group":"clay-loam","percent":11.4}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"mountain","percent":56.3},
+    {"group":"clay","percent":32.3},
+    {"group":"clay-loam","percent":11.4}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":88.5},
+    {"zone":"Uplands","percent":11.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

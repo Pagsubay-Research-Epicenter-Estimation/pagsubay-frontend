@@ -1,0 +1,34 @@
+{
+  "soils": [
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":39.1},
+    {"description":"Sta. Rita clay","series":"Sta. Rita","zone":"Lowlands","group":"clay","percent":11.5},
+    {"description":"San Rafael loam","series":"San Rafael","zone":"Highlands","group":"loam","percent":10.8},
+    {"description":"Alimodian soils, undifferentiated","series":"Alimodian","zone":"Highlands","group":"other","percent":9.3},
+    {"description":"Barotac loam","series":"Barotac","zone":"Highlands","group":"loam","percent":5.9},
+    {"description":"Umingan clay","series":"Umingan","zone":"Lowlands","group":"clay","percent":4.4},
+    {"description":"Sta. Rita clay loam","series":"Sta. Rita","zone":"Lowlands","group":"clay-loam","percent":4.1},
+    {"description":"Umingan fine sandy loam","series":"Umingan","zone":"Lowlands","group":"sandy-loam","percent":2.8},
+    {"description":"Alimodian–Barotac complex","series":"Alimodian","zone":"Highlands","group":"other","percent":1.8},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1.8},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":1.3},
+    {"description":"Luisiana loam","series":"Luisiana","zone":"Highlands","group":"loam","percent":0.9}
+  ],
+  "otherSoils": {"count":9,"percent":4.1},
+  "groups": [
+    {"group":"clay-loam","percent":44.7},
+    {"group":"loam","percent":19.2},
+    {"group":"clay","percent":16.7},
+    {"group":"other","percent":11.1},
+    {"group":"sandy-loam","percent":2.8},
+    {"group":"wet","percent":1.8},
+    {"group":"mountain","percent":1.3},
+    {"group":"sand","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":71.6},
+    {"zone":"Lowlands","percent":25.6},
+    {"zone":"Uplands","percent":0.8}
+  ],
+  "waterPercent": 1.4,
+  "unmappedPercent": 0.7
+}

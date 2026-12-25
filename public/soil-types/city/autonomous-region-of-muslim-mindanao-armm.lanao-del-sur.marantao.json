@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Adtuyon clay loam","series":"Adtuyon","zone":"Uplands","group":"clay-loam","percent":49.8},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":43.7},
+    {"description":"Adtuyon La Castellana complex","series":"Adtuyon","zone":"Uplands","group":"other","percent":6.5}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":49.8},
+    {"group":"mountain","percent":43.7},
+    {"group":"other","percent":6.5}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":56.3},
+    {"zone":"Highlands","percent":43.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

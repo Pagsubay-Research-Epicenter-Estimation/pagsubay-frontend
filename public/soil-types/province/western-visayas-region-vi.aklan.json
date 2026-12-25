@@ -1,0 +1,31 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":31.6},
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":30.7},
+    {"description":"Sapian clay","series":"Sapian","zone":"Highlands","group":"clay","percent":9.5},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":5.9},
+    {"description":"Bauang clay","series":"Bauang","zone":"Highlands","group":"clay","percent":4.5},
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":3.4},
+    {"description":"Makato clay","series":"Makato","zone":"Lowlands","group":"clay","percent":2.8},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":2.5},
+    {"description":"Sigcay clay","series":"Sigcay","zone":"Highlands","group":"clay","percent":2.3},
+    {"description":"Umingan sandy loam","series":"Umingan","zone":"Lowlands","group":"sandy-loam","percent":1.5},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":1.3},
+    {"description":"Sara clay loam","series":"Sara","zone":"Lowlands","group":"clay-loam","percent":1.3}
+  ],
+  "otherSoils": {"count":3,"percent":2.3},
+  "groups": [
+    {"group":"clay-loam","percent":38.9},
+    {"group":"mountain","percent":31.6},
+    {"group":"clay","percent":23.8},
+    {"group":"wet","percent":2.5},
+    {"group":"sandy-loam","percent":1.5},
+    {"group":"sand","percent":1.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":78.7},
+    {"zone":"Lowlands","percent":20.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.5
+}

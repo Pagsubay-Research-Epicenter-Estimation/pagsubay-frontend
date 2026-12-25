@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Camasan sandy clay loam","series":"Camansa","zone":"Highlands","group":"clay-loam","percent":79.9},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":11.2},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":8.8}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":79.9},
+    {"group":"clay","percent":11.2},
+    {"group":"mountain","percent":8.8}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":88.7},
+    {"zone":"Uplands","percent":11.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.1
+}

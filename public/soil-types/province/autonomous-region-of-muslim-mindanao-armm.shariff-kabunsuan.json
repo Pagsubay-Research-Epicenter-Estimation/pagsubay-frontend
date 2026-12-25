@@ -1,0 +1,32 @@
+{
+  "soils": [
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":30.1},
+    {"description":"Parang clay loam","series":"Parang","zone":"Uplands","group":"clay-loam","percent":29.9},
+    {"description":"Balut clay loam","series":"Balut","zone":"Highlands","group":"clay-loam","percent":9.3},
+    {"description":"Langkong sandy loam","series":"Langkong","zone":"Uplands","group":"sandy-loam","percent":6.6},
+    {"description":"Tamontaka clay","series":"Tamontaka","zone":"Lowlands","group":"clay","percent":5.4},
+    {"description":"Buldun sandy loam","series":"Buldun","zone":"Uplands","group":"sandy-loam","percent":2.7},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":2.4},
+    {"description":"Dalican clay loam","series":"Dalican","zone":"Lowlands","group":"clay-loam","percent":2},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1.9},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":1},
+    {"description":"Umingan silt loam","series":"Umingan","zone":"Lowlands","group":"loam","percent":0.7}
+  ],
+  "otherSoils": {"count":4,"percent":0.5},
+  "groups": [
+    {"group":"clay-loam","percent":41.4},
+    {"group":"clay","percent":35.6},
+    {"group":"sandy-loam","percent":9.3},
+    {"group":"mountain","percent":2.4},
+    {"group":"wet","percent":1.9},
+    {"group":"loam","percent":1.7},
+    {"group":"sand","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":69.3},
+    {"zone":"Highlands","percent":11.7},
+    {"zone":"Lowlands","percent":11.5}
+  ],
+  "waterPercent": 7.2,
+  "unmappedPercent": 0.3
+}

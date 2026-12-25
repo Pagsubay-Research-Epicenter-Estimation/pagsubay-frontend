@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":91.5},
+    {"description":"Pasonanca loam","series":"Pasonanca","zone":"Highlands","group":"loam","percent":8.5}
+  ],
+  "groups": [
+    {"group":"mountain","percent":91.5},
+    {"group":"loam","percent":8.5}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

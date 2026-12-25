@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Rough stony land","series":"Rough stony land","zone":"Highlands","group":"mountain","percent":60.6},
+    {"description":"Taal fine sandy loam","series":"Taal","zone":"Highlands","group":"sandy-loam","percent":14.2}
+  ],
+  "groups": [
+    {"group":"mountain","percent":60.6},
+    {"group":"sandy-loam","percent":14.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":74.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 25.2
+}

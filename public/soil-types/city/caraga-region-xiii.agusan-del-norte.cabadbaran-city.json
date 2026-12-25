@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":47.4},
+    {"description":"Malalag silt loam","series":"Malalag","zone":"Uplands","group":"loam","percent":26.4},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":24.4},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1.4}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"loam","percent":50.9},
+    {"group":"mountain","percent":47.4},
+    {"group":"wet","percent":1.4},
+    {"group":"clay-loam","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":47.4},
+    {"zone":"Uplands","percent":26.4},
+    {"zone":"Lowlands","percent":26.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

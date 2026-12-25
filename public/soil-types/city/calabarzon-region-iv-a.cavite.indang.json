@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Tagaytay loam","series":"Tagaytay","zone":"Highlands","group":"loam","percent":52},
+    {"description":"Magallanes loam","series":"Magallanes","zone":"Highlands","group":"loam","percent":24.9},
+    {"description":"Magallanes clay loam (steep phase)","series":"Magallanes","zone":"Highlands","group":"clay-loam","percent":12.4},
+    {"description":"Tagaytay loam (steep phase)","series":"Tagaytay","zone":"Highlands","group":"loam","percent":5.3},
+    {"description":"Magallanes clay loam","series":"Magallanes","zone":"Highlands","group":"clay-loam","percent":4.4},
+    {"description":"Tagaytay sandy loam","series":"Tagaytay","zone":"Highlands","group":"sandy-loam","percent":1.1}
+  ],
+  "groups": [
+    {"group":"loam","percent":82.2},
+    {"group":"clay-loam","percent":16.8},
+    {"group":"sandy-loam","percent":1.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

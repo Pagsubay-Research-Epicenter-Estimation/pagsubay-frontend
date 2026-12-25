@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Pangasinan fine sand","series":"Pangasinan","zone":"Lowlands","group":"sand","percent":36.6},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":28.6},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":13.8},
+    {"description":"Legua clay loam","series":"Legua","zone":"Lowlands","group":"clay-loam","percent":4.9},
+    {"description":"San Manuel silty clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":2.6}
+  ],
+  "groups": [
+    {"group":"sand","percent":36.6},
+    {"group":"wet","percent":28.6},
+    {"group":"loam","percent":13.8},
+    {"group":"clay-loam","percent":7.5}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":86.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 13.5
+}

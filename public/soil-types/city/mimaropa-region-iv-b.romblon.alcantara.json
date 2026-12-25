@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Lonos loam","series":"Lonos","zone":"Uplands","group":"loam","percent":38.3},
+    {"description":"Santa Fe sandy loam","series":"Santa Fe","zone":"Uplands","group":"sandy-loam","percent":28.2},
+    {"description":"Laylay sandy clay loam","series":"Laylay","zone":"Lowlands","group":"clay-loam","percent":16.2},
+    {"description":"Malalag–Faraon complex","series":"Malalag","zone":"Uplands","group":"other","percent":13.4},
+    {"description":"Santa Fe loam","series":"Santa Fe","zone":"Uplands","group":"loam","percent":2.7},
+    {"description":"Mogpog sandy loam","series":"Mogpog","zone":"Lowlands","group":"sandy-loam","percent":1.2}
+  ],
+  "groups": [
+    {"group":"loam","percent":41},
+    {"group":"sandy-loam","percent":29.4},
+    {"group":"clay-loam","percent":16.2},
+    {"group":"other","percent":13.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":82.6},
+    {"zone":"Lowlands","percent":17.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.1
+}

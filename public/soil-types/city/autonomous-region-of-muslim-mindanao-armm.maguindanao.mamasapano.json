@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Timaga clay loam","series":"Timaga","zone":"Uplands","group":"clay-loam","percent":77.7},
+    {"description":"Banga sandy loam","series":"Banga","zone":"Lowlands","group":"sandy-loam","percent":22.2}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"clay-loam","percent":77.7},
+    {"group":"sandy-loam","percent":22.2},
+    {"group":"clay","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":77.8},
+    {"zone":"Lowlands","percent":22.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

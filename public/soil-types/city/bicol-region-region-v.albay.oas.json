@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":42},
+    {"description":"Sevilla clay","series":"Sevilla","zone":"Uplands","group":"clay","percent":36.9},
+    {"description":"Libon silty clay","series":"Libon","zone":"Lowlands","group":"clay","percent":13.3},
+    {"description":"Tigaon clay","series":"Tigaon","zone":"Highlands","group":"clay","percent":5.7},
+    {"description":"Ligao loam","series":"Ligao","zone":"Lowlands","group":"loam","percent":1.6}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"clay","percent":55.8},
+    {"group":"mountain","percent":42},
+    {"group":"loam","percent":1.6},
+    {"group":"other","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":48},
+    {"zone":"Uplands","percent":36.9},
+    {"zone":"Lowlands","percent":14.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.2
+}

@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Matho clay","series":"Matho","zone":"Uplands","group":"clay","percent":62.3},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":13.9},
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":10.4},
+    {"description":"Bolinao clay loam","series":"Bolinao","zone":"Uplands","group":"clay-loam","percent":6.5},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1.4}
+  ],
+  "groups": [
+    {"group":"clay","percent":72.7},
+    {"group":"mountain","percent":13.9},
+    {"group":"clay-loam","percent":6.5},
+    {"group":"wet","percent":1.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":68.8},
+    {"zone":"Highlands","percent":13.9},
+    {"zone":"Lowlands","percent":11.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 5.5
+}

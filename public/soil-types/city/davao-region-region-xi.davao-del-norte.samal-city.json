@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":97.1}
+  ],
+  "groups": [
+    {"group":"clay","percent":97.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":97.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 2.9
+}

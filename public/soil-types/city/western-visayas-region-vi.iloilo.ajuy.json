@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Barotac loam","series":"Barotac","zone":"Highlands","group":"loam","percent":37.1},
+    {"description":"San Rafael loam","series":"San Rafael","zone":"Highlands","group":"loam","percent":26.4},
+    {"description":"Umingan fine sandy loam","series":"Umingan","zone":"Lowlands","group":"sandy-loam","percent":12.2},
+    {"description":"Barotac loam lowland phase","series":"Barotac","zone":"Highlands","group":"loam","percent":7.7},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":5.8},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":2.5},
+    {"description":"Sta. Rita clay loam","series":"Sta. Rita","zone":"Lowlands","group":"clay-loam","percent":1.8}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"loam","percent":71.3},
+    {"group":"sandy-loam","percent":12.2},
+    {"group":"wet","percent":5.8},
+    {"group":"sand","percent":2.5},
+    {"group":"clay-loam","percent":1.8}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":71.3},
+    {"zone":"Lowlands","percent":22.3}
+  ],
+  "waterPercent": 4.6,
+  "unmappedPercent": 1.9
+}

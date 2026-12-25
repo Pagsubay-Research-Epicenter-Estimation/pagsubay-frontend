@@ -1,0 +1,34 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":19.2},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":14.7},
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":14.5},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":7.4},
+    {"description":"Ubay clay","series":"Ubay","zone":"Uplands","group":"clay","percent":6.1},
+    {"description":"Baguio clay loam","series":"Baguio","zone":"Highlands","group":"clay-loam","percent":5.5},
+    {"description":"Lugo clay","series":"Lugo","zone":"Uplands","group":"clay","percent":3.4},
+    {"description":"Batuan–Faraon complex","series":"Batuan","zone":"Uplands","group":"other","percent":3.4},
+    {"description":"Annam clay","series":"Annam","zone":"Uplands","group":"clay","percent":2.4},
+    {"description":"Ubay sandy loam","series":"Ubay","zone":"Uplands","group":"sandy-loam","percent":2.2},
+    {"description":"Tupi silt loam","series":"Tupi","zone":"Uplands","group":"loam","percent":2},
+    {"description":"Bolinao clay (steep phase)","series":"Bolinao","zone":"Uplands","group":"clay","percent":1.9}
+  ],
+  "otherSoils": {"count":37,"percent":14.8},
+  "groups": [
+    {"group":"clay","percent":54.6},
+    {"group":"mountain","percent":19.6},
+    {"group":"clay-loam","percent":12.3},
+    {"group":"other","percent":3.7},
+    {"group":"sandy-loam","percent":3.4},
+    {"group":"loam","percent":3},
+    {"group":"wet","percent":0.7},
+    {"group":"sand","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":64.6},
+    {"zone":"Highlands","percent":26.9},
+    {"zone":"Lowlands","percent":5.9}
+  ],
+  "waterPercent": 0.5,
+  "unmappedPercent": 2.2
+}

@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Angeles soil (undifferentiated)","series":"Angeles","zone":"Lowlands","group":"other","percent":51.2},
+    {"description":"Angeles sand","series":"Angeles","zone":"Lowlands","group":"sand","percent":48.4}
+  ],
+  "otherSoils": {"count":2,"percent":0.4},
+  "groups": [
+    {"group":"other","percent":51.2},
+    {"group":"sand","percent":48.4},
+    {"group":"mountain","percent":0.2},
+    {"group":"sandy-loam","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":99.8},
+    {"zone":"Highlands","percent":0.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

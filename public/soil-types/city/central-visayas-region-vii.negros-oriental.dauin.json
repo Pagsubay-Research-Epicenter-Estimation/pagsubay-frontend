@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Taal sandy loam","series":"Taal","zone":"Highlands","group":"sandy-loam","percent":45.5},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":44.6},
+    {"description":"Tupi fine sandy loam","series":"Tupi","zone":"Uplands","group":"sandy-loam","percent":8.9}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":54.4},
+    {"group":"mountain","percent":44.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":90.1},
+    {"zone":"Uplands","percent":8.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1
+}

@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"La Paz sandy loam","series":"La Paz","zone":"Lowlands","group":"sandy-loam","percent":49.6},
+    {"description":"Luisita sand","series":"Luisita","zone":"Lowlands","group":"sand","percent":36.1},
+    {"description":"Zaragosa clay","series":"Zaragosa","zone":"Lowlands","group":"clay","percent":9.3},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":2.7},
+    {"description":"Luisita fine sandy loam","series":"Luisita","zone":"Lowlands","group":"sandy-loam","percent":2.2}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":51.8},
+    {"group":"sand","percent":36.1},
+    {"group":"clay","percent":9.3},
+    {"group":"loam","percent":2.7}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

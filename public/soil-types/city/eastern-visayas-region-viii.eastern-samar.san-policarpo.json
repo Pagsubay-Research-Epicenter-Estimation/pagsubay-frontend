@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Catbalogan clay loam","series":"Catbalogan","zone":"Highlands","group":"clay-loam","percent":94.1}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":94.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":94.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 5.9
+}

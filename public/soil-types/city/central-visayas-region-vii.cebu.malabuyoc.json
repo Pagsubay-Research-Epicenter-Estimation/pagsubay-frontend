@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Lugo clay","series":"Lugo","zone":"Uplands","group":"clay","percent":56.2},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":28.9},
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":9.4}
+  ],
+  "groups": [
+    {"group":"clay","percent":94.5}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":94.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 5.5
+}

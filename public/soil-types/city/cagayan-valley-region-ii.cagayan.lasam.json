@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":41.8},
+    {"description":"Carig clay loam","series":"Carig","zone":"Highlands","group":"clay-loam","percent":29.5},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":24.8},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":2.1}
+  ],
+  "otherSoils": {"count":3,"percent":0.7},
+  "groups": [
+    {"group":"clay-loam","percent":54.3},
+    {"group":"mountain","percent":41.8},
+    {"group":"loam","percent":2.4},
+    {"group":"wet","percent":0.4}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":71.6},
+    {"zone":"Lowlands","percent":27.4}
+  ],
+  "waterPercent": 1.1,
+  "unmappedPercent": 0
+}

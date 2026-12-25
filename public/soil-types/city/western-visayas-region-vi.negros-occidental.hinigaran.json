@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Guimbalaon clay","series":"Guimbalaon","zone":"Uplands","group":"clay","percent":33.2},
+    {"description":"Isabela clay","series":"Isabela","zone":"Lowlands","group":"clay","percent":14.7},
+    {"description":"Bago sandy clay loam","series":"Bago","zone":"Lowlands","group":"clay-loam","percent":13.5},
+    {"description":"Silay clay","series":"Silay","zone":"Lowlands","group":"clay","percent":12.4},
+    {"description":"Silay loam","series":"Silay","zone":"Lowlands","group":"loam","percent":11.8},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":10.8},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":3.5}
+  ],
+  "groups": [
+    {"group":"clay","percent":60.2},
+    {"group":"loam","percent":15.3},
+    {"group":"clay-loam","percent":13.5},
+    {"group":"wet","percent":10.8}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":66.6},
+    {"zone":"Uplands","percent":33.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.2
+}

@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Castilla clay","series":"Castilla","zone":"Uplands","group":"clay","percent":90.7},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":2.3}
+  ],
+  "groups": [
+    {"group":"clay","percent":90.7},
+    {"group":"wet","percent":2.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":90.7},
+    {"zone":"Lowlands","percent":2.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 7
+}

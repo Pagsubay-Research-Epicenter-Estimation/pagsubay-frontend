@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Bauang clay","series":"Bauang","zone":"Highlands","group":"clay","percent":73.4},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":19.9},
+    {"description":"Umingan clay loam","series":"Umingan","zone":"Lowlands","group":"clay-loam","percent":4},
+    {"description":"Sinapangan clay","series":"Sinapangan","zone":"Uplands","group":"clay","percent":1.8},
+    {"description":"Riverwash","series":"Riverwash","zone":"Lowlands","group":"sand","percent":0.9}
+  ],
+  "groups": [
+    {"group":"clay","percent":75.2},
+    {"group":"mountain","percent":19.9},
+    {"group":"clay-loam","percent":4},
+    {"group":"sand","percent":0.9}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":93.3},
+    {"zone":"Lowlands","percent":4.9},
+    {"zone":"Uplands","percent":1.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

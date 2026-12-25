@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Madunga clay loam","series":"Madunga","zone":"Uplands","group":"clay-loam","percent":85.7},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":8.5},
+    {"description":"Malalag loam","series":"Malalag","zone":"Uplands","group":"loam","percent":4.5},
+    {"description":"Tupi fine sandy loam","series":"Tupi","zone":"Uplands","group":"sandy-loam","percent":0.9},
+    {"description":"Nupol sandy loam","series":"Nupol","zone":"Highlands","group":"sandy-loam","percent":0.5}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":85.7},
+    {"group":"mountain","percent":8.5},
+    {"group":"loam","percent":4.5},
+    {"group":"sandy-loam","percent":1.4}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":91},
+    {"zone":"Highlands","percent":9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

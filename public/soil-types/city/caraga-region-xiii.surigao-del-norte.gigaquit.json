@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":54.7},
+    {"description":"Sapa clay loam","series":"Sapa","zone":"Highlands","group":"clay-loam","percent":19.7},
+    {"description":"Anao-aon silty clay","series":"Anao-aon","zone":"Lowlands","group":"clay","percent":16.6},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":7.5}
+  ],
+  "otherSoils": {"count":2,"percent":0.6},
+  "groups": [
+    {"group":"mountain","percent":54.7},
+    {"group":"clay-loam","percent":19.7},
+    {"group":"clay","percent":16.7},
+    {"group":"wet","percent":7.5},
+    {"group":"sand","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":74.3},
+    {"zone":"Lowlands","percent":24.6},
+    {"zone":"Uplands","percent":0.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1
+}

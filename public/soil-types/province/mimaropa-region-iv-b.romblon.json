@@ -1,0 +1,34 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":11},
+    {"description":"Lonos loam","series":"Lonos","zone":"Uplands","group":"loam","percent":10.7},
+    {"description":"Tupi loam","series":"Tupi","zone":"Uplands","group":"loam","percent":10.6},
+    {"description":"Tuguis clay","series":"Tuguis","zone":"Highlands","group":"clay","percent":10},
+    {"description":"Santa Fe sandy loam","series":"Santa Fe","zone":"Uplands","group":"sandy-loam","percent":9.3},
+    {"description":"Zamboanguita sandy loam","series":"Zamboanguita","zone":"Uplands","group":"sandy-loam","percent":7.4},
+    {"description":"Laylay sandy clay loam","series":"Laylay","zone":"Lowlands","group":"clay-loam","percent":6.6},
+    {"description":"Lonos sandy loam","series":"Lonos","zone":"Uplands","group":"sandy-loam","percent":6.1},
+    {"description":"Malalag–Faraon complex","series":"Malalag","zone":"Uplands","group":"other","percent":4.7},
+    {"description":"Romblon clay","series":"Romblon","zone":"Highlands","group":"clay","percent":4.7},
+    {"description":"España sandy clay loam","series":"España","zone":"Uplands","group":"clay-loam","percent":4.2},
+    {"description":"Odiongan clay loam","series":"Odiongan","zone":"Highlands","group":"clay-loam","percent":3.8}
+  ],
+  "otherSoils": {"count":6,"percent":7.8},
+  "groups": [
+    {"group":"sandy-loam","percent":24},
+    {"group":"loam","percent":24},
+    {"group":"clay-loam","percent":16.4},
+    {"group":"clay","percent":14.7},
+    {"group":"mountain","percent":11},
+    {"group":"other","percent":4.7},
+    {"group":"wet","percent":2.1},
+    {"group":"sand","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":55.6},
+    {"zone":"Highlands","percent":29.5},
+    {"zone":"Lowlands","percent":11.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.1
+}

@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Toran silty clay","series":"Toran","zone":"Lowlands","group":"clay","percent":51},
+    {"description":"Alaminos loam","series":"Alaminos","zone":"Uplands","group":"loam","percent":11.2},
+    {"description":"San Fernando clay","series":"San Fernando","zone":"Lowlands","group":"clay","percent":11.1},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":6.7},
+    {"description":"Alaminos clay loam","series":"Alaminos","zone":"Uplands","group":"clay-loam","percent":6.1},
+    {"description":"Bantay clay loam","series":"Bantay","zone":"Uplands","group":"clay-loam","percent":6.1}
+  ],
+  "groups": [
+    {"group":"clay","percent":62.2},
+    {"group":"loam","percent":17.9},
+    {"group":"clay-loam","percent":12.2}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":68.9},
+    {"zone":"Uplands","percent":23.4}
+  ],
+  "waterPercent": 7.7,
+  "unmappedPercent": 0
+}

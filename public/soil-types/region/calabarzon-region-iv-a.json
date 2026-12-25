@@ -1,0 +1,34 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":11.9},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":11.8},
+    {"description":"Lipa loam","series":"Lipa","zone":"Uplands","group":"loam","percent":4.8},
+    {"description":"Alimodian sandy loam","series":"Alimodian","zone":"Highlands","group":"sandy-loam","percent":4.1},
+    {"description":"Guadalupe clay loam","series":"Guadalupe","zone":"Uplands","group":"clay-loam","percent":3.8},
+    {"description":"Antipolo soils (undifferentiated)","series":"Antipolo","zone":"Highlands","group":"other","percent":3.8},
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":3.2},
+    {"description":"Antipolo sandy clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":2.8},
+    {"description":"Bolinao clay loam","series":"Bolinao","zone":"Uplands","group":"clay-loam","percent":2.8},
+    {"description":"Ibaan clay loam","series":"Ibaan","zone":"Uplands","group":"clay-loam","percent":2.6},
+    {"description":"Ibaan loam","series":"Ibaan","zone":"Uplands","group":"loam","percent":2.5},
+    {"description":"Taal loam","series":"Taal","zone":"Highlands","group":"loam","percent":2.4}
+  ],
+  "otherSoils": {"count":70,"percent":35.2},
+  "groups": [
+    {"group":"clay","percent":25.7},
+    {"group":"clay-loam","percent":23.8},
+    {"group":"loam","percent":17.8},
+    {"group":"mountain","percent":11.9},
+    {"group":"sandy-loam","percent":6.7},
+    {"group":"other","percent":4.1},
+    {"group":"wet","percent":1.4},
+    {"group":"sand","percent":0.4}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":45.2},
+    {"zone":"Uplands","percent":40.9},
+    {"zone":"Lowlands","percent":5.6}
+  ],
+  "waterPercent": 1.5,
+  "unmappedPercent": 6.8
+}

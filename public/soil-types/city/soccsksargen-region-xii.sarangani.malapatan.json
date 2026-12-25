@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":74.2},
+    {"description":"Malalag loam","series":"Malalag","zone":"Uplands","group":"loam","percent":21.8},
+    {"description":"Libi loam","series":"Libi","zone":"Lowlands","group":"loam","percent":2.3},
+    {"description":"Glan clay loam","series":"Glan","zone":"Lowlands","group":"clay-loam","percent":1.6}
+  ],
+  "groups": [
+    {"group":"mountain","percent":74.2},
+    {"group":"loam","percent":24},
+    {"group":"clay-loam","percent":1.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":74.2},
+    {"zone":"Uplands","percent":21.8},
+    {"zone":"Lowlands","percent":3.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.1
+}

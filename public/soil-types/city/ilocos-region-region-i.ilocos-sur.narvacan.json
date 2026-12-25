@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":49.8},
+    {"description":"Bauang clay","series":"Bauang","zone":"Highlands","group":"clay","percent":37.6},
+    {"description":"Rough stony land","series":"Rough stony land","zone":"Highlands","group":"mountain","percent":11.7}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"clay","percent":87.4},
+    {"group":"mountain","percent":11.7},
+    {"group":"clay-loam","percent":0.4}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":49.8},
+    {"zone":"Highlands","percent":49.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.5
+}

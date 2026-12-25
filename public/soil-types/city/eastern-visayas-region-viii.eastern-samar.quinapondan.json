@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":86.2},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":6.9},
+    {"description":"Bay clay loam","series":"Bay","zone":"Lowlands","group":"clay-loam","percent":2.3},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":0.6}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"clay","percent":86.2},
+    {"group":"clay-loam","percent":9.2},
+    {"group":"wet","percent":0.6},
+    {"group":"loam","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":86.2},
+    {"zone":"Lowlands","percent":10.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.7
+}

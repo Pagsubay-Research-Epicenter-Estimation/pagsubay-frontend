@@ -1,0 +1,32 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":41.9},
+    {"description":"Coron clay loam","series":"Coron","zone":"Highlands","group":"clay-loam","percent":7.4},
+    {"description":"Sibul clay","series":"Sibul","zone":"Uplands","group":"clay","percent":6},
+    {"description":"Tagburos clay","series":"Tagburos","zone":"Uplands","group":"clay","percent":4.6},
+    {"description":"Tapul clay loam","series":"Tapul","zone":"Uplands","group":"clay-loam","percent":3.7},
+    {"description":"Brooke's clay","series":"Brookes","zone":"Lowlands","group":"clay","percent":3.5},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":2.1},
+    {"description":"Faraon sandy clay","series":"Faraon","zone":"Uplands","group":"clay","percent":1.7},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1.6},
+    {"description":"Babuyan silty clay","series":"Babuyan","zone":"Lowlands","group":"clay","percent":1.3},
+    {"description":"Aborlan loam","series":"Aborlan","zone":"Uplands","group":"loam","percent":1.1},
+    {"description":"Brooke's clay loam","series":"Brookes","zone":"Lowlands","group":"clay-loam","percent":1}
+  ],
+  "otherSoils": {"count":6,"percent":2.8},
+  "groups": [
+    {"group":"mountain","percent":41.9},
+    {"group":"clay","percent":19.1},
+    {"group":"clay-loam","percent":14.5},
+    {"group":"wet","percent":1.6},
+    {"group":"loam","percent":1.1},
+    {"group":"sand","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":49.4},
+    {"zone":"Uplands","percent":18.7},
+    {"zone":"Lowlands","percent":10.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 21.2
+}

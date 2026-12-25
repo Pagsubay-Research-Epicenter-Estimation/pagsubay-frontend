@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Angeles sand","series":"Angeles","zone":"Lowlands","group":"sand","percent":63.7},
+    {"description":"La Paz sandy loam","series":"La Paz","zone":"Lowlands","group":"sandy-loam","percent":16.3},
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":11.6},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":5}
+  ],
+  "groups": [
+    {"group":"sand","percent":68.7},
+    {"group":"sandy-loam","percent":16.3},
+    {"group":"clay","percent":11.6}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":84.9},
+    {"zone":"Highlands","percent":11.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.5
+}

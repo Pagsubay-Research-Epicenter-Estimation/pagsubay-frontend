@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Prensa clay loam","series":"Prensa","zone":"Lowlands","group":"clay-loam","percent":46.9},
+    {"description":"Obando fine sandy loam","series":"Obando","zone":"Lowlands","group":"sandy-loam","percent":32.2},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":15.2},
+    {"description":"Novaliches clay loam adobe phase","series":"Novaliches","zone":"Highlands","group":"clay-loam","percent":3.7},
+    {"description":"Novaliches clay loam","series":"Novaliches","zone":"Highlands","group":"clay-loam","percent":1.8}
+  ],
+  "otherSoils": {"count":1,"percent":0.2},
+  "groups": [
+    {"group":"clay-loam","percent":52.7},
+    {"group":"sandy-loam","percent":32.2},
+    {"group":"wet","percent":15.2}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":94.5},
+    {"zone":"Highlands","percent":5.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

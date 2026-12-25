@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Antipolo–Alimodian–Luisiana complex","series":"Antipolo","zone":"Highlands","group":"other","percent":60},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":37}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"other","percent":60},
+    {"group":"clay-loam","percent":37},
+    {"group":"mountain","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":60},
+    {"zone":"Uplands","percent":37}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 2.9
+}

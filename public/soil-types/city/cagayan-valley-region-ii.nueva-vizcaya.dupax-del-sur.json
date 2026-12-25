@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":52.8},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":27.9},
+    {"description":"Guimbalaon clay loam","series":"Guimbalaon","zone":"Uplands","group":"clay-loam","percent":14.8},
+    {"description":"Bantog clay loam","series":"Bantog","zone":"Lowlands","group":"clay-loam","percent":3.8},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":0.5}
+  ],
+  "otherSoils": {"count":2,"percent":0.2},
+  "groups": [
+    {"group":"clay-loam","percent":71.5},
+    {"group":"mountain","percent":27.9},
+    {"group":"loam","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":67.7},
+    {"zone":"Highlands","percent":27.9},
+    {"zone":"Lowlands","percent":4.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

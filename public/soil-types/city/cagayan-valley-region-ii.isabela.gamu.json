@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Cauayan sandy loam","series":"Cauayan","zone":"Uplands","group":"sandy-loam","percent":26.2},
+    {"description":"Bago clay loam","series":"Bago","zone":"Lowlands","group":"clay-loam","percent":26.1},
+    {"description":"Ilagan loam","series":"Ilagan","zone":"Highlands","group":"loam","percent":21.1},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":14.3},
+    {"description":"Bago sandy loam","series":"Bago","zone":"Lowlands","group":"sandy-loam","percent":9.6},
+    {"description":"Bigaa clay","series":"Bigaa","zone":"Lowlands","group":"clay","percent":2},
+    {"description":"Bago sandy clay loam","series":"Bago","zone":"Lowlands","group":"clay-loam","percent":0.8}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"sandy-loam","percent":35.8},
+    {"group":"loam","percent":35.4},
+    {"group":"clay-loam","percent":26.9},
+    {"group":"clay","percent":2}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":52.7},
+    {"zone":"Uplands","percent":26.2},
+    {"zone":"Highlands","percent":21.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

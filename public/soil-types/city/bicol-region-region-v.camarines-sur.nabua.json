@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Pili loam","series":"Pili","zone":"Lowlands","group":"loam","percent":66.1},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":23.8},
+    {"description":"Macolod–Pili complex","series":"Macolod","zone":"Highlands","group":"other","percent":10}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"loam","percent":66.1},
+    {"group":"clay","percent":23.8},
+    {"group":"other","percent":10},
+    {"group":"sandy-loam","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":66.1},
+    {"zone":"Uplands","percent":23.8},
+    {"zone":"Highlands","percent":10.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

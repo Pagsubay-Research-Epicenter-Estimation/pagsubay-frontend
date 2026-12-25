@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Bauang clay","series":"Bauang","zone":"Highlands","group":"clay","percent":55.4},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":13.8},
+    {"description":"Umingan clay loam","series":"Umingan","zone":"Lowlands","group":"clay-loam","percent":8.8},
+    {"description":"San Manuel sand","series":"San Manuel","zone":"Lowlands","group":"sand","percent":4.1},
+    {"description":"Riverwash","series":"Riverwash","zone":"Lowlands","group":"sand","percent":4},
+    {"description":"Barcelona clay","series":"Barcelona","zone":"Uplands","group":"clay","percent":3.8},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":3.6},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":2}
+  ],
+  "groups": [
+    {"group":"clay","percent":59.2},
+    {"group":"clay-loam","percent":22.6},
+    {"group":"sand","percent":10.2},
+    {"group":"loam","percent":3.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":55.4},
+    {"zone":"Lowlands","percent":22.5},
+    {"zone":"Uplands","percent":17.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 4.5
+}

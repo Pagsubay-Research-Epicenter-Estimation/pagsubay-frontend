@@ -1,0 +1,28 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":36.6},
+    {"description":"Luisiana clay loam","series":"Luisiana","zone":"Highlands","group":"clay-loam","percent":35.2},
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":10},
+    {"description":"Calatagan clay loam","series":"Calatagan","zone":"Uplands","group":"clay-loam","percent":9.6},
+    {"description":"Bantog clay loam","series":"Bantog","zone":"Lowlands","group":"clay-loam","percent":3.7},
+    {"description":"San Manuel silty clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":1},
+    {"description":"Villar sandy loam","series":"Villar","zone":"Uplands","group":"sandy-loam","percent":0.8},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":0.6}
+  ],
+  "otherSoils": {"count":2,"percent":0.9},
+  "groups": [
+    {"group":"clay-loam","percent":59.6},
+    {"group":"mountain","percent":36.6},
+    {"group":"sandy-loam","percent":0.8},
+    {"group":"wet","percent":0.6},
+    {"group":"loam","percent":0.5},
+    {"group":"sand","percent":0.4}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":81.8},
+    {"zone":"Uplands","percent":10.4},
+    {"zone":"Lowlands","percent":6.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.5
+}

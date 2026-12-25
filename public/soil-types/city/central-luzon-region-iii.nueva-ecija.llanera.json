@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Prensa sandy loam","series":"Prensa","zone":"Lowlands","group":"sandy-loam","percent":50.2},
+    {"description":"Maligaya silt loam","series":"Maligaya","zone":"Lowlands","group":"loam","percent":28.1},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":20.2},
+    {"description":"Quingua sand","series":"Quingua","zone":"Lowlands","group":"sand","percent":1.6}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":50.2},
+    {"group":"loam","percent":48.3},
+    {"group":"sand","percent":1.6}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

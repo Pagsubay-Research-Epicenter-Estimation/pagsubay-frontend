@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Maligaya clay loam","series":"Maligaya","zone":"Lowlands","group":"clay-loam","percent":51.5},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":23.7},
+    {"description":"Maligaya silt loam","series":"Maligaya","zone":"Lowlands","group":"loam","percent":19.3},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":4.1},
+    {"description":"Quingua sand","series":"Quingua","zone":"Lowlands","group":"sand","percent":1}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"clay-loam","percent":56.1},
+    {"group":"loam","percent":43},
+    {"group":"sand","percent":1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":95.9},
+    {"zone":"Uplands","percent":4.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

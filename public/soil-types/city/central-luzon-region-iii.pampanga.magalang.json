@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Angeles sand","series":"Angeles","zone":"Lowlands","group":"sand","percent":67.8},
+    {"description":"Arayat clay loam","series":"Arayat","zone":"Highlands","group":"clay-loam","percent":28.2},
+    {"description":"Arayat sandy clay loam","series":"Arayat","zone":"Highlands","group":"clay-loam","percent":2.6},
+    {"description":"Angeles sandy loam","series":"Angeles","zone":"Lowlands","group":"sandy-loam","percent":0.9}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"sand","percent":67.8},
+    {"group":"clay-loam","percent":30.8},
+    {"group":"sandy-loam","percent":0.9},
+    {"group":"loam","percent":0.4}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":69.2},
+    {"zone":"Highlands","percent":30.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

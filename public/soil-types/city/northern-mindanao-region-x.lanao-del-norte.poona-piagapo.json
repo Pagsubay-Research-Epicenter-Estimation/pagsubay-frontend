@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Adtuyon clay loam","series":"Adtuyon","zone":"Uplands","group":"clay-loam","percent":82.5},
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":17.5}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":82.5},
+    {"group":"clay","percent":17.5}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":82.5},
+    {"zone":"Highlands","percent":17.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

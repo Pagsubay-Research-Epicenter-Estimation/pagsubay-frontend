@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Medellin clay","series":"Medellin","zone":"Uplands","group":"clay","percent":33.9},
+    {"description":"Lugo clay","series":"Lugo","zone":"Uplands","group":"clay","percent":22.3},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":13.3},
+    {"description":"Macolod clay loam","series":"Macolod","zone":"Highlands","group":"clay-loam","percent":12.5},
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":6.8}
+  ],
+  "groups": [
+    {"group":"clay","percent":76.3},
+    {"group":"clay-loam","percent":12.5}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":76.3},
+    {"zone":"Highlands","percent":12.5}
+  ],
+  "waterPercent": 1.1,
+  "unmappedPercent": 10
+}

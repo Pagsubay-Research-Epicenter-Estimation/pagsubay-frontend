@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"San Manuel silty clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":35.8},
+    {"description":"San Manuel fine sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":28.3},
+    {"description":"San Fabian clay loam","series":"San Fabian","zone":"Highlands","group":"clay-loam","percent":21.6},
+    {"description":"Pangasinan river sand","series":"Pangasinan","zone":"Lowlands","group":"sand","percent":14.4}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":57.3},
+    {"group":"sandy-loam","percent":28.3},
+    {"group":"sand","percent":14.4}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":78.4},
+    {"zone":"Highlands","percent":21.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"San Fabian clay loam","series":"San Fabian","zone":"Highlands","group":"clay-loam","percent":32.5},
+    {"description":"Umingan silt loam","series":"Umingan","zone":"Lowlands","group":"loam","percent":29.9},
+    {"description":"San Manuel silty clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":27.2},
+    {"description":"Pangasinan river sand","series":"Pangasinan","zone":"Lowlands","group":"sand","percent":9.9}
+  ],
+  "otherSoils": {"count":1,"percent":0.5},
+  "groups": [
+    {"group":"clay-loam","percent":59.7},
+    {"group":"loam","percent":29.9},
+    {"group":"sand","percent":9.9},
+    {"group":"sandy-loam","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":67.5},
+    {"zone":"Highlands","percent":32.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

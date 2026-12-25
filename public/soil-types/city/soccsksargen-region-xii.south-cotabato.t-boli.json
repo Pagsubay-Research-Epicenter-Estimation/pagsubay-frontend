@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":83.9},
+    {"description":"Sinolon sandy loam","series":"Sinolon","zone":"Uplands","group":"sandy-loam","percent":14.4},
+    {"description":"Tupi fine sandy loam","series":"Tupi","zone":"Uplands","group":"sandy-loam","percent":1.1},
+    {"description":"Makar loam","series":"Makar","zone":"Uplands","group":"loam","percent":0.5}
+  ],
+  "groups": [
+    {"group":"mountain","percent":83.9},
+    {"group":"sandy-loam","percent":15.6},
+    {"group":"loam","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":83.9},
+    {"zone":"Uplands","percent":16.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

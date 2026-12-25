@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Taal loam","series":"Taal","zone":"Highlands","group":"loam","percent":60.3},
+    {"description":"Lipa loam","series":"Lipa","zone":"Uplands","group":"loam","percent":38}
+  ],
+  "groups": [
+    {"group":"loam","percent":98.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":60.3},
+    {"zone":"Uplands","percent":38}
+  ],
+  "waterPercent": 1.7,
+  "unmappedPercent": 0
+}

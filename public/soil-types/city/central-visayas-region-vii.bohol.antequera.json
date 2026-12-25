@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Batuan–Faraon complex","series":"Batuan","zone":"Uplands","group":"other","percent":59.7},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":33.7},
+    {"description":"Batuan clay loam","series":"Batuan","zone":"Uplands","group":"clay-loam","percent":4.3},
+    {"description":"Lugo clay","series":"Lugo","zone":"Uplands","group":"clay","percent":2.3}
+  ],
+  "groups": [
+    {"group":"other","percent":59.7},
+    {"group":"clay","percent":36},
+    {"group":"clay-loam","percent":4.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

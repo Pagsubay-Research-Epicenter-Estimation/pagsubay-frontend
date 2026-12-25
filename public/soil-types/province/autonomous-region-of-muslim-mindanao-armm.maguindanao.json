@@ -1,0 +1,32 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":29.6},
+    {"description":"Timaga clay loam","series":"Timaga","zone":"Uplands","group":"clay-loam","percent":18.3},
+    {"description":"Banga sandy loam","series":"Banga","zone":"Lowlands","group":"sandy-loam","percent":7.8},
+    {"description":"Kudarangan clay","series":"Kudarangan","zone":"Uplands","group":"clay","percent":6.7},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":4.9},
+    {"description":"Dalican clay loam","series":"Dalican","zone":"Lowlands","group":"clay-loam","percent":3.5},
+    {"description":"Kabacan clay loam","series":"Kabacan","zone":"Lowlands","group":"clay-loam","percent":3.2},
+    {"description":"Tamontaka clay","series":"Tamontaka","zone":"Lowlands","group":"clay","percent":2.9},
+    {"description":"Soils undifferentiated","series":"Soils undifferentiated","zone":"Highlands","group":"mountain","percent":2},
+    {"description":"Parang clay loam","series":"Parang","zone":"Uplands","group":"clay-loam","percent":1.9},
+    {"description":"Umingan silt loam","series":"Umingan","zone":"Lowlands","group":"loam","percent":1.6},
+    {"description":"Kabacan clay","series":"Kabacan","zone":"Lowlands","group":"clay","percent":1.3}
+  ],
+  "otherSoils": {"count":6,"percent":1.7},
+  "groups": [
+    {"group":"mountain","percent":31.6},
+    {"group":"clay-loam","percent":26.9},
+    {"group":"clay","percent":15.8},
+    {"group":"sandy-loam","percent":8.1},
+    {"group":"loam","percent":2},
+    {"group":"wet","percent":0.9}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":31.9},
+    {"zone":"Highlands","percent":31.6},
+    {"zone":"Lowlands","percent":21.9}
+  ],
+  "waterPercent": 14.6,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,15 @@
+{
+  "soils": [
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":70.9},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":23}
+  ],
+  "groups": [
+    {"group":"wet","percent":70.9},
+    {"group":"loam","percent":23}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":93.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 6.1
+}

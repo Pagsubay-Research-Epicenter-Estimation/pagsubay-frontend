@@ -1,0 +1,31 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":25.9},
+    {"description":"Adtuyon clay loam","series":"Adtuyon","zone":"Uplands","group":"clay-loam","percent":20.1},
+    {"description":"Langkong sandy loam","series":"Langkong","zone":"Uplands","group":"sandy-loam","percent":15.2},
+    {"description":"Binidayan silt loam","series":"Binidayan","zone":"Lowlands","group":"loam","percent":11.4},
+    {"description":"Malabang sandy loam","series":"Malabang","zone":"Uplands","group":"sandy-loam","percent":8.8},
+    {"description":"Adtuyon La Castellana complex","series":"Adtuyon","zone":"Uplands","group":"other","percent":3.5},
+    {"description":"Rugnan clay loam","series":"Rugnan","zone":"Lowlands","group":"clay-loam","percent":2.4},
+    {"description":"Caromatan loam","series":"Caromatan","zone":"Uplands","group":"loam","percent":1.2},
+    {"description":"Ramain loam","series":"Ramain","zone":"Lowlands","group":"loam","percent":1.1},
+    {"description":"Salaman loam","series":"Salaman","zone":"Uplands","group":"loam","percent":0.5}
+  ],
+  "otherSoils": {"count":8,"percent":1.5},
+  "groups": [
+    {"group":"mountain","percent":25.9},
+    {"group":"sandy-loam","percent":24},
+    {"group":"clay-loam","percent":23.2},
+    {"group":"loam","percent":14.2},
+    {"group":"other","percent":3.5},
+    {"group":"clay","percent":0.5},
+    {"group":"wet","percent":0.2}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":50.6},
+    {"zone":"Highlands","percent":25.9},
+    {"zone":"Lowlands","percent":15.1}
+  ],
+  "waterPercent": 8.4,
+  "unmappedPercent": 0
+}

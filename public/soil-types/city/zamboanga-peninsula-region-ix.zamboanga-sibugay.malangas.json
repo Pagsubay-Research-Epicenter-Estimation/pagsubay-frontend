@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Antipolo clay loam","series":"Antipolo","zone":"Highlands","group":"clay-loam","percent":98.3}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":98.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":98.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.7
+}

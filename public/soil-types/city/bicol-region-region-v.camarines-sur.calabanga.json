@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":36.8},
+    {"description":"Tigaon clay","series":"Tigaon","zone":"Highlands","group":"clay","percent":22},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":16.3},
+    {"description":"Balongay clay","series":"Balongay","zone":"Lowlands","group":"clay","percent":14.4},
+    {"description":"Pili clay loam","series":"Pili","zone":"Lowlands","group":"clay-loam","percent":6.1},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":42.9},
+    {"group":"clay","percent":36.4},
+    {"group":"mountain","percent":16.3},
+    {"group":"wet","percent":1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":38.3},
+    {"zone":"Uplands","percent":36.8},
+    {"zone":"Lowlands","percent":21.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.4
+}

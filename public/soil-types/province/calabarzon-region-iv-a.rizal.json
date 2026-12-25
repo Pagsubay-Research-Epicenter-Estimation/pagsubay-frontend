@@ -1,0 +1,31 @@
+{
+  "soils": [
+    {"description":"Antipolo soils (undifferentiated)","series":"Antipolo","zone":"Highlands","group":"other","percent":38.7},
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":34.7},
+    {"description":"Binangonan clay","series":"Binangonan","zone":"Uplands","group":"clay","percent":6.7},
+    {"description":"Antipolo clay loam","series":"Antipolo","zone":"Highlands","group":"clay-loam","percent":4},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":3.8},
+    {"description":"Marikina silt loam","series":"Marikina","zone":"Lowlands","group":"loam","percent":3.2},
+    {"description":"Binangonan clay (lowland phase)","series":"Binangonan - Lowland","zone":"Uplands","group":"clay","percent":2.3},
+    {"description":"Marikina clay loam","series":"Marikina","zone":"Lowlands","group":"clay-loam","percent":1.7},
+    {"description":"Sibul clay loam","series":"Sibul","zone":"Uplands","group":"clay-loam","percent":1.7},
+    {"description":"Novaliches clay loam","series":"Novaliches","zone":"Highlands","group":"clay-loam","percent":1},
+    {"description":"Bay clay loam","series":"Bay","zone":"Lowlands","group":"clay-loam","percent":0.7},
+    {"description":"Marikina loam","series":"Marikina","zone":"Lowlands","group":"loam","percent":0.6}
+  ],
+  "otherSoils": {"count":4,"percent":0.5},
+  "groups": [
+    {"group":"clay","percent":43.7},
+    {"group":"other","percent":38.7},
+    {"group":"clay-loam","percent":9},
+    {"group":"loam","percent":4.4},
+    {"group":"mountain","percent":3.8}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":82.2},
+    {"zone":"Uplands","percent":10.7},
+    {"zone":"Lowlands","percent":6.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.5
+}

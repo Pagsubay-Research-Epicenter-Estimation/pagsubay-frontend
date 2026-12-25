@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":60},
+    {"description":"Camasan sandy clay loam","series":"Camansa","zone":"Highlands","group":"clay-loam","percent":20.8},
+    {"description":"San Manuel silty clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":13.7},
+    {"description":"Malalag loam","series":"Malalag","zone":"Uplands","group":"loam","percent":5.1}
+  ],
+  "groups": [
+    {"group":"mountain","percent":60},
+    {"group":"clay-loam","percent":34.5},
+    {"group":"loam","percent":5.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":80.9},
+    {"zone":"Lowlands","percent":13.7},
+    {"zone":"Uplands","percent":5.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.3
+}

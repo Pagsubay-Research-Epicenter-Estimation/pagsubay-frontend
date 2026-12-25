@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Adtuyon clay","series":"Adtuyon","zone":"Uplands","group":"clay","percent":46},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":29.6},
+    {"description":"Kidapawan clay loam","series":"Kidapawan","zone":"Uplands","group":"clay-loam","percent":18.6},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":3.6},
+    {"description":"Jasaan clay loam","series":"Jasaan","zone":"Uplands","group":"clay-loam","percent":2.2}
+  ],
+  "groups": [
+    {"group":"clay","percent":49.6},
+    {"group":"mountain","percent":29.6},
+    {"group":"clay-loam","percent":20.8}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":70.4},
+    {"zone":"Highlands","percent":29.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

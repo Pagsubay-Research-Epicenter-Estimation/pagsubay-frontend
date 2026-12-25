@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":88.4},
+    {"description":"Cervantes clay loam","series":"Cervantes","zone":"Highlands","group":"clay-loam","percent":5.2},
+    {"description":"Faraon clay loam","series":"Faraon","zone":"Uplands","group":"clay-loam","percent":2.2},
+    {"description":"Bantog silty clay loam","series":"Bantog","zone":"Lowlands","group":"clay-loam","percent":1.3},
+    {"description":"Rough stony land","series":"Rough stony land","zone":"Highlands","group":"mountain","percent":1.2},
+    {"description":"Maligaya silty clay loam","series":"Maligaya","zone":"Lowlands","group":"clay-loam","percent":1}
+  ],
+  "otherSoils": {"count":4,"percent":0.8},
+  "groups": [
+    {"group":"mountain","percent":89.6},
+    {"group":"clay-loam","percent":10.2},
+    {"group":"loam","percent":0.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":94.8},
+    {"zone":"Uplands","percent":3},
+    {"zone":"Lowlands","percent":2.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Lipa loam","series":"Lipa","zone":"Uplands","group":"loam","percent":48.1},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":29.5},
+    {"description":"Macolod clay loam (steep phase)","series":"Macolod","zone":"Highlands","group":"clay-loam","percent":9.9},
+    {"description":"Macolod clay loam","series":"Macolod","zone":"Highlands","group":"clay-loam","percent":6.1},
+    {"description":"Macolod soil (undifferentiated)","series":"Macolod","zone":"Highlands","group":"other","percent":5.9},
+    {"description":"Lipa loam (deep phase)","series":"Lipa","zone":"Uplands","group":"loam","percent":0.6}
+  ],
+  "groups": [
+    {"group":"loam","percent":48.6},
+    {"group":"mountain","percent":29.5},
+    {"group":"clay-loam","percent":16},
+    {"group":"other","percent":5.9}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":51.4},
+    {"zone":"Uplands","percent":48.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

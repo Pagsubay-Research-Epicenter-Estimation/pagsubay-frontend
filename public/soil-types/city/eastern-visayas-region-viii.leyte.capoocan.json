@@ -1,0 +1,24 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":86.4},
+    {"description":"San Manuel soil, undifferentiated","series":"San Manuel","zone":"Lowlands","group":"other","percent":2.3},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":1.7},
+    {"description":"Obando fine sand","series":"Obando","zone":"Lowlands","group":"sand","percent":1.5},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":0.9},
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":0.9}
+  ],
+  "groups": [
+    {"group":"mountain","percent":86.4},
+    {"group":"other","percent":2.3},
+    {"group":"loam","percent":1.7},
+    {"group":"sand","percent":1.5},
+    {"group":"wet","percent":0.9},
+    {"group":"clay","percent":0.9}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":87.3},
+    {"zone":"Lowlands","percent":6.4}
+  ],
+  "waterPercent": 4.3,
+  "unmappedPercent": 2
+}

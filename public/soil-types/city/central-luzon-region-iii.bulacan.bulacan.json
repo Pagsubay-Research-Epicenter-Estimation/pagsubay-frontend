@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Bigaa clay loam","series":"Bigaa","zone":"Lowlands","group":"clay-loam","percent":43.5},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":32.5},
+    {"description":"Obando fine sandy loam","series":"Obando","zone":"Lowlands","group":"sandy-loam","percent":0.5}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":43.5},
+    {"group":"wet","percent":32.5},
+    {"group":"sandy-loam","percent":0.5}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":76.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 23.5
+}

@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Adtuyon La Castellana complex","series":"Adtuyon","zone":"Uplands","group":"other","percent":59.7},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":40.3}
+  ],
+  "groups": [
+    {"group":"other","percent":59.7},
+    {"group":"mountain","percent":40.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":59.7},
+    {"zone":"Highlands","percent":40.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Parang clay loam","series":"Parang","zone":"Uplands","group":"clay-loam","percent":52.5},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":45.1},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":2.5}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":52.5},
+    {"group":"clay","percent":45.1},
+    {"group":"mountain","percent":2.5}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":97.5},
+    {"zone":"Highlands","percent":2.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

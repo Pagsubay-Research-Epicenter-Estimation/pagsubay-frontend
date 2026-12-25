@@ -1,0 +1,27 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":48.7},
+    {"description":"Guimbalaon clay","series":"Guimbalaon","zone":"Uplands","group":"clay","percent":17},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":12.2},
+    {"description":"La Castellana clay loam","series":"La Castellana","zone":"Uplands","group":"clay-loam","percent":8},
+    {"description":"Silay loam","series":"Silay","zone":"Lowlands","group":"loam","percent":5.5},
+    {"description":"Isabela clay","series":"Isabela","zone":"Lowlands","group":"clay","percent":3.9},
+    {"description":"Obando sand","series":"Obando","zone":"Lowlands","group":"sand","percent":2.3},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1.6}
+  ],
+  "groups": [
+    {"group":"mountain","percent":48.7},
+    {"group":"clay","percent":20.9},
+    {"group":"loam","percent":17.7},
+    {"group":"clay-loam","percent":8},
+    {"group":"sand","percent":2.3},
+    {"group":"wet","percent":1.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":48.7},
+    {"zone":"Lowlands","percent":25.6},
+    {"zone":"Uplands","percent":25}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.6
+}

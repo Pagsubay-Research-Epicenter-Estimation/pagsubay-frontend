@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Dalican clay loam","series":"Dalican","zone":"Lowlands","group":"clay-loam","percent":79.5},
+    {"description":"Timaga clay loam","series":"Timaga","zone":"Uplands","group":"clay-loam","percent":12.7},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":4.7},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":3.1}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":92.2},
+    {"group":"wet","percent":4.7},
+    {"group":"clay","percent":3.1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":84.2},
+    {"zone":"Uplands","percent":15.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

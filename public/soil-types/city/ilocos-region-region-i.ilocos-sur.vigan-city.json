@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":83.4},
+    {"description":"Riverwash","series":"Riverwash","zone":"Lowlands","group":"sand","percent":8.8},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":2.6},
+    {"description":"Umingan sandy loam","series":"Umingan","zone":"Lowlands","group":"sandy-loam","percent":2.2},
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":2.1}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":83.4},
+    {"group":"sand","percent":11.4},
+    {"group":"sandy-loam","percent":2.2},
+    {"group":"clay","percent":2.1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":99}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1
+}

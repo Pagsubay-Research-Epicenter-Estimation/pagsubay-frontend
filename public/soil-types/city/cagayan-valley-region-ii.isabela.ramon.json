@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Bago sandy clay loam","series":"Bago","zone":"Lowlands","group":"clay-loam","percent":58.8},
+    {"description":"Bago sandy loam","series":"Bago","zone":"Lowlands","group":"sandy-loam","percent":24.2},
+    {"description":"San Juan clay","series":"San Juan","zone":"Uplands","group":"clay","percent":10.4},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":6.5}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":58.8},
+    {"group":"sandy-loam","percent":24.2},
+    {"group":"clay","percent":10.4},
+    {"group":"mountain","percent":6.5}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":83.1},
+    {"zone":"Uplands","percent":10.4},
+    {"zone":"Highlands","percent":6.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

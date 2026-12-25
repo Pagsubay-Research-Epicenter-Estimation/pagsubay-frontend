@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Macolod sandy loam","series":"Macolod","zone":"Highlands","group":"sandy-loam","percent":47.7},
+    {"description":"Macolod–Pili complex","series":"Macolod","zone":"Highlands","group":"other","percent":26.4},
+    {"description":"Tigaon clay","series":"Tigaon","zone":"Highlands","group":"clay","percent":17.3},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":8.4}
+  ],
+  "otherSoils": {"count":1,"percent":0.2},
+  "groups": [
+    {"group":"sandy-loam","percent":47.7},
+    {"group":"other","percent":26.4},
+    {"group":"clay","percent":17.3},
+    {"group":"mountain","percent":8.4},
+    {"group":"loam","percent":0.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":99.8},
+    {"zone":"Lowlands","percent":0.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

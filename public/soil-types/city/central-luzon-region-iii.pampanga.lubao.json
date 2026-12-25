@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":45},
+    {"description":"La Paz fine sand","series":"La Paz","zone":"Lowlands","group":"sand","percent":39.3},
+    {"description":"La Paz silt loam","series":"La Paz","zone":"Lowlands","group":"loam","percent":3.1},
+    {"description":"Angeles sand","series":"Angeles","zone":"Lowlands","group":"sand","percent":1.2}
+  ],
+  "groups": [
+    {"group":"wet","percent":45},
+    {"group":"sand","percent":40.5},
+    {"group":"loam","percent":3.1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":88.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 11.4
+}

@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":60.9},
+    {"description":"Binangonan clay (lowland phase)","series":"Binangonan - Lowland","zone":"Uplands","group":"clay","percent":18.3},
+    {"description":"Antipolo clay loam","series":"Antipolo","zone":"Highlands","group":"clay-loam","percent":10.5},
+    {"description":"Binangonan clay","series":"Binangonan","zone":"Uplands","group":"clay","percent":6.1},
+    {"description":"Bay clay loam","series":"Bay","zone":"Lowlands","group":"clay-loam","percent":3.6}
+  ],
+  "groups": [
+    {"group":"clay","percent":85.3},
+    {"group":"clay-loam","percent":14.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":71.4},
+    {"zone":"Uplands","percent":24.4},
+    {"zone":"Lowlands","percent":3.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.7
+}

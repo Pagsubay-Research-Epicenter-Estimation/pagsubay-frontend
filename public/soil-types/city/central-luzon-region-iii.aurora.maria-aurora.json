@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":26.6},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":23.3},
+    {"description":"Baler silty clay loam","series":"Baler","zone":"Lowlands","group":"clay-loam","percent":18.2},
+    {"description":"Guimbalaon sandy","series":"Guimbalaon","zone":"Uplands","group":"sand","percent":16.3},
+    {"description":"Umingan sandy loam","series":"Umingan","zone":"Lowlands","group":"sandy-loam","percent":9.6},
+    {"description":"Annam silt loam","series":"Annam","zone":"Uplands","group":"loam","percent":6}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"clay-loam","percent":41.5},
+    {"group":"mountain","percent":26.6},
+    {"group":"sand","percent":16.3},
+    {"group":"sandy-loam","percent":9.6},
+    {"group":"loam","percent":6}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":45.6},
+    {"zone":"Lowlands","percent":27.8},
+    {"zone":"Highlands","percent":26.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

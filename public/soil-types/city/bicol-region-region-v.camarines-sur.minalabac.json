@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Pili clay loam","series":"Pili","zone":"Lowlands","group":"clay-loam","percent":56.2},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":43.8}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":56.2},
+    {"group":"clay","percent":43.8}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":56.2},
+    {"zone":"Uplands","percent":43.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.1
+}

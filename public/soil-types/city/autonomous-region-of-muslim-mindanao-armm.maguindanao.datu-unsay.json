@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Timaga clay loam","series":"Timaga","zone":"Uplands","group":"clay-loam","percent":37.5},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":27.1},
+    {"description":"Kudarangan clay","series":"Kudarangan","zone":"Uplands","group":"clay","percent":26.2},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":9.1}
+  ],
+  "groups": [
+    {"group":"clay","percent":53.4},
+    {"group":"clay-loam","percent":37.5},
+    {"group":"mountain","percent":9.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":90.9},
+    {"zone":"Highlands","percent":9.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

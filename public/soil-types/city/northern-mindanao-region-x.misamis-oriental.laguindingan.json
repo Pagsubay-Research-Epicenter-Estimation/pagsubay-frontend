@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":66.4},
+    {"description":"Umingan loam","series":"Umingan","zone":"Lowlands","group":"loam","percent":17.9},
+    {"description":"Lourdes clay loam","series":"Lourdes","zone":"Highlands","group":"clay-loam","percent":9.1},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":3.3}
+  ],
+  "groups": [
+    {"group":"clay","percent":66.4},
+    {"group":"loam","percent":17.9},
+    {"group":"clay-loam","percent":9.1},
+    {"group":"wet","percent":3.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":66.4},
+    {"zone":"Lowlands","percent":21.2},
+    {"zone":"Highlands","percent":9.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.3
+}

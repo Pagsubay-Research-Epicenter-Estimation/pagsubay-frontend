@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Angeles sand","series":"Angeles","zone":"Lowlands","group":"sand","percent":79.8},
+    {"description":"Angeles soil (undifferentiated)","series":"Angeles","zone":"Lowlands","group":"other","percent":17.7},
+    {"description":"La Paz fine sand","series":"La Paz","zone":"Lowlands","group":"sand","percent":2.5}
+  ],
+  "groups": [
+    {"group":"sand","percent":82.3},
+    {"group":"other","percent":17.7}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

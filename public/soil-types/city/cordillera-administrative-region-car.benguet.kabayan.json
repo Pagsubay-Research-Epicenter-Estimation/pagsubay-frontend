@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":50.8},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":17.5},
+    {"description":"Natubleng sandy loam","series":"Natubleng","zone":"Highlands","group":"sandy-loam","percent":15.3},
+    {"description":"Guinaoang sandy loam","series":"Guinaoang","zone":"Highlands","group":"sandy-loam","percent":9.3},
+    {"description":"Daclan clay","series":"Daclan","zone":"Highlands","group":"clay","percent":7.2}
+  ],
+  "groups": [
+    {"group":"mountain","percent":68.3},
+    {"group":"sandy-loam","percent":24.5},
+    {"group":"clay","percent":7.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

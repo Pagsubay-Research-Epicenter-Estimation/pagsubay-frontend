@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Marikina silt loam","series":"Marikina","zone":"Lowlands","group":"loam","percent":88.7},
+    {"description":"Marikina clay loam","series":"Marikina","zone":"Lowlands","group":"clay-loam","percent":8.6},
+    {"description":"Antipolo clay loam","series":"Antipolo","zone":"Highlands","group":"clay-loam","percent":2.6}
+  ],
+  "groups": [
+    {"group":"loam","percent":88.7},
+    {"group":"clay-loam","percent":11.3}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":97.4},
+    {"zone":"Highlands","percent":2.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

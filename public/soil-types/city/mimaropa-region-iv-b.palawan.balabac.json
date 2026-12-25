@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Faraon sandy clay","series":"Faraon","zone":"Uplands","group":"clay","percent":42.5},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":29.6},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":4.8}
+  ],
+  "groups": [
+    {"group":"clay","percent":42.5},
+    {"group":"mountain","percent":29.6},
+    {"group":"clay-loam","percent":4.8}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":42.5},
+    {"zone":"Highlands","percent":29.6},
+    {"zone":"Lowlands","percent":4.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 23.1
+}

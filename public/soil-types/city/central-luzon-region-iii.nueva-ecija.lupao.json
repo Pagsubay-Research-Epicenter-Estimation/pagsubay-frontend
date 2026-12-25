@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Umingan silt loam","series":"Umingan","zone":"Lowlands","group":"loam","percent":62},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":29.6},
+    {"description":"Maligaya clay loam","series":"Maligaya","zone":"Lowlands","group":"clay-loam","percent":8.3}
+  ],
+  "groups": [
+    {"group":"loam","percent":62},
+    {"group":"clay-loam","percent":38}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":70.4},
+    {"zone":"Uplands","percent":29.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

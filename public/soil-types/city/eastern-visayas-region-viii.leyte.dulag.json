@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Tacloban clay","series":"Tacloban","zone":"Highlands","group":"clay","percent":72},
+    {"description":"Umingan clay loam","series":"Umingan","zone":"Lowlands","group":"clay-loam","percent":14.3},
+    {"description":"Obando fine sand","series":"Obando","zone":"Lowlands","group":"sand","percent":4.1}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"clay","percent":72},
+    {"group":"clay-loam","percent":14.3},
+    {"group":"sand","percent":4.1},
+    {"group":"wet","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":72},
+    {"zone":"Lowlands","percent":18.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 9.5
+}

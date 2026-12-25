@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":41.8},
+    {"description":"Cataingan clay","series":"Cataingan","zone":"Uplands","group":"clay","percent":23.2},
+    {"description":"Butuan clay","series":"Butuan","zone":"Lowlands","group":"clay","percent":17.3}
+  ],
+  "groups": [
+    {"group":"clay","percent":82.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":65},
+    {"zone":"Lowlands","percent":17.3}
+  ],
+  "waterPercent": 16.9,
+  "unmappedPercent": 0.8
+}

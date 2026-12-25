@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Calumpang clay","series":"Calumpang","zone":"Lowlands","group":"clay","percent":43.2},
+    {"description":"Lipa loam","series":"Lipa","zone":"Uplands","group":"loam","percent":31.1},
+    {"description":"Marikina silty clay loam","series":"Marikina","zone":"Lowlands","group":"clay-loam","percent":10.5},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":9.6}
+  ],
+  "groups": [
+    {"group":"clay","percent":43.2},
+    {"group":"loam","percent":31.1},
+    {"group":"clay-loam","percent":10.5},
+    {"group":"wet","percent":9.6}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":63.3},
+    {"zone":"Uplands","percent":31.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 5.6
+}

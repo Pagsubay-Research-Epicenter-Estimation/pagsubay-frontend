@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Guinaoang sandy loam","series":"Guinaoang","zone":"Highlands","group":"sandy-loam","percent":70.6},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":17.6},
+    {"description":"Natubleng sandy loam","series":"Natubleng","zone":"Highlands","group":"sandy-loam","percent":8.5},
+    {"description":"Umingan sandy loam","series":"Umingan","zone":"Lowlands","group":"sandy-loam","percent":3.3}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":82.4},
+    {"group":"mountain","percent":17.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":96.7},
+    {"zone":"Lowlands","percent":3.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

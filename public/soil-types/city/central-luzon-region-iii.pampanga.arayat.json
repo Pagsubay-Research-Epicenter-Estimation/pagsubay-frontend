@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":34.2},
+    {"description":"Arayat clay loam","series":"Arayat","zone":"Highlands","group":"clay-loam","percent":26},
+    {"description":"Candaba clay loam","series":"Candaba","zone":"Lowlands","group":"clay-loam","percent":11.2},
+    {"description":"Arayat sandy clay loam","series":"Arayat","zone":"Highlands","group":"clay-loam","percent":7.7},
+    {"description":"La Paz fine sand","series":"La Paz","zone":"Lowlands","group":"sand","percent":7},
+    {"description":"Angeles sand","series":"Angeles","zone":"Lowlands","group":"sand","percent":5.2},
+    {"description":"Candaba silt loam","series":"Candaba","zone":"Lowlands","group":"loam","percent":4.2},
+    {"description":"San Fernando clay","series":"San Fernando","zone":"Lowlands","group":"clay","percent":2.3}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"clay-loam","percent":44.9},
+    {"group":"loam","percent":38.4},
+    {"group":"sand","percent":12.2},
+    {"group":"clay","percent":2.3}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":64.1},
+    {"zone":"Highlands","percent":33.7}
+  ],
+  "waterPercent": 2.2,
+  "unmappedPercent": 0
+}

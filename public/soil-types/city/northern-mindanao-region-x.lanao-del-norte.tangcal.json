@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":72.2},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":22.9},
+    {"description":"Batuan loam gravelly phase","series":"Batuan","zone":"Uplands","group":"loam","percent":4.9}
+  ],
+  "groups": [
+    {"group":"clay","percent":72.2},
+    {"group":"mountain","percent":22.9},
+    {"group":"loam","percent":4.9}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":95.1},
+    {"zone":"Uplands","percent":4.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

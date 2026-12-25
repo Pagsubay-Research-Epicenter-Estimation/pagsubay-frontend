@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":58},
+    {"description":"Calape clay loam","series":"Calape","zone":"Lowlands","group":"clay-loam","percent":17.2},
+    {"description":"Batuan–Faraon complex","series":"Batuan","zone":"Uplands","group":"other","percent":7.2},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":5.2}
+  ],
+  "groups": [
+    {"group":"clay","percent":58},
+    {"group":"clay-loam","percent":17.2},
+    {"group":"other","percent":7.2},
+    {"group":"wet","percent":5.2}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":65.1},
+    {"zone":"Lowlands","percent":22.4}
+  ],
+  "waterPercent": 1,
+  "unmappedPercent": 11.4
+}

@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Bakakeng sandy loam","series":"Bakakeng","zone":"Highlands","group":"sandy-loam","percent":45.1},
+    {"description":"Mirador clay loam","series":"Mirador","zone":"Highlands","group":"clay-loam","percent":25.8},
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":15},
+    {"description":"Tacdian clay loam","series":"Tacdian","zone":"Highlands","group":"clay-loam","percent":10},
+    {"description":"Puguis loam gravelly phase","series":"Puguis","zone":"Highlands","group":"loam","percent":3},
+    {"description":"La Trinidad loam","series":"La Trinidad","zone":"Lowlands","group":"loam","percent":1.1}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":45.1},
+    {"group":"clay-loam","percent":35.7},
+    {"group":"mountain","percent":15},
+    {"group":"loam","percent":4.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":98.9},
+    {"zone":"Lowlands","percent":1.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

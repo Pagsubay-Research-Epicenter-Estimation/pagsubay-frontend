@@ -1,0 +1,13 @@
+{
+  "soils": [
+    {"description":"Lipa loam","series":"Lipa","zone":"Uplands","group":"loam","percent":14.7}
+  ],
+  "groups": [
+    {"group":"loam","percent":14.7}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":14.7}
+  ],
+  "waterPercent": 85.3,
+  "unmappedPercent": 0
+}

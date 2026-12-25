@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":56.6},
+    {"description":"Tamontaka clay","series":"Tamontaka","zone":"Lowlands","group":"clay","percent":22.9},
+    {"description":"Timaga clay loam","series":"Timaga","zone":"Uplands","group":"clay-loam","percent":4},
+    {"description":"Dalican clay loam","series":"Dalican","zone":"Lowlands","group":"clay-loam","percent":1.9}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"wet","percent":56.6},
+    {"group":"clay","percent":23.1},
+    {"group":"clay-loam","percent":6}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":81.4},
+    {"zone":"Uplands","percent":4.2}
+  ],
+  "waterPercent": 14.4,
+  "unmappedPercent": 0
+}

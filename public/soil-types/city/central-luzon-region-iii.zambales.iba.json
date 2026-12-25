@@ -1,0 +1,24 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":28.5},
+    {"description":"Bulacan sandy clay loam","series":"Bulacan","zone":"Uplands","group":"clay-loam","percent":26.2},
+    {"description":"Bancal clay","series":"Bancal","zone":"Lowlands","group":"clay","percent":23.4},
+    {"description":"Tarlac soils","series":"Tarlac","zone":"Uplands","group":"other","percent":9.7},
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":9.6},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":1.3}
+  ],
+  "groups": [
+    {"group":"clay","percent":33},
+    {"group":"mountain","percent":28.5},
+    {"group":"clay-loam","percent":26.2},
+    {"group":"other","percent":9.7},
+    {"group":"sand","percent":1.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":38.2},
+    {"zone":"Uplands","percent":35.9},
+    {"zone":"Lowlands","percent":24.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.2
+}

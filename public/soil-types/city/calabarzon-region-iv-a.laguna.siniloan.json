@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Antipolo soils (undifferentiated)","series":"Antipolo","zone":"Highlands","group":"other","percent":36.9},
+    {"description":"Antipolo clay","series":"Antipolo","zone":"Highlands","group":"clay","percent":33.6},
+    {"description":"Candijay clay","series":"Candijay","zone":"Lowlands","group":"clay","percent":22.1},
+    {"description":"Bay clay","series":"Bay","zone":"Lowlands","group":"clay","percent":4.4},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":3}
+  ],
+  "groups": [
+    {"group":"clay","percent":60.1},
+    {"group":"other","percent":36.9},
+    {"group":"wet","percent":3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":70.5},
+    {"zone":"Lowlands","percent":29.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

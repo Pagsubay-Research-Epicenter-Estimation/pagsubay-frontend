@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Maasin clay","series":"Maasin","zone":"Uplands","group":"clay","percent":76.7},
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":13.8},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":5},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":3.5},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":0.7}
+  ],
+  "groups": [
+    {"group":"clay","percent":90.5},
+    {"group":"loam","percent":5},
+    {"group":"wet","percent":3.5},
+    {"group":"sand","percent":0.7}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":90.5},
+    {"zone":"Lowlands","percent":9.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.3
+}

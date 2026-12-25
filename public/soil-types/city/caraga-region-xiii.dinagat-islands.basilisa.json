@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Dinagat clay loam","series":"Dinagat","zone":"Highlands","group":"clay-loam","percent":59.5},
+    {"description":"Bolinao clay (steep phase)","series":"Bolinao","zone":"Uplands","group":"clay","percent":27.8}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":59.5},
+    {"group":"clay","percent":27.8}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":59.5},
+    {"zone":"Uplands","percent":27.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 12.6
+}

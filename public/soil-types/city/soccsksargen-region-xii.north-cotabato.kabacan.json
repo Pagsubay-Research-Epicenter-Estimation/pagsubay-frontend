@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Kabacan clay loam","series":"Kabacan","zone":"Lowlands","group":"clay-loam","percent":42.7},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":26},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":12.3},
+    {"description":"Kabacan clay","series":"Kabacan","zone":"Lowlands","group":"clay","percent":4.2},
+    {"description":"Aroman clay loam","series":"Aroman","zone":"Uplands","group":"clay-loam","percent":2},
+    {"description":"Quilada sandy clay loam","series":"Quilada","zone":"Uplands","group":"clay-loam","percent":1.4}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":46.2},
+    {"group":"loam","percent":26},
+    {"group":"mountain","percent":12.3},
+    {"group":"clay","percent":4.2}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":72.9},
+    {"zone":"Highlands","percent":12.3},
+    {"zone":"Uplands","percent":3.5}
+  ],
+  "waterPercent": 11.3,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Zamboanguita sandy loam","series":"Zamboanguita","zone":"Uplands","group":"sandy-loam","percent":47.1},
+    {"description":"Lonos loam","series":"Lonos","zone":"Uplands","group":"loam","percent":24.4},
+    {"description":"Romblon clay","series":"Romblon","zone":"Highlands","group":"clay","percent":21.2},
+    {"description":"Laylay sandy clay loam","series":"Laylay","zone":"Lowlands","group":"clay-loam","percent":3.5},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":2.3}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":47.1},
+    {"group":"loam","percent":24.4},
+    {"group":"clay","percent":21.2},
+    {"group":"clay-loam","percent":3.5},
+    {"group":"wet","percent":2.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":71.5},
+    {"zone":"Highlands","percent":21.2},
+    {"zone":"Lowlands","percent":5.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.6
+}

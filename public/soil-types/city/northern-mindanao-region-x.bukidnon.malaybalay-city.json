@@ -1,0 +1,24 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":68.7},
+    {"description":"Adtuyon clay","series":"Adtuyon","zone":"Uplands","group":"clay","percent":13.4},
+    {"description":"Kidapawan clay loam","series":"Kidapawan","zone":"Uplands","group":"clay-loam","percent":5.9},
+    {"description":"Alimodian clay","series":"Alimodian","zone":"Highlands","group":"clay","percent":5.1},
+    {"description":"Calauaig clay","series":"Calauaig","zone":"Highlands","group":"clay","percent":4.1},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":1.5},
+    {"description":"Maapag clay","series":"Maapag","zone":"Lowlands","group":"clay","percent":1.3}
+  ],
+  "otherSoils": {"count":1,"percent":0},
+  "groups": [
+    {"group":"mountain","percent":68.7},
+    {"group":"clay","percent":25.4},
+    {"group":"clay-loam","percent":5.9}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":77.9},
+    {"zone":"Uplands","percent":20.8},
+    {"zone":"Lowlands","percent":1.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

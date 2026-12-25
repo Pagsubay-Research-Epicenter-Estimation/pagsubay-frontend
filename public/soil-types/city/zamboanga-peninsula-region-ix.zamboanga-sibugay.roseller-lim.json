@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":50.7},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":29.2},
+    {"description":"Castilla clay","series":"Castilla","zone":"Uplands","group":"clay","percent":15.3},
+    {"description":"Pasonanca loam","series":"Pasonanca","zone":"Highlands","group":"loam","percent":4.1}
+  ],
+  "otherSoils": {"count":1,"percent":0.3},
+  "groups": [
+    {"group":"loam","percent":54.8},
+    {"group":"mountain","percent":29.2},
+    {"group":"clay","percent":15.3},
+    {"group":"wet","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":51},
+    {"zone":"Highlands","percent":33.3},
+    {"zone":"Uplands","percent":15.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.4
+}

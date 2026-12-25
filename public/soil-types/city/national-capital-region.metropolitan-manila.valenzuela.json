@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Prensa clay loam","series":"Prensa","zone":"Lowlands","group":"clay-loam","percent":84.2},
+    {"description":"Prensa silty clay loam","series":"Prensa","zone":"Lowlands","group":"clay-loam","percent":7.6},
+    {"description":"Novaliches clay loam","series":"Novaliches","zone":"Highlands","group":"clay-loam","percent":5.9},
+    {"description":"Novaliches clay loam adobe phase","series":"Novaliches","zone":"Highlands","group":"clay-loam","percent":1.6},
+    {"description":"Bigaa clay loam","series":"Bigaa","zone":"Lowlands","group":"clay-loam","percent":0.5}
+  ],
+  "otherSoils": {"count":2,"percent":0.2},
+  "groups": [
+    {"group":"clay-loam","percent":99.8},
+    {"group":"wet","percent":0.1},
+    {"group":"sandy-loam","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":92.5},
+    {"zone":"Highlands","percent":7.5}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

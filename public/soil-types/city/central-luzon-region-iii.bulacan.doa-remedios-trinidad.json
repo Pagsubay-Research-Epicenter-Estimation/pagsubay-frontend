@@ -1,0 +1,23 @@
+{
+  "soils": [
+    {"description":"Sibul clay (undifferentiated)","series":"Sibul","zone":"Uplands","group":"clay","percent":45},
+    {"description":"Novaliches loam","series":"Novaliches","zone":"Highlands","group":"loam","percent":40.2},
+    {"description":"Sibul clay","series":"Sibul","zone":"Uplands","group":"clay","percent":6.8},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":3.2},
+    {"description":"Annam loam gravelly phase","series":"Annam","zone":"Uplands","group":"loam","percent":2.4},
+    {"description":"Novaliches clay loam","series":"Novaliches","zone":"Highlands","group":"clay-loam","percent":2.3}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"clay","percent":51.9},
+    {"group":"loam","percent":42.6},
+    {"group":"mountain","percent":3.2},
+    {"group":"clay-loam","percent":2.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":54.3},
+    {"zone":"Highlands","percent":45.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

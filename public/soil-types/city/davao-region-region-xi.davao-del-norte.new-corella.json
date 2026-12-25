@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Camasan sandy clay loam","series":"Camansa","zone":"Highlands","group":"clay-loam","percent":48.8},
+    {"description":"Cabangan clay loam","series":"Cabangan","zone":"Lowlands","group":"clay-loam","percent":48.7},
+    {"description":"San Manuel silty clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":2.5}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":100}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":51.2},
+    {"zone":"Highlands","percent":48.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

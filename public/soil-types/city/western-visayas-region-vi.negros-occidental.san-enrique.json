@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Silay clay","series":"Silay","zone":"Lowlands","group":"clay","percent":46.5},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":26.2},
+    {"description":"Silay loam","series":"Silay","zone":"Lowlands","group":"loam","percent":19.6},
+    {"description":"San Manuel fine sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":5.1}
+  ],
+  "groups": [
+    {"group":"clay","percent":46.5},
+    {"group":"wet","percent":26.2},
+    {"group":"loam","percent":19.6},
+    {"group":"sandy-loam","percent":5.1}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":97.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 2.6
+}

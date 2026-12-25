@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Aroman clay loam","series":"Aroman","zone":"Uplands","group":"clay-loam","percent":43.1},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":39.3},
+    {"description":"Bauang clay loam","series":"Bauang","zone":"Highlands","group":"clay-loam","percent":11},
+    {"description":"Alaminos clay loam","series":"Alaminos","zone":"Uplands","group":"clay-loam","percent":6.7}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":60.7},
+    {"group":"mountain","percent":39.3}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":50.3},
+    {"zone":"Uplands","percent":49.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

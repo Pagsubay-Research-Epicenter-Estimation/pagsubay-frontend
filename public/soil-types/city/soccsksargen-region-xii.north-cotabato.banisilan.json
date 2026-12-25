@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Kudarangan clay","series":"Kudarangan","zone":"Uplands","group":"clay","percent":61.3},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":28},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":7},
+    {"description":"Adtuyon clay loam","series":"Adtuyon","zone":"Uplands","group":"clay-loam","percent":1.5},
+    {"description":"Kidapawan clay loam","series":"Kidapawan","zone":"Uplands","group":"clay-loam","percent":1.2},
+    {"description":"Tacloban clay","series":"Tacloban","zone":"Highlands","group":"clay","percent":0.6}
+  ],
+  "otherSoils": {"count":1,"percent":0.4},
+  "groups": [
+    {"group":"clay","percent":89.9},
+    {"group":"mountain","percent":7},
+    {"group":"clay-loam","percent":3.1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":92.4},
+    {"zone":"Highlands","percent":7.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

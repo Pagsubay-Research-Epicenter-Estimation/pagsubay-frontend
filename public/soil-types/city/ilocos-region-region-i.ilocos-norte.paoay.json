@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Dune land (sand dunes)","series":"Dune land","zone":"Lowlands","group":"sand","percent":27.5},
+    {"description":"San Fernando clay","series":"San Fernando","zone":"Lowlands","group":"clay","percent":22.4},
+    {"description":"Bantay clay loam","series":"Bantay","zone":"Uplands","group":"clay-loam","percent":19.7},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":11.7},
+    {"description":"Malitbog clay","series":"Malitbog","zone":"Highlands","group":"clay","percent":9.4},
+    {"description":"Bantog clay","series":"Bantog","zone":"Lowlands","group":"clay","percent":3.5},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":3.5},
+    {"description":"San Fernando clay loam","series":"San Fernando","zone":"Lowlands","group":"clay-loam","percent":1.6}
+  ],
+  "groups": [
+    {"group":"clay","percent":35.3},
+    {"group":"sand","percent":27.5},
+    {"group":"clay-loam","percent":24.8},
+    {"group":"loam","percent":11.7}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":70.3},
+    {"zone":"Uplands","percent":19.7},
+    {"zone":"Highlands","percent":9.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.6
+}

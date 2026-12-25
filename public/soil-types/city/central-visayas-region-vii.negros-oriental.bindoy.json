@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":93},
+    {"description":"La Castellana clay loam, steep phase","series":"La Castellana","zone":"Uplands","group":"clay-loam","percent":4.9},
+    {"description":"San Manuel loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":1.2}
+  ],
+  "otherSoils": {"count":3,"percent":0.8},
+  "groups": [
+    {"group":"mountain","percent":93},
+    {"group":"clay-loam","percent":4.9},
+    {"group":"loam","percent":1.2},
+    {"group":"clay","percent":0.8}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":93},
+    {"zone":"Uplands","percent":5.7},
+    {"zone":"Lowlands","percent":1.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.1
+}

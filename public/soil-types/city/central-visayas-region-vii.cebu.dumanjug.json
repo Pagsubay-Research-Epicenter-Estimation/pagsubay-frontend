@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":35.9},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":29.8},
+    {"description":"Faraon clay (steep phase)","series":"Faraon","zone":"Uplands","group":"clay","percent":28.3},
+    {"description":"Mandawe clay loam","series":"Mandawe","zone":"Lowlands","group":"clay-loam","percent":2.3}
+  ],
+  "groups": [
+    {"group":"clay","percent":94},
+    {"group":"clay-loam","percent":2.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":94},
+    {"zone":"Lowlands","percent":2.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 3.7
+}

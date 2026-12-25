@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Camansa clay","series":"Camansa","zone":"Highlands","group":"clay","percent":62.4},
+    {"description":"Malalag loam","series":"Malalag","zone":"Uplands","group":"loam","percent":24.4},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":4.8},
+    {"description":"Camasan sandy clay loam","series":"Camansa","zone":"Highlands","group":"clay-loam","percent":2.7}
+  ],
+  "groups": [
+    {"group":"clay","percent":62.4},
+    {"group":"loam","percent":24.4},
+    {"group":"wet","percent":4.8},
+    {"group":"clay-loam","percent":2.7}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":65.1},
+    {"zone":"Uplands","percent":24.4},
+    {"zone":"Lowlands","percent":4.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 5.8
+}

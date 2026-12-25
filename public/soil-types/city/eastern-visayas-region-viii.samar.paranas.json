@@ -1,0 +1,27 @@
+{
+  "soils": [
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":52},
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":28.1},
+    {"description":"Bigaa loam","series":"Bigaa","zone":"Lowlands","group":"loam","percent":11.5},
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":4.2},
+    {"description":"Ubay clay loam","series":"Ubay","zone":"Uplands","group":"clay-loam","percent":1.3},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1},
+    {"description":"Palapag clay loam","series":"Palapag","zone":"Lowlands","group":"clay-loam","percent":0.8},
+    {"description":"Bay clay loam","series":"Bay","zone":"Lowlands","group":"clay-loam","percent":0.6}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"mountain","percent":52},
+    {"group":"clay","percent":32.4},
+    {"group":"loam","percent":11.5},
+    {"group":"clay-loam","percent":2.8},
+    {"group":"wet","percent":1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":56.3},
+    {"zone":"Uplands","percent":29.4},
+    {"zone":"Lowlands","percent":14}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0.3
+}

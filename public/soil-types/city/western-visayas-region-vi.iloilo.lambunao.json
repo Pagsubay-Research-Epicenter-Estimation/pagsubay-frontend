@@ -1,0 +1,20 @@
+{
+  "soils": [
+    {"description":"Alimodian soils, undifferentiated","series":"Alimodian","zone":"Highlands","group":"other","percent":51.8},
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":36.4},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":9.2},
+    {"description":"Umingan clay","series":"Umingan","zone":"Lowlands","group":"clay","percent":2.6}
+  ],
+  "groups": [
+    {"group":"other","percent":51.8},
+    {"group":"clay-loam","percent":36.4},
+    {"group":"mountain","percent":9.2},
+    {"group":"clay","percent":2.6}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":97.4},
+    {"zone":"Lowlands","percent":2.6}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

@@ -1,0 +1,24 @@
+{
+  "soils": [
+    {"description":"Adtuyon clay","series":"Adtuyon","zone":"Uplands","group":"clay","percent":73.8},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":9.7},
+    {"description":"Adtuyon loam","series":"Adtuyon","zone":"Uplands","group":"loam","percent":7.5},
+    {"description":"Guimbalaon clay loam gravelly phase","series":"Guimbalaon","zone":"Uplands","group":"clay-loam","percent":2.7},
+    {"description":"Camiguin clay","series":"Camiguin","zone":"Highlands","group":"clay","percent":2.7},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1.8},
+    {"description":"Kabacan clay loam","series":"Kabacan","zone":"Lowlands","group":"clay-loam","percent":1.8}
+  ],
+  "groups": [
+    {"group":"clay","percent":76.5},
+    {"group":"clay-loam","percent":14.2},
+    {"group":"loam","percent":7.5},
+    {"group":"wet","percent":1.8}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":84.1},
+    {"zone":"Lowlands","percent":13.2},
+    {"zone":"Highlands","percent":2.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

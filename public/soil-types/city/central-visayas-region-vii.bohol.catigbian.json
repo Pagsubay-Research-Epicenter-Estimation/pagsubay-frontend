@@ -1,0 +1,18 @@
+{
+  "soils": [
+    {"description":"Batuan–Faraon complex","series":"Batuan","zone":"Uplands","group":"other","percent":49.7},
+    {"description":"Sevilla clay","series":"Sevilla","zone":"Uplands","group":"clay","percent":21.3},
+    {"description":"Annam clay","series":"Annam","zone":"Uplands","group":"clay","percent":17.7},
+    {"description":"Batuan clay loam","series":"Batuan","zone":"Uplands","group":"clay-loam","percent":11.2}
+  ],
+  "groups": [
+    {"group":"other","percent":49.7},
+    {"group":"clay","percent":39.1},
+    {"group":"clay-loam","percent":11.2}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":100}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

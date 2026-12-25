@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Alimodian clay loam","series":"Alimodian","zone":"Highlands","group":"clay-loam","percent":47.9},
+    {"description":"Sta. Rita clay","series":"Sta. Rita","zone":"Lowlands","group":"clay","percent":44.5},
+    {"description":"Umingan clay","series":"Umingan","zone":"Lowlands","group":"clay","percent":7.6}
+  ],
+  "groups": [
+    {"group":"clay","percent":52.1},
+    {"group":"clay-loam","percent":47.9}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":52.1},
+    {"zone":"Highlands","percent":47.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

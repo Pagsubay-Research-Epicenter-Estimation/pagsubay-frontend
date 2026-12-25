@@ -1,0 +1,24 @@
+{
+  "soils": [
+    {"description":"Catbalogan clay loam","series":"Catbalogan","zone":"Highlands","group":"clay-loam","percent":46.1},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":19.5},
+    {"description":"Luisiana clay","series":"Luisiana","zone":"Highlands","group":"clay","percent":9},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":8.7},
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":7.2},
+    {"description":"San Manuel sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":4.7},
+    {"description":"Bigaa sandy loam","series":"Bigaa","zone":"Lowlands","group":"sandy-loam","percent":2.1}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":54.8},
+    {"group":"mountain","percent":19.5},
+    {"group":"clay","percent":16.2},
+    {"group":"sandy-loam","percent":6.8}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":74.5},
+    {"zone":"Lowlands","percent":15.5},
+    {"zone":"Uplands","percent":7.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 2.7
+}

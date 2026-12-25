@@ -1,0 +1,16 @@
+{
+  "soils": [
+    {"description":"Obando sand","series":"Obando","zone":"Lowlands","group":"sand","percent":69.5},
+    {"description":"Obando very fine sand","series":"Obando","zone":"Lowlands","group":"sand","percent":6},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":1.2}
+  ],
+  "groups": [
+    {"group":"sand","percent":75.5},
+    {"group":"wet","percent":1.2}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":76.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 23.3
+}

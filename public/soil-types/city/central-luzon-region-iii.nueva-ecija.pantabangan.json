@@ -1,0 +1,21 @@
+{
+  "soils": [
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":91.1},
+    {"description":"Annam sandy clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":4.4},
+    {"description":"Umingan sand","series":"Umingan","zone":"Lowlands","group":"sand","percent":3.4},
+    {"description":"Quingua sand","series":"Quingua","zone":"Lowlands","group":"sand","percent":0.5}
+  ],
+  "otherSoils": {"count":3,"percent":0.7},
+  "groups": [
+    {"group":"clay-loam","percent":95.8},
+    {"group":"sand","percent":3.9},
+    {"group":"loam","percent":0.3}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":95.4},
+    {"zone":"Lowlands","percent":4.2},
+    {"zone":"Highlands","percent":0.4}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

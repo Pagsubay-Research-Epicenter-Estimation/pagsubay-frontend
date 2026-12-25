@@ -1,0 +1,27 @@
+{
+  "soils": [
+    {"description":"Ilagan sandy loam (eroded phase)","series":"Ilagan","zone":"Highlands","group":"sandy-loam","percent":45.3},
+    {"description":"San Manuel sandy loam","series":"San Manuel","zone":"Lowlands","group":"sandy-loam","percent":17.3},
+    {"description":"Sta. Rita clay loam","series":"Sta. Rita","zone":"Lowlands","group":"clay-loam","percent":15},
+    {"description":"San Manuel silt loam","series":"San Manuel","zone":"Lowlands","group":"loam","percent":6.7},
+    {"description":"San Fernando clay","series":"San Fernando","zone":"Lowlands","group":"clay","percent":3.8},
+    {"description":"Carig clay loam","series":"Carig","zone":"Highlands","group":"clay-loam","percent":3.1},
+    {"description":"San Juan sandy clay loam","series":"San Juan","zone":"Uplands","group":"clay-loam","percent":2.1},
+    {"description":"Quingua clay loam","series":"Quingua","zone":"Lowlands","group":"clay-loam","percent":1.4}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"sandy-loam","percent":62.6},
+    {"group":"clay-loam","percent":21.7},
+    {"group":"loam","percent":6.7},
+    {"group":"clay","percent":3.8},
+    {"group":"mountain","percent":0.1}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":48.4},
+    {"zone":"Lowlands","percent":44.3},
+    {"zone":"Uplands","percent":2.2}
+  ],
+  "waterPercent": 5.1,
+  "unmappedPercent": 0
+}

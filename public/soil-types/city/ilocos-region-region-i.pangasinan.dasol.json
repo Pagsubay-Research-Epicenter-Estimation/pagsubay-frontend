@@ -1,0 +1,24 @@
+{
+  "soils": [
+    {"description":"Alaminos loam","series":"Alaminos","zone":"Uplands","group":"loam","percent":37.5},
+    {"description":"Alaminos sandy loam","series":"Alaminos","zone":"Uplands","group":"sandy-loam","percent":36},
+    {"description":"Bolinao clay loam","series":"Bolinao","zone":"Uplands","group":"clay-loam","percent":12.3},
+    {"description":"Alaminos soil (undifferentiated)","series":"Alaminos","zone":"Uplands","group":"other","percent":5.9},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":5.3},
+    {"description":"Bani clay","series":"Bani","zone":"Uplands","group":"clay","percent":2}
+  ],
+  "groups": [
+    {"group":"loam","percent":37.5},
+    {"group":"sandy-loam","percent":36},
+    {"group":"clay-loam","percent":12.3},
+    {"group":"other","percent":5.9},
+    {"group":"wet","percent":5.3},
+    {"group":"clay","percent":2}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":93.7},
+    {"zone":"Lowlands","percent":5.3}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1
+}

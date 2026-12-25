@@ -1,0 +1,22 @@
+{
+  "soils": [
+    {"description":"Prensa sandy loam","series":"Prensa","zone":"Lowlands","group":"sandy-loam","percent":49.4},
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":37.9},
+    {"description":"Annam clay loam","series":"Annam","zone":"Uplands","group":"clay-loam","percent":5.9},
+    {"description":"Quingua sand","series":"Quingua","zone":"Lowlands","group":"sand","percent":5.7},
+    {"description":"Umingan sand","series":"Umingan","zone":"Lowlands","group":"sand","percent":0.9}
+  ],
+  "otherSoils": {"count":1,"percent":0.1},
+  "groups": [
+    {"group":"sandy-loam","percent":49.4},
+    {"group":"loam","percent":37.9},
+    {"group":"sand","percent":6.6},
+    {"group":"clay-loam","percent":6}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":94.1},
+    {"zone":"Uplands","percent":5.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

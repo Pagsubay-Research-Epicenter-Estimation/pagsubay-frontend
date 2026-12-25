@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Faraon clay","series":"Faraon","zone":"Uplands","group":"clay","percent":91.3},
+    {"description":"Sevilla clay","series":"Sevilla","zone":"Uplands","group":"clay","percent":7.7},
+    {"description":"Calape clay loam","series":"Calape","zone":"Lowlands","group":"clay-loam","percent":1}
+  ],
+  "groups": [
+    {"group":"clay","percent":99},
+    {"group":"clay-loam","percent":1}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":99},
+    {"zone":"Lowlands","percent":1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}

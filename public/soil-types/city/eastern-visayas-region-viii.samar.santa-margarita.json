@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Catbalogan clay loam","series":"Catbalogan","zone":"Highlands","group":"clay-loam","percent":73.5},
+    {"description":"Bigaa loam","series":"Bigaa","zone":"Lowlands","group":"loam","percent":14},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":10},
+    {"description":"Silay loam","series":"Silay","zone":"Lowlands","group":"loam","percent":0.7}
+  ],
+  "groups": [
+    {"group":"clay-loam","percent":73.5},
+    {"group":"loam","percent":14.7},
+    {"group":"wet","percent":10}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":73.5},
+    {"zone":"Lowlands","percent":24.7}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 1.8
+}

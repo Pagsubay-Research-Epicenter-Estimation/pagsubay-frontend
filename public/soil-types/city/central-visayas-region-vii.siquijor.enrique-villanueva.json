@@ -1,0 +1,17 @@
+{
+  "soils": [
+    {"description":"Bolinao clay","series":"Bolinao","zone":"Uplands","group":"clay","percent":68.5},
+    {"description":"Lugo clay","series":"Lugo","zone":"Uplands","group":"clay","percent":19},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":1.2}
+  ],
+  "groups": [
+    {"group":"clay","percent":87.5},
+    {"group":"sand","percent":1.2}
+  ],
+  "zones": [
+    {"zone":"Uplands","percent":87.5},
+    {"zone":"Lowlands","percent":1.2}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 11.3
+}

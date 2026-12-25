@@ -1,0 +1,25 @@
+{
+  "soils": [
+    {"description":"Rough mountain land","series":"Rough mountain land","zone":"Highlands","group":"mountain","percent":64.8},
+    {"description":"San Manuel clay loam","series":"San Manuel","zone":"Lowlands","group":"clay-loam","percent":8.5},
+    {"description":"Tapul clay loam","series":"Tapul","zone":"Uplands","group":"clay-loam","percent":6.1},
+    {"description":"Babuyan clay","series":"Babuyan","zone":"Lowlands","group":"clay","percent":5.9},
+    {"description":"Beach sand","series":"Beach sand","zone":"Lowlands","group":"sand","percent":5.4},
+    {"description":"Coron clay loam","series":"Coron","zone":"Highlands","group":"clay-loam","percent":3.4},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":3.2}
+  ],
+  "groups": [
+    {"group":"mountain","percent":64.8},
+    {"group":"clay-loam","percent":18},
+    {"group":"clay","percent":5.9},
+    {"group":"sand","percent":5.4},
+    {"group":"wet","percent":3.2}
+  ],
+  "zones": [
+    {"zone":"Highlands","percent":68.1},
+    {"zone":"Lowlands","percent":23.1},
+    {"zone":"Uplands","percent":6.1}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 2.7
+}

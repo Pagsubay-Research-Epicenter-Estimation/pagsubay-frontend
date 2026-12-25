@@ -1,0 +1,19 @@
+{
+  "soils": [
+    {"description":"Quingua silt loam","series":"Quingua","zone":"Lowlands","group":"loam","percent":41.3},
+    {"description":"Hydrosol","series":"Hydrosol","zone":"Lowlands","group":"wet","percent":28.9},
+    {"description":"San Fernando clay","series":"San Fernando","zone":"Lowlands","group":"clay","percent":25.4}
+  ],
+  "otherSoils": {"count":1,"percent":0.2},
+  "groups": [
+    {"group":"loam","percent":41.3},
+    {"group":"wet","percent":28.9},
+    {"group":"clay","percent":25.4},
+    {"group":"clay-loam","percent":0.2}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":95.9}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 4.1
+}

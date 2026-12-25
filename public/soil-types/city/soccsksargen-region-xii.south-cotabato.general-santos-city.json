@@ -1,0 +1,24 @@
+{
+  "soils": [
+    {"description":"Dadiangas sandy loam","series":"Dadiangas","zone":"Lowlands","group":"sandy-loam","percent":45.8},
+    {"description":"Mountain soil (undifferentiated)","series":"Mountain soil","zone":"Highlands","group":"mountain","percent":17.9},
+    {"description":"Makar loam","series":"Makar","zone":"Uplands","group":"loam","percent":11.9},
+    {"description":"Nupol sandy loam","series":"Nupol","zone":"Highlands","group":"sandy-loam","percent":8},
+    {"description":"Malandag fine sandy loam","series":"Malandag","zone":"Lowlands","group":"sandy-loam","percent":5.7},
+    {"description":"Buayan clay loam","series":"Buayan","zone":"Lowlands","group":"clay-loam","percent":5.7},
+    {"description":"Madunga clay loam","series":"Madunga","zone":"Uplands","group":"clay-loam","percent":4.9}
+  ],
+  "groups": [
+    {"group":"sandy-loam","percent":59.6},
+    {"group":"mountain","percent":17.9},
+    {"group":"loam","percent":11.9},
+    {"group":"clay-loam","percent":10.6}
+  ],
+  "zones": [
+    {"zone":"Lowlands","percent":57.2},
+    {"zone":"Highlands","percent":25.9},
+    {"zone":"Uplands","percent":16.8}
+  ],
+  "waterPercent": 0,
+  "unmappedPercent": 0
+}
