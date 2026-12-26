@@ -1,11 +1,16 @@
 "use client";
 
-import { X } from "lucide-react";
-import { Spinner } from "@/components/ui/spinner";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { PlaceSoilTypes } from "@/components/features/placeSoilTypes";
+import {
+  PlaceSoilTypes,
+  TabError,
+  TabLoading,
+  TabNote,
+  TabSource,
+} from "@/components/features/placeSoilTypes";
+import { SectionBar, type PanelCloseAction } from "@/components/shared/sectionBar";
 import { usePlaceInfo } from "@/lib/queries/population-queries";
-import { formatLocationLabel } from "@/lib/maps/location-search";
+import { describeLocation, formatLocationLabel } from "@/lib/maps/location-search";
 import type { LocationOption } from "@/lib/types/historical-catalog";
 import type { PlaceInfo, PsgcPlace } from "@/lib/types/population";
 
@@ -14,13 +19,23 @@ export type PlaceInfoTab = "population" | "soil-types";
 type PlaceInfoPanelProps = {
   /** The place searched for, then clicked on the map. */
   location: LocationOption;
-  onClose: () => void;
+  onClose: React.MouseEventHandler<HTMLButtonElement>;
   /** The tab it opens on: the one matching the map layer shown, say. */
   initialTab?: PlaceInfoTab;
+  /** Tucks the whole panel away, from the bar's right end. */
+  close?: PanelCloseAction;
 };
 
+/**
+ * A tab: grey until chosen, then sky-700 with a bar beneath it, so the chosen
+ * one shows by shape as well as colour.
+ */
 const TAB_TRIGGER_CLASS =
-  "h-full flex-none rounded-none border-0 px-0 text-xs font-semibold text-pagsubay-slate-600 hover:text-pagsubay-slate-900 data-[state=active]:text-pagsubay-sky-700 group-data-[orientation=horizontal]/tabs:after:-bottom-px after:bg-pagsubay-sky-700";
+  "h-full flex-1 rounded-none border-0 px-3 text-sm font-semibold text-pagsubay-slate-600 transition-colors duration-150 hover:bg-pagsubay-slate-50 hover:text-pagsubay-slate-900 focus-visible:ring-0 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-pagsubay-sky-600 data-[state=active]:text-pagsubay-sky-700 data-[state=active]:hover:text-pagsubay-sky-700 after:bg-pagsubay-sky-700 group-data-[orientation=horizontal]/tabs:after:-bottom-px group-data-[orientation=horizontal]/tabs:after:h-[3px] motion-reduce:transition-none motion-reduce:after:transition-none";
+
+/** A tab's content: fills the panel on a desktop, where its list scrolls inside it. */
+const TAB_CONTENT_CLASS =
+  "flex flex-col focus-visible:outline-solid focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-pagsubay-sky-600 lg:min-h-0 lg:flex-1";
 
 const LEVEL_NAMES: Record<string, string> = {
   Reg: "Region",
@@ -79,11 +94,11 @@ function latestCount(place: PsgcPlace) {
   return place.population.at(-1)?.count ?? null;
 }
 
-function DetailMetric({ label, value }: { label: string; value: string }) {
+function Detail({ label, value }: { label: string; value: string }) {
   return (
     <div>
-      <p className="text-xs font-bold text-pagsubay-slate-800">{label}</p>
-      <p className="text-xs text-pagsubay-slate-900">{value}</p>
+      <dt className="text-xs font-semibold text-pagsubay-slate-600">{label}</dt>
+      <dd className="mt-0.5 text-sm tabular-nums text-pagsubay-slate-900 wrap-break-word">{value}</dd>
     </div>
   );
 }
@@ -97,94 +112,95 @@ function PlaceDetails({ info }: { info: PlaceInfo }) {
 
   return (
     <>
-      <div className="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto px-5 py-5">
-        <div>
-          <p className="text-base font-bold leading-snug text-pagsubay-slate-900">
-            {info.name}
-          </p>
-          <p className="text-xs text-pagsubay-slate-600">
-            {[describeKind(info), where].filter(Boolean).join(" · ")}
-          </p>
-        </div>
+      <div className="lg:min-h-0 lg:flex-1 lg:overflow-y-auto">
+        <div className="flex flex-col gap-4 px-3 pb-4 pt-3">
+          {/* The PSA's own name for it, which may differ from the map's. */}
+          <div>
+            <p className="text-sm font-semibold text-pagsubay-slate-900">{info.name}</p>
+            <p className="mt-0.5 text-xs text-pagsubay-slate-600">
+              {[describeKind(info), where].filter(Boolean).join(" · ")}
+            </p>
+          </div>
 
-        {info.note ? (
-          <p className="rounded-md border border-pagsubay-slate-300 bg-white px-3 py-2 text-xs leading-snug text-pagsubay-slate-700">
-            {info.note}
-          </p>
-        ) : null}
+          {info.note ? (
+            <p className="rounded-md border border-pagsubay-slate-200 bg-pagsubay-slate-50 px-3 py-2.5 text-xs leading-relaxed text-pagsubay-slate-700">
+              {info.note}
+            </p>
+          ) : null}
 
-        <div>
-          <p className="text-xs font-bold text-pagsubay-slate-800">Population</p>
-          <dl className="mt-1 flex flex-col gap-0.5 text-xs">
-            {[...info.population].reverse().map(({ year, count }) => (
-              <div key={year} className="flex justify-between gap-4">
-                <dt className="text-pagsubay-slate-600">{year}</dt>
-                <dd className="tabular-nums text-pagsubay-slate-900">
-                  {formatCount(count)}
-                </dd>
-              </div>
-            ))}
+          <div>
+            <h3 className="text-xs font-semibold text-pagsubay-slate-700">Census population</h3>
+            <dl className="mt-1 divide-y divide-pagsubay-slate-100 border-y border-pagsubay-slate-100">
+              {[...info.population].reverse().map(({ year, count }) => (
+                <div key={year} className="flex items-baseline justify-between gap-4 py-1.5">
+                  <dt className="text-xs tabular-nums text-pagsubay-slate-600">{year}</dt>
+                  <dd className="text-sm tabular-nums text-pagsubay-slate-900">
+                    {formatCount(count)}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+
+          <dl className="grid grid-cols-2 gap-x-4 gap-y-3">
+            <Detail label="PSGC code" value={info.code} />
+            {info.incomeClass ? (
+              <Detail label="Income class" value={info.incomeClass} />
+            ) : null}
+            {info.islandGroup ? (
+              <Detail label="Island group" value={info.islandGroup} />
+            ) : null}
+            {info.status === "Capital" ? (
+              <Detail label="Status" value="Provincial capital" />
+            ) : null}
+            {info.oldName ? (
+              <Detail label="Former name" value={info.oldName} />
+            ) : null}
           </dl>
         </div>
 
-        <div className="grid grid-cols-2 gap-x-8 gap-y-4">
-          <DetailMetric label="PSGC code" value={info.code} />
-          {info.incomeClass ? (
-            <DetailMetric label="Income class" value={info.incomeClass} />
-          ) : null}
-          {info.islandGroup ? (
-            <DetailMetric label="Island group" value={info.islandGroup} />
-          ) : null}
-          {info.status === "Capital" ? (
-            <DetailMetric label="Status" value="Provincial capital" />
-          ) : null}
-          {info.oldName ? (
-            <DetailMetric label="Former name" value={info.oldName} />
-          ) : null}
-        </div>
-
         {places.length > 0 ? (
-          <div>
-            <div className="flex items-baseline justify-between gap-4">
-              <p className="text-xs font-bold text-pagsubay-slate-800">
-                {describePlaces(places)} ({places.length})
-              </p>
-              {latestYear ? (
-                <p className="shrink-0 text-[10px] text-pagsubay-slate-600">
-                  Population, {latestYear}
-                </p>
-              ) : null}
-            </div>
-            <ul className="mt-1 divide-y divide-pagsubay-slate-200 rounded-md border border-pagsubay-slate-300 bg-white">
-              {places.map((place) => {
-                const detail = describeListedPlace(place);
-                return (
-                  <li
-                    key={place.code}
-                    className="flex items-center justify-between gap-3 px-3 py-1.5"
-                  >
-                    <div className="min-w-0">
-                      <p className="wrap-break-word text-xs text-pagsubay-slate-900">
-                        {place.name}
-                      </p>
-                      {detail ? (
-                        <p className="text-[10px] text-pagsubay-slate-600">{detail}</p>
-                      ) : null}
-                    </div>
-                    <p className="shrink-0 text-xs tabular-nums text-pagsubay-slate-900">
-                      {formatCount(latestCount(place))}
-                    </p>
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
+          <section aria-labelledby="place-places" className="pb-2">
+            <SectionBar id="place-places">
+              {describePlaces(places)} ({places.length})
+            </SectionBar>
+            <table className="mt-1 w-full">
+              <thead>
+                <tr className="text-xs text-pagsubay-slate-600">
+                  <th scope="col" className="px-3 py-2 text-left font-semibold">Name</th>
+                  <th scope="col" className="px-3 py-2 text-right font-semibold">
+                    {latestYear ? `Population, ${latestYear}` : "Population"}
+                  </th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-pagsubay-slate-100 border-y border-pagsubay-slate-100">
+                {places.map((place) => {
+                  const detail = describeListedPlace(place);
+                  return (
+                    <tr key={place.code}>
+                      <th scope="row" className="px-3 py-2 text-left align-top font-normal">
+                        <span className="block text-sm text-pagsubay-slate-900 wrap-break-word">
+                          {place.name}
+                        </span>
+                        {detail ? (
+                          <span className="block text-xs text-pagsubay-slate-600">{detail}</span>
+                        ) : null}
+                      </th>
+                      <td className="px-3 py-2 text-right align-top text-sm tabular-nums text-pagsubay-slate-900">
+                        {formatCount(latestCount(place))}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </section>
         ) : null}
       </div>
 
-      <p className="shrink-0 border-t border-pagsubay-slate-300 px-5 py-3 text-[10px] text-pagsubay-slate-600">
+      <TabSource>
         Source: Philippine Statistics Authority, PSGC {info.edition.replace("_", " ")}
-      </p>
+      </TabSource>
     </>
   );
 }
@@ -194,37 +210,25 @@ function PlaceDetails({ info }: { info: PlaceInfo }) {
  * income class, and the places in it, down to barangays.
  */
 function PlacePopulation({ location }: { location: LocationOption }) {
-  const { data: info, isPending, isError, refetch } = usePlaceInfo(location);
+  const { data: info, isPending, isError, isFetching, refetch } = usePlaceInfo(location);
   const label = formatLocationLabel(location);
 
   if (isPending) {
-    return (
-      <p className="flex flex-1 items-center justify-center gap-2 px-5 text-xs text-pagsubay-slate-600">
-        <Spinner />
-        Loading {label}…
-      </p>
-    );
+    return <TabLoading>Loading {label}…</TabLoading>;
   }
   if (isError) {
     return (
-      <div className="flex flex-1 flex-col items-center justify-center gap-3 px-5 text-center text-xs text-pagsubay-slate-700">
-        <p>Couldn&apos;t load the PSA data for {label}.</p>
-        <button
-          type="button"
-          onClick={() => void refetch()}
-          className="h-8 rounded-md bg-pagsubay-sky-700 px-4 text-xs font-semibold text-white hover:bg-pagsubay-sky-800"
-        >
-          Try again
-        </button>
-      </div>
+      <TabError onRetry={() => void refetch()} isRetrying={isFetching}>
+        Couldn&apos;t load the PSA data for {label}.
+      </TabError>
     );
   }
   if (!info) {
     return (
-      <p className="flex flex-1 items-center px-5 text-center text-xs leading-snug text-pagsubay-slate-700">
+      <TabNote>
         The PSA has no data for {label}. It lists regions, provinces, cities,
         municipalities and barangays, and this area is none of them.
-      </p>
+      </TabNote>
     );
   }
   return <PlaceDetails info={info} />;
@@ -239,30 +243,34 @@ export default function PlaceInfoPanel({
   location,
   onClose,
   initialTab = "population",
+  close,
 }: PlaceInfoPanelProps) {
   return (
     <aside
-      aria-label="Location details"
-      className="flex h-full min-h-0 w-full flex-col bg-pagsubay-slate-100 lg:w-82.5"
+      aria-labelledby="place-title"
+      className="size-full overflow-y-auto bg-white lg:flex lg:flex-col lg:overflow-y-hidden"
     >
-      <div className="flex h-15 shrink-0 items-center justify-between border-b border-pagsubay-slate-300 px-5">
-        <h2 className="text-base font-bold text-pagsubay-slate-900">
-          Location Details
-        </h2>
-        <button
-          type="button"
-          onClick={onClose}
-          className="flex size-8 items-center justify-center rounded-md border border-pagsubay-slate-300 bg-white text-pagsubay-slate-600 hover:bg-pagsubay-slate-100"
-          aria-label="Close location details"
+      <div className="lg:shrink-0">
+        <SectionBar
+          id="place-title"
+          back={{ label: "Back to the list", onClick: onClose }}
+          close={close}
         >
-          <X className="size-4" />
-        </button>
+          Location details
+        </SectionBar>
+        <div className="px-3 pb-3 pt-3">
+          <h3 className="text-base font-semibold leading-snug text-balance text-pagsubay-slate-900">
+            {location.name}
+          </h3>
+          <p className="mt-0.5 text-xs text-pagsubay-slate-600">{describeLocation(location)}</p>
+        </div>
       </div>
 
-      <Tabs defaultValue={initialTab} className="min-h-0 flex-1 gap-0">
+      <Tabs defaultValue={initialTab} className="gap-0 lg:min-h-0 lg:flex-1">
+        {/* Stays in view while a phone scrolls the whole panel. */}
         <TabsList
           variant="line"
-          className="w-full shrink-0 justify-start gap-5 rounded-none border-b border-pagsubay-slate-300 p-0 px-5 group-data-[orientation=horizontal]/tabs:h-10"
+          className="sticky top-0 z-10 w-full shrink-0 gap-0 rounded-none border-b border-pagsubay-slate-200 bg-white p-0 px-3 group-data-[orientation=horizontal]/tabs:h-10"
         >
           <TabsTrigger value="population" className={TAB_TRIGGER_CLASS}>
             Population
@@ -271,10 +279,10 @@ export default function PlaceInfoPanel({
             Soil types
           </TabsTrigger>
         </TabsList>
-        <TabsContent value="population" className="flex min-h-0 flex-col">
+        <TabsContent value="population" className={TAB_CONTENT_CLASS}>
           <PlacePopulation location={location} />
         </TabsContent>
-        <TabsContent value="soil-types" className="flex min-h-0 flex-col">
+        <TabsContent value="soil-types" className={TAB_CONTENT_CLASS}>
           <PlaceSoilTypes location={location} />
         </TabsContent>
       </Tabs>

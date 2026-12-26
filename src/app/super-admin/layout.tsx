@@ -1,21 +1,12 @@
 "use client";
 
-import React from "react";
 import AuthBoundary from "@/components/layout/auth-boundary";
-import Sidebar from "@/components/layout/sidebar";
+import AppShell from "@/components/layout/app-shell";
 
-export default function SuperadminLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function SuperAdminLayout({ children }: { children: React.ReactNode }) {
   return (
     <AuthBoundary requiredRole="SUPER_ADMIN">
-      <div className="flex h-screen overflow-hidden bg-slate-200">
-        <Sidebar role="superadmin" />
-
-        <main className="flex-1 min-h-0 overflow-y-auto p-8">{children}</main>
-      </div>
+      <AppShell role="superadmin">{children}</AppShell>
     </AuthBoundary>
   );
 }

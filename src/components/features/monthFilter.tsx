@@ -55,6 +55,9 @@ export function MonthFilter({ value, onChange, disabled }: MonthFilterProps) {
         </SelectContent>
       </Select>
 
+      {/* A divider, not a border on the rounded trigger. */}
+      <span aria-hidden="true" className="my-2 w-px shrink-0 bg-pagsubay-slate-200" />
+
       <Select
         value={year}
         onValueChange={(nextYear) => onChange(`${nextYear}-${month}`)}
@@ -62,7 +65,7 @@ export function MonthFilter({ value, onChange, disabled }: MonthFilterProps) {
       >
         <SelectTrigger
           aria-label="Year"
-          className="h-full! flex-1 rounded-l-none border-0 border-l border-pagsubay-slate-200 shadow-none"
+          className="h-full! flex-1 rounded-l-none border-0 shadow-none"
         >
           <SelectValue />
         </SelectTrigger>

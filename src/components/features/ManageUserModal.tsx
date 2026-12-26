@@ -1,7 +1,18 @@
 // src/components/feature/manageusermodal.tsx
 "use client";
 
-import { useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
+import { toast } from "sonner";
+import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
+import {
+  ErrorNotice,
+  LoadingLine,
+  ManagementDialog,
+  Spinner,
+  fieldLabel,
+  primaryButton,
+  secondaryButton,
+} from "@/components/features/managementUi";
 import { useManagedUser } from "@/lib/queries/user-queries";
 import { useUpdateManagedUser } from "@/lib/mutations/user-mutations";
 import type { AccountStatus, ManagedUserRole } from "@/lib/types/user";
@@ -14,43 +25,55 @@ type ManageUserModalProps = {
   onClose: () => void;
 };
 
+const ROLE_OPTIONS: ManagedUserRole[] = ["Admin", "User"];
+const STATUS_OPTIONS: AccountStatus[] = ["Active", "Suspended"];
+
 function toAccountStatus(status: string): AccountStatus {
   return status === "Suspended" ? "Suspended" : "Active";
 }
 
-function RadioOption<T extends string>({
-  name,
-  value,
+/** A labelled pair of radio options, laid out as two outlined tiles. */
+function OptionGroup<T extends string>({
   label,
-  checked,
+  options,
+  value,
   onChange,
+  disabled,
 }: {
-  name: string;
-  value: T;
   label: string;
-  checked: boolean;
+  options: T[];
+  value: T;
   onChange: (value: T) => void;
+  disabled: boolean;
 }) {
+  const labelId = useId();
+
   return (
-    <label className="flex cursor-pointer items-center gap-2">
-      <input
-        type="radio"
-        name={name}
-        value={value}
-        checked={checked}
-        onChange={() => onChange(value)}
-        className="h-4 w-4 accent-pagsubay-sky-600"
-      />
-      <span
-        className={
-          checked
-            ? "text-sm font-medium text-pagsubay-slate-800"
-            : "text-sm text-pagsubay-slate-400"
-        }
-      >
+    <div className="flex flex-col gap-1.5">
+      <span id={labelId} className={fieldLabel}>
         {label}
       </span>
-    </label>
+      <RadioGroup
+        aria-labelledby={labelId}
+        value={value}
+        onValueChange={(next) => onChange(next as T)}
+        disabled={disabled}
+        className="grid grid-cols-2 gap-2"
+      >
+        {options.map((option) => (
+          <label
+            key={option}
+            className="flex h-10 cursor-pointer items-center gap-2.5 rounded-md border border-pagsubay-slate-300 bg-white px-3 text-sm font-medium text-pagsubay-slate-800 transition-colors duration-150 hover:bg-pagsubay-slate-50 has-[[data-state=checked]]:border-pagsubay-sky-600 has-[[data-state=checked]]:bg-pagsubay-sky-50 has-[:disabled]:cursor-not-allowed has-[:disabled]:opacity-60 motion-reduce:transition-none"
+          >
+            <RadioGroupItem
+              value={option}
+              className="border-pagsubay-slate-500 data-[state=checked]:border-pagsubay-sky-700"
+            />
+            {option}
+          </label>
+        ))}
+      </RadioGroup>
+    </div>
   );
 }
 
@@ -58,103 +81,106 @@ export default function ManageUserModal({
   userId,
   onClose,
 }: ManageUserModalProps) {
-  const { data: user, isLoading, isError } = useManagedUser(userId);
-  const { mutate: saveChanges, isPending } = useUpdateManagedUser();
+  const { data: user, isLoading, isFetching, refetch } = useManagedUser(userId);
+  const { mutateAsync: saveChanges, isPending } = useUpdateManagedUser();
 
   const [roleDraft, setRole] = useState<ManagedUserRole | null>(null);
   const [statusDraft, setAccountStatus] = useState<AccountStatus | null>(null);
+  const [saveError, setSaveError] = useState<string | null>(null);
   const role = roleDraft ?? user?.role ?? "User";
   const accountStatus = statusDraft ?? toAccountStatus(user?.status ?? "Active");
 
-  const handleSave = () => {
-    saveChanges(
-      { userId, role, status: accountStatus },
-      { onSuccess: () => onClose() }
-    );
+  // The dialog can be closed while a save is in flight. Its result is then
+  // reported with a toast, and closing doesn't run twice.
+  const isOpenRef = useRef(true);
+  useEffect(() => {
+    isOpenRef.current = true;
+    return () => {
+      isOpenRef.current = false;
+    };
+  }, []);
+
+  const handleSave = async () => {
+    if (!user) return;
+    const name = `${user.firstName} ${user.lastName}`;
+    setSaveError(null);
+    try {
+      await saveChanges({ userId, role, status: accountStatus });
+      toast.success(`Saved changes for ${name}: ${role}, ${accountStatus}.`);
+      if (isOpenRef.current) onClose();
+    } catch {
+      const message = `Couldn't save the changes for ${name}.`;
+      if (isOpenRef.current) setSaveError(message);
+      else toast.error(`${message} Try again in a moment.`);
+    }
   };
 
+  const cancelButton = (
+    <button type="button" onClick={onClose} disabled={isPending} className={secondaryButton}>
+      Cancel
+    </button>
+  );
+
+  if (isLoading) {
+    return (
+      <ManagementDialog title="Manage user" onClose={onClose} footer={cancelButton}>
+        <LoadingLine>Loading user details…</LoadingLine>
+      </ManagementDialog>
+    );
+  }
+
+  // Without details there is nothing to edit: the request failed.
+  if (!user) {
+    return (
+      <ManagementDialog title="Manage user" onClose={onClose} footer={cancelButton}>
+        <ErrorNotice
+          title="Couldn't load this user's details."
+          onRetry={() => void refetch()}
+          isRetrying={isFetching}
+        />
+      </ManagementDialog>
+    );
+  }
+
+  const details = [user.jobTitle, user.organization].filter(Boolean).join(", ");
+
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40">
-      <div className="w-full max-w-md rounded-xl border border-pagsubay-slate-200 bg-white p-8 shadow-lg font-pagsubay">
-        {isLoading ? (
-          <p className="text-sm text-pagsubay-slate-500">Loading user...</p>
-        ) : isError || !user ? (
-          <p className="text-sm text-pagsubay-red-600">
-            Unable to load user details.
-          </p>
-        ) : (
-          <>
-            <h2 className="text-base font-bold text-pagsubay-slate-800">
-              {user.firstName} {user.lastName}
-            </h2>
-
-            <hr className="my-6 border-pagsubay-slate-200" />
-
-            <div className="space-y-6">
-              <div>
-                <p className="mb-3 text-sm text-pagsubay-slate-500">User</p>
-                <div className="flex items-center gap-8">
-                  <RadioOption
-                    name="user-role"
-                    value="Admin"
-                    label="Admin"
-                    checked={role === "Admin"}
-                    onChange={setRole}
-                  />
-                  <RadioOption
-                    name="user-role"
-                    value="User"
-                    label="User"
-                    checked={role === "User"}
-                    onChange={setRole}
-                  />
-                </div>
-              </div>
-
-              <div>
-                <p className="mb-3 text-sm text-pagsubay-slate-500">
-                  Account Status
-                </p>
-                <div className="flex items-center gap-8">
-                  <RadioOption
-                    name="account-status"
-                    value="Active"
-                    label="Active"
-                    checked={accountStatus === "Active"}
-                    onChange={setAccountStatus}
-                  />
-                  <RadioOption
-                    name="account-status"
-                    value="Suspended"
-                    label="Suspended"
-                    checked={accountStatus === "Suspended"}
-                    onChange={setAccountStatus}
-                  />
-                </div>
-              </div>
-            </div>
-
-            <div className="mt-10 flex justify-end gap-3">
-              <button
-                type="button"
-                onClick={onClose}
-                disabled={isPending}
-                className="rounded-md bg-pagsubay-slate-200 px-5 py-2 text-sm font-medium text-pagsubay-slate-800 transition-colors hover:bg-pagsubay-slate-300 disabled:cursor-not-allowed disabled:opacity-60"
-              >
-                Cancel
-              </button>
-              <button
-                type="button"
-                onClick={handleSave}
-                disabled={isPending}
-                className="rounded-md bg-pagsubay-sky-800 px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-pagsubay-sky-700 disabled:cursor-not-allowed disabled:opacity-60"
-              >
-                {isPending ? "Saving..." : "Save Changes"}
-              </button>
-            </div>
-          </>
-        )}
+    <ManagementDialog
+      title={`Manage ${user.firstName} ${user.lastName}`}
+      description={details || undefined}
+      onClose={onClose}
+      footer={
+        <>
+          {cancelButton}
+          <button
+            type="button"
+            onClick={() => void handleSave()}
+            disabled={isPending}
+            className={primaryButton}
+          >
+            {isPending ? <Spinner /> : null}
+            {isPending ? "Saving…" : "Save changes"}
+          </button>
+        </>
+      }
+    >
+      <div className="flex flex-col gap-5">
+        <OptionGroup
+          label="Role"
+          options={ROLE_OPTIONS}
+          value={role}
+          onChange={setRole}
+          disabled={isPending}
+        />
+        <OptionGroup
+          label="Account status"
+          options={STATUS_OPTIONS}
+          value={accountStatus}
+          onChange={setAccountStatus}
+          disabled={isPending}
+        />
+        {saveError ? <ErrorNotice title={saveError}>Try again in a moment.</ErrorNotice> : null}
       </div>
-    </div>
+    </ManagementDialog>
   );
 }

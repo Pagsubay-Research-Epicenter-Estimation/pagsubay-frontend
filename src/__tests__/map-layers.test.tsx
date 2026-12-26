@@ -3,12 +3,11 @@ import path from "node:path";
 import type { FeatureCollection } from "geojson";
 import type { MapLibreMap } from "maplibre-gl";
 import { renderToStaticMarkup } from "react-dom/server";
-import { MapLegend } from "@/components/features/mapLegend";
+import { LayerLegend } from "@/components/features/mapLegend";
 import { HISTORICAL_CATALOG_LOCATIONS } from "@/data/locations";
 import { ACTIVE_FAULTS_LAYERS } from "@/lib/maps/active-faults";
 import {
   showMapLayers,
-  toggleMapLayer,
   visibleAreaLayer,
   type MapLayerId,
 } from "@/lib/maps/map-layers";
@@ -22,22 +21,12 @@ import { SOIL_TYPES_LAYERS } from "@/lib/maps/soil-types";
 
 const PUBLIC_DIR = path.join(__dirname, "..", "..", "public");
 
-describe("toggleMapLayer", () => {
-  it("turns a layer on, and off again", () => {
-    expect(toggleMapLayer([], "active-faults")).toEqual(["active-faults"]);
-    expect(toggleMapLayer(["active-faults", "population"], "active-faults")).toEqual([
-      "population",
-    ]);
-  });
-
-  it("shows one of population and soil types at a time, with the faults", () => {
-    const withPopulation = toggleMapLayer(["active-faults"], "population");
-    const withSoils = toggleMapLayer(withPopulation, "soil-types");
-
-    expect(withPopulation).toEqual(["active-faults", "population"]);
-    expect(withSoils).toEqual(["active-faults", "soil-types"]);
-    expect(visibleAreaLayer(withSoils)).toBe("soil-types");
+describe("visibleAreaLayer", () => {
+  it("names the layer colouring whole areas, if one is shown", () => {
+    expect(visibleAreaLayer(["population"])).toBe("population");
+    expect(visibleAreaLayer(["soil-types"])).toBe("soil-types");
     expect(visibleAreaLayer(["active-faults"])).toBeNull();
+    expect(visibleAreaLayer([])).toBeNull();
   });
 });
 
@@ -239,35 +228,31 @@ describe("describePopulationArea", () => {
   });
 });
 
-describe("MapLegend", () => {
-  const render = (visibleLayers: MapLayerId[]) =>
-    renderToStaticMarkup(<MapLegend visibleLayers={visibleLayers} />);
-
-  it("shows nothing when no layer is shown", () => {
-    expect(render([])).toBe("");
-  });
+describe("LayerLegend", () => {
+  const render = (id: MapLayerId) => renderToStaticMarkup(<LayerLegend id={id} />);
 
   it("explains the population colours", () => {
-    const html = render(["active-faults", "population"]);
+    const html = render("population");
 
-    expect(html).toContain("Population density");
-    expect(html).toContain("People per km², 2024 census");
     for (const tick of ["100", "250", "500", "1K", "5K", "20K"]) {
       expect(html).toContain(`>${tick}</span>`);
     }
     expect(html).toContain("20,000 people per km² or more");
     expect(html).toContain("Towns without map outlines");
-    expect(html).toContain("Active fault");
+    expect(html).not.toContain("Active fault");
   });
 
   it("explains the soil colours", () => {
-    const html = render(["soil-types"]);
+    const html = render("soil-types");
 
     for (const label of ["Clayey soils", "Loamy and sandy soils", "Mountain and rough land", "Other soils"]) {
       expect(html).toContain(label);
     }
     expect(html).toContain("Uncoloured: water, or no soil data");
     expect(html).not.toContain("Active fault");
-    expect(html).not.toContain("Population density");
+  });
+
+  it("names the fault line", () => {
+    expect(render("active-faults")).toContain("Active fault");
   });
 });

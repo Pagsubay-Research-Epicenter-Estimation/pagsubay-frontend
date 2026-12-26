@@ -1,6 +1,6 @@
 "use client"
 
-import React, { useState, useRef } from "react"
+import React, { useId, useRef, useState } from "react"
 import { ChevronUp, ChevronDown } from "lucide-react"
 import {
   Select,
@@ -43,6 +43,12 @@ interface RadiusDropdownProps {
   inputClassName?: string
   /** Classes for the up/down arrow column, e.g. border-l-0 to drop its divider line. */
   stepperClassName?: string
+  /** The number input's id, for a label drawn outside (with label=""). */
+  inputId?: string
+  /** Drawn inside the field, before the number: an icon, say. */
+  leading?: React.ReactNode
+  /** Classes for the hint shown under an invalid radius. */
+  hintClassName?: string
 }
 
 export function RadiusDropdown({
@@ -57,7 +63,13 @@ export function RadiusDropdown({
   controlClassName,
   inputClassName,
   stepperClassName,
+  inputId,
+  leading,
+  hintClassName,
 }: RadiusDropdownProps) {
+  const ownId = useId()
+  const id = inputId ?? ownId
+  const hintId = `${id}-hint`
   const [inputValue, setInputValue] = useState<string>(String(defaultValue))
   const [unit, setUnit] = useState<RadiusUnit>(defaultUnit)
   const lastValidValue = useRef(defaultValue)
@@ -106,22 +118,24 @@ export function RadiusDropdown({
   const isValid = getParsedValue(inputValue) !== null
 
   return (
-    <div className={cn("font-roboto flex flex-col gap-1.25", className)}>
+    <div className={cn("flex flex-col gap-1.5", className)}>
       {label && (
-        <label className="block text-sm font-medium text-pagsubay-slate-700">
+        <label htmlFor={id} className="block text-sm font-medium text-pagsubay-slate-700">
           {label}
         </label>
       )}
 
       <div
         className={cn(
-          "flex h-7.5 items-center rounded-md border bg-white shadow-xs transition-colors",
+          "flex h-10 items-center rounded-md border bg-white transition-colors duration-150 focus-within:ring-2",
           isValid
-            ? "border-pagsubay-slate-300"
-            : "border-red-400",
+            ? "border-pagsubay-slate-300 focus-within:border-pagsubay-sky-600 focus-within:ring-pagsubay-sky-600/20"
+            : "border-pagsubay-red-600 focus-within:ring-pagsubay-red-600/20",
           controlClassName,
         )}
       >
+        {leading}
+
         {/* Number Input */}
         <input
           type="text"
@@ -131,18 +145,24 @@ export function RadiusDropdown({
           onBlur={handleInputBlur}
           onKeyDown={(event) => {
             if (event.key === "Enter") event.currentTarget.blur()
+            // As in a number field: the arrow keys step the radius.
+            if (event.key === "ArrowUp" || event.key === "ArrowDown") {
+              event.preventDefault()
+              handleStep(event.key === "ArrowUp" ? "up" : "down")
+            }
           }}
           className={cn(
-            "h-full min-w-0 flex-1 bg-transparent px-3 text-sm font-medium text-pagsubay-slate-900 placeholder:text-pagsubay-slate-400 outline-none",
+            "h-full min-w-0 flex-1 bg-transparent px-3 text-sm font-medium tabular-nums text-pagsubay-slate-900 placeholder:text-pagsubay-slate-500 outline-none",
             inputClassName,
           )}
           placeholder="Enter radius"
-          aria-label="Radius value"
+          id={id}
+          aria-label={label ? undefined : "Radius"}
           aria-invalid={!isValid}
+          aria-describedby={!isValid && inputValue !== "" ? hintId : undefined}
         />
 
-        {/* Divider */}
-        <span className="select-none text-pagsubay-slate-300 text-sm pr-1">|</span>
+        <span aria-hidden="true" className="h-5 w-px shrink-0 bg-pagsubay-slate-200" />
 
         {/* Unit Select */}
         <Select value={unit} onValueChange={(v) => handleUnitChange(v as RadiusUnit)}>
@@ -166,7 +186,7 @@ export function RadiusDropdown({
           <button
             type="button"
             onClick={() => handleStep("up")}
-            className="flex items-center justify-center px-1.5 pt-1.5 pb-0.5 text-pagsubay-slate-400 hover:text-pagsubay-slate-700 hover:bg-pagsubay-slate-50 rounded-tr-md transition-colors"
+            className="flex items-center justify-center px-1.5 pt-1.5 pb-0.5 text-pagsubay-slate-500 hover:text-pagsubay-slate-800 hover:bg-pagsubay-slate-50 active:bg-pagsubay-slate-100 rounded-tr-md transition-colors"
             aria-label="Increase radius"
             tabIndex={-1}
           >
@@ -175,7 +195,7 @@ export function RadiusDropdown({
           <button
             type="button"
             onClick={() => handleStep("down")}
-            className="flex items-center justify-center px-1.5 pb-1.5 pt-0.5 text-pagsubay-slate-400 hover:text-pagsubay-slate-700 hover:bg-pagsubay-slate-50 rounded-br-md transition-colors"
+            className="flex items-center justify-center px-1.5 pb-1.5 pt-0.5 text-pagsubay-slate-500 hover:text-pagsubay-slate-800 hover:bg-pagsubay-slate-50 active:bg-pagsubay-slate-100 rounded-br-md transition-colors"
             aria-label="Decrease radius"
             tabIndex={-1}
           >
@@ -186,8 +206,10 @@ export function RadiusDropdown({
 
       {/* Validation hint */}
       {!isValid && inputValue !== "" && (
-        <p className="mt-1 text-xs text-red-500">
-          Please enter a valid positive number.
+        <p id={hintId} className={cn("text-xs text-pagsubay-red-600", hintClassName)}>
+          {max < 999999
+            ? `Enter a number from ${min} to ${max}.`
+            : "Enter a positive number."}
         </p>
       )}
     </div>

@@ -1,0 +1,752 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-26T23:00:00Z",
+  "title": "Design System: Pagsubay",
+  "extensions": {
+    "colorMeta": {
+      "survey-sky": {
+        "role": "primary",
+        "displayName": "Survey Sky",
+        "canonical": "#0369a1",
+        "source": "--pagsubay-sky-700",
+        "tonalRamp": [
+          "#0c4a6e",
+          "#075985",
+          "#0369a1",
+          "#0284c7",
+          "#0ea5e9",
+          "#38bdf8",
+          "#bae6fd",
+          "#f0f9ff"
+        ]
+      },
+      "survey-sky-deep": {
+        "role": "primary",
+        "displayName": "Survey Sky Deep",
+        "canonical": "#075985",
+        "source": "--pagsubay-sky-800",
+        "tonalRamp": [
+          "#0c4a6e",
+          "#075985",
+          "#0369a1",
+          "#0284c7",
+          "#0ea5e9",
+          "#38bdf8",
+          "#bae6fd",
+          "#f0f9ff"
+        ]
+      },
+      "survey-sky-pressed": {
+        "role": "primary",
+        "displayName": "Survey Sky Pressed",
+        "canonical": "#0c4a6e",
+        "source": "--pagsubay-sky-900",
+        "tonalRamp": [
+          "#0c4a6e",
+          "#075985",
+          "#0369a1",
+          "#0284c7",
+          "#0ea5e9",
+          "#38bdf8",
+          "#bae6fd",
+          "#f0f9ff"
+        ]
+      },
+      "focus-sky": {
+        "role": "primary",
+        "displayName": "Focus Sky",
+        "canonical": "#0284c7",
+        "source": "--pagsubay-sky-600",
+        "tonalRamp": [
+          "#0c4a6e",
+          "#075985",
+          "#0369a1",
+          "#0284c7",
+          "#0ea5e9",
+          "#38bdf8",
+          "#bae6fd",
+          "#f0f9ff"
+        ]
+      },
+      "selection-sky": {
+        "role": "primary",
+        "displayName": "Selection Sky",
+        "canonical": "#bae6fd",
+        "source": "--pagsubay-sky-200",
+        "tonalRamp": [
+          "#0c4a6e",
+          "#075985",
+          "#0369a1",
+          "#0284c7",
+          "#0ea5e9",
+          "#38bdf8",
+          "#bae6fd",
+          "#f0f9ff"
+        ]
+      },
+      "sky-tint": {
+        "role": "primary",
+        "displayName": "Sky Tint",
+        "canonical": "#e0f2fe",
+        "source": "--pagsubay-sky-100",
+        "tonalRamp": [
+          "#0c4a6e",
+          "#075985",
+          "#0369a1",
+          "#0284c7",
+          "#0ea5e9",
+          "#38bdf8",
+          "#bae6fd",
+          "#f0f9ff"
+        ]
+      },
+      "sky-wash": {
+        "role": "primary",
+        "displayName": "Sky Wash",
+        "canonical": "#f0f9ff",
+        "source": "--pagsubay-sky-50",
+        "tonalRamp": [
+          "#0c4a6e",
+          "#075985",
+          "#0369a1",
+          "#0284c7",
+          "#0ea5e9",
+          "#38bdf8",
+          "#bae6fd",
+          "#f0f9ff"
+        ]
+      },
+      "epicenter-red": {
+        "role": "secondary",
+        "displayName": "Epicenter Red",
+        "canonical": "#dc2626",
+        "source": "--pagsubay-red-600",
+        "tonalRamp": [
+          "#450a0a",
+          "#7f1d1d",
+          "#991b1b",
+          "#b91c1c",
+          "#dc2626",
+          "#f87171",
+          "#fecaca",
+          "#fef2f2"
+        ]
+      },
+      "epicenter-red-deep": {
+        "role": "secondary",
+        "displayName": "Epicenter Red Deep",
+        "canonical": "#b91c1c",
+        "source": "--pagsubay-red-700",
+        "tonalRamp": [
+          "#450a0a",
+          "#7f1d1d",
+          "#991b1b",
+          "#b91c1c",
+          "#dc2626",
+          "#f87171",
+          "#fecaca",
+          "#fef2f2"
+        ]
+      },
+      "estimate-violet": {
+        "role": "tertiary",
+        "displayName": "Estimate Violet",
+        "canonical": "#6b21a8",
+        "source": "Tailwind purple-800 (rings use purple-700 #7e22ce)",
+        "tonalRamp": [
+          "#3b0764",
+          "#581c87",
+          "#6b21a8",
+          "#7e22ce",
+          "#a855f7",
+          "#d8b4fe",
+          "#e9d5ff",
+          "#faf5ff"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#0f172a",
+        "source": "--pagsubay-slate-900",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#f8fafc"
+        ]
+      },
+      "ink-strong": {
+        "role": "neutral",
+        "displayName": "Ink Strong",
+        "canonical": "#1e293b",
+        "source": "--pagsubay-slate-800",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#f8fafc"
+        ]
+      },
+      "body-slate": {
+        "role": "neutral",
+        "displayName": "Body Slate",
+        "canonical": "#334155",
+        "source": "--pagsubay-slate-700",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#f8fafc"
+        ]
+      },
+      "secondary-slate": {
+        "role": "neutral",
+        "displayName": "Secondary Slate",
+        "canonical": "#475569",
+        "source": "--pagsubay-slate-600",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#f8fafc"
+        ]
+      },
+      "quiet-slate": {
+        "role": "neutral",
+        "displayName": "Quiet Slate",
+        "canonical": "#64748b",
+        "source": "--pagsubay-slate-500",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#f8fafc"
+        ]
+      },
+      "outline-slate": {
+        "role": "neutral",
+        "displayName": "Outline Slate",
+        "canonical": "#cbd5e1",
+        "source": "--pagsubay-slate-300",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#f8fafc"
+        ]
+      },
+      "hairline-slate": {
+        "role": "neutral",
+        "displayName": "Hairline Slate",
+        "canonical": "#e2e8f0",
+        "source": "--pagsubay-slate-200",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#f8fafc"
+        ]
+      },
+      "ground-slate": {
+        "role": "neutral",
+        "displayName": "Ground Slate",
+        "canonical": "#f1f5f9",
+        "source": "--pagsubay-slate-100",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#f8fafc"
+        ]
+      },
+      "wash-slate": {
+        "role": "neutral",
+        "displayName": "Wash Slate",
+        "canonical": "#f8fafc",
+        "source": "--pagsubay-slate-50",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#f8fafc"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "source": "--background",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#ffffff"
+        ]
+      }
+    },
+    "dataColors": {
+      "peis": {
+        "I": "#ffffff",
+        "II": "#d9d9d9",
+        "III": "#c2c9df",
+        "IV": "#a4d9e2",
+        "V": "#98d29d",
+        "VI": "#ffec35",
+        "VII": "#ffc526",
+        "VIII": "#ea8a29",
+        "IX": "#f2633c",
+        "X": "#ee3b3b",
+        "source": "src/lib/maps/intensity-observations.ts"
+      },
+      "populationDensity": {
+        "steps": [
+          "#cce3fd",
+          "#9dc8f7",
+          "#6aabf1",
+          "#338ced",
+          "#2370cd",
+          "#1757ac",
+          "#0e3d7e"
+        ],
+        "breaks": [
+          0,
+          100,
+          250,
+          500,
+          1000,
+          5000,
+          20000
+        ],
+        "noOutline": "#c2c2c2",
+        "source": "src/lib/maps/population-density.ts"
+      },
+      "soilTypes": {
+        "violet": "#6a4ce2",
+        "amber": "#f2a600",
+        "green": "#008a17",
+        "other": "#c2c2c2",
+        "source": "src/lib/maps/soil-types.ts"
+      },
+      "activeFaults": {
+        "line": "#dc2626",
+        "casing": "#ffffff",
+        "source": "src/lib/maps/active-faults.ts"
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "The page title on the slate ground and the sign-in heading."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "The quake's place in the report panel, the registration heading; the wordmark at 700."
+      },
+      "subtitle": {
+        "displayName": "Subtitle",
+        "purpose": "Settings section headings and the place-info heading; dialog titles step up to 18px."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Copy, inputs and buttons (buttons at 600)."
+      },
+      "row": {
+        "displayName": "Row",
+        "purpose": "Quake-list titles, layer names (600 when chosen), the Display options row, compact row buttons."
+      },
+      "section-label": {
+        "displayName": "Section label",
+        "purpose": "Section bars only: uppercase, Ink Strong on the panel's white."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Dates, hints, layer descriptions, field errors and legend titles, in tabular figures."
+      },
+      "chip": {
+        "displayName": "Chip",
+        "purpose": "PEIS chips, legend ticks, the brand-block tagline."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card",
+        "value": "0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)",
+        "purpose": "Management cards (Tailwind shadow-sm)."
+      },
+      {
+        "name": "hint",
+        "value": "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)",
+        "purpose": "The map hint chip, the panel's reopen button and menus (Tailwind shadow-md)."
+      },
+      {
+        "name": "dialog",
+        "value": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
+        "purpose": "Dialogs (Tailwind shadow-lg)."
+      },
+      {
+        "name": "drawer",
+        "value": "0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1)",
+        "purpose": "The sidebar while it is a drawer below 1024px (Tailwind shadow-xl)."
+      },
+      {
+        "name": "token",
+        "value": "0 1px 2px rgb(15 23 42 / 0.35), 0 0 0 2px #ffffff",
+        "purpose": "Quake tokens, so the red dot reads on any basemap."
+      },
+      {
+        "name": "map-control",
+        "value": "0 1px 3px rgb(15 23 42 / 0.2), 0 0 0 1px rgb(15 23 42 / 0.08)",
+        "purpose": "MapLibre zoom control groups."
+      },
+      {
+        "name": "popup",
+        "value": "0 4px 12px rgb(15 23 42 / 0.16), 0 0 0 1px rgb(15 23 42 / 0.06)",
+        "purpose": "MapLibre popups."
+      },
+      {
+        "name": "pinned-edge",
+        "value": "inset 1px 0 0 #e2e8f0, -8px 0 8px -8px rgb(15 23 42 / 0.3)",
+        "purpose": "Left edge of a table's pinned columns, only while the table scrolls sideways. Theme token --shadow-pinned-edge in globals.css, used as shadow-pinned-edge.",
+        "source": "--shadow-pinned-edge"
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Strong ease-out for UI feedback: colour, press, pin growth. Token --ease-out."
+      },
+      {
+        "name": "ease-drawer",
+        "value": "cubic-bezier(0.32, 0.72, 0, 1)",
+        "purpose": "The sidebar drawer below 1024px. Token --ease-drawer."
+      },
+      {
+        "name": "duration-feedback",
+        "value": "150ms",
+        "purpose": "Colour, border and press feedback; pin hover growth."
+      },
+      {
+        "name": "duration-drawer-open",
+        "value": "240ms",
+        "purpose": "Drawer slide in; the drawer shows at once so focus can move in."
+      },
+      {
+        "name": "duration-drawer-close",
+        "value": "200ms",
+        "purpose": "Drawer slide out and scrim fade; the drawer stays visible until it has slid away."
+      },
+      {
+        "name": "press-scale",
+        "value": "scale(0.97)",
+        "purpose": "Active state of buttons, Confirm and the panel's reopen button; off when disabled or under reduced motion. Bar buttons, page links and rows press by changing background instead."
+      },
+      {
+        "name": "accordion-open",
+        "value": "grid-template-rows 0fr to 1fr, 200ms ease-out; content opacity 200ms",
+        "purpose": "A sidebar dropdown opening (Disclosure: Historical Catalog and Display options). The one layout-property transition in the system."
+      },
+      {
+        "name": "accordion-close",
+        "value": "grid-template-rows 1fr to 0fr, 150ms ease-out; content opacity 100ms",
+        "purpose": "A sidebar dropdown closing, quicker than opening."
+      },
+      {
+        "name": "chevron-rotate",
+        "value": "rotate(90deg), 200ms ease-out",
+        "purpose": "A dropdown's chevron (DisclosureChevron) while it is open."
+      },
+      {
+        "name": "panel-swap",
+        "value": "translateX(8px) and opacity 0 to rest, 150ms ease-out, via @starting-style",
+        "purpose": "List and detail swapping in the right panel: detail enters from the right, the list returns from the left. Also the list entering when the closed panel reopens."
+      },
+      {
+        "name": "panel-close",
+        "value": "instant (hidden)",
+        "purpose": "Closing the right panel; no exit animation."
+      },
+      {
+        "name": "reopen-button-enter",
+        "value": "opacity 0 to 1, 150ms ease-out, via @starting-style",
+        "purpose": "The Earthquakes reopen button appearing over the map when the panel closes."
+      },
+      {
+        "name": "map-stillness",
+        "value": "map.resize() then map.panBy(shift, { animate: false })",
+        "purpose": "syncMapBox: when the panel or top bar resizes the map, the content stays still on screen. Skipped on window resizes and while the map is moving."
+      },
+      {
+        "name": "pagsubay-reveal",
+        "value": "opacity 0 to 1, 200ms ease-out, 400ms delay",
+        "purpose": "The session check, shown only when the wait is long enough to notice."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "movement dropped, opacity kept",
+        "purpose": "motion-reduce removes translate and scale transitions; fades remain."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px",
+        "purpose": "Management inputs drop from 16px to 14px; brand tagline shows (hidden again 1024-1279px); Menu label shows; Users pins Status beside Manage; the reopen button shows its label."
+      },
+      {
+        "name": "lg",
+        "value": "1024px",
+        "purpose": "Shell becomes a grid (sidebar | page | panel; top bar | rest); sidebar docks at 256px; right panel becomes a full-height third column at 320px; panel title bars 56px; Menu button hides; non-map pages run to the top of the window."
+      },
+      {
+        "name": "xl",
+        "value": "1280px",
+        "purpose": "Brand block and sidebar 288px, right panel 360px."
+      },
+      {
+        "name": "search-container",
+        "value": "@container 620px / 720px / 960px",
+        "purpose": "Top-bar search by its container: one line from 620px, radius stepper from 720px, field icons and wider radius and month from 960px."
+      }
+    ],
+    "layout": {
+      "shell": "from 1024px a grid: columns sidebar | page | panel, rows top bar | rest; below 1024px a flex column",
+      "topBarHeight": "56px (105px with the map search on two lines, 1024px to about 1195px with the panel open)",
+      "topBarSpan": "map page: sidebar and map columns only; other pages from 1024px: the brand block only",
+      "brandBlockWidth": "256px at lg, 288px from xl (always the sidebar's width)",
+      "sidebarWidth": "256px at lg, 288px from xl; 288px drawer (max 85vw) below lg, covering page and panel but not the top bar",
+      "detailPanelWidth": "320px at lg, 360px from xl, full window height; below lg docked under the map, height shared 55 (map) to 45 (panel)",
+      "pageMaxWidth": "1280px",
+      "groupBarHeight": "36px",
+      "titleBarHeight": "44px below lg, 56px from lg",
+      "controlHeight": "40px",
+      "compactControlHeight": "32px",
+      "sidebarRowHeight": "40px",
+      "radioRowMinHeight": "40px",
+      "reopenButton": "40px tall at the map's top right (10px in); 44px square with hidden label below 640px"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action of a group, such as Explore Intensity Map or Invite user.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Confirm</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 6px; font: 600 14px/1 Roboto, system-ui, sans-serif; cursor: pointer; transition: color 150ms cubic-bezier(0.23,1,0.32,1), background-color 150ms cubic-bezier(0.23,1,0.32,1), border-color 150ms cubic-bezier(0.23,1,0.32,1), transform 150ms cubic-bezier(0.23,1,0.32,1); } .ds-btn:active { transform: scale(0.97); } .ds-btn:focus-visible { outline: 2px solid #0284c7; outline-offset: 2px; } .ds-btn-primary { background: #0369a1; color: #ffffff; border: none; } .ds-btn-primary:hover, .ds-btn-primary:active { background: #075985; } .ds-btn-primary:disabled { background: #cbd5e1; color: #475569; cursor: not-allowed; transform: none; } @media (prefers-reduced-motion: reduce) { .ds-btn { transition: none; } .ds-btn:active { transform: none; } }"
+    },
+    {
+      "name": "Confirm (top bar)",
+      "kind": "button",
+      "refersTo": "button-confirm-bar",
+      "description": "The search's action on the white bar: outlined as a secondary button at rest, greyed with no region, the Survey Sky primary while a typed radius waits.",
+      "html": "<div class=\"ds-bar\"><button class=\"ds-confirm\">Confirm</button><button class=\"ds-confirm ds-confirm-pending\" aria-label=\"Confirm 40 km\">Confirm</button><button class=\"ds-confirm\" disabled>Confirm</button></div>",
+      "css": ".ds-bar { display: flex; gap: 8px; padding: 8px 12px; background: #ffffff; border-bottom: 1px solid #e2e8f0; } .ds-confirm { height: 40px; padding: 0 16px; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; color: #1e293b; font: 600 14px/1 Roboto, system-ui, sans-serif; cursor: pointer; transition: color 150ms cubic-bezier(0.23,1,0.32,1), background-color 150ms cubic-bezier(0.23,1,0.32,1), border-color 150ms cubic-bezier(0.23,1,0.32,1), transform 150ms cubic-bezier(0.23,1,0.32,1); } .ds-confirm:hover { background: #f8fafc; } .ds-confirm:active { background: #f1f5f9; transform: scale(0.97); } .ds-confirm:focus-visible { outline: 2px solid #0284c7; outline-offset: 2px; } .ds-confirm:disabled { border-color: #e2e8f0; background: #f8fafc; color: #64748b; cursor: not-allowed; transform: none; } .ds-confirm-pending { border-color: #0369a1; background: #0369a1; color: #ffffff; } .ds-confirm-pending:hover { border-color: #075985; background: #075985; } .ds-confirm-pending:active { background: #0c4a6e; } @media (prefers-reduced-motion: reduce) { .ds-confirm { transition: none; } .ds-confirm:active { transform: none; } }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Alternative actions beside a primary, such as Estimate Epicenter or Cancel.",
+      "html": "<button class=\"ds-btn2\">Estimate Epicenter</button>",
+      "css": ".ds-btn2 { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 6px; border: 1px solid #cbd5e1; background: #ffffff; color: #1e293b; font: 600 14px/1 Roboto, system-ui, sans-serif; cursor: pointer; transition: background-color 150ms cubic-bezier(0.23,1,0.32,1), transform 150ms cubic-bezier(0.23,1,0.32,1); } .ds-btn2:hover { background: #f8fafc; } .ds-btn2:active { background: #f1f5f9; transform: scale(0.97); } .ds-btn2:focus-visible { outline: 2px solid #0284c7; outline-offset: 2px; } @media (prefers-reduced-motion: reduce) { .ds-btn2 { transition: none; } .ds-btn2:active { transform: none; } }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "A quiet sky text action in a table row, such as View documents.",
+      "html": "<button class=\"ds-ghost\">View documents</button>",
+      "css": ".ds-ghost { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 8px; border: none; border-radius: 6px; background: transparent; color: #0369a1; font: 600 13px/1 Roboto, system-ui, sans-serif; cursor: pointer; transition: background-color 150ms cubic-bezier(0.23,1,0.32,1), transform 150ms cubic-bezier(0.23,1,0.32,1); } .ds-ghost:hover { background: #f0f9ff; color: #075985; } .ds-ghost:active { background: #e0f2fe; transform: scale(0.97); } .ds-ghost:focus-visible { outline: 2px solid #0284c7; outline-offset: 2px; }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "A labelled 40px field with a sky focus ring and the error under it.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-label\">Radius</span><input class=\"ds-input\" value=\"15\" /></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; font-family: Roboto, system-ui, sans-serif; } .ds-label { font-size: 14px; font-weight: 600; color: #334155; } .ds-input { height: 40px; padding: 0 12px; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; color: #0f172a; font: 400 14px Roboto, system-ui, sans-serif; outline: none; transition: border-color 150ms cubic-bezier(0.23,1,0.32,1), box-shadow 150ms cubic-bezier(0.23,1,0.32,1); } .ds-input::placeholder { color: #64748b; } .ds-input:hover { border-color: #94a3b8; } .ds-input:focus-visible { border-color: #0284c7; box-shadow: 0 0 0 2px rgb(2 132 199 / 0.2); } .ds-input[aria-invalid=true] { border-color: #dc2626; }"
+    },
+    {
+      "name": "Section Bar",
+      "kind": "custom",
+      "refersTo": "section-bar",
+      "description": "The transparent heading with a centred Ink Strong uppercase label: a 36px group bar between hairlines, or a panel view's 56px title bar with Back at the left and the close button at the right.",
+      "html": "<div class=\"ds-panel\"><div class=\"ds-title-wrap\"><h2 class=\"ds-section-label ds-title-bar\">Intensity report</h2><button class=\"ds-bar-btn ds-back\" aria-label=\"Back to the list\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m12 19-7-7 7-7\"/><path d=\"M19 12H5\"/></svg>Back</button><button class=\"ds-bar-btn ds-close\" aria-label=\"Close the panel\" aria-expanded=\"true\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\"/><path d=\"M15 3v18\"/><path d=\"m8 9 3 3-3 3\"/></svg></button></div><p class=\"ds-panel-body\">Report content</p><h2 class=\"ds-section-label ds-group-bar\">Reported intensities</h2></div>",
+      "css": ".ds-panel { width: 360px; background: #ffffff; font-family: Roboto, system-ui, sans-serif; } .ds-section-label { display: flex; align-items: center; justify-content: center; margin: 0; padding: 0 12px; background: transparent; color: #1e293b; font: 700 13px/1 Roboto, system-ui, sans-serif; letter-spacing: 0.06em; text-transform: uppercase; } .ds-group-bar { height: 36px; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; } .ds-title-wrap { position: relative; border-bottom: 1px solid #e2e8f0; } .ds-title-bar { height: 56px; padding: 0 80px; } .ds-panel-body { margin: 0; padding: 12px; font-size: 14px; color: #334155; } .ds-bar-btn { position: absolute; top: 0; bottom: 0; display: flex; align-items: center; border: none; background: transparent; color: #334155; cursor: pointer; transition: background-color 150ms cubic-bezier(0.23,1,0.32,1), color 150ms cubic-bezier(0.23,1,0.32,1); } .ds-bar-btn:hover { background: #f1f5f9; color: #0f172a; } .ds-bar-btn:active { background: #e2e8f0; } .ds-bar-btn:focus-visible { outline: 2px solid #0284c7; outline-offset: -2px; } .ds-back { left: 0; gap: 6px; padding: 0 12px 0 10px; font: 600 13px/1 Roboto, system-ui, sans-serif; } .ds-close { right: 0; width: 48px; justify-content: center; color: #475569; } @media (max-width: 1023px) { .ds-title-bar { height: 44px; } } @media (prefers-reduced-motion: reduce) { .ds-bar-btn { transition: none; } }"
+    },
+    {
+      "name": "Display Options",
+      "kind": "custom",
+      "refersTo": "layer-radio-row",
+      "description": "The sidebar's Display options dropdown: a radio group (None, Active faults, Population, Soil types) with thumbnails, one layer at a time, then the chosen layer's description and legend.",
+      "html": "<div class=\"ds-display\"><button class=\"ds-display-toggle\" aria-expanded=\"true\">Display options<svg class=\"ds-chev\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m9 18 6-6-6-6\"/></svg></button><fieldset class=\"ds-radios\"><legend class=\"ds-sr\">Map layer</legend><label class=\"ds-radio-row\"><input type=\"radio\" name=\"ds-layer\" class=\"ds-radio\" /><span class=\"ds-thumb ds-thumb-none\"></span><span class=\"ds-radio-name\">None</span></label><label class=\"ds-radio-row\"><input type=\"radio\" name=\"ds-layer\" class=\"ds-radio\" checked /><span class=\"ds-thumb ds-thumb-faults ds-thumb-chosen\"></span><span class=\"ds-radio-name ds-radio-name-chosen\">Active faults</span></label><label class=\"ds-radio-row\"><input type=\"radio\" name=\"ds-layer\" class=\"ds-radio\" /><span class=\"ds-thumb ds-thumb-pop\"></span><span class=\"ds-radio-name\">Population</span></label></fieldset><p class=\"ds-layer-desc\">Fault lines from the PHIVOLCS-GEM earthquake hazard model</p></div>",
+      "css": ".ds-display { width: 288px; background: #ffffff; font-family: Roboto, system-ui, sans-serif; } .ds-display-toggle { display: flex; width: 100%; height: 40px; align-items: center; gap: 8px; padding: 0 12px 0 42px; border: none; background: transparent; text-align: left; font: 600 13px/1 Roboto, system-ui, sans-serif; color: #1e293b; cursor: pointer; transition: background-color 150ms cubic-bezier(0.23,1,0.32,1); } .ds-display-toggle:hover { background: #f8fafc; } .ds-display-toggle:active { background: #f1f5f9; } .ds-display-toggle:focus-visible { outline: 2px solid #0284c7; outline-offset: -2px; } .ds-chev { margin-left: auto; color: #64748b; transform: rotate(90deg); transition: transform 200ms cubic-bezier(0.23,1,0.32,1); } .ds-radios { min-width: 0; margin: 0; padding: 0; border: none; } .ds-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .ds-radio-row { display: flex; min-height: 40px; align-items: center; gap: 12px; padding: 6px 12px 6px 54px; cursor: pointer; transition: background-color 150ms cubic-bezier(0.23,1,0.32,1); } .ds-radio-row:hover { background: #f8fafc; } .ds-radio-row:active { background: #f1f5f9; } .ds-radio-row:has(:focus-visible) { outline: 2px solid #0284c7; outline-offset: -2px; } .ds-radio { width: 16px; height: 16px; margin: 0; accent-color: #0369a1; } .ds-radio:focus-visible { outline: none; } .ds-thumb { display: block; width: 28px; height: 28px; flex-shrink: 0; border-radius: 4px; box-shadow: 0 0 0 1px #cbd5e1; background: #f8f4f0; } .ds-thumb-chosen { box-shadow: 0 0 0 2px #0284c7; } .ds-thumb-faults { background: linear-gradient(135deg, #f8f4f0 45%, #dc2626 45%, #dc2626 55%, #f8f4f0 55%); } .ds-thumb-pop { background: linear-gradient(135deg, #cce3fd, #338ced, #0e3d7e); } .ds-radio-name { font-size: 13px; font-weight: 500; color: #1e293b; } .ds-radio-name-chosen { font-weight: 600; } .ds-layer-desc { margin: 0; padding: 6px 12px 12px 54px; font-size: 12px; line-height: 1.375; color: #475569; } @media (prefers-reduced-motion: reduce) { .ds-display-toggle, .ds-radio-row, .ds-chev { transition: none; } }"
+    },
+    {
+      "name": "Sidebar Page Link",
+      "kind": "nav",
+      "refersTo": "sidebar-page-link",
+      "description": "A page link in the left sidebar; the current page is Sky Wash with Survey Sky Deep text, and on the map page it is the Historical Catalog dropdown trigger.",
+      "html": "<nav class=\"ds-side-nav\"><button class=\"ds-page-link ds-current\" aria-current=\"page\" aria-expanded=\"true\">Historical Catalog<svg class=\"ds-nav-chev\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m9 18 6-6-6-6\"/></svg></button><a class=\"ds-page-link\" href=\"#\">Submission Approval</a></nav>",
+      "css": ".ds-side-nav { display: flex; flex-direction: column; width: 288px; padding: 6px 0; background: #ffffff; font-family: Roboto, system-ui, sans-serif; } .ds-page-link { display: flex; align-items: center; gap: 12px; width: 100%; height: 40px; padding: 0 12px; border: none; background: transparent; color: #334155; font: 500 14px/1 Roboto, system-ui, sans-serif; text-align: left; text-decoration: none; cursor: pointer; transition: background-color 150ms cubic-bezier(0.23,1,0.32,1), color 150ms cubic-bezier(0.23,1,0.32,1); } .ds-page-link:hover { background: #f1f5f9; color: #0f172a; } .ds-page-link:active { background: #e2e8f0; } .ds-page-link:focus-visible { outline: 2px solid #0284c7; outline-offset: -2px; } .ds-page-link[aria-current=page] { background: #f0f9ff; color: #075985; font-weight: 600; } .ds-current:hover { background: #e0f2fe; color: #0c4a6e; } .ds-current:active { background: #e0f2fe; } .ds-nav-chev { margin-left: auto; color: #0369a1; transform: rotate(90deg); transition: transform 200ms cubic-bezier(0.23,1,0.32,1); } @media (prefers-reduced-motion: reduce) { .ds-page-link, .ds-nav-chev { transition: none; } }"
+    },
+    {
+      "name": "Sidebar Profile",
+      "kind": "nav",
+      "refersTo": "sidebar-profile-avatar",
+      "description": "Who is signed in, the last thing in the sidebar under Settings and Log out: a Survey Sky initials circle, the name and the role.",
+      "html": "<div class=\"ds-profile\"><span class=\"ds-initials\" aria-hidden=\"true\">AB</span><p class=\"ds-who\"><span class=\"ds-who-name\">Alex Bautista</span><span class=\"ds-who-role\">Admin</span></p></div>",
+      "css": ".ds-profile { display: flex; width: 288px; box-sizing: border-box; align-items: center; gap: 12px; padding: 12px; background: #ffffff; border-top: 1px solid #e2e8f0; font-family: Roboto, system-ui, sans-serif; } .ds-initials { display: grid; place-items: center; width: 36px; height: 36px; flex-shrink: 0; border-radius: 9999px; background: #0369a1; color: #ffffff; font-size: 13px; font-weight: 700; } .ds-who { display: flex; flex-direction: column; min-width: 0; margin: 0; line-height: 1.25; } .ds-who-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 14px; font-weight: 600; color: #0f172a; } .ds-who-role { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; color: #475569; }"
+    },
+    {
+      "name": "Quake List Row",
+      "kind": "custom",
+      "refersTo": "quake-token",
+      "description": "The quake token (red dot with its magnitude), the place and PHT time, and the strongest PEIS chip.",
+      "html": "<button class=\"ds-quake-row\" aria-current=\"true\"><span class=\"ds-token\">5.7</span><span class=\"ds-quake-text\"><span class=\"ds-quake-place\">151 km S 25° E of Balut Island (Sarangani)</span><span class=\"ds-quake-time\">Jun 28 · 10:11 PHT</span></span><span class=\"ds-peis\">V</span></button>",
+      "css": ".ds-quake-row { display: flex; width: 288px; align-items: center; gap: 12px; padding: 8px 12px; border: none; background: #ffffff; text-align: left; font-family: Roboto, system-ui, sans-serif; cursor: pointer; transition: background-color 150ms cubic-bezier(0.23,1,0.32,1); } .ds-quake-row:hover { background: #f8fafc; } .ds-quake-row:active { background: #e0f2fe; } .ds-quake-row[aria-current=true] { background: #f0f9ff; } .ds-quake-row:focus-visible { outline: 2px solid #0284c7; outline-offset: -2px; } .ds-token { display: grid; place-items: center; flex-shrink: 0; width: 33px; height: 33px; border-radius: 9999px; background: #dc2626; color: #ffffff; font-size: 11px; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; box-shadow: 0 1px 2px rgb(15 23 42 / 0.35), 0 0 0 2px #ffffff; } .ds-quake-text { flex: 1; min-width: 0; } .ds-quake-place { display: block; font-size: 13px; font-weight: 500; line-height: 1.375; color: #1e293b; } .ds-quake-time { display: block; margin-top: 2px; font-size: 12px; color: #475569; font-variant-numeric: tabular-nums; } .ds-peis { display: inline-grid; place-items: center; height: 20px; min-width: 24px; padding: 0 4px; border-radius: 3px; background: #98d29d; box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.15); font-size: 11px; font-weight: 700; line-height: 1; color: #0f172a; }"
+    },
+    {
+      "name": "PEIS Chip",
+      "kind": "chip",
+      "refersTo": "quake-token",
+      "description": "An intensity in its PEIS colour, Roman numeral in bold ink.",
+      "html": "<span class=\"ds-peis-chip ds-peis-vi\">VI</span> <span class=\"ds-peis-chip ds-peis-iv\">IV</span>",
+      "css": ".ds-peis-chip { display: inline-grid; place-items: center; height: 20px; min-width: 24px; padding: 0 4px; border-radius: 3px; box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.15); font: 700 11px/1 Roboto, system-ui, sans-serif; color: #0f172a; } .ds-peis-vi { background: #ffec35; } .ds-peis-iv { background: #a4d9e2; }"
+    },
+    {
+      "name": "Top Bar",
+      "kind": "nav",
+      "refersTo": "top-bar",
+      "description": "The white bar with a hairline under it: the brand block as wide as the sidebar with a rule on its right, then on the map the search; the account lives at the sidebar's foot.",
+      "html": "<header class=\"ds-topbar\"><a class=\"ds-brand\" href=\"#\"><span class=\"ds-wordmark\">Pagsubay</span><span class=\"ds-tagline\">Earthquake intensity reports</span></a><div class=\"ds-bar-search\"><span class=\"ds-bar-field\">Davao Region (Region XI)</span><span class=\"ds-bar-field ds-bar-field-sm\">15 km</span><span class=\"ds-bar-field ds-bar-field-sm\">Dec 2026</span><button class=\"ds-bar-confirm\">Confirm</button></div></header>",
+      "css": ".ds-topbar { display: flex; min-height: 56px; background: #ffffff; border-bottom: 1px solid #e2e8f0; font-family: Roboto, system-ui, sans-serif; } .ds-brand { display: flex; flex-direction: column; justify-content: center; width: 288px; flex-shrink: 0; padding: 0 16px 0 12px; border-right: 1px solid #e2e8f0; text-decoration: none; } .ds-brand:focus-visible { outline: 2px solid #0284c7; outline-offset: -2px; } .ds-wordmark { font-size: 20px; font-weight: 700; line-height: 1; letter-spacing: -0.025em; color: #0369a1; } .ds-tagline { margin-top: 4px; font-size: 11px; font-weight: 500; line-height: 1; letter-spacing: 0.08em; text-transform: uppercase; color: #475569; } .ds-bar-search { display: flex; flex: 1; align-items: center; gap: 8px; padding: 8px 12px; } .ds-bar-field { display: flex; align-items: center; height: 40px; box-sizing: border-box; flex: 1; max-width: 448px; padding: 0 12px; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; color: #334155; font-size: 14px; font-weight: 500; transition: border-color 150ms cubic-bezier(0.23,1,0.32,1), box-shadow 150ms cubic-bezier(0.23,1,0.32,1); } .ds-bar-field:hover { border-color: #94a3b8; } .ds-bar-field:focus-within { border-color: #0284c7; box-shadow: 0 0 0 2px rgb(2 132 199 / 0.2); } .ds-bar-field-sm { flex: 0 0 144px; } .ds-bar-confirm { height: 40px; padding: 0 16px; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; color: #1e293b; font: 600 14px/1 Roboto, system-ui, sans-serif; cursor: pointer; } .ds-bar-confirm:hover { background: #f8fafc; } .ds-bar-confirm:focus-visible { outline: 2px solid #0284c7; outline-offset: 2px; }"
+    },
+    {
+      "name": "Management Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "A white card holding a table, with a slate-50 header row, on the slate-100 ground.",
+      "html": "<div class=\"ds-ground\"><div class=\"ds-card\"><div class=\"ds-card-head\">Users</div><div class=\"ds-card-row\">Row content</div></div></div>",
+      "css": ".ds-ground { background: #f1f5f9; padding: 24px; font-family: Roboto, system-ui, sans-serif; } .ds-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1); overflow: hidden; } .ds-card-head { height: 40px; display: flex; align-items: center; padding: 0 16px; background: #f8fafc; border-bottom: 1px solid #e2e8f0; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #475569; } .ds-card-row { padding: 10px 16px; font-size: 14px; color: #334155; border-bottom: 1px solid #e2e8f0; transition: background-color 150ms cubic-bezier(0.23,1,0.32,1); } .ds-card-row:hover { background: #f8fafc; }"
+    },
+    {
+      "name": "Map Hint Chip",
+      "kind": "custom",
+      "refersTo": "map-hint-chip",
+      "description": "The dark chip top-centre over the map naming the next step.",
+      "html": "<p class=\"ds-hint\">Press Confirm to search within 40 km.</p>",
+      "css": ".ds-hint { display: inline-block; max-width: 576px; margin: 0; padding: 8px 16px; border-radius: 6px; background: rgb(15 23 42 / 0.9); color: #ffffff; font: 500 14px/1.43 Roboto, system-ui, sans-serif; text-align: center; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); }"
+    },
+    {
+      "name": "Panel Reopen Button",
+      "kind": "button",
+      "refersTo": "panel-reopen-button",
+      "description": "The Earthquakes button at the map's top right that brings the closed panel back; a 44px icon square on phones.",
+      "html": "<button class=\"ds-reopen\" aria-expanded=\"false\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\"/><path d=\"M15 3v18\"/><path d=\"m10 15-3-3 3-3\"/></svg><span class=\"ds-reopen-label\">Earthquakes</span></button>",
+      "css": ".ds-reopen { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 12px; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; color: #1e293b; font: 600 14px/1 Roboto, system-ui, sans-serif; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); cursor: pointer; transition: opacity 150ms cubic-bezier(0.23,1,0.32,1), background-color 150ms cubic-bezier(0.23,1,0.32,1), transform 150ms cubic-bezier(0.23,1,0.32,1); } @starting-style { .ds-reopen { opacity: 0; } } .ds-reopen:hover { background: #f8fafc; } .ds-reopen:active { background: #f1f5f9; transform: scale(0.97); } .ds-reopen:focus-visible { outline: 2px solid #0284c7; outline-offset: 2px; } @media (max-width: 639px) { .ds-reopen { height: 44px; } .ds-reopen-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } } @media (prefers-reduced-motion: reduce) { .ds-reopen:active { transform: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Working Map",
+    "overview": "Pagsubay is a field office's map, not a dashboard. The map is the whole middle of the page: you ask in the white top bar (region, radius, month, Confirm), navigate and choose the map layer in a white sidebar on the left, and read the month's quakes, and a quake's report in their place, in a white panel that runs the full height of the window on the right, each group under a plain section bar ruled by hairlines. Nothing floats over the map except the zoom controls, the attribution, one dark hint chip that names the next step, and, while the panel is closed, the button that brings it back. The layout follows HazardHunterPH, the government hazard map the user pinned as the reference, carried in Pagsubay's own sky, slate and red.\n\nThe register is plain, institutional and legible: Roboto on a light ground, solid fills instead of gradients, hairlines instead of heavy shadows, tabular figures wherever a number is read against another. Sky is kept for action and the current place: the primary button, the waiting Confirm, the wordmark, the current page. Red is reserved for the earth itself (epicenters and faults) and for things that go wrong or cannot be undone. The admin screens speak the same language: a title on the slate ground, then plain white cards holding tables.\n\nThe world rejects the floating-card dashboard where controls hover over the map, and the page that opens on a giant title card. It is light only: the shadcn `dark:` variant is kept inert and nothing sets `.dark`.",
+    "keyCharacteristics": [
+      "A white top bar with a Hairline Slate rule under it, led by a brand block (PHIVOLCS logo and the Pagsubay wordmark) exactly as wide as the sidebar under it (256px at 1024px, 288px from 1280px); on the map the bar carries the search, on other pages it is only the brand block heading the sidebar.",
+      "Transparent section bars with centred Ink Strong uppercase labels, ruled by hairlines, head every group in the right panel.",
+      "A slate-100 ground, white cards, slate-200 hairlines, 6px corners.",
+      "The quake token: one red dot carrying its magnitude, drawn identically in the list, the report header and on a hovered or picked pin.",
+      "Quick, small motion: 150 to 250ms, transform and opacity only, a strong ease-out."
+    ],
+    "rules": [
+      {
+        "name": "The Sky-700 Rule",
+        "body": "Any sky surface carrying white text is Survey Sky (#0369a1) or deeper. Sky-600 is for focus only, because white on it is 4.1:1.",
+        "section": "colors"
+      },
+      {
+        "name": "The Red Means Earth Rule",
+        "body": "Red marks epicenters, faults, errors and destructive actions. It is never decoration, a brand accent or a selected state.",
+        "section": "colors"
+      },
+      {
+        "name": "The Slate-500 Floor",
+        "body": "No readable text is lighter than Quiet Slate (#64748b).",
+        "section": "colors"
+      },
+      {
+        "name": "The Map Stays Clear Rule",
+        "body": "Only zoom controls, attribution, the hint chip and, while the panel is closed, the button that reopens it sit over the map; the search belongs in the top bar, pages and layers in the sidebar, quakes and details in the right panel.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use Survey Sky (#0369a1) for every sky fill under white text; keep Focus Sky (#0284c7) for focus.",
+      "Do head every group in the right panel with a transparent section bar (13px bold uppercase Ink Strong, ruled by Hairline Slate): 36px for a group, 56px from 1024px for a view's title bar, which carries Back at its left end and the close button at its right.",
+      "Do keep the search in the top bar, pages and the layer choice in the left sidebar, and the quake list with its report in its place in the right panel.",
+      "Do use Survey Sky Deep (#075985) for hover and Survey Sky Pressed (#0c4a6e) for press on a sky fill, and Ground Slate hover with Hairline Slate press on slate bar buttons and sidebar rows.",
+      "Do draw a quake with the quake token, the same in list, report and pin, sized `epicenterSize(m) + 12`.",
+      "Do use tabular figures for magnitudes, dates, times, coordinates and counts.",
+      "Do keep 40px fields and buttons with 6px corners, and press feedback of scale 0.97 over 150ms.",
+      "Do put non-map pages on Ground Slate (#f1f5f9) with white cards bordered in Hairline Slate (#e2e8f0).",
+      "Do keep the map's content still when the panel or top bar changes its size.",
+      "Do keep the GEM, PSA and basemap credits visible on the map."
+    ],
+    "donts": [
+      "Don't put white text on sky-600 or lighter.",
+      "Don't use red for anything but epicenters, faults, errors and destructive actions.",
+      "Don't set readable text lighter than Quiet Slate (#64748b).",
+      "Don't float tool cards over the map or open a page with a giant title card.",
+      "Don't use PEIS colours outside intensity chips and pins, or Estimate Violet outside the estimate and its outliers.",
+      "Don't animate layout properties (the dropdowns' grid rows are the one exception) or exceed 250ms for UI motion; under reduced motion, don't move anything.",
+      "Don't move focus on a pointer click; move it only for keyboard opens, Back, closing or reopening the panel, and the drawer.",
+      "Don't add a dark theme or a second typeface."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "fc3365be2c79442929d482eb3a6267d59bd10b745798f87f36e91ec71dbda395"
+  }
+}

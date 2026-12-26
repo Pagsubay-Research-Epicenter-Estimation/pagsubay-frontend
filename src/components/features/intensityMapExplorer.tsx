@@ -2,9 +2,17 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { LngLatBounds, Marker, Popup, type MapLibreMap } from "maplibre-gl";
-import { Crosshair, LoaderCircle, MapPin } from "lucide-react";
+import { CircleAlert, Crosshair, LoaderCircle, Map as MapIcon, MapPin } from "lucide-react";
 import EpicenterEstimateResult from "@/components/features/epicenterEstimateResult";
+import { QuakeHeading } from "@/components/features/intensityReportPanel";
+import {
+  primaryButtonClassName,
+  secondaryButtonClassName,
+} from "@/components/shared/formControls";
+import { PeisChip } from "@/components/features/quakeList";
+import { SectionBar, type PanelCloseAction } from "@/components/shared/sectionBar";
 import { useEpicenterEstimate } from "@/lib/hooks/use-epicenter-estimate";
+import { cn } from "@/lib/utils";
 import {
   countDistinctReportingLocations,
   estimationIntensity,
@@ -20,7 +28,30 @@ type IntensityMapExplorerProps = {
   report: EarthquakeReportSummary;
   observations: IntensityObservation[];
   startEstimation?: boolean;
+  /** Back to the quake's report, with the map as it was before exploring. */
+  onBack: React.MouseEventHandler<HTMLButtonElement>;
+  /** Tucks the whole panel away, from the bar's right end. */
+  close?: PanelCloseAction;
 };
+
+/** An intensity to show or estimate from: a card holding a checkbox or radio, ticked or not. */
+const CHOICE_CARD =
+  "flex h-10 cursor-pointer items-center gap-2 rounded-md border border-pagsubay-slate-300 bg-white px-2.5 transition-colors duration-150 hover:bg-pagsubay-slate-50 has-checked:border-pagsubay-sky-700 has-checked:bg-pagsubay-sky-50 has-checked:hover:bg-pagsubay-sky-100 has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-pagsubay-sky-600 motion-reduce:transition-none";
+const CHOICE_INPUT = "size-4 shrink-0 cursor-pointer accent-pagsubay-sky-700 focus-visible:outline-none";
+const TEXT_BUTTON =
+  "h-8 rounded-md px-2 text-xs font-semibold text-pagsubay-sky-700 transition-colors duration-150 hover:bg-pagsubay-sky-50 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-pagsubay-sky-600 disabled:cursor-default disabled:bg-transparent disabled:text-pagsubay-slate-500 motion-reduce:transition-none";
+const EMPTY_NOTE =
+  "rounded-md border border-dashed border-pagsubay-slate-300 px-3 py-3 text-xs leading-relaxed text-pagsubay-slate-600";
+
+/** How many of the reports listed have a pin: "On the map: 5 of 6 reports. 1 has no valid coordinates." */
+function describeMappedReports(mapped: number, listed: number) {
+  if (listed === 0) return "No intensity selected.";
+  const missing = listed - mapped;
+  return [
+    `On the map: ${mapped} of ${listed} report${listed === 1 ? "" : "s"}.`,
+    missing > 0 ? `${missing} ${missing === 1 ? "has" : "have"} no valid coordinates.` : "",
+  ].filter(Boolean).join(" ");
+}
 
 function intensityLabel(observation: IntensityObservation) {
   const { label } = intensityLevel(observation.reportedIntensity);
@@ -117,7 +148,14 @@ function createEstimateMarker(center: EpicenterCoordinates, recalculated: boolea
     .setPopup(new Popup({ offset: 25 }).setDOMContent(popup));
 }
 
-export default function IntensityMapExplorer({ map, report, observations, startEstimation = false }: IntensityMapExplorerProps) {
+export default function IntensityMapExplorer({
+  map,
+  report,
+  observations,
+  startEstimation = false,
+  onBack,
+  close: closePanel,
+}: IntensityMapExplorerProps) {
   const groups = useMemo(() => groupIntensityObservations(observations), [observations]);
   const [selectedLevels, setSelectedLevels] = useState(() => new Set(groups.map((group) => group.label)));
   const [estimating, setEstimating] = useState(startEstimation);
@@ -176,9 +214,14 @@ export default function IntensityMapExplorer({ map, report, observations, startE
     if (isMappableEstimate(initial)) bounds.extend(estimateCoordinates(initial));
     if (isMappableEstimate(recalculated)) bounds.extend(estimateCoordinates(recalculated));
     map.resize();
-    const { clientWidth, clientHeight } = map.getContainer();
-    const padding = clientWidth > 150 && clientHeight > 180
-      ? { top: 80, right: 48, bottom: 48, left: 48 }
+    const container = map.getContainer();
+    const { clientWidth, clientHeight } = container;
+    // The map's credit runs along the bottom. The published epicenter is often
+    // the southernmost point, so it is fitted clear of the credit.
+    const credit =
+      container.querySelector<HTMLElement>(".maplibregl-ctrl-bottom-right")?.offsetHeight ?? 0;
+    const padding = clientWidth > 150 && clientHeight > 160 + credit
+      ? { top: 80, right: 48, bottom: credit + 40, left: 48 }
       : 20;
     map.fitBounds(bounds, { padding, maxZoom: 11, duration: 700 });
   }, [map, report, fittedObservations, initial, recalculated]);
@@ -202,180 +245,264 @@ export default function IntensityMapExplorer({ map, report, observations, startE
     return () => markers.forEach((marker) => marker.remove());
   }, [map, initial, recalculated]);
 
+  const allLevelsShown = groups.every((group) => selectedLevels.has(group.label));
+  const noLevelShown = !groups.some((group) => selectedLevels.has(group.label));
+  const nothingToSelect = estimating ? estimateGroups.length === 0 : groups.length === 0;
+
   return (
-    <aside aria-label={estimating ? "Epicenter estimation" : "Intensity map filters"} className="flex size-full min-h-0 flex-col bg-pagsubay-slate-100">
-      <div className="shrink-0 border-b border-pagsubay-slate-300 px-5 py-4">
-        <h2 className="text-base font-bold text-pagsubay-slate-800">{estimating ? "Epicenter Estimation" : "Intensity Map"}</h2>
-        <p className="mt-1 text-xs font-medium text-pagsubay-slate-600">
-          M {report.magnitude.toFixed(1)} · {report.location}
-        </p>
-        <button
-          type="button"
-          onClick={() => {
-            close();
-            setEstimating(!estimating);
-          }}
-          className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-pagsubay-sky-700 hover:underline"
+    <aside
+      aria-labelledby="explorer-title"
+      className="size-full overflow-y-auto bg-white lg:flex lg:flex-col lg:overflow-y-hidden"
+    >
+      {/* Stays in view on a desktop while the lists scroll beneath it. */}
+      <div className="lg:shrink-0 lg:border-b lg:border-pagsubay-slate-200">
+        <SectionBar
+          id="explorer-title"
+          back={{ label: "Back to the report", onClick: onBack }}
+          close={closePanel}
         >
-          <Crosshair className="size-4" /> {estimating ? "Explore all intensities" : "Estimate epicenter"}
-        </button>
+          {estimating ? "Epicenter estimate" : "Intensity map"}
+        </SectionBar>
+        <div className="flex flex-col gap-3 px-3 pb-3 pt-3">
+          <QuakeHeading report={report} />
+          <p className="flex items-center gap-2 text-xs text-pagsubay-slate-600">
+            <span className="size-3 shrink-0 rounded-full bg-pagsubay-red-600 shadow-sm ring-2 ring-white" aria-hidden="true" />
+            On the map: the published epicenter
+          </p>
+          <button
+            type="button"
+            onClick={() => {
+              close();
+              setEstimating(!estimating);
+            }}
+            className={secondaryButtonClassName}
+          >
+            {estimating ? (
+              <MapIcon className="size-4" aria-hidden="true" />
+            ) : (
+              <Crosshair className="size-4" aria-hidden="true" />
+            )}
+            {estimating ? "Explore all intensities" : "Estimate epicenter"}
+          </button>
+        </div>
       </div>
 
-      <div className="min-h-0 flex-1 overflow-y-auto px-5 py-4">
+      <div className="lg:min-h-0 lg:flex-1 lg:overflow-y-auto">
         {estimating ? (
-          <div>
-            <h3 className="text-sm font-semibold text-pagsubay-slate-800">Reported intensity</h3>
-            <p className="mt-1 text-xs text-pagsubay-slate-600">Select one PEIS intensity from V to X. Counts show distinct locations with coordinates.</p>
-            {estimateGroups.length === 0 ? (
-              <p className="mt-3 text-xs text-pagsubay-slate-600">No intensities from V to X were reported for this earthquake.</p>
+          <>
+            <div className="flex flex-col gap-3 px-3 pb-4 pt-3">
+              <div>
+                <h3 className="text-xs font-semibold text-pagsubay-slate-700">Reported intensity</h3>
+                <p className="mt-1 text-xs leading-relaxed text-pagsubay-slate-600">
+                  Select one PEIS intensity from V to X. Counts show distinct locations
+                  with coordinates; an estimate needs at least 3.
+                </p>
+              </div>
+              {estimateGroups.length === 0 ? (
+                <p className={EMPTY_NOTE}>
+                  No intensities from V to X were reported for this earthquake, so its
+                  epicenter can&apos;t be estimated.
+                </p>
+              ) : (
+                <div className="grid grid-cols-2 gap-2" role="radiogroup" aria-label="Estimation intensity">
+                  {estimateGroups.map((group) => (
+                    <label key={group.label} className={CHOICE_CARD}>
+                      <input
+                        type="radio"
+                        name="estimation-intensity"
+                        checked={selectedIntensity === group.intensity}
+                        aria-label={`Intensity ${group.label}, ${group.distinctLocations} distinct ${group.distinctLocations === 1 ? "location" : "locations"}`}
+                        className={CHOICE_INPUT}
+                        onChange={() => {
+                          close();
+                          setSelectedIntensity(group.intensity);
+                        }}
+                      />
+                      <PeisChip value={group.label} />
+                      <span className="ml-auto text-xs tabular-nums text-pagsubay-slate-600">
+                        {group.distinctLocations} {group.distinctLocations === 1 ? "location" : "locations"}
+                      </span>
+                    </label>
+                  ))}
+                </div>
+              )}
+              {selectedGroup && (
+                <p className="text-xs text-pagsubay-slate-600" aria-live="polite">
+                  {selectedGroup.distinctLocations} distinct{" "}
+                  {selectedGroup.distinctLocations === 1 ? "location" : "locations"} with
+                  coordinates. {selectedGroup.distinctLocations < 3 && "At least 3 are required."}
+                </p>
+              )}
+              <button
+                type="button"
+                disabled={!selectedGroup || selectedGroup.distinctLocations < 3 || isCalculating}
+                onClick={() => {
+                  if (selectedGroup && selectedGroup.distinctLocations >= 3) {
+                    void calculate(report.id, selectedGroup.intensity);
+                  }
+                }}
+                className={cn(primaryButtonClassName, "w-full")}
+                aria-busy={isCalculating}
+              >
+                {isCalculating ? (
+                  <LoaderCircle className="size-4 motion-safe:animate-spin" aria-hidden="true" />
+                ) : (
+                  <Crosshair className="size-4" aria-hidden="true" />
+                )}
+                {isCalculating ? "Calculating…" : "Estimate epicenter"}
+              </button>
+              {/* Always present, so that a screen reader hears when the estimate is ready. */}
+              <p role="status" className={isCalculating ? "text-xs text-pagsubay-slate-600" : "sr-only"}>
+                {isCalculating
+                  ? "Calculating epicenter and generating report…"
+                  : result
+                    ? "The estimate is ready. Its result is below."
+                    : ""}
+              </p>
+              {error && (
+                <p role="alert" className="flex items-start gap-2 text-sm text-pagsubay-red-700">
+                  <CircleAlert className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
+                  {error}
+                </p>
+              )}
+            </div>
+            {result && (
+              <EpicenterEstimateResult
+                result={result}
+                onClose={close}
+                legend={{
+                  initial: isMappableEstimate(initial),
+                  recalculated: isMappableEstimate(recalculated),
+                  outliers: outlierKeys.size > 0,
+                }}
+                outOfRange={!isMappableEstimate(initial) || (!!recalculated && !isMappableEstimate(recalculated))}
+              />
+            )}
+          </>
+        ) : (
+          <div className="flex flex-col gap-2.5 px-3 pb-4 pt-3">
+            <div className="flex min-h-8 items-center justify-between gap-2">
+              <h3 className="text-xs font-semibold text-pagsubay-slate-700">PEIS intensity</h3>
+              {groups.length > 0 && (
+                <div className="flex items-center gap-1">
+                  <button
+                    type="button"
+                    disabled={allLevelsShown}
+                    className={TEXT_BUTTON}
+                    onClick={() => setSelectedLevels(new Set(groups.map((group) => group.label)))}
+                  >
+                    All
+                  </button>
+                  <button
+                    type="button"
+                    disabled={noLevelShown}
+                    className={TEXT_BUTTON}
+                    onClick={() => setSelectedLevels(new Set())}
+                  >
+                    Clear
+                  </button>
+                </div>
+              )}
+            </div>
+            {groups.length === 0 ? (
+              <p className={EMPTY_NOTE}>No intensities were reported for this earthquake.</p>
             ) : (
-              <div className="mt-3 grid grid-cols-2 gap-2" role="radiogroup" aria-label="Estimation intensity">
-                {estimateGroups.map((group) => (
-                  <label key={group.label} className="flex cursor-pointer items-center gap-2 rounded-md border border-pagsubay-slate-200 bg-white px-2 py-2 text-xs text-pagsubay-slate-800">
+              <div className="grid grid-cols-2 gap-2" role="group" aria-label="Filter reported intensities">
+                {groups.map((group) => (
+                  <label key={group.label} className={CHOICE_CARD}>
                     <input
-                      type="radio"
-                      name="estimation-intensity"
-                      checked={selectedIntensity === group.intensity}
-                      aria-label={`Intensity ${group.label}, ${group.distinctLocations} distinct locations`}
-                      className="size-4 shrink-0 accent-pagsubay-sky-600"
-                      onChange={() => {
-                        close();
-                        setSelectedIntensity(group.intensity);
+                      type="checkbox"
+                      checked={selectedLevels.has(group.label)}
+                      aria-label={`${group.label === "Unknown" ? "Unclassified intensity" : `Intensity ${group.label}`}, ${group.observations.length} ${group.observations.length === 1 ? "report" : "reports"}`}
+                      className={CHOICE_INPUT}
+                      onChange={(event) => {
+                        const checked = event.currentTarget.checked;
+                        setSelectedLevels((previous) => {
+                          const next = new Set(previous);
+                          if (checked) next.add(group.label);
+                          else next.delete(group.label);
+                          return next;
+                        });
                       }}
                     />
-                    <span aria-hidden="true" className={`grid size-6 shrink-0 place-items-center rounded-full bg-current shadow-sm ${group.color}`}>
-                      <span className="text-slate-950">{group.label}</span>
+                    <PeisChip value={group.label} />
+                    <span className="ml-auto text-sm tabular-nums text-pagsubay-slate-700">
+                      {group.observations.length}
                     </span>
-                    <span className="ml-auto text-pagsubay-slate-500">{group.distinctLocations}</span>
                   </label>
                 ))}
               </div>
             )}
-            {selectedGroup && (
-              <p className="mt-3 text-xs text-pagsubay-slate-600" aria-live="polite">
-                {selectedGroup.distinctLocations} distinct locations with coordinates. {selectedGroup.distinctLocations < 3 && "At least 3 are required."}
-              </p>
-            )}
-            <button
-              type="button"
-              disabled={!selectedGroup || selectedGroup.distinctLocations < 3 || isCalculating}
-              onClick={() => {
-                if (selectedGroup && selectedGroup.distinctLocations >= 3) {
-                  void calculate(report.id, selectedGroup.intensity);
-                }
-              }}
-              className="mt-3 inline-flex min-h-9 w-full items-center justify-center gap-2 rounded-md bg-pagsubay-sky-600 px-3 text-sm font-semibold text-white hover:bg-pagsubay-sky-700 disabled:opacity-50"
-              aria-busy={isCalculating}
-            >
-              {isCalculating ? <LoaderCircle className="size-4 animate-spin" /> : <Crosshair className="size-4" />}
-              {isCalculating ? "Calculating…" : "Estimate epicenter"}
-            </button>
-            {isCalculating && <p role="status" className="mt-2 text-xs text-pagsubay-slate-600">Calculating epicenter and generating report…</p>}
-            {error && <p role="alert" className="mt-2 text-xs text-pagsubay-red-700">{error}</p>}
-            {result && (
-              <>
-                <div className="mt-4 grid gap-2 rounded-md bg-white p-3 text-xs text-pagsubay-slate-700" aria-label="Map legend">
-                  <span className="flex items-center gap-2">
-                    <span className="size-3 rounded-full bg-pagsubay-red-600" /> Published epicenter
-                  </span>
-                  {isMappableEstimate(initial) && (
-                    <span className="flex items-center gap-2">
-                      <span className="size-3 rounded-full border-2 border-purple-700" /> Initial estimate
-                    </span>
-                  )}
-                  {isMappableEstimate(recalculated) && (
-                    <span className="flex items-center gap-2">
-                      <span className="size-3 rotate-45 border-2 border-pagsubay-sky-700" /> Recalculated estimate
-                    </span>
-                  )}
-                  {outlierKeys.size > 0 && (
-                    <span className="flex items-center gap-2">
-                      <span className="grid size-3 place-items-center rounded-full bg-purple-800 text-[9px] text-white">!</span> Outlier location
-                    </span>
-                  )}
-                </div>
-                {(!isMappableEstimate(initial) || (recalculated && !isMappableEstimate(recalculated))) && (
-                  <p className="mt-2 text-xs text-pagsubay-red-700">An estimate has coordinates outside the geographic range and cannot be displayed on the map.</p>
-                )}
-                <EpicenterEstimateResult result={result} onClose={close} />
-              </>
-            )}
           </div>
-        ) : <>
-        <div className="flex items-center justify-between gap-2">
-          <h3 className="text-sm font-semibold text-pagsubay-slate-800">PEIS intensity</h3>
-          <div className="flex items-center gap-2 text-xs font-semibold text-pagsubay-sky-700">
-            <button type="button" className="hover:underline" onClick={() => setSelectedLevels(new Set(groups.map((group) => group.label)))}>All</button>
-            <button type="button" className="hover:underline" onClick={() => setSelectedLevels(new Set())}>Clear</button>
-          </div>
-        </div>
-        <div className="mt-3 grid grid-cols-2 gap-2" role="group" aria-label="Filter reported intensities">
-          {groups.map((group) => (
-            <label key={group.label} className="flex cursor-pointer items-center gap-2 rounded-md border border-pagsubay-slate-200 bg-white px-2 py-2 text-xs text-pagsubay-slate-800">
-              <input
-                type="checkbox"
-                checked={selectedLevels.has(group.label)}
-                aria-label={group.label === "Unknown" ? "Unclassified intensity" : `Intensity ${group.label}`}
-                className="size-4 shrink-0 accent-pagsubay-sky-600"
-                onChange={(event) => {
-                  const checked = event.currentTarget.checked;
-                  setSelectedLevels((previous) => {
-                    const next = new Set(previous);
-                    if (checked) next.add(group.label);
-                    else next.delete(group.label);
-                    return next;
-                  });
-                }}
-              />
-              <span aria-hidden="true" className={`flex size-6 shrink-0 items-center justify-center rounded-full bg-current shadow-sm ${group.color}`}>
-                <span className="font-normal text-slate-950">{group.label === "Unknown" ? "?" : group.label}</span>
-              </span>
-              {group.label === "Unknown" && <span className="min-w-0 truncate">Unknown</span>}
-              <span className="ml-auto font-medium text-pagsubay-slate-500">{group.observations.length}</span>
-            </label>
-          ))}
-        </div>
-        </>}
+        )}
 
-        <div className="mt-5 border-t border-pagsubay-slate-200 pt-4">
-          <h3 className="text-sm font-semibold text-pagsubay-slate-800">Reported locations</h3>
-          <p className="mt-1 text-xs text-pagsubay-slate-600" aria-live="polite">
-            {mappedCount} of {visibleObservations.length} visible reports on map
+        <section aria-labelledby="explorer-locations">
+          <SectionBar id="explorer-locations">Reported locations</SectionBar>
+          <p className="px-3 pt-3 text-xs text-pagsubay-slate-600" aria-live="polite">
+            {describeMappedReports(mappedCount, visibleObservations.length)}
           </p>
-          {visibleObservations.length > mappedCount && (
-            <p className="mt-1 text-xs text-pagsubay-slate-600">{visibleObservations.length - mappedCount} without valid coordinates</p>
-          )}
-        </div>
 
-        {visibleGroups.length === 0 ? (
-          <p className="mt-4 text-sm text-pagsubay-slate-600">Select an intensity to show its reported locations.</p>
-        ) : visibleGroups.map((group) => (
-          <section key={group.label} className="mt-4">
-            <h4 className="mb-1 flex items-center gap-1.5 text-xs font-bold text-pagsubay-slate-800">
-              <span aria-hidden="true" className={`size-3 rounded-full bg-current shadow-sm ${group.color}`} />
-              {group.label === "Unknown" ? "Unclassified intensity" : `Intensity ${group.label}`} ({group.observations.length})
-            </h4>
-            <ul className="divide-y divide-pagsubay-slate-200 overflow-hidden rounded-md bg-white">
-              {group.observations.map((observation) => (
-                <li key={observation.id}>
-                  <button
-                    type="button"
-                    disabled={!observationCoordinates(observation)}
-                    onClick={() => openObservation(observation, true)}
-                    className="flex w-full items-center justify-between gap-2 px-3 py-2.5 text-left text-xs font-medium text-pagsubay-slate-800 hover:bg-pagsubay-slate-200 disabled:cursor-default disabled:hover:bg-white"
-                  >
-                    <span>{observation.location ?? "Unknown place"}{group.label === "Unknown" && <span className="block text-pagsubay-slate-500">{intensityLabel(observation)}</span>}{outlierKeys.has(observationCoordinateKey(observation)) && <span className="block text-purple-800">Outlier</span>}</span>
-                    {observationCoordinates(observation) ? (
-                      <MapPin className={`size-4 shrink-0 fill-current stroke-slate-700 ${group.color}`} aria-hidden="true" />
-                    ) : (
-                      <span className="shrink-0 text-[10px] text-pagsubay-slate-500">No coordinates</span>
-                    )}
-                  </button>
-                </li>
+          {visibleGroups.length === 0 ? (
+            <p className={cn(EMPTY_NOTE, "mx-3 mb-4 mt-3")}>
+              {nothingToSelect
+                ? "No reported locations to show."
+                : "Select an intensity above to show its reported locations."}
+            </p>
+          ) : (
+            <div className="pb-3">
+              {visibleGroups.map((group) => (
+                <section key={group.label} className="pt-2">
+                  <h3 className="flex items-center gap-2 px-3 py-1.5 text-xs font-semibold text-pagsubay-slate-700">
+                    <span aria-hidden="true" className="flex">
+                      <PeisChip value={group.label} />
+                    </span>
+                    <span>
+                      {group.label === "Unknown" ? "Unclassified intensity" : `Intensity ${group.label}`}{" "}
+                      <span className="font-normal tabular-nums text-pagsubay-slate-600">
+                        ({group.observations.length})
+                      </span>
+                    </span>
+                  </h3>
+                  <ul className="divide-y divide-pagsubay-slate-100 border-y border-pagsubay-slate-100">
+                    {group.observations.map((observation) => {
+                      const coordinates = observationCoordinates(observation);
+                      return (
+                        <li key={observation.id}>
+                          <button
+                            type="button"
+                            disabled={!coordinates}
+                            onClick={() => openObservation(observation, true)}
+                            className="flex w-full items-center gap-3 px-3 py-2 text-left transition-colors duration-150 hover:bg-pagsubay-slate-50 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-pagsubay-sky-600 disabled:cursor-default disabled:hover:bg-transparent motion-reduce:transition-none"
+                          >
+                            <span className="min-w-0 flex-1">
+                              {coordinates && <span className="sr-only">Show on the map: </span>}
+                              <span className="block text-sm text-pagsubay-slate-900 wrap-break-word">
+                                {observation.location ?? "Unknown place"}
+                              </span>
+                              {group.label === "Unknown" && (
+                                <span className="block text-xs text-pagsubay-slate-600">
+                                  {intensityLabel(observation)}
+                                </span>
+                              )}
+                              {outlierKeys.has(observationCoordinateKey(observation)) && (
+                                <span className="block text-xs font-semibold text-purple-800">Outlier</span>
+                              )}
+                            </span>
+                            {coordinates ? (
+                              <MapPin className="size-4 shrink-0 text-pagsubay-slate-500" aria-hidden="true" />
+                            ) : (
+                              <span className="shrink-0 text-xs text-pagsubay-slate-500">No coordinates</span>
+                            )}
+                          </button>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </section>
               ))}
-            </ul>
-          </section>
-        ))}
+            </div>
+          )}
+        </section>
       </div>
     </aside>
   );

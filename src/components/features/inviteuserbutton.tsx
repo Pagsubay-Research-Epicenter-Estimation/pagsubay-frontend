@@ -1,24 +1,38 @@
 "use client";
 
-import React, { useState } from "react";
-import { HiOutlineUserAdd } from "react-icons/hi";
+import React, { useRef, useState } from "react";
+import { UserPlus } from "lucide-react";
 import InviteUserModal from "@/components/features/InviteUserModal";
+import { primaryButton } from "@/components/features/managementUi";
 
 export default function InviteUserButton() {
   const [isOpen, setIsOpen] = useState(false);
+  const buttonRef = useRef<HTMLButtonElement>(null);
+
+  const handleClose = () => {
+    setIsOpen(false);
+    // "Invitation sent" opens after the form dialog has gone, so it has no
+    // button of its own to hand focus back to: bring focus back here.
+    window.setTimeout(() => {
+      const active = document.activeElement;
+      if (!active || active === document.body) buttonRef.current?.focus();
+    }, 0);
+  };
 
   return (
     <>
       <button
+        ref={buttonRef}
         type="button"
+        aria-haspopup="dialog"
         onClick={() => setIsOpen(true)}
-        className="inline-flex items-center gap-2 rounded-lg bg-[#006699] px-4 py-2 text-sm font-medium text-white shadow-sm transition-colors duration-200 hover:bg-[#004f77]"
+        className={primaryButton}
       >
-        <HiOutlineUserAdd className="size-4" />
-        Invite New User
+        <UserPlus className="size-4" aria-hidden="true" />
+        Invite new user
       </button>
 
-      {isOpen && <InviteUserModal onClose={() => setIsOpen(false)} />}
+      {isOpen && <InviteUserModal onClose={handleClose} />}
     </>
   );
 }

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import {
   Select,
   SelectContent,
@@ -9,6 +9,15 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { toast } from "sonner";
+import {
+  ManagementDialog,
+  Spinner,
+  fieldLabel,
+  primaryButton,
+  secondaryButton,
+  selectTrigger,
+  textInput,
+} from "@/components/features/managementUi";
 import { useRequestSignUp } from "@/lib/mutations/auth-mutations";
 import InviteUserConfirmationModal from "./InviteUserConfirmationModal";
 
@@ -28,14 +37,29 @@ export default function InviteUserModal({ onClose }: InviteUserModalProps) {
   const [role, setRole] = useState<Role | "">("");
   const { mutateAsync: requestSignUp, isPending: isLoading } = useRequestSignUp();
   const [showConfirmation, setShowConfirmation] = useState(false);
+  const emailId = useId();
+  const roleId = useId();
+  const noteId = useId();
+  const formId = useId();
+
+  // Closed while sending, the dialog reports the result with a toast.
+  const isOpenRef = useRef(true);
+  useEffect(() => {
+    isOpenRef.current = true;
+    return () => {
+      isOpenRef.current = false;
+    };
+  }, []);
 
   const isValid = email.trim() !== "" && role !== "";
 
   const handleSend = async () => {
-    if (!isValid) return;
+    if (!isValid || isLoading) return;
+    const invitedEmail = email.trim();
     try {
-      await requestSignUp({ email: email.trim(), role });
-      setShowConfirmation(true); // show success modal
+      await requestSignUp({ email: invitedEmail, role });
+      if (isOpenRef.current) setShowConfirmation(true); // show success modal
+      else toast.success(`Invitation sent to ${invitedEmail}.`);
     } catch (error) {
       const message =
         error instanceof Error ? error.message : "Failed to send invite.";
@@ -47,91 +71,91 @@ export default function InviteUserModal({ onClose }: InviteUserModalProps) {
   if (showConfirmation) {
     return (
       <InviteUserConfirmationModal
-        invitedEmail={email} // pass the invited email
+        invitedEmail={email.trim()} // pass the invited email
         onContinue={onClose}
       />
     );
   }
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40">
-      <div className="w-full max-w-md rounded-xl border border-pagsubay-slate-200 bg-white p-8 shadow-lg font-pagsubay">
-        <h2 className="mb-6 text-lg font-bold text-pagsubay-slate-800">
-          Invite New User
-        </h2>
-
-        <div className="space-y-4">
-          <div className="flex flex-col gap-1.5">
-            <label
-              htmlFor="invite-email"
-              className="text-sm text-pagsubay-slate-500"
-            >
-              Email
-            </label>
-            <input
-              id="invite-email"
-              type="email"
-              placeholder="email@gmail.com"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              className="w-full rounded-md border border-pagsubay-slate-200 bg-pagsubay-slate-100 px-3 py-2 text-sm text-pagsubay-slate-700 placeholder:text-pagsubay-slate-400 focus:outline-none focus:ring-2 focus:ring-pagsubay-sky-500"
-            />
-          </div>
-
-          <div className="flex flex-col gap-1.5">
-            <label
-              htmlFor="invite-role"
-              className="text-sm text-pagsubay-slate-500"
-            >
-              Access Rights
-            </label>
-            <Select
-              value={role}
-              onValueChange={(value) => setRole(value as Role)}
-            >
-              <SelectTrigger
-                id="invite-role"
-                className="w-full rounded-md border border-pagsubay-slate-200 bg-white px-3 py-2 text-sm text-pagsubay-slate-700 focus:ring-2 focus:ring-pagsubay-sky-500"
-              >
-                <SelectValue placeholder="Select a role" />
-              </SelectTrigger>
-              <SelectContent>
-                {ROLES.map((r) => (
-                  <SelectItem key={r.value} value={r.value}>
-                    {r.label}
-                  </SelectItem>
-                ))}
-              </SelectContent>
-            </Select>
-          </div>
-
-          <p className="text-xs leading-relaxed text-pagsubay-slate-400">
-            This action cannot be undone. This will send an auto-generated email
-            to this address inviting them to use the system, along with a magic
-            link which allows them to register and apply as a user for this
-            system.
-          </p>
-        </div>
-
-        <div className="mt-8 flex justify-end gap-3">
-          <button
-            type="button"
-            onClick={onClose}
-            disabled={isLoading}
-            className="rounded-md bg-pagsubay-slate-200 px-5 py-2 text-sm font-medium text-pagsubay-slate-800 transition-colors hover:bg-pagsubay-slate-300 disabled:cursor-not-allowed disabled:opacity-60"
-          >
+    <ManagementDialog
+      title="Invite new user"
+      description="Send an invitation to register for Pagsubay."
+      onClose={onClose}
+      footer={
+        <>
+          <button type="button" onClick={onClose} disabled={isLoading} className={secondaryButton}>
             Cancel
           </button>
           <button
-            type="button"
-            onClick={handleSend}
+            type="submit"
+            form={formId}
+            aria-describedby={noteId}
             disabled={!isValid || isLoading}
-            className="rounded-md bg-pagsubay-sky-600 px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-pagsubay-sky-700 disabled:cursor-not-allowed disabled:opacity-60"
+            className={primaryButton}
           >
-            {isLoading ? "Sending..." : "Send"}
+            {isLoading ? <Spinner /> : null}
+            {isLoading ? "Sending…" : "Send invitation"}
           </button>
+        </>
+      }
+    >
+      <form
+        id={formId}
+        noValidate
+        onSubmit={(event) => {
+          event.preventDefault();
+          void handleSend();
+        }}
+        className="flex flex-col gap-4"
+      >
+        <div className="flex flex-col gap-1.5">
+          <label htmlFor={emailId} className={fieldLabel}>
+            Email address
+          </label>
+          <input
+            id={emailId}
+            type="email"
+            inputMode="email"
+            autoComplete="off"
+            spellCheck={false}
+            placeholder="name@example.com"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            disabled={isLoading}
+            className={textInput}
+          />
         </div>
-      </div>
-    </div>
+
+        <div className="flex flex-col gap-1.5">
+          <label htmlFor={roleId} className={fieldLabel}>
+            Role
+          </label>
+          <Select
+            value={role}
+            onValueChange={(value) => setRole(value as Role)}
+            disabled={isLoading}
+          >
+            <SelectTrigger id={roleId} className={selectTrigger}>
+              <SelectValue placeholder="Select a role" />
+            </SelectTrigger>
+            <SelectContent>
+              {ROLES.map((r) => (
+                <SelectItem key={r.value} value={r.value}>
+                  {r.label}
+                </SelectItem>
+              ))}
+            </SelectContent>
+          </Select>
+        </div>
+
+        <p id={noteId} className="text-xs leading-relaxed text-pagsubay-slate-600">
+          This action cannot be undone. This will send an auto-generated email
+          to this address inviting them to use the system, along with a magic
+          link which allows them to register and apply as a user for this
+          system.
+        </p>
+      </form>
+    </ManagementDialog>
   );
 }
