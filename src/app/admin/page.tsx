@@ -1,17 +1,5 @@
-"use client";
-
-import React from "react";
 import PageHeader from "@/components/shared/pageHeader";
-import { HiHome } from "react-icons/hi2";
 
 export default function AdminPage() {
-  return (
-    <div className="space-y-6 pt-2">
-      <PageHeader
-        title="Admin Dashboard"
-        description="Welcome to the admin dashboard!"
-        icon={HiHome}
-      />
-    </div>
-  );
+  return <PageHeader title="Admin Dashboard" />;
 }

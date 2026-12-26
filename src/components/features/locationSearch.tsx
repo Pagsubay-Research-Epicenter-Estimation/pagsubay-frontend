@@ -62,8 +62,10 @@ export function LocationSearch({
         <ComboboxInput
           placeholder="Search a region"
           aria-label="Search regions"
+          title={value ? formatLocationLabel(value) : undefined}
           showClear
-          className="h-full w-full rounded-md border-0 shadow-none [&_input]:font-medium [&_input]:text-pagsubay-slate-700"
+          // A long name ends in an ellipsis while the field isn't focused.
+          className="h-full w-full rounded-md border-0 shadow-none [&_input]:text-ellipsis [&_input]:font-medium [&_input]:text-pagsubay-slate-700"
         >
           <InputGroupAddon align="inline-start">
             {isLoading ? <Spinner /> : <Search />}

@@ -1,15 +1,25 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
-import { HiOutlineUserAdd } from "react-icons/hi";
+import { Info } from "lucide-react";
 import PageHeader from "@/components/shared/pageHeader";
 import ManagementTableShell, {
-  ManagementTableMessageRow,
+  ManagementTableMessage,
+  ManagementTableNotice,
+  ManagementTableSkeletonRows,
+  managementCellClass,
+  managementRowClass,
+  managementTextCellClass,
+  pinnedBodyCellClass,
+  pinnedEdgeClass,
+  pinnedHeadClass,
+  type ManagementTableColumn,
 } from "@/components/features/ManagementTableShell";
 import ReviewKYCDocumentBtn from "@/components/features/ReviewKYCDocumentBtn";
 import InviteUserButton from "@/components/features/inviteuserbutton";
 import { useUser } from "@/lib/queries/auth-queries";
 import { TableCell, TableRow } from "@/components/ui/table";
+import { cn } from "@/lib/utils";
 
 type ResearcherRecord = {
   id: string;
@@ -20,15 +30,17 @@ type ResearcherRecord = {
   organization: string;
 };
 
-const ROW_HEIGHT_CLASS = "h-10";
 const ROWS_PER_PAGE_OPTIONS = [10, 15, 25];
-const TABLE_HEADERS = [
+/** While the table scrolls sideways, the review column stays pinned to its right edge. */
+const PIN_REVIEW = cn("in-data-overflows:right-0", pinnedEdgeClass);
+
+const TABLE_HEADERS: ManagementTableColumn[] = [
   "Last Name",
   "First Name",
   "Email",
   "Job Title",
   "Organization",
-  "Review / Approval",
+  { label: "Review / Approval", align: "right", className: cn(pinnedHeadClass, PIN_REVIEW) },
 ];
 
 const SAMPLE_ROWS: ResearcherRecord[] = [
@@ -98,25 +110,39 @@ export default function SuperAdminKycPage() {
   const startIndex = (currentPage - 1) * rowsPerPage;
   const endIndex = Math.min(startIndex + rowsPerPage, totalCount);
   const rangeLabel =
-    totalCount === 0 ? "0-0 of 0" : `${startIndex + 1}-${endIndex} of ${totalCount}`;
+    totalCount === 0 ? "0 of 0" : `${startIndex + 1}–${endIndex} of ${totalCount}`;
   const paginatedRows = filteredRows.slice(startIndex, startIndex + rowsPerPage);
 
-  return (
-    <div className="flex h-full min-h-0 flex-col gap-6 pt-2">
-      <div className="flex items-start justify-between gap-4">
-        <PageHeader
-          title="KYC Management Page"
-          description="Manage KYC submissions"
-          icon={HiOutlineUserAdd}
-        />
+  const message =
+    !isAdminLoading && paginatedRows.length === 0 ? (
+      searchQuery.trim() ? (
+        <ManagementTableMessage title="No KYC submissions match your search." />
+      ) : (
+        <ManagementTableMessage title="No KYC submissions found." />
+      )
+    ) : undefined;
 
-        <div className="pt-16">
-          <InviteUserButton />
-        </div>
-      </div>
+  return (
+    <div className="flex flex-col gap-5">
+      <PageHeader
+        title="KYC Management"
+        description="Manage KYC submissions"
+        actions={<InviteUserButton />}
+      />
 
       <ManagementTableShell
+        label="KYC submissions"
         columns={TABLE_HEADERS}
+        // The filters act on User Management's list, not on these rows.
+        showFilters={false}
+        searchLabel="Search KYC submissions"
+        searchPlaceholder="Search submissions"
+        notice={
+          <ManagementTableNotice icon={<Info />}>
+            <strong className="font-semibold">Sample data:</strong> KYC submissions
+            aren&apos;t connected yet. These rows are examples, not real applicants.
+          </ManagementTableNotice>
+        }
         searchValue={searchQuery}
         onSearchChange={(e) => {
           setSearchQuery(e.target.value);
@@ -133,41 +159,41 @@ export default function SuperAdminKycPage() {
         canNextPage={currentPage < totalPages}
         onPreviousPage={() => setPage((p) => Math.max(1, p - 1))}
         onNextPage={() => setPage((p) => Math.min(totalPages, p + 1))}
+        isBusy={isAdminLoading}
+        message={message}
       >
         {isAdminLoading ? (
-          <ManagementTableMessageRow colSpan={TABLE_HEADERS.length}>
-            Verifying admin session authorization...
-          </ManagementTableMessageRow>
-        ) : paginatedRows.length > 0 ? (
+          <ManagementTableSkeletonRows
+            columnCount={TABLE_HEADERS.length}
+            rowCount={4}
+            label="Checking your session…"
+          />
+        ) : (
           paginatedRows.map((row) => (
-            <TableRow
-              key={row.id}
-              className={`${ROW_HEIGHT_CLASS} border-b border-slate-100 hover:bg-slate-50`}
-            >
-              <TableCell className="px-4 text-sm text-slate-800">
+            <TableRow key={row.id} className={cn(managementRowClass, "group")}>
+              <TableCell className={cn(managementTextCellClass, "min-w-32 font-medium text-pagsubay-slate-900")}>
                 {row.lastName}
               </TableCell>
-              <TableCell className="px-4 text-sm text-slate-800">
+              <TableCell className={cn(managementTextCellClass, "min-w-28 text-pagsubay-slate-900")}>
                 {row.firstName}
               </TableCell>
-              <TableCell className="px-4 text-sm text-slate-800">
-                {row.email}
+              <TableCell className={managementCellClass}>
+                {/* One line; a very long address is cut, and shown whole on hover. */}
+                <span className="block max-w-72 truncate" title={row.email}>
+                  {row.email}
+                </span>
               </TableCell>
-              <TableCell className="px-4 text-sm text-slate-800">
+              <TableCell className={cn(managementTextCellClass, "min-w-40")}>
                 {row.jobTitle}
               </TableCell>
-              <TableCell className="px-4 text-sm text-slate-800">
+              <TableCell className={cn(managementTextCellClass, "min-w-40")}>
                 {row.organization}
               </TableCell>
-              <TableCell className="px-4 text-center">
-                <ReviewKYCDocumentBtn />
+              <TableCell className={cn(managementCellClass, pinnedBodyCellClass, PIN_REVIEW, "text-right")}>
+                <ReviewKYCDocumentBtn applicantName={`${row.firstName} ${row.lastName}`} />
               </TableCell>
             </TableRow>
           ))
-        ) : (
-          <ManagementTableMessageRow colSpan={TABLE_HEADERS.length}>
-            No KYC submissions found.
-          </ManagementTableMessageRow>
         )}
       </ManagementTableShell>
     </div>

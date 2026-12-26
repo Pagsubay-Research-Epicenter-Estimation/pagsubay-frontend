@@ -1,6 +1,6 @@
 "use client"
 
-import React, { useState } from "react"
+import React, { useId, useState } from "react"
 import { Calendar } from "lucide-react"
 import {
   Select,
@@ -9,12 +9,13 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select"
-import { Button } from "@/components/ui/button"
 import {
   Popover,
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover"
+import { cn } from "@/lib/utils"
+import { primaryButtonClassName } from "@/components/shared/formControls"
 
 interface YearDropdownProps {
   onYearChange?: (value: string) => void
@@ -35,6 +36,8 @@ export function YearDropdown({
   const [startYear, setStartYear] = useState<string>(defaultValue)
   const [endYear, setEndYear] = useState<string>("")
   const [isOpen, setIsOpen] = useState(false)
+  const labelId = useId()
+  const valueId = useId()
 
   // Generate array of years
   const years = Array.from(
@@ -105,66 +108,69 @@ export function YearDropdown({
     setEndYear("")
   }
 
+  const modeButton = (active: boolean) =>
+    cn(
+      "h-9 flex-1 rounded-md border text-xs font-semibold transition-[color,background-color,border-color,scale] duration-150 ease-out active:scale-[0.97] motion-reduce:active:scale-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pagsubay-sky-600",
+      active
+        ? "border-pagsubay-sky-700 bg-pagsubay-sky-700 text-white"
+        : "border-pagsubay-slate-300 bg-white text-pagsubay-slate-700 hover:bg-pagsubay-slate-50",
+    )
+  const yearTrigger =
+    "h-10! w-full border-pagsubay-slate-300 bg-white text-sm text-pagsubay-slate-900 data-[placeholder]:text-pagsubay-slate-500"
+
   return (
-    <div className="font-pagsubay w-full flex flex-col items-stretch gap-1.25">
+    <div className="flex w-full flex-col gap-1.5">
       {label && (
-        <label className="block text-sm font-medium text-pagsubay-slate-700">
+        <span id={labelId} className="text-sm font-medium text-pagsubay-slate-700">
           {label}
-        </label>
+        </span>
       )}
 
       <Popover open={isOpen} onOpenChange={setIsOpen}>
-          <div className="flex w-full items-center gap-0 rounded-md border border-pagsubay-slate-300 bg-white shadow-xs h-7.5">
-          <div className="flex-1 px-3 py-2">
-            <span className={`text-sm font-medium ${displayValue ? "text-pagsubay-slate-900" : "text-pagsubay-slate-400"}`}>
+        <PopoverTrigger asChild>
+          <button
+            type="button"
+            aria-labelledby={label ? `${labelId} ${valueId}` : valueId}
+            className="flex h-10 w-full items-center justify-between gap-2 rounded-md border border-pagsubay-slate-300 bg-white px-3 text-left text-sm transition-colors duration-150 hover:bg-pagsubay-slate-50 focus-visible:border-pagsubay-sky-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pagsubay-sky-600/20 aria-expanded:border-pagsubay-sky-600"
+          >
+            <span
+              id={valueId}
+              className={displayValue ? "text-pagsubay-slate-900" : "text-pagsubay-slate-500"}
+            >
               {displayValue || "Select year"}
             </span>
-          </div>
-          <PopoverTrigger asChild>
-            <button className="flex h-full items-center justify-center px-3 py-2 text-pagsubay-slate-500 hover:text-pagsubay-slate-700 hover:bg-pagsubay-slate-50 transition-colors rounded-r-md">
-              <Calendar className="size-4" />
-            </button>
-          </PopoverTrigger>
-        </div>
+            <Calendar className="size-4 shrink-0 text-pagsubay-slate-500" aria-hidden="true" />
+          </button>
+        </PopoverTrigger>
 
-        <PopoverContent className="w-72 p-4 overflow-hidden" align="end" side="bottom" sideOffset={8}>
+        <PopoverContent className="w-72 p-4" align="end" side="bottom" sideOffset={8}>
           <div className="flex flex-col gap-4">
-            {/* Mode Selection */}
-            <div className="flex gap-2">
-              <Button
+            <div className="flex gap-2" role="group" aria-label="Year or range">
+              <button
+                type="button"
+                aria-pressed={mode === "single"}
                 onClick={() => handleModeChange("single")}
-                size="sm"
-                variant="outline"
-                className={`flex-1 text-xs ${
-                  mode === "single"
-                    ? "bg-pagsubay-sky-600 text-white border-pagsubay-sky-600"
-                    : "border-pagsubay-slate-300 text-pagsubay-slate-700"
-                }`}
+                className={modeButton(mode === "single")}
               >
-                Single Year
-              </Button>
-              <Button
+                Single year
+              </button>
+              <button
+                type="button"
+                aria-pressed={mode === "range"}
                 onClick={() => handleModeChange("range")}
-                size="sm"
-                variant="outline"
-                className={`flex-1 text-xs ${
-                  mode === "range"
-                    ? "bg-pagsubay-sky-600 text-white border-pagsubay-sky-600"
-                    : "border-pagsubay-slate-300 text-pagsubay-slate-700"
-                }`}
+                className={modeButton(mode === "range")}
               >
-                Year Range
-              </Button>
+                Year range
+              </button>
             </div>
 
-            {/* Single Year Mode */}
             {mode === "single" && (
-              <div className="flex flex-col gap-2">
-                <label className="text-xs font-medium text-pagsubay-slate-600">
-                  Select Year
-                </label>
+              <div className="flex flex-col gap-1.5">
+                <span id={`${labelId}-single`} className="text-xs font-semibold text-pagsubay-slate-700">
+                  Year
+                </span>
                 <Select value={startYear} onValueChange={setStartYear}>
-                  <SelectTrigger className="border-pagsubay-slate-300 text-pagsubay-slate-700">
+                  <SelectTrigger aria-labelledby={`${labelId}-single`} className={yearTrigger}>
                     <SelectValue placeholder="Choose a year" />
                   </SelectTrigger>
                   <SelectContent className="max-h-64!" position="popper">
@@ -178,16 +184,15 @@ export function YearDropdown({
               </div>
             )}
 
-            {/* Year Range Mode */}
             {mode === "range" && (
               <div className="grid grid-cols-2 gap-3">
-                <div className="flex flex-col gap-2">
-                  <label className="text-xs font-medium text-pagsubay-slate-600">
-                    Start Year
-                  </label>
+                <div className="flex flex-col gap-1.5">
+                  <span id={`${labelId}-from`} className="text-xs font-semibold text-pagsubay-slate-700">
+                    From
+                  </span>
                   <Select value={startYear} onValueChange={setStartYear}>
-                    <SelectTrigger className="border-pagsubay-slate-300 text-pagsubay-slate-700">
-                      <SelectValue placeholder="From" />
+                    <SelectTrigger aria-labelledby={`${labelId}-from`} className={yearTrigger}>
+                      <SelectValue placeholder="Start" />
                     </SelectTrigger>
                     <SelectContent className="max-h-64!" position="popper">
                       {startYears.map((year) => (
@@ -199,13 +204,13 @@ export function YearDropdown({
                   </Select>
                 </div>
 
-                <div className="flex flex-col gap-2">
-                  <label className="text-xs font-medium text-pagsubay-slate-600">
-                    End Year
-                  </label>
+                <div className="flex flex-col gap-1.5">
+                  <span id={`${labelId}-to`} className="text-xs font-semibold text-pagsubay-slate-700">
+                    To
+                  </span>
                   <Select value={endYear} onValueChange={setEndYear}>
-                    <SelectTrigger className="border-pagsubay-slate-300 text-pagsubay-slate-700">
-                      <SelectValue placeholder="To" />
+                    <SelectTrigger aria-labelledby={`${labelId}-to`} className={yearTrigger}>
+                      <SelectValue placeholder="End" />
                     </SelectTrigger>
                     <SelectContent className="max-h-64!" position="popper">
                       {endYears.map((year) => (
@@ -219,13 +224,14 @@ export function YearDropdown({
               </div>
             )}
 
-            <Button
+            <button
+              type="button"
               onClick={handleYearSelect}
               disabled={mode === "single" ? !startYear : !startYear || !endYear}
-              className="w-full bg-pagsubay-sky-600 text-white hover:bg-pagsubay-sky-700 disabled:opacity-50"
+              className={cn(primaryButtonClassName, "w-full")}
             >
               Apply
-            </Button>
+            </button>
           </div>
         </PopoverContent>
       </Popover>

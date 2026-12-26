@@ -1,10 +1,17 @@
 "use client";
 
-import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import React, {
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import "maplibre-gl/dist/maplibre-gl.css";
 import {
   MapLibreMap,
   Marker,
+  NavigationControl,
   Popup,
   setWorkerUrl,
   type GeoJSONSource,
@@ -12,27 +19,25 @@ import {
   type PointLike,
 } from "maplibre-gl";
 import type { FeatureCollection, GeoJsonProperties } from "geojson";
-import {
-  ArrowLeft,
-  ChevronLeft,
-  ChevronRight,
-  LocateFixed,
-  MapPin,
-} from "lucide-react";
+import { PanelBottomOpen, PanelRightOpen } from "lucide-react";
 import { toast } from "sonner";
-import { RadiusDropdown } from "@/components/features/radiusdropdown";
-import { LocationSearch } from "@/components/features/locationSearch";
-import { MapControlField } from "@/components/features/mapControlField";
-import { MapLayersControl } from "@/components/features/mapLayersControl";
-import { MapLegend } from "@/components/features/mapLegend";
-import { MonthFilter } from "@/components/features/monthFilter";
+import { CatalogSearch } from "@/components/features/catalogSearch";
+import {
+  EarthquakeListPanel,
+  QUAKE_LIST_PANEL_ID,
+  type QuakeListStatus,
+} from "@/components/features/earthquakeListPanel";
+import {
+  epicenterSize,
+  formatDay,
+  tokenFontSize,
+  tokenSize,
+} from "@/components/features/quakeList";
 import IntensityReportPanel from "@/components/features/intensityReportPanel";
 import IntensityMapExplorer from "@/components/features/intensityMapExplorer";
 import PlaceInfoPanel from "@/components/features/placeInfoPanel";
-import {
-  HISTORICAL_CATALOG_RADIUS_LIMITS,
-  HISTORICAL_CATALOG_MAPLIBRE as MAP_SETTINGS,
-} from "@/lib/config/historical-catalog";
+import { ShellSlot } from "@/components/layout/shell-slots";
+import { HISTORICAL_CATALOG_MAPLIBRE as MAP_SETTINGS } from "@/lib/config/historical-catalog";
 import { HISTORICAL_CATALOG_REGION_LOCATIONS } from "@/data/locations";
 import { useEarthquakeReports } from "@/lib/queries/earthquake-report-queries";
 import { useLocationBoundary } from "@/lib/hooks/use-location-boundary";
@@ -48,13 +53,9 @@ import {
   addActiveFaultLayers,
   describeFault,
 } from "@/lib/maps/active-faults";
-import {
-  DEFAULT_VISIBLE_LAYERS,
-  showMapLayers,
-  toggleMapLayer,
-  visibleAreaLayer,
-  type MapLayerId,
-} from "@/lib/maps/map-layers";
+import { showMapLayers, visibleAreaLayer } from "@/lib/maps/map-layers";
+import { useMapLayerStore } from "@/stores/useMapLayerStore";
+import { cn } from "@/lib/utils";
 import {
   describePopulationArea,
   POPULATION_FILL_LAYER,
@@ -74,30 +75,49 @@ const CATALOG_AREA_LAYERS = [BOUNDARY_FILL_LAYER, "boundary-outline", "radius-fi
 
 const FIT_DURATION_MS = 700;
 const RADIUS_ANIMATION_MS = 520;
+/** The right-hand panel, and the map's button that brings it back once tucked away. */
+const MAP_PANEL_ID = "map-panel";
+const SHOW_PANEL_ID = "show-panel";
 
 /**
- * A red circle centered on the epicenter, following PHIVOLCS bulletin maps.
- * aria-pressed keeps the selection indicator in sync with the report panel.
+ * An epicenter pin, after PHIVOLCS bulletin maps: a red dot sized by
+ * magnitude, with the magnitude on it once the dot is big enough to read.
+ * Under the pointer, here or in the sidebar list (data-hovered), or picked
+ * (aria-pressed), the dot grows into the quake token the list draws,
+ * magnitude and all. A picked one is darker and ringed, and pings for those
+ * who allow motion.
  */
 function createEpicenterMarker(
   report: EarthquakeReportSummary,
-  onSelect: () => void,
+  { onSelect, onHover }: { onSelect: () => void; onHover: (hovering: boolean) => void },
 ) {
+  const size = epicenterSize(report.magnitude);
+  const token = tokenSize(report.magnitude);
+  const magnitude = report.magnitude.toFixed(1);
   const element = document.createElement("button");
   element.type = "button";
   element.dataset.reportId = report.id;
   element.className =
-    "group grid size-8 cursor-pointer place-items-center rounded-full aria-pressed:z-[1] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pagsubay-sky-600";
+    "group grid cursor-pointer place-items-center rounded-full aria-pressed:z-[2] data-[hovered=true]:z-[1] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pagsubay-sky-600";
+  // The token's size, which also gives a small dot a bigger target.
+  element.style.width = `${token}px`;
+  element.style.height = `${token}px`;
   element.setAttribute(
     "aria-label",
-    `Earthquake ${report.eventId}, magnitude ${report.magnitude}, ${report.location}`,
+    `Earthquake, magnitude ${report.magnitude}, ${report.date} ${report.time}, ${report.location}`,
   );
   element.setAttribute("aria-pressed", "false");
+  // The token waits, unseen, at the dot's size (--dot) and grows from there.
   element.innerHTML = `
-    <span aria-hidden="true" class="pointer-events-none col-start-1 row-start-1 hidden size-5 animate-ping rounded-full bg-pagsubay-red-600/35 [animation-duration:1.8s] motion-safe:group-aria-pressed:block"></span>
-    <span aria-hidden="true" class="pointer-events-none col-start-1 row-start-1 size-[18px] rounded-full bg-pagsubay-red-600 shadow-sm group-aria-pressed:bg-pagsubay-red-700"></span>
+    <span aria-hidden="true" class="pointer-events-none col-start-1 row-start-1 hidden animate-ping rounded-full bg-pagsubay-red-600/35 [animation-duration:1.4s] [animation-iteration-count:3] motion-safe:group-aria-pressed:block" style="width:${token}px;height:${token}px"></span>
+    <span aria-hidden="true" class="pointer-events-none col-start-1 row-start-1 grid place-items-center rounded-full bg-pagsubay-red-600 font-bold leading-none tabular-nums text-white shadow-[0_1px_3px_rgb(15_23_42/0.45)] ring-2 ring-white" style="width:${size}px;height:${size}px;font-size:${Math.round(size * 0.34)}px">${size >= 24 ? magnitude : ""}</span>
+    <span aria-hidden="true" class="pointer-events-none col-start-1 row-start-1 grid scale-(--dot) place-items-center rounded-full bg-pagsubay-red-600 font-bold leading-none tabular-nums text-white opacity-0 shadow-[0_1px_3px_rgb(15_23_42/0.45)] ring-2 ring-white transition-[opacity,scale] duration-150 ease-out group-hover:scale-100 group-hover:opacity-100 group-data-[hovered=true]:scale-100 group-data-[hovered=true]:opacity-100 group-aria-pressed:scale-100 group-aria-pressed:bg-pagsubay-red-700 group-aria-pressed:opacity-100 group-aria-pressed:outline-2 group-aria-pressed:outline-offset-1 group-aria-pressed:outline-pagsubay-red-700 motion-reduce:scale-100 motion-reduce:transition-opacity" style="--dot:${(size / token).toFixed(3)};width:${token}px;height:${token}px;font-size:${tokenFontSize(token)}px">${magnitude}</span>
   `;
   element.addEventListener("click", onSelect);
+  element.addEventListener("pointerenter", () => onHover(true));
+  element.addEventListener("pointerleave", () => onHover(false));
+  element.addEventListener("focus", () => onHover(true));
+  element.addEventListener("blur", () => onHover(false));
 
   return new Marker({ element, anchor: "center" }).setLngLat([
     report.longitude,
@@ -115,6 +135,19 @@ function formatMonth(month: string) {
 }
 
 /**
+ * A Back button pressed from the keyboard (Enter or Space give a click with
+ * no count), after which the focus is handed on to where Back led.
+ */
+function isKeyboardClick(event: React.MouseEvent) {
+  return event.detail === 0;
+}
+
+/** When a quake happened, as text that sorts in time order. */
+function quakeTime(report: EarthquakeReportSummary) {
+  return report.occurredAt ?? `${report.date}T${report.time}`;
+}
+
+/**
  * Adds the searched location's highlight and the radius circle, both empty
  * for now, beneath the layer given.
  */
@@ -122,13 +155,13 @@ function addAreaLayers(map: MapLibreMap, beforeLayerId?: string) {
   map.addSource("boundary", { type: "geojson", data: EMPTY });
   map.addSource("radius", { type: "geojson", data: EMPTY });
 
-  // pagsubay-sky-600 (#0284c7), as in the OpenLayers map.
+  // The region is context: a light pagsubay-sky-600 (#0284c7) tint and outline.
   map.addLayer(
     {
       id: BOUNDARY_FILL_LAYER,
       type: "fill",
       source: "boundary",
-      paint: { "fill-color": "#0284c7", "fill-opacity": 0.2 },
+      paint: { "fill-color": "#0284c7", "fill-opacity": 0.07 },
     },
     beforeLayerId,
   );
@@ -148,7 +181,7 @@ function addAreaLayers(map: MapLibreMap, beforeLayerId?: string) {
       id: "boundary-outline",
       type: "line",
       source: "boundary",
-      paint: { "line-color": "#0284c7", "line-width": 2 },
+      paint: { "line-color": "#0284c7", "line-width": 1.5 },
     },
     beforeLayerId,
   );
@@ -157,21 +190,21 @@ function addAreaLayers(map: MapLibreMap, beforeLayerId?: string) {
       id: "radius-fill",
       type: "fill",
       source: "radius",
-      paint: { "fill-color": "#0f172a", "fill-opacity": 0.18 },
+      paint: { "fill-color": "#0369a1", "fill-opacity": 0.14 },
     },
     beforeLayerId,
   );
-  // Dashed, which only shows over the population and soil colours: there the
-  // circle is drawn as this outline alone, so as not to darken them.
+  // The searched area leads: a pagsubay-sky-700 (#0369a1) dashed edge. Over
+  // the population and soil colours the circle is drawn as this edge alone.
   map.addLayer(
     {
       id: "radius-outline",
       type: "line",
       source: "radius",
       paint: {
-        "line-color": "#0f172a",
-        "line-opacity": 0.08,
-        "line-width": 1,
+        "line-color": "#0369a1",
+        "line-opacity": 0.95,
+        "line-width": 2,
         "line-dasharray": [3, 2],
       },
     },
@@ -186,12 +219,11 @@ function addAreaLayers(map: MapLibreMap, beforeLayerId?: string) {
  * drawn as a dark outline with a white edge, and the circle as a dashed line.
  */
 function styleAreaLayers(map: MapLibreMap, overColouredAreas: boolean) {
-  map.setPaintProperty(BOUNDARY_FILL_LAYER, "fill-opacity", overColouredAreas ? 0 : 0.2);
+  map.setPaintProperty(BOUNDARY_FILL_LAYER, "fill-opacity", overColouredAreas ? 0 : 0.07);
   map.setLayoutProperty("boundary-casing", "visibility", overColouredAreas ? "visible" : "none");
   map.setPaintProperty("boundary-outline", "line-color", overColouredAreas ? "#1e293b" : "#0284c7");
-  map.setPaintProperty("radius-fill", "fill-opacity", overColouredAreas ? 0 : 0.18);
-  map.setPaintProperty("radius-outline", "line-opacity", overColouredAreas ? 0.9 : 0.08);
-  map.setPaintProperty("radius-outline", "line-width", overColouredAreas ? 1.5 : 1);
+  map.setPaintProperty("radius-fill", "fill-opacity", overColouredAreas ? 0 : 0.14);
+  map.setPaintProperty("radius-outline", "line-color", overColouredAreas ? "#0f172a" : "#0369a1");
 }
 
 function drawRadiusCircle(
@@ -205,8 +237,8 @@ function drawRadiusCircle(
 }
 
 /**
- * The room to leave around a fitted area, starting below the title card and
- * controls drawn over the top of the map. MapLibre refuses to move at all
+ * The room to leave around a fitted area, starting below the hint drawn over
+ * the top of the map. MapLibre refuses to move at all
  * when the padding does not fit in the map, as on a narrow screen with a
  * side panel open, so fall back to a small one there.
  */
@@ -244,11 +276,6 @@ function describeFaultForPopup(properties: GeoJsonProperties) {
   return { title: name, details: movement ? [`Movement: ${movement}`] : [] };
 }
 
-type HistoricalCatalogMapLibreProps = {
-  /** Shown over the map's top-left corner, before the search controls. */
-  header?: React.ReactNode;
-};
-
 type IntensityExploration = {
   report: EarthquakeReportSummary;
   observations: IntensityObservation[];
@@ -256,19 +283,21 @@ type IntensityExploration = {
   catalogCamera: JumpToOptions;
 };
 
-export default function HistoricalCatalogMapLibre({
-  header,
-}: HistoricalCatalogMapLibreProps) {
+export default function HistoricalCatalogMapLibre() {
   const [initialFilters] = useState(loadCatalogFilters);
   const initialRadiusMeters = metersFromRadius(
     initialFilters.appliedRadius.value,
     initialFilters.appliedRadius.unit,
   );
   const mapElementRef = useRef<HTMLDivElement | null>(null);
-  /** The title card and search controls drawn over the top of the map. */
+  /** The hint over the top of the map, which fitted areas stay below. */
   const controlsRef = useRef<HTMLDivElement | null>(null);
+  /** The map's box, and where it was on screen when last measured. */
+  const mapBoxRef = useRef<HTMLDivElement | null>(null);
+  const lastMapBoxRef = useRef<{ rect: DOMRect; windowWidth: number; windowHeight: number } | null>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const faultPopupRef = useRef<Popup | null>(null);
+  const hoverPopupRef = useRef<Popup | null>(null);
   const exploringRef = useRef(false);
   /** Where the radius circle is drawn: inside the searched location. */
   const circleCenterRef = useRef<[number, number] | null>(null);
@@ -289,14 +318,20 @@ export default function HistoricalCatalogMapLibre({
   const [exploration, setExploration] = useState<IntensityExploration | null>(null);
   /** Whether the searched place's PSA details are shown, after a click on it. */
   const [isPlaceInfoOpen, setIsPlaceInfoOpen] = useState(false);
-  /** The layers picked with the Layers button. */
-  const [visibleLayers, setVisibleLayers] = useState<MapLayerId[]>(
-    DEFAULT_VISIBLE_LAYERS,
-  );
+  /** The layer picked in the sidebar's display options, if any. */
+  const mapLayer = useMapLayerStore((state) => state.layer);
+  const visibleLayers = useMemo(() => (mapLayer ? [mapLayer] : []), [mapLayer]);
   const areaLayer = visibleAreaLayer(visibleLayers);
+  /** The right-hand panel, which its bar's button tucks away to give the map the room. */
+  const [isPanelOpen, setIsPanelOpen] = useState(true);
+  const panelRef = useRef<HTMLDivElement | null>(null);
   /** The radius drawn on the map and sent to the API, applied on Confirm or a new location. */
   const [appliedRadius, setAppliedRadius] = useState(initialFilters.appliedRadius);
   const [month, setMonth] = useState(initialFilters.month);
+  /** The quake under the pointer, on the map or in the list. */
+  const [hoveredReportId, setHoveredReportId] = useState<string | null>(null);
+  /** The report was opened from the list, so it takes the focus. */
+  const [focusReportOnOpen, setFocusReportOnOpen] = useState(false);
   const { boundary, status: boundaryStatus } =
     useLocationBoundary(selectedLocation);
 
@@ -325,11 +360,17 @@ export default function HistoricalCatalogMapLibre({
     data: reportPage,
     isFetching: isLoadingReports,
     error: reportsError,
+    refetch: refetchReports,
   } = useEarthquakeReports(filters, circleCenter !== null);
-  /** One marker per event ID. Entries without one (approved submissions) are left out. */
+  /**
+   * One marker per event ID, newest first, as the sidebar lists them. Entries
+   * without one (approved submissions) are left out.
+   */
   const epicenters = useMemo(
     () => circleCenter
-      ? (reportPage?.data ?? []).filter((report) => report.eventId !== null)
+      ? (reportPage?.data ?? [])
+          .filter((report) => report.eventId !== null)
+          .sort((a, b) => quakeTime(b).localeCompare(quakeTime(a)))
       : [],
     [circleCenter, reportPage],
   );
@@ -343,6 +384,43 @@ export default function HistoricalCatalogMapLibre({
     () => exploration ? [exploration.report] : epicenters,
     [exploration, epicenters],
   );
+
+  /**
+   * Resizes the map to its box. When the box moved because something beside,
+   * above or under it took or gave up room (the panel coming and going, or
+   * the search fields going to two lines), the map's content is kept still
+   * on screen: without this the whole map would jump by half that much. A
+   * resized window keeps the usual centre instead.
+   */
+  const syncMapBox = useCallback((map: MapLibreMap) => {
+    const box = mapBoxRef.current;
+    if (!box) return;
+    const last = lastMapBoxRef.current;
+    const rect = box.getBoundingClientRect();
+    lastMapBoxRef.current = { rect, windowWidth: window.innerWidth, windowHeight: window.innerHeight };
+    map.resize();
+    if (
+      !last ||
+      last.windowWidth !== window.innerWidth ||
+      last.windowHeight !== window.innerHeight ||
+      map.isMoving()
+    ) {
+      return;
+    }
+    const shiftX = (rect.left + rect.right - last.rect.left - last.rect.right) / 2;
+    const shiftY = (rect.top + rect.bottom - last.rect.top - last.rect.bottom) / 2;
+    if (Math.abs(shiftX) >= 0.5 || Math.abs(shiftY) >= 0.5) {
+      map.panBy([shiftX, shiftY], { animate: false });
+    }
+  }, []);
+
+  useEffect(() => {
+    const box = mapBoxRef.current;
+    if (!loadedMap || !box) return;
+    const observer = new ResizeObserver(() => syncMapBox(loadedMap));
+    observer.observe(box);
+    return () => observer.disconnect();
+  }, [loadedMap, syncMapBox]);
 
   useEffect(() => {
     saveCatalogFilters({
@@ -385,7 +463,7 @@ export default function HistoricalCatalogMapLibre({
       zoom: MAP_SETTINGS.zoom,
       minZoom: MAP_SETTINGS.minZoom,
       maxZoom: MAP_SETTINGS.maxZoom,
-      // The map stays flat and north-up, as the OpenLayers one does.
+      // The map stays flat and north-up.
       maxPitch: 0,
       dragRotate: false,
       pitchWithRotate: false,
@@ -397,6 +475,7 @@ export default function HistoricalCatalogMapLibre({
     });
     map.touchZoomRotate.disableRotation();
     map.keyboard.disableRotation();
+    map.addControl(new NavigationControl({ showCompass: false }), "top-left");
     mapRef.current = map;
 
     map.on("load", () => {
@@ -467,9 +546,9 @@ export default function HistoricalCatalogMapLibre({
       }
 
       setSelectedReportId(null);
-      setIsPlaceInfoOpen(
-        clickableFeaturesAt(event.point, [BOUNDARY_FILL_LAYER]).length > 0,
-      );
+      const isOnPlace = clickableFeaturesAt(event.point, [BOUNDARY_FILL_LAYER]).length > 0;
+      setIsPlaceInfoOpen(isOnPlace);
+      if (isOnPlace) setIsPanelOpen(true);
 
       const [area] = clickableFeaturesAt(event.point, AREA_FILL_LAYERS);
       if (!area) {
@@ -490,6 +569,8 @@ export default function HistoricalCatalogMapLibre({
       cancelAnimationFrame(radiusAnimationRef.current);
       faultPopup.remove();
       faultPopupRef.current = null;
+      hoverPopupRef.current?.remove();
+      hoverPopupRef.current = null;
       map.remove();
       mapRef.current = null;
       setLoadedMap(null);
@@ -589,13 +670,61 @@ export default function HistoricalCatalogMapLibre({
   useEffect(() => {
     if (!loadedMap) return;
     const markers = displayedEpicenters.map((report) =>
-      createEpicenterMarker(report, () => {
-        setSelectedReportId(report.id);
-        setIsPlaceInfoOpen(false);
+      createEpicenterMarker(report, {
+        onSelect: () => {
+          setSelectedReportId(report.id);
+          setIsPlaceInfoOpen(false);
+          setFocusReportOnOpen(false);
+          setIsPanelOpen(true);
+        },
+        onHover: (hovering) =>
+          setHoveredReportId((current) =>
+            hovering ? report.id : current === report.id ? null : current,
+          ),
       }).addTo(loadedMap),
     );
     return () => markers.forEach((marker) => marker.remove());
   }, [loadedMap, displayedEpicenters]);
+
+  // A quake picked in the list, or by the report's arrows, may lie outside the
+  // view: bring its pin in, keeping the zoom.
+  useEffect(() => {
+    if (!loadedMap || !selectedReport) return;
+    const lngLat: [number, number] = [selectedReport.longitude, selectedReport.latitude];
+    const { x, y } = loadedMap.project(lngLat);
+    const { clientWidth, clientHeight } = loadedMap.getContainer();
+    const margin = 48;
+    if (x >= margin && x <= clientWidth - margin && y >= margin && y <= clientHeight - margin) return;
+    loadedMap.easeTo({ center: lngLat, duration: FIT_DURATION_MS });
+  }, [loadedMap, selectedReport]);
+
+  // The hovered quake's magnitude, time and place, over its pin: from the
+  // pin itself, or from its row in the list.
+  useEffect(() => {
+    if (!loadedMap) return;
+    const report = displayedEpicenters.find((entry) => entry.id === hoveredReportId);
+    if (!report) {
+      hoverPopupRef.current?.remove();
+      return;
+    }
+    hoverPopupRef.current ??= new Popup({
+      closeButton: false,
+      closeOnClick: false,
+      maxWidth: "260px",
+      className: "pointer-events-none",
+    });
+    hoverPopupRef.current
+      // Clear of the token the hovered pin has grown into.
+      .setOffset(tokenSize(report.magnitude) / 2 + 6)
+      .setLngLat([report.longitude, report.latitude])
+      .setDOMContent(
+        createPopupContent({
+          title: `Magnitude ${report.magnitude.toFixed(1)}`,
+          details: [`${formatDay(report.date)} · ${report.time} PHT`, report.location],
+        }),
+      )
+      .addTo(loadedMap);
+  }, [loadedMap, hoveredReportId, displayedEpicenters]);
 
   useEffect(() => {
     if (reportsError) toast.error(reportsError.message);
@@ -609,21 +738,13 @@ export default function HistoricalCatalogMapLibre({
           "aria-pressed",
           String(element.dataset.reportId === selectedReportId),
         );
+        element.dataset.hovered = String(element.dataset.reportId === hoveredReportId);
       });
-  }, [loadedMap, selectedReportId, displayedEpicenters]);
+  }, [loadedMap, selectedReportId, hoveredReportId, displayedEpicenters]);
 
   const selectReportByOffset = (offset: number) => {
-    if (selectedReportIndex < 0) return;
-
-    const nextIndex =
-      (selectedReportIndex + offset + epicenters.length) % epicenters.length;
-    setSelectedReportId(epicenters[nextIndex].id);
-  };
-
-  const selectMonth = (nextMonth: string | null | undefined) => {
-    if (!isCatalogMonth(nextMonth)) return;
-    setMonth(nextMonth);
-    setSelectedReportId(null);
+    const next = selectedReportIndex < 0 ? undefined : epicenters[selectedReportIndex + offset];
+    if (next) setSelectedReportId(next.id);
   };
 
   const exploreIntensities = (observations: IntensityObservation[], startEstimation = false) => {
@@ -646,192 +767,279 @@ export default function HistoricalCatalogMapLibre({
     });
   };
 
-  const backToCatalog = () => {
+  /**
+   * Leaves the intensity map for the catalog, with the map as it was before.
+   * A search changed meanwhile, in the top bar, leaves it too.
+   */
+  const leaveExploration = () => {
     if (!exploration || !loadedMap) return;
     loadedMap.stop();
     loadedMap.jumpTo(exploration.catalogCamera);
     exploringRef.current = false;
-    setSelectedReportId(exploration.report.id);
     setExploration(null);
   };
 
+  const backToReport = (event: React.MouseEvent) => {
+    if (!exploration) return;
+    const { report } = exploration;
+    leaveExploration();
+    setSelectedReportId(report.id);
+    setFocusReportOnOpen(isKeyboardClick(event));
+  };
+
+  const selectMonth = (nextMonth: string | null | undefined) => {
+    if (!isCatalogMonth(nextMonth)) return;
+    leaveExploration();
+    setMonth(nextMonth);
+    setSelectedReportId(null);
+  };
+
+  const changeLocation = (location: LocationOption | null) => {
+    leaveExploration();
+    // A new place's details wait for a click on it.
+    setSelectedLocation(location);
+    setIsPlaceInfoOpen(false);
+    setAppliedRadius(radius);
+    setSelectedReportId(null);
+  };
+
+  /** A radius typed in but not applied yet: Confirm applies it. */
+  const radiusPending = metersFromRadius(radius.value, radius.unit) !== radiusMeters;
+
+  const confirmSearch = () => {
+    leaveExploration();
+    if (!radiusPending) fitToCircle();
+    setAppliedRadius(radius);
+    setSelectedReportId(null);
+  };
+
+  const selectFromList = (id: string) => {
+    setSelectedReportId(id);
+    setIsPlaceInfoOpen(false);
+    setFocusReportOnOpen(true);
+  };
+
+  // Back from a report, the keyboard lands on that quake's row in the list.
+  const backToList = (event: React.MouseEvent) => {
+    const id = selectedReportId;
+    setSelectedReportId(null);
+    if (!id || !isKeyboardClick(event)) return;
+    requestAnimationFrame(() => {
+      document.querySelector<HTMLElement>(`[data-quake-row="${CSS.escape(id)}"]`)?.focus();
+    });
+  };
+
+  const closePlaceInfo = (event: React.MouseEvent) => {
+    setIsPlaceInfoOpen(false);
+    if (!isKeyboardClick(event)) return;
+    requestAnimationFrame(() => document.getElementById(QUAKE_LIST_PANEL_ID)?.focus());
+  };
+
+  // Tucked away by keyboard, the focus goes to the button that brings the
+  // panel back; brought back by keyboard, it goes to the panel.
+  const closePanel = (event: React.MouseEvent) => {
+    setIsPanelOpen(false);
+    if (!isKeyboardClick(event)) return;
+    requestAnimationFrame(() => document.getElementById(SHOW_PANEL_ID)?.focus());
+  };
+
+  const openPanel = (event: React.MouseEvent) => {
+    setIsPanelOpen(true);
+    if (!isKeyboardClick(event)) return;
+    requestAnimationFrame(() => panelRef.current?.focus());
+  };
+
+  const panelClose = { label: "Close the panel", onClick: closePanel, controls: MAP_PANEL_ID };
+
+  const appliedRadiusLabel = `${appliedRadius.value} ${appliedRadius.unit}`;
+  const monthLabel = formatMonth(month);
+
+  /** The list's state: its status and loading wait on the region's outline first. */
+  const listStatus: QuakeListStatus =
+    !selectedLocation || boundaryStatus === "error"
+      ? "no-region"
+      : !circleCenter || (isLoadingReports && !reportPage)
+        ? "loading"
+        : reportsError && !reportPage
+          ? "error"
+          : "ready";
+  const previousMonth = pagination?.previousMonth;
+  const nextMonth = pagination?.nextMonth;
+
+  /**
+   * The next step on the map, shown over its top as HazardHunterPH does.
+   * How the month's list is doing is the panel's to say.
+   */
+  const hint = exploration
+    ? null
+    : !selectedLocation
+      ? "Search a region above to see its earthquakes."
+      : !circleCenter
+        ? boundaryStatus === "error"
+          ? "Couldn't load this region's outline. Choose it again."
+          : "Loading the region…"
+        : radiusPending
+          ? `Press Confirm to search within ${radius.value} ${radius.unit}.`
+          : listStatus !== "ready" || epicenters.length === 0 || selectedReport || isPlaceInfoOpen
+            ? null
+            : (
+                <>
+                  <span className="pointer-coarse:hidden">Click</span>
+                  <span className="hidden pointer-coarse:inline">Tap</span> a red
+                  pin{isPanelOpen ? ", or a quake in the list," : ""} to see what people felt.
+                </>
+              );
+
+  /** The panel's view on top of the list, if any: deeper views win. */
+  const detailView =
+    exploration && loadedMap
+      ? "explorer"
+      : selectedReport
+        ? "report"
+        : isPlaceInfoOpen && selectedLocation
+          ? "place"
+          : null;
+
   return (
-    <section className="flex h-full flex-col overflow-hidden bg-white lg:flex-row">
-      <div className="relative min-h-0 min-w-0 flex-1">
-        {/*
-          MapLibre's stylesheet makes the map element position: relative, and
-          beats Tailwind classes on it, so a wrapper does the positioning.
-        */}
-        <div className="absolute inset-0">
-          <div ref={mapElementRef} className="size-full" />
-        </div>
+    <>
+      <ShellSlot name="header">
+        <CatalogSearch
+          location={selectedLocation}
+          onLocationChange={changeLocation}
+          isLocationLoading={boundaryStatus === "loading"}
+          initialRadius={initialFilters.radius}
+          onRadiusChange={(value, unit) => setRadius({ value, unit })}
+          month={month}
+          onMonthChange={selectMonth}
+          canConfirm={circleCenter !== null}
+          pendingRadius={radiusPending ? `${radius.value} ${radius.unit}` : null}
+          onConfirm={confirmSearch}
+        />
+      </ShellSlot>
 
-        {/*
-          The title card, then the search controls beside it. On wide screens
-          (lg) they stay on one row, with the labels' tops in line with the
-          card's top edge. On narrow screens the controls wrap below the card,
-          pulled up by their labels' height (-mt-5) with a taller row gap
-          (gap-y-8) to keep the labels clear of it. Only the cards themselves
-          take clicks; the space around them is left to the map.
-        */}
-        <div
-          ref={controlsRef}
-          className={`pointer-events-none absolute inset-x-5 top-5 z-10 flex-wrap items-start lg:flex-nowrap lg:[&>*:first-child]:shrink-0 gap-x-3 gap-y-8 *:pointer-events-auto ${exploration ? "hidden" : "flex"}`}
-        >
-          {header}
-
-          <div className="-mt-5 flex w-[min(91vw,680px)] lg:mt-0 flex-col gap-3 lg:w-auto lg:min-w-0 lg:max-w-[760px] lg:flex-1 lg:flex-row lg:flex-wrap lg:items-end">
-            <MapControlField label="Region" className="w-full lg:w-auto lg:min-w-[160px] lg:flex-1">
-              <LocationSearch
-                locations={HISTORICAL_CATALOG_REGION_LOCATIONS}
-                value={selectedLocation}
-                onLocationChange={(location) => {
-                  // A new place's details wait for a click on it.
-                  setSelectedLocation(location);
-                  setIsPlaceInfoOpen(false);
-                  setAppliedRadius(radius);
-                  setSelectedReportId(null);
-                }}
-                isLoading={boundaryStatus === "loading"}
-              />
-            </MapControlField>
-
-            <MapControlField label="Radius" className="w-full lg:w-[150px] lg:shrink-0">
-              <RadiusDropdown
-                defaultValue={initialFilters.radius.value}
-                defaultUnit={initialFilters.radius.unit}
-                label=""
-                min={HISTORICAL_CATALOG_RADIUS_LIMITS.min}
-                max={HISTORICAL_CATALOG_RADIUS_LIMITS.max}
-                className="h-full"
-                controlClassName="h-full border-0 shadow-none"
-                stepperClassName="border-l-0"
-                onRadiusChange={(value, unit) => setRadius({ value, unit })}
-              />
-            </MapControlField>
-
-            <MapControlField label="Month" className="w-full lg:w-[170px] lg:shrink-0">
-              <MonthFilter
-                value={month}
-                onChange={selectMonth}
-              />
-            </MapControlField>
-
-            <button
-              type="button"
-              disabled={!circleCenter}
-              className="inline-flex h-10 shrink-0 items-center justify-center gap-2 rounded-md bg-pagsubay-sky-600 px-6 text-sm font-semibold text-white shadow-lg transition hover:bg-pagsubay-sky-700 disabled:opacity-50 lg:px-4"
-              onClick={() => {
-                if (metersFromRadius(radius.value, radius.unit) === radiusMeters) {
-                  fitToCircle();
-                }
-                setAppliedRadius(radius);
-                setSelectedReportId(null);
-              }}
-            >
-              <LocateFixed className="size-4" />
-              Confirm
-            </button>
+      <section className="flex h-full flex-col overflow-hidden bg-white">
+        <div ref={mapBoxRef} className="relative min-h-0 min-w-0 flex-1">
+          {/*
+            MapLibre's stylesheet makes the map element position: relative, and
+            beats Tailwind classes on it, so a wrapper does the positioning.
+          */}
+          <div className="absolute inset-0">
+            <div ref={mapElementRef} className="size-full" />
           </div>
 
-          <button
-            type="button"
-            className="ml-auto inline-flex shrink-0 size-10 items-center justify-center rounded-full bg-white/95 text-pagsubay-slate-700 shadow-md ring-1 ring-pagsubay-slate-200"
-            aria-label="Current map location"
+          <div
+            ref={controlsRef}
+            className={cn(
+              "pointer-events-none absolute inset-x-0 top-3 z-10 flex justify-center px-14",
+              // Clear of the button that brings the panel back.
+              !isPanelOpen && "sm:pr-44",
+            )}
           >
-            <MapPin className="size-5" />
-          </button>
+            {hint ? (
+              <p className="max-w-xl rounded-md bg-pagsubay-slate-900/90 px-4 py-2 text-center text-sm font-medium text-white shadow-md">
+                {hint}
+              </p>
+            ) : null}
+          </div>
+
+          {isPanelOpen ? null : (
+            <button
+              id={SHOW_PANEL_ID}
+              type="button"
+              onClick={openPanel}
+              aria-controls={MAP_PANEL_ID}
+              aria-expanded="false"
+              className="absolute right-2.5 top-2.5 z-10 flex h-10 items-center gap-2 rounded-md border border-pagsubay-slate-300 bg-white px-3 text-sm font-semibold text-pagsubay-slate-800 shadow-md transition-[opacity,background-color,scale] duration-150 ease-out hover:bg-pagsubay-slate-50 active:scale-[0.97] active:bg-pagsubay-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pagsubay-sky-600 starting:opacity-0 motion-reduce:active:scale-100 max-sm:h-11 max-sm:px-3"
+            >
+              <PanelRightOpen className="size-4.5 max-lg:hidden" aria-hidden="true" />
+              <PanelBottomOpen className="size-4.5 lg:hidden" aria-hidden="true" />
+              <span className="sr-only">Show </span>
+              <span className="max-sm:sr-only">Earthquakes</span>
+            </button>
+          )}
         </div>
+      </section>
 
-        {exploration && (
-          <div className="absolute left-5 top-5 z-10 flex flex-wrap items-center gap-3">
-            <button
-              type="button"
-              onClick={backToCatalog}
-              className="inline-flex h-10 items-center justify-center gap-2 rounded-md bg-white px-4 text-sm font-semibold text-pagsubay-slate-800 shadow-md hover:bg-pagsubay-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pagsubay-sky-600"
-            >
-              <ArrowLeft className="size-4" />
-              Back to Catalog
-            </button>
-            <span className="flex h-10 items-center gap-2 rounded-md bg-white px-3 text-xs font-medium text-pagsubay-slate-700 shadow-md">
-              <span className="size-3 rounded-full bg-pagsubay-red-600" aria-hidden="true" />
-              Published epicenter
-            </span>
+      {/*
+        The month's list, and a quake's report or a place's details in its
+        place, in the shell's panel slot: the whole height of the window at
+        its right edge from 1024px, under the map below that. The list stays
+        drawn while hidden, so it keeps its scroll for Back. Tucked away, the
+        panel gives the map its room.
+      */}
+      <ShellSlot name="panel">
+        <div
+          id={MAP_PANEL_ID}
+          ref={panelRef}
+          role="region"
+          aria-label="Earthquake panel"
+          tabIndex={-1}
+          hidden={!isPanelOpen}
+          className="size-full bg-white outline-none"
+        >
+          <div
+            hidden={detailView !== null}
+            className="size-full transition-[opacity,translate] duration-150 ease-out starting:-translate-x-2 starting:opacity-0 motion-reduce:starting:translate-x-0"
+          >
+            <EarthquakeListPanel
+              status={listStatus}
+              monthLabel={monthLabel}
+              radiusLabel={appliedRadiusLabel}
+              reports={epicenters}
+              selectedId={selectedReportId}
+              onSelect={selectFromList}
+              onHover={setHoveredReportId}
+              onPreviousMonth={
+                isCatalogMonth(previousMonth) && !isLoadingReports ? () => selectMonth(previousMonth) : null
+              }
+              onNextMonth={
+                isCatalogMonth(nextMonth) && !isLoadingReports ? () => selectMonth(nextMonth) : null
+              }
+              onRetry={() => void refetchReports()}
+              isRetrying={isLoadingReports}
+              close={panelClose}
+            />
           </div>
-        )}
 
-        <MapLayersControl
-          className="absolute bottom-5 left-5 z-10"
-          visibleLayers={visibleLayers}
-          onToggleLayer={(id) =>
-            setVisibleLayers((visible) => toggleMapLayer(visible, id))
-          }
-        />
-
-        <MapLegend
-          className="absolute bottom-12 right-2.5 z-10"
-          visibleLayers={visibleLayers}
-        />
-
-        {!exploration && circleCenter && (
-          <div className="absolute bottom-5 left-1/2 z-10 flex -translate-x-1/2 items-center overflow-hidden rounded-md bg-white/95 text-sm text-pagsubay-slate-700 shadow-md ring-1 ring-pagsubay-slate-200">
-            <button
-              type="button"
-              disabled={!isCatalogMonth(pagination?.previousMonth) || isLoadingReports}
-              onClick={() => selectMonth(pagination?.previousMonth)}
-              className="flex size-10 items-center justify-center hover:bg-pagsubay-slate-100 disabled:opacity-40"
-              aria-label="Previous month"
+          {detailView ? (
+            <div
+              key={detailView}
+              className="size-full transition-[opacity,translate] duration-150 ease-out starting:translate-x-2 starting:opacity-0 motion-reduce:starting:translate-x-0"
             >
-              <ChevronLeft className="size-4" />
-            </button>
-            <span className="min-w-44 px-3 text-center" aria-live="polite">
-              {isLoadingReports
-                ? "Loading…"
-                : reportsError
-                  ? "Unable to load earthquakes"
-                  : `${formatMonth(month)} · ${epicenters.length} earthquake${epicenters.length === 1 ? "" : "s"}`}
-            </span>
-            <button
-              type="button"
-              disabled={!isCatalogMonth(pagination?.nextMonth) || isLoadingReports}
-              onClick={() => selectMonth(pagination?.nextMonth)}
-              className="flex size-10 items-center justify-center hover:bg-pagsubay-slate-100 disabled:opacity-40"
-              aria-label="Next month"
-            >
-              <ChevronRight className="size-4" />
-            </button>
-          </div>
-        )}
-      </div>
-
-      {(exploration || selectedReport || (isPlaceInfoOpen && selectedLocation)) && (
-        <div className="h-[45%] min-h-0 shrink-0 lg:h-full lg:w-[330px]">
-          {exploration && loadedMap ? (
-            <IntensityMapExplorer
-              key={exploration.report.id}
-              map={loadedMap}
-              report={exploration.report}
-              observations={exploration.observations}
-              startEstimation={exploration.startEstimation}
-            />
-          ) : selectedReport ? (
-            <IntensityReportPanel
-              report={selectedReport}
-              currentIndex={selectedReportIndex}
-              totalReports={epicenters.length}
-              onPrevious={() => selectReportByOffset(-1)}
-              onNext={() => selectReportByOffset(1)}
-              onExplore={exploreIntensities}
-            />
-          ) : isPlaceInfoOpen && selectedLocation ? (
-            <PlaceInfoPanel
-              location={selectedLocation}
-              onClose={() => setIsPlaceInfoOpen(false)}
-              initialTab={areaLayer === "soil-types" ? "soil-types" : "population"}
-            />
+              {exploration && loadedMap ? (
+                <IntensityMapExplorer
+                  key={exploration.report.id}
+                  map={loadedMap}
+                  report={exploration.report}
+                  observations={exploration.observations}
+                  startEstimation={exploration.startEstimation}
+                  onBack={backToReport}
+                  close={panelClose}
+                />
+              ) : selectedReport ? (
+                <IntensityReportPanel
+                  report={selectedReport}
+                  currentIndex={selectedReportIndex}
+                  totalReports={epicenters.length}
+                  onPrevious={() => selectReportByOffset(-1)}
+                  onNext={() => selectReportByOffset(1)}
+                  onExplore={exploreIntensities}
+                  onBack={backToList}
+                  focusOnOpen={focusReportOnOpen}
+                  close={panelClose}
+                />
+              ) : selectedLocation ? (
+                <PlaceInfoPanel
+                  location={selectedLocation}
+                  onClose={closePlaceInfo}
+                  initialTab={areaLayer === "soil-types" ? "soil-types" : "population"}
+                  close={panelClose}
+                />
+              ) : null}
+            </div>
           ) : null}
         </div>
-      )}
-    </section>
+      </ShellSlot>
+    </>
   );
 }

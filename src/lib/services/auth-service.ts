@@ -15,11 +15,20 @@ type ApiError = {
   message?: string | string[];
 };
 
-const parseErrorMessage = (error: ApiError | null) => {
-  if (!error?.message) return "Login failed. Please try again.";
+const parseErrorMessage = (error: ApiError | null, fallback: string) => {
+  if (!error?.message) return fallback;
   if (Array.isArray(error.message)) return error.message.join(" ");
   return error.message;
 };
+
+/** The error body the API sent, or null when it sent none or no JSON. */
+const readError = (response: Response): Promise<ApiError | null> =>
+  response.json().catch(() => null);
+
+/** Throws the API's own message for a failed response, or the fallback. */
+async function throwIfFailed(response: Response, fallback: string) {
+  if (!response.ok) throw new Error(parseErrorMessage(await readError(response), fallback));
+}
 
 export const login = async (payload: LoginPayload): Promise<LoginResponse> => {
   const response = await fetch(`${API_BASE_URL}/auth/login`, {
@@ -31,16 +40,7 @@ export const login = async (payload: LoginPayload): Promise<LoginResponse> => {
     body: JSON.stringify(payload),
   });
 
-  if (!response.ok) {
-    let errorBody: ApiError | null = null;
-    try {
-      errorBody = (await response.json()) as ApiError;
-    } catch {
-      errorBody = null;
-    }
-    throw new Error(parseErrorMessage(errorBody));
-  }
-
+  await throwIfFailed(response, "Login failed. Please try again.");
   return (await response.json()) as LoginResponse;
 };
 
@@ -54,14 +54,9 @@ export const validateSignUp = async (
   );
 
   if (!response.ok) {
-    let errorBody: ApiError | null = null;
-    try {
-      errorBody = (await response.json()) as ApiError;
-    } catch {
-      errorBody = null;
-    }
+    const errorBody = await readError(response);
     if (response.status === 400 || response.status === 401 || response.status === 403) {
-      throw new InvalidInvitationError(errorBody?.message ? parseErrorMessage(errorBody) : undefined);
+      throw new InvalidInvitationError(errorBody?.message ? parseErrorMessage(errorBody, "") : undefined);
     }
     throw new Error("Unable to verify your invitation. Please try again.");
   }
@@ -86,16 +81,7 @@ export const uploadVerificationDocument = async (
     },
   );
 
-  if (!response.ok) {
-    let errorBody: ApiError | null = null;
-    try {
-      errorBody = (await response.json()) as ApiError;
-    } catch {
-      errorBody = null;
-    }
-    throw new Error(parseErrorMessage(errorBody));
-  }
-
+  await throwIfFailed(response, "Couldn't upload the document. Please try again.");
   const result = (await response.json()) as {
     data: VerificationDocument;
   };
@@ -113,16 +99,7 @@ export const completeSignUp = async (payload: CompleteSignupPayload) => {
     body: JSON.stringify(payload),
   });
 
-  if (!response.ok) {
-    let errorBody: ApiError | null = null;
-    try {
-      errorBody = (await response.json()) as ApiError;
-    } catch {
-      errorBody = null;
-    }
-    throw new Error(parseErrorMessage(errorBody));
-  }
-
+  await throwIfFailed(response, "Couldn't finish signing up. Please try again.");
   return response.json();
 };
 
@@ -138,16 +115,7 @@ export const requestSignUp = async (
     body: JSON.stringify(payload),
   });
 
-  if (!response.ok) {
-    let errorBody: ApiError | null = null;
-    try {
-      errorBody = (await response.json()) as ApiError;
-    } catch {
-      errorBody = null;
-    }
-    throw new Error(parseErrorMessage(errorBody));
-  }
-
+  await throwIfFailed(response, "Couldn't send the invitation. Please try again.");
   return response.json();
 };
 

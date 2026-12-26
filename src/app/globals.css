@@ -2,14 +2,21 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
+/* Kept so the shadcn components' dark: classes stay off: nothing sets .dark. */
 @custom-variant dark (&:is(.dark *));
 
 :root {
+  /* Pagsubay's colours. Use them as bg-pagsubay-sky-700, text-pagsubay-slate-600, … */
+  --pagsubay-sky-50: #f0f9ff;
+  --pagsubay-sky-100: #e0f2fe;
+  --pagsubay-sky-200: #bae6fd;
   --pagsubay-sky-400: #38bdf8;
   --pagsubay-sky-500: #0ea5e9;
   --pagsubay-sky-600: #0284c7;
   --pagsubay-sky-700: #0369a1;
   --pagsubay-sky-800: #075985;
+  --pagsubay-sky-900: #0c4a6e;
+  --pagsubay-slate-50: #f8fafc;
   --pagsubay-slate-100: #f1f5f9;
   --pagsubay-slate-200: #e2e8f0;
   --pagsubay-slate-300: #cbd5e1;
@@ -18,73 +25,59 @@
   --pagsubay-slate-600: #475569;
   --pagsubay-slate-700: #334155;
   --pagsubay-slate-800: #1e293b;
+  --pagsubay-slate-900: #0f172a;
   --pagsubay-red-500: #ef4444;
   --pagsubay-red-600: #dc2626;
   --pagsubay-red-700: #b91c1c;
-  --pagsubay-red-800: #991b1b;
-  --pagsubay-red-900: #7f1d1d;
-  --pagsubay-red-950: #450a0a;
-  --pagsubay-zinc-700: #3f3f46;
-  --pagsubay-zinc-800: #27272a;
-  --pagsubay-zinc-900: #18181b;
-  --pagsubay-zinc-950: #09090b;
-  /* How to use colors:
-    --texts--
-    text-pagsubay-sky-400
-    --background--
-    bg-pagsubay-sky-400 
-  */
 
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.984 0.003 247.858);
-  --sidebar-foreground: oklch(0.129 0.042 264.695);
-  --sidebar-primary: oklch(0.208 0.042 265.755);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.968 0.007 247.896);
-  --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
-  --sidebar-border: oklch(0.929 0.013 255.508);
-  --sidebar-ring: oklch(0.704 0.04 256.788);
+  /*
+   * The shadcn components' roles, in Pagsubay's colours. Sky-700 is the
+   * brand solid: white text on sky-600 is only 4.1:1, on sky-700 it is 5.9:1.
+   */
+  --radius: 0.375rem;
+  --background: #ffffff;
+  --foreground: var(--pagsubay-slate-900);
+  --card: #ffffff;
+  --card-foreground: var(--pagsubay-slate-900);
+  --popover: #ffffff;
+  --popover-foreground: var(--pagsubay-slate-900);
+  --primary: var(--pagsubay-sky-700);
+  --primary-foreground: #ffffff;
+  --secondary: var(--pagsubay-slate-100);
+  --secondary-foreground: var(--pagsubay-slate-800);
+  --muted: var(--pagsubay-slate-100);
+  --muted-foreground: var(--pagsubay-slate-600);
+  --accent: var(--pagsubay-sky-50);
+  --accent-foreground: var(--pagsubay-slate-900);
+  --destructive: var(--pagsubay-red-600);
+  --border: var(--pagsubay-slate-200);
+  --input: var(--pagsubay-slate-300);
+  --ring: var(--pagsubay-sky-600);
 }
 
 @theme inline {
+  /* Motion: a strong ease-out for UI feedback, and an iOS-like drawer curve. */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  /* The pinned edge of a table's action columns: a hairline and a soft shadow on their left. */
+  --shadow-pinned-edge: inset 1px 0 0 var(--color-pagsubay-slate-200), -8px 0 8px -8px rgb(15 23 42 / 0.3);
+  --font-sans: var(--font-pagsubay);
+  --font-pagsubay: var(--font-pagsubay);
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-  --font-pagsubay: var(--font-pagsubay);
-  /* How to use font:
-     font-pagsubay 
-  */
 
+  --color-pagsubay-sky-50: var(--pagsubay-sky-50);
+  --color-pagsubay-sky-100: var(--pagsubay-sky-100);
+  --color-pagsubay-sky-200: var(--pagsubay-sky-200);
   --color-pagsubay-sky-400: var(--pagsubay-sky-400);
   --color-pagsubay-sky-500: var(--pagsubay-sky-500);
   --color-pagsubay-sky-600: var(--pagsubay-sky-600);
   --color-pagsubay-sky-700: var(--pagsubay-sky-700);
   --color-pagsubay-sky-800: var(--pagsubay-sky-800);
+  --color-pagsubay-sky-900: var(--pagsubay-sky-900);
 
+  --color-pagsubay-slate-50: var(--pagsubay-slate-50);
   --color-pagsubay-slate-100: var(--pagsubay-slate-100);
   --color-pagsubay-slate-200: var(--pagsubay-slate-200);
   --color-pagsubay-slate-300: var(--pagsubay-slate-300);
@@ -93,31 +86,12 @@
   --color-pagsubay-slate-600: var(--pagsubay-slate-600);
   --color-pagsubay-slate-700: var(--pagsubay-slate-700);
   --color-pagsubay-slate-800: var(--pagsubay-slate-800);
+  --color-pagsubay-slate-900: var(--pagsubay-slate-900);
 
   --color-pagsubay-red-500: var(--pagsubay-red-500);
   --color-pagsubay-red-600: var(--pagsubay-red-600);
   --color-pagsubay-red-700: var(--pagsubay-red-700);
-  --color-pagsubay-red-800: var(--pagsubay-red-800);
-  --color-pagsubay-red-900: var(--pagsubay-red-900);
-  --color-pagsubay-red-950: var(--pagsubay-red-950);
 
-  --color-pagsubay-zinc-700: var(--pagsubay-zinc-700);
-  --color-pagsubay-zinc-800: var(--pagsubay-zinc-800);
-  --color-pagsubay-zinc-900: var(--pagsubay-zinc-900);
-  --color-pagsubay-zinc-950: var(--pagsubay-zinc-950);
-  --color-sidebar-ring: var(--sidebar-ring);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar: var(--sidebar);
-  --color-chart-5: var(--chart-5);
-  --color-chart-4: var(--chart-4);
-  --color-chart-3: var(--chart-3);
-  --color-chart-2: var(--chart-2);
-  --color-chart-1: var(--chart-1);
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
@@ -134,58 +108,61 @@
   --color-popover: var(--popover);
   --color-card-foreground: var(--card-foreground);
   --color-card: var(--card);
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
   --radius-xl: calc(var(--radius) + 4px);
   --radius-2xl: calc(var(--radius) + 8px);
-  --radius-3xl: calc(var(--radius) + 12px);
-  --radius-4xl: calc(var(--radius) + 16px);
-}
-
-body {
-  font-family: var(--font-pagsubay);
-}
-
-.dark {
-  --background: oklch(0.129 0.042 264.695);
-  --foreground: oklch(0.984 0.003 247.858);
-  --card: oklch(0.208 0.042 265.755);
-  --card-foreground: oklch(0.984 0.003 247.858);
-  --popover: oklch(0.208 0.042 265.755);
-  --popover-foreground: oklch(0.984 0.003 247.858);
-  --primary: oklch(0.929 0.013 255.508);
-  --primary-foreground: oklch(0.208 0.042 265.755);
-  --secondary: oklch(0.279 0.041 260.031);
-  --secondary-foreground: oklch(0.984 0.003 247.858);
-  --muted: oklch(0.279 0.041 260.031);
-  --muted-foreground: oklch(0.704 0.04 256.788);
-  --accent: oklch(0.279 0.041 260.031);
-  --accent-foreground: oklch(0.984 0.003 247.858);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.551 0.027 264.364);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.208 0.042 265.755);
-  --sidebar-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.279 0.041 260.031);
-  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.551 0.027 264.364);
 }
 
 @layer base {
   * {
     @apply border-border outline-ring/50;
   }
+  html {
+    /* Scrollbars and the text caret in the palette, not the browser's grey. */
+    scrollbar-color: var(--pagsubay-slate-300) transparent;
+    caret-color: var(--pagsubay-sky-700);
+  }
   body {
     @apply bg-background text-foreground;
+    font-family: var(--font-pagsubay);
+  }
+  /* No one-word last lines in copy; headings split into even lines. */
+  p,
+  li,
+  dd {
+    text-wrap: pretty;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  ::selection {
+    background: var(--pagsubay-sky-200);
+    color: var(--pagsubay-slate-900);
+  }
+}
+
+/* MapLibre's controls, squared off like the rest of the map tools. */
+.maplibregl-ctrl-group:not(:empty) {
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgb(15 23 42 / 0.2), 0 0 0 1px rgb(15 23 42 / 0.08);
+}
+.maplibregl-ctrl-group button {
+  width: 32px;
+  height: 32px;
+}
+.maplibregl-popup-content {
+  border-radius: 6px;
+  padding: 10px 12px;
+  box-shadow: 0 4px 12px rgb(15 23 42 / 0.16), 0 0 0 1px rgb(15 23 42 / 0.06);
+}
+
+/* A delayed reveal for brief waits (the session check): opacity only. */
+@keyframes pagsubay-reveal {
+  from {
+    opacity: 0;
   }
 }

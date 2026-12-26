@@ -12,7 +12,6 @@ jest.mock("@/lib/queries/auth-queries", () => ({ useSignupInvitation: jest.fn() 
 jest.mock("@/lib/mutations/auth-mutations", () => ({
   useRegistration: () => ({ mutateAsync: jest.fn(), isPending: false }),
 }));
-jest.mock("@/components/shared/phivolcslogo", () => () => null);
 jest.mock("@/components/shared/dropbox", () => () => null);
 jest.mock("next/image", () => () => null);
 

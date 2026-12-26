@@ -6,7 +6,7 @@ import {
 } from "@/lib/maps/population-density";
 import { addSoilTypeLayers, SOIL_TYPES_LAYERS } from "@/lib/maps/soil-types";
 
-/** What the Layers button can show on the map. */
+/** What the map can show, picked in the sidebar's display options. */
 export type MapLayerId = "active-faults" | "population" | "soil-types";
 
 export type MapLayerOption = {
@@ -23,7 +23,7 @@ export type MapLayerGroup = {
   layers: MapLayerOption[];
 };
 
-/** The Layers button's choices, by project layer. Later layers add groups here. */
+/** The display options' choices, by project layer. Later layers add groups here. */
 export const MAP_LAYER_GROUPS: MapLayerGroup[] = [
   {
     id: "layer-1",
@@ -49,26 +49,8 @@ export const MAP_LAYER_GROUPS: MapLayerGroup[] = [
   },
 ];
 
-/** Both colour whole areas, so only one of them shows at a time. */
+/** The layers that colour whole areas: over them the searched place and its radius are drawn as dark outlines, unfilled. */
 export const AREA_LAYERS: readonly MapLayerId[] = ["population", "soil-types"];
-
-/** What the map shows when it opens, as before the Layers button worked. */
-export const DEFAULT_VISIBLE_LAYERS: MapLayerId[] = ["active-faults"];
-
-/**
- * The layers shown after one is clicked: it is turned off if it was on, and
- * otherwise turned on, turning off the other area layer.
- */
-export function toggleMapLayer(
-  visible: readonly MapLayerId[],
-  id: MapLayerId,
-): MapLayerId[] {
-  if (visible.includes(id)) return visible.filter((layer) => layer !== id);
-  const kept = AREA_LAYERS.includes(id)
-    ? visible.filter((layer) => !AREA_LAYERS.includes(layer))
-    : visible;
-  return [...kept, id];
-}
 
 /** The area layer shown, if any. */
 export function visibleAreaLayer(visible: readonly MapLayerId[]) {
