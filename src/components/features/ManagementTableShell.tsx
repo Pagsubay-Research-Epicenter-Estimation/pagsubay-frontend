@@ -2,8 +2,8 @@
 
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { ChevronLeft, ChevronRight, MoveHorizontal } from "lucide-react";
-import SearchBar from "@/components/features/searchbar";
-import FilterTracker from "@/components/features/filtertracker";
+import SearchBar, { FilterButton } from "@/components/features/searchbar";
+import FilterTracker, { AppliedFilters, type AppliedFilter } from "@/components/features/filtertracker";
 import { iconButton, selectTrigger } from "@/components/features/managementUi";
 import {
   Select,
@@ -41,11 +41,8 @@ type ManagementTableShellProps = {
   onNextPage: () => void;
   /** The table rows. */
   children: ReactNode;
-  /**
-   * The Filters button and the applied filters. They act on User
-   * Management's filter store, so pages with other data turn them off.
-   */
-  showFilters?: boolean;
+  /** Defaults to User Management's filters. Other queues supply their own state. */
+  filters?: { panel: ReactNode; applied: AppliedFilter[] };
   /** The table's accessible name, such as "Users". */
   label?: string;
   searchLabel?: string;
@@ -121,7 +118,7 @@ export default function ManagementTableShell({
   onPreviousPage,
   onNextPage,
   children,
-  showFilters = true,
+  filters,
   label,
   searchLabel,
   searchPlaceholder,
@@ -138,13 +135,15 @@ export default function ManagementTableShell({
     <div className="rounded-md border border-pagsubay-slate-200 bg-white shadow-sm">
       <div className="flex flex-wrap items-center gap-x-5 gap-y-3 border-b border-pagsubay-slate-200 p-3 sm:px-4">
         <SearchBar
-          type={showFilters ? "filter" : "default"}
+          filterButton={filters && (
+            <FilterButton activeCount={filters.applied.length}>{filters.panel}</FilterButton>
+          )}
           value={searchValue}
           onChange={onSearchChange}
           label={searchLabel}
           placeholder={searchPlaceholder}
         />
-        {showFilters ? <FilterTracker /> : null}
+        {filters ? <AppliedFilters appliedFilters={filters.applied} /> : <FilterTracker />}
       </div>
 
       {notice}

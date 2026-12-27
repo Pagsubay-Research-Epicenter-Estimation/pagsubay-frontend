@@ -5,6 +5,7 @@ import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover
 import { secondaryButton, textInput } from "@/components/features/managementUi";
 import { cn } from "@/lib/utils";
 import Filter, { FILTER_TITLE_ID, useActiveFilterCount } from "./filter";
+import type { ReactNode } from "react";
 
 // SearchBar component with an optional Filters button.
 // Use the `type` prop to choose whether the Filters button is shown.
@@ -23,6 +24,7 @@ interface SearchBarProps {
   /** The field's accessible name. */
   label?: string;
   placeholder?: string;
+  filterButton?: ReactNode;
 }
 
 export default function SearchBar({
@@ -31,6 +33,7 @@ export default function SearchBar({
   onChange,
   label = "Search",
   placeholder = "Search",
+  filterButton,
 }: SearchBarProps) {
   return (
     <div className="flex w-full items-center gap-2 sm:w-auto">
@@ -49,7 +52,7 @@ export default function SearchBar({
         />
       </div>
 
-      {type === "filter" ? <FilterButton /> : null}
+      {type === "filter" ? filterButton ?? <UserFilterButton /> : null}
     </div>
   );
 }
@@ -58,9 +61,12 @@ export default function SearchBar({
  * Opens the filters in a popover. It stays open while options are picked
  * and closes on Escape or a click outside it.
  */
-function FilterButton() {
+function UserFilterButton() {
   const activeCount = useActiveFilterCount();
+  return <FilterButton activeCount={activeCount}><Filter /></FilterButton>;
+}
 
+export function FilterButton({ activeCount, children }: { activeCount: number; children: ReactNode }) {
   return (
     <Popover>
       <PopoverTrigger
@@ -86,9 +92,15 @@ function FilterButton() {
       <PopoverContent
         align="start"
         aria-labelledby={FILTER_TITLE_ID}
-        className="w-80 max-w-[calc(100vw-1.5rem)] border-pagsubay-slate-200 p-0 shadow-lg motion-reduce:animate-none!"
+        className="max-h-[var(--radix-popover-content-available-height)] w-80 max-w-[calc(100vw-1.5rem)] overflow-y-auto border-pagsubay-slate-200 p-0 shadow-lg motion-reduce:animate-none!"
       >
-        <Filter />
+        <h2
+          id={FILTER_TITLE_ID}
+          className="border-b border-pagsubay-slate-200 px-4 py-3 text-sm font-semibold text-pagsubay-slate-900"
+        >
+          Filter and sort
+        </h2>
+        <div className="divide-y divide-pagsubay-slate-200">{children}</div>
       </PopoverContent>
     </Popover>
   );

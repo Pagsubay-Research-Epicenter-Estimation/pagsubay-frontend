@@ -12,7 +12,7 @@ import { Checkbox } from "../ui/checkbox";
 import { fieldLabel, selectTrigger } from "@/components/features/managementUi";
 import { useUserFilterStore } from "@/stores/useFilterStore";
 
-type SortOrder = "Ascending" | "Descending";
+export type SortOrder = "Ascending" | "Descending";
 type Role = "User" | "Admin";
 type Status = "Active" | "Pending" | "Suspended";
 
@@ -55,7 +55,7 @@ function ResetButton({
   );
 }
 
-function SortField({
+export function SortField({
   label,
   value,
   onChange,
@@ -89,7 +89,7 @@ function SortField({
   );
 }
 
-function CheckGroup<T extends string>({
+export function CheckGroup<T extends string>({
   label,
   options,
   selected,
@@ -116,18 +116,18 @@ function CheckGroup<T extends string>({
           target={`${label.toLowerCase()} filter`}
         />
       </div>
-      <div role="group" aria-labelledby={labelId} className="-mx-2 flex flex-wrap gap-x-1">
+      <div role="group" aria-labelledby={labelId} className="-mx-2 flex max-h-40 flex-wrap gap-x-1 overflow-y-auto">
         {options.map((option) => (
           <label
             key={option}
-            className="flex h-9 cursor-pointer items-center gap-2 rounded-md px-2 text-sm text-pagsubay-slate-800 transition-colors duration-150 hover:bg-pagsubay-slate-50 motion-reduce:transition-none"
+            className="flex min-h-9 min-w-0 cursor-pointer items-center gap-2 rounded-md px-2 text-sm text-pagsubay-slate-800 transition-colors duration-150 hover:bg-pagsubay-slate-50 motion-reduce:transition-none"
           >
             <Checkbox
               checked={selected.includes(option)}
               onCheckedChange={() => onToggle(option)}
-              className="border-pagsubay-slate-500"
+              className="shrink-0 border-pagsubay-slate-500"
             />
-            {option}
+            <span className="wrap-anywhere">{option}</span>
           </label>
         ))}
       </div>
@@ -152,41 +152,33 @@ export default function Filter() {
   } = useUserFilterStore();
 
   return (
-    <div>
-      <h2
-        id={FILTER_TITLE_ID}
-        className="border-b border-pagsubay-slate-200 px-4 py-3 text-sm font-semibold text-pagsubay-slate-900"
-      >
-        Filter and sort
-      </h2>
-      <div className="divide-y divide-pagsubay-slate-200">
-        <SortField
-          label="Sort by last name"
-          value={lastNameSort}
-          onChange={setLastNameSort}
-          onReset={() => resetSort("last")}
-        />
-        <SortField
-          label="Sort by first name"
-          value={firstNameSort}
-          onChange={setFirstNameSort}
-          onReset={() => resetSort("first")}
-        />
-        <CheckGroup
-          label="Role"
-          options={ROLES}
-          selected={roles}
-          onToggle={toggleRole}
-          onReset={resetRoles}
-        />
-        <CheckGroup
-          label="Status"
-          options={STATUSES}
-          selected={statuses}
-          onToggle={toggleStatus}
-          onReset={resetStatuses}
-        />
-      </div>
-    </div>
+    <>
+      <SortField
+        label="Sort by last name"
+        value={lastNameSort}
+        onChange={setLastNameSort}
+        onReset={() => resetSort("last")}
+      />
+      <SortField
+        label="Sort by first name"
+        value={firstNameSort}
+        onChange={setFirstNameSort}
+        onReset={() => resetSort("first")}
+      />
+      <CheckGroup
+        label="Role"
+        options={ROLES}
+        selected={roles}
+        onToggle={toggleRole}
+        onReset={resetRoles}
+      />
+      <CheckGroup
+        label="Status"
+        options={STATUSES}
+        selected={statuses}
+        onToggle={toggleStatus}
+        onReset={resetStatuses}
+      />
+    </>
   );
 }

@@ -31,6 +31,11 @@ export const primaryButton = primaryButtonClassName;
 
 export const secondaryButton = secondaryButtonClassName;
 
+export const destructiveButton = cn(
+  primaryButton,
+  "bg-pagsubay-red-600 hover:bg-pagsubay-red-700 active:bg-pagsubay-red-700",
+);
+
 /** A secondary button sized for a table row. */
 export const compactSecondaryButton = `inline-flex h-8 shrink-0 items-center justify-center gap-1.5 rounded-md border border-pagsubay-slate-300 bg-white px-3 text-[13px] font-semibold text-pagsubay-slate-800 transition-[color,background-color,border-color,box-shadow,scale] duration-150 ease-out active:scale-[0.97] disabled:active:scale-100 motion-reduce:active:scale-100 hover:bg-pagsubay-slate-50 active:bg-pagsubay-slate-100 disabled:cursor-not-allowed disabled:border-pagsubay-slate-200 disabled:bg-pagsubay-slate-50 disabled:text-pagsubay-slate-500 motion-reduce:transition-none ${focusOutline}`;
 
@@ -121,6 +126,10 @@ type ManagementDialogProps = {
   footer?: ReactNode;
   /** Called on Escape, a click outside, the close button or a footer close. */
   onClose: () => void;
+  /** Prevent dismissing a decision while it is being saved. */
+  busy?: boolean;
+  /** The opener may have disappeared after a successful table action. */
+  onReturnFocus?: () => void;
   /** Width classes, such as sm:max-w-lg. */
   className?: string;
 };
@@ -137,6 +146,8 @@ export function ManagementDialog({
   children,
   footer,
   onClose,
+  busy = false,
+  onReturnFocus,
   className,
 }: ManagementDialogProps) {
   // Radix hands focus back to a DialogTrigger on close. These dialogs open
@@ -153,11 +164,14 @@ export function ManagementDialog({
     <Dialog
       open
       onOpenChange={(open) => {
-        if (!open) onClose();
+        if (!open && !busy) onClose();
       }}
     >
       <DialogContent
         showCloseButton={false}
+        aria-busy={busy || undefined}
+        onEscapeKeyDown={(event) => { if (busy) event.preventDefault(); }}
+        onInteractOutside={(event) => { if (busy) event.preventDefault(); }}
         // Without a description, say so, or Radix warns about a missing one.
         {...(description ? {} : { "aria-describedby": undefined })}
         onCloseAutoFocus={(event) => {
@@ -165,6 +179,7 @@ export function ManagementDialog({
           const active = document.activeElement;
           // Another dialog has taken focus, as Invite's confirmation does.
           if (active instanceof HTMLElement && active.closest('[role="dialog"]')) return;
+          if (onReturnFocus) return onReturnFocus();
           if (returnFocusRef.current?.isConnected) returnFocusRef.current.focus();
         }}
         // grid-cols-1 lets a long file name truncate instead of widening the dialog.
@@ -174,7 +189,7 @@ export function ManagementDialog({
         )}
       >
         <DialogHeader className={cn("gap-1 px-5 pr-14 pt-5 text-left", children ? "pb-4" : "pb-5")}>
-          <DialogTitle className="text-lg font-semibold leading-snug text-pagsubay-slate-900">
+          <DialogTitle className="wrap-anywhere text-lg font-semibold leading-snug text-pagsubay-slate-900">
             {title}
           </DialogTitle>
           {description ? (
@@ -194,6 +209,7 @@ export function ManagementDialog({
 
         {/* Last in the DOM, so focus starts on the dialog's own controls. */}
         <DialogClose
+          disabled={busy}
           className={`absolute right-3 top-3 grid size-8 place-items-center rounded-md text-pagsubay-slate-600 transition-colors duration-150 ease-out hover:bg-pagsubay-slate-100 hover:text-pagsubay-slate-900 active:bg-pagsubay-slate-200 motion-reduce:transition-none ${focusOutline}`}
         >
           <X className="size-4" aria-hidden="true" />
