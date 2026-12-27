@@ -53,9 +53,31 @@ describe("auth mutation session cleanup", () => {
     jest.mocked(uploadVerificationDocument).mockRejectedValue(new Error("Upload failed"));
     useRegistration();
     const options = mutationOptions();
-    await expect(options.mutationFn!({ token: "invitation", files: [{}] }, {} as never))
-      .rejects.toThrow("Upload failed");
+    const variables = {
+      token: "invitation", firstName: "Test", lastName: "Applicant", jobTitle: "Tester",
+      organization: "Example Org", password: "Aa1!aaaa", files: [new File(["x"], "fake.pdf")],
+      statuses: {}, onStatus: jest.fn(),
+    };
+    await expect(options.mutationFn!(variables, {} as never)).rejects.toThrow("1 file didn't upload");
     expect(completeSignUp).not.toHaveBeenCalled();
     expect(options.retry).toBe(false);
+  });
+
+  it("completes with the documents already uploaded, without sending them again", async () => {
+    const pdf = new File(["x"], "fake.pdf", { lastModified: 1 });
+    const document = { bucket: "kyc-documents", objectKey: "fake", originalName: "fake.pdf", mimeType: "application/pdf" };
+    jest.mocked(completeSignUp).mockResolvedValue({ ok: true });
+    useRegistration();
+    const options = mutationOptions();
+    const onPhase = jest.fn();
+    await options.mutationFn!({
+      token: "invitation", firstName: "Test", lastName: "Applicant", jobTitle: "Tester",
+      organization: "Example Org", password: "Aa1!aaaa", files: [pdf],
+      statuses: { [`fake.pdf:${pdf.size}:1`]: { state: "uploaded", document } },
+      onStatus: jest.fn(), onPhase,
+    }, {} as never);
+    expect(uploadVerificationDocument).not.toHaveBeenCalled();
+    expect(completeSignUp).toHaveBeenCalledWith(expect.objectContaining({ documents: [document] }));
+    expect(onPhase).toHaveBeenLastCalledWith({ step: "completing" });
   });
 });

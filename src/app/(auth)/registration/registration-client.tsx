@@ -20,6 +20,7 @@ import {
 } from "@/components/shared/formControls";
 import { useSignupInvitation } from "@/lib/queries/auth-queries";
 import { useRegistration } from "@/lib/mutations/auth-mutations";
+import { useDocumentUploads } from "@/lib/mutations/use-document-uploads";
 import { InvalidInvitationError } from "@/lib/auth/invitation-error";
 import { toast } from "sonner";
 import { cn } from "@/lib/utils";
@@ -80,6 +81,7 @@ export default function RegistrationClient({
     invitation.error instanceof InvalidInvitationError ||
     (invitation.isSuccess && invitation.data?.data?.valid !== true);
   const { mutateAsync: register, isPending: isSubmitting } = useRegistration();
+  const uploads = useDocumentUploads();
 
   useEffect(() => {
     if (invalidInvitation) router.replace("/login");
@@ -149,6 +151,8 @@ export default function RegistrationClient({
         organization,
         password,
         files,
+        statuses: uploads.statuses,
+        onStatus: uploads.setStatus,
       });
 
       toast.success("Registration completed. Please wait for verification.");
@@ -328,7 +332,10 @@ export default function RegistrationClient({
               aria-labelledby={filesLabelId}
               aria-describedby={errors.files ? errorIdFor(fieldId("files")) : undefined}
               aria-invalid={Boolean(errors.files)}
-              onFilesSelected={(selectedFiles) => setFiles(selectedFiles)}
+              onFilesSelected={(selectedFiles) => {
+                setFiles(selectedFiles);
+                uploads.keepOnly(selectedFiles);
+              }}
               accept=".pdf,.doc,.docx,.xls,.xlsx"
               multiple={true}
               maxSizeMB={5}
