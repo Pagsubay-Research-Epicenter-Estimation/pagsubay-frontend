@@ -1,11 +1,9 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
-import { Info } from "lucide-react";
+import { useMemo, useRef, useState } from "react";
 import PageHeader from "@/components/shared/pageHeader";
 import ManagementTableShell, {
   ManagementTableMessage,
-  ManagementTableNotice,
   ManagementTableSkeletonRows,
   managementCellClass,
   managementRowClass,
@@ -17,18 +15,15 @@ import ManagementTableShell, {
 } from "@/components/features/ManagementTableShell";
 import ReviewKYCDocumentBtn from "@/components/features/ReviewKYCDocumentBtn";
 import InviteUserButton from "@/components/features/inviteuserbutton";
-import { useUser } from "@/lib/queries/auth-queries";
+import KYCReviewDialog from "@/components/features/KYCReviewDialog";
+import { emptyKycFilters, filterApplications, kycFilterControls } from "@/components/features/KYCFilters";
+import { ErrorNotice } from "@/components/features/managementUi";
+import { usePendingVerifications } from "@/lib/queries/kyc-queries";
+import type { KycApplicant } from "@/lib/types/kyc";
 import { TableCell, TableRow } from "@/components/ui/table";
 import { cn } from "@/lib/utils";
 
-type ResearcherRecord = {
-  id: string;
-  lastName: string;
-  firstName: string;
-  email: string;
-  jobTitle: string;
-  organization: string;
-};
+type Review = { applicant: KycApplicant; trigger: HTMLButtonElement; index: number };
 
 const ROWS_PER_PAGE_OPTIONS = [10, 15, 25];
 /** While the table scrolls sideways, the review column stays pinned to its right edge. */
@@ -43,65 +38,18 @@ const TABLE_HEADERS: ManagementTableColumn[] = [
   { label: "Review / Approval", align: "right", className: cn(pinnedHeadClass, PIN_REVIEW) },
 ];
 
-const SAMPLE_ROWS: ResearcherRecord[] = [
-  {
-    id: "1",
-    lastName: "Dela Cruz",
-    firstName: "Juan",
-    email: "JDelaCruz@gmail.com",
-    jobTitle: "Researcher",
-    organization: "PHIVOLCS",
-  },
-  {
-    id: "2",
-    lastName: "Dela Cruz",
-    firstName: "Juan",
-    email: "JDelaCruz@gmail.com",
-    jobTitle: "Researcher",
-    organization: "PHIVOLCS",
-  },
-  {
-    id: "3",
-    lastName: "Dela Cruz",
-    firstName: "Juan",
-    email: "JDelaCruz@gmail.com",
-    jobTitle: "Researcher",
-    organization: "PHIVOLCS",
-  },
-  {
-    id: "4",
-    lastName: "Dela Cruz",
-    firstName: "Juan",
-    email: "JDelaCruz@gmail.com",
-    jobTitle: "Researcher",
-    organization: "PHIVOLCS",
-  },
-];
-
-function filterKycRows(rows: ResearcherRecord[], search: string) {
-  const query = search.trim().toLowerCase();
-  if (!query) return rows;
-
-  return rows.filter((row) =>
-    [
-      row.lastName,
-      row.firstName,
-      row.email,
-      row.jobTitle,
-      row.organization,
-    ].some((value) => value.toLowerCase().includes(query)),
-  );
-}
-
 export default function SuperAdminKycPage() {
-  const { isLoading: isAdminLoading } = useUser();
+  const { data: rows = [], isPending, isError, isFetching, refetch } = usePendingVerifications();
+  const [review, setReview] = useState<Review | null>(null);
+  const pageRef = useRef<HTMLDivElement>(null);
+  const [filters, setFilters] = useState(emptyKycFilters);
   const [searchQuery, setSearchQuery] = useState("");
   const [page, setPage] = useState(1);
   const [rowsPerPage, setRowsPerPage] = useState(25);
 
   const filteredRows = useMemo(
-    () => filterKycRows(SAMPLE_ROWS, searchQuery),
-    [searchQuery],
+    () => filterApplications(rows, searchQuery, filters),
+    [rows, searchQuery, filters],
   );
 
   const totalCount = filteredRows.length;
@@ -113,17 +61,32 @@ export default function SuperAdminKycPage() {
     totalCount === 0 ? "0 of 0" : `${startIndex + 1}–${endIndex} of ${totalCount}`;
   const paginatedRows = filteredRows.slice(startIndex, startIndex + rowsPerPage);
 
-  const message =
-    !isAdminLoading && paginatedRows.length === 0 ? (
-      searchQuery.trim() ? (
-        <ManagementTableMessage title="No KYC submissions match your search." />
-      ) : (
-        <ManagementTableMessage title="No KYC submissions found." />
-      )
+  const failure = (
+    <ErrorNotice
+      title="Couldn't load the applications."
+      onRetry={() => void refetch()}
+      isRetrying={isFetching}
+      className="mx-auto max-w-md"
+    />
+  );
+  const message = isError && !rows.length ? failure
+    : !isPending && !rows.length ? <ManagementTableMessage title="No applications to review" />
+    : !isPending && !totalCount ? (
+      <ManagementTableMessage title="No applications match your search or filters.">
+        Clear the search or remove a filter above.
+      </ManagementTableMessage>
     ) : undefined;
 
+  function returnFocus({ trigger, index }: Review) {
+    if (trigger.isConnected) return trigger.focus();
+    // After a decision the original row is gone. Keep the reviewer at the same position.
+    const buttons = pageRef.current?.querySelectorAll<HTMLButtonElement>("[data-kyc-review]");
+    if (buttons?.length) buttons[Math.min(index, buttons.length - 1)].focus();
+    else pageRef.current?.querySelector<HTMLInputElement>('input[type="search"]')?.focus();
+  }
+
   return (
-    <div className="flex flex-col gap-5">
+    <div ref={pageRef} className="flex flex-col gap-5">
       <PageHeader
         title="KYC Management"
         description="Manage KYC submissions"
@@ -133,16 +96,13 @@ export default function SuperAdminKycPage() {
       <ManagementTableShell
         label="KYC submissions"
         columns={TABLE_HEADERS}
-        // The filters act on User Management's list, not on these rows.
-        showFilters={false}
+        filters={kycFilterControls(rows, filters, (next) => {
+          setFilters(next);
+          setPage(1);
+        })}
         searchLabel="Search KYC submissions"
         searchPlaceholder="Search submissions"
-        notice={
-          <ManagementTableNotice icon={<Info />}>
-            <strong className="font-semibold">Sample data:</strong> KYC submissions
-            aren&apos;t connected yet. These rows are examples, not real applicants.
-          </ManagementTableNotice>
-        }
+        notice={isError && rows.length > 0 ? <div className="p-3">{failure}</div> : undefined}
         searchValue={searchQuery}
         onSearchChange={(e) => {
           setSearchQuery(e.target.value);
@@ -157,20 +117,20 @@ export default function SuperAdminKycPage() {
         rangeLabel={rangeLabel}
         canPreviousPage={currentPage > 1}
         canNextPage={currentPage < totalPages}
-        onPreviousPage={() => setPage((p) => Math.max(1, p - 1))}
-        onNextPage={() => setPage((p) => Math.min(totalPages, p + 1))}
-        isBusy={isAdminLoading}
+        onPreviousPage={() => setPage(currentPage - 1)}
+        onNextPage={() => setPage(currentPage + 1)}
+        isBusy={isFetching}
         message={message}
       >
-        {isAdminLoading ? (
+        {isPending ? (
           <ManagementTableSkeletonRows
             columnCount={TABLE_HEADERS.length}
             rowCount={4}
-            label="Checking your session…"
+            label="Loading applications…"
           />
         ) : (
-          paginatedRows.map((row) => (
-            <TableRow key={row.id} className={cn(managementRowClass, "group")}>
+          paginatedRows.map((row, index) => (
+            <TableRow key={row.verificationId} className={cn(managementRowClass, "group")}>
               <TableCell className={cn(managementTextCellClass, "min-w-32 font-medium text-pagsubay-slate-900")}>
                 {row.lastName}
               </TableCell>
@@ -184,18 +144,30 @@ export default function SuperAdminKycPage() {
                 </span>
               </TableCell>
               <TableCell className={cn(managementTextCellClass, "min-w-40")}>
-                {row.jobTitle}
+                {row.jobTitle || "—"}
               </TableCell>
               <TableCell className={cn(managementTextCellClass, "min-w-40")}>
-                {row.organization}
+                {row.organization || "—"}
               </TableCell>
               <TableCell className={cn(managementCellClass, pinnedBodyCellClass, PIN_REVIEW, "text-right")}>
-                <ReviewKYCDocumentBtn applicantName={`${row.firstName} ${row.lastName}`} />
+                <ReviewKYCDocumentBtn
+                  applicantName={`${row.firstName} ${row.lastName}`}
+                  onReview={(trigger) => setReview({ applicant: row, trigger, index })}
+                />
               </TableCell>
             </TableRow>
           ))
         )}
       </ManagementTableShell>
+
+      {/* Keep the success dialog mounted even when the applicant leaves the queue. */}
+      {review && (
+        <KYCReviewDialog
+          applicant={review.applicant}
+          onClose={() => setReview(null)}
+          onReturnFocus={() => returnFocus(review)}
+        />
+      )}
     </div>
   );
 }

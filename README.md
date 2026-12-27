@@ -12,6 +12,12 @@ cd pagsubay-frontend
 <br>
 npm run dev
 
+### Testing KYC review locally
+
+Sign in as a super admin and open `/super-admin/kyc-management`. By default, the page calls the configured API. To exercise review while the queue and document endpoints are in progress, set `NEXT_PUBLIC_KYC_MOCKS=true` in `.env.local` and restart `npm run dev`.
+
+This development setting supplies 30 fictional applicants and local PNG, JPG and PDF files. Review decisions stay in memory and a full reload resets the queue. Authentication and invites still use the backend. Remove the setting and restart to test the live API. Production builds always use the API.
+
 ## Branch naming:
 
 Feat: features that you've added to the porject
