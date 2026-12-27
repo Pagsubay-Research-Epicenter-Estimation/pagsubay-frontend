@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import Link from "next/link";
 import { Check, CircleCheck, LoaderCircle, TriangleAlert } from "lucide-react";
 import { emailChecker, requiredString } from "@/lib/zod/emailChecker";
@@ -156,6 +156,8 @@ export default function RegistrationClient({
     (invitation.isSuccess && invitation.data?.data?.valid !== true);
   const { mutateAsync: register, isPending: isSubmitting } = useRegistration();
   const uploads = useDocumentUploads();
+  // isPending lands a render late: this stops a quick double press registering twice.
+  const submittingRef = useRef(false);
 
   // Leaving mid-upload loses the attempt, so the browser asks first.
   const isUploading = phase?.step === "uploading";
@@ -168,7 +170,7 @@ export default function RegistrationClient({
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (isSubmitting || invalidInvitation || !invitation.isSuccess || invitation.isError) return;
+    if (submittingRef.current || isSubmitting || invalidInvitation || !invitation.isSuccess || invitation.isError) return;
     setFormError(null);
 
     const nextErrors: RegistrationErrors = {};
@@ -215,6 +217,7 @@ export default function RegistrationClient({
       return;
     }
 
+    submittingRef.current = true;
     try {
       await register({
         token: invitationToken,
@@ -236,6 +239,7 @@ export default function RegistrationClient({
       }
       setFormError(error instanceof Error ? error.message : "Registration failed.");
     } finally {
+      submittingRef.current = false;
       setPhase(null);
     }
   };
