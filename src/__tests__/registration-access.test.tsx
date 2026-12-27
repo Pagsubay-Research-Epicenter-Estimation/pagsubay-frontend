@@ -14,6 +14,9 @@ jest.mock("@/lib/mutations/auth-mutations", () => ({
 }));
 jest.mock("@/components/shared/dropbox", () => () => null);
 jest.mock("next/image", () => () => null);
+jest.mock("next/link", () => function Link({ href, children }: { href: string; children: React.ReactNode }) {
+  return <a href={href}>{children}</a>;
+});
 
 const replace = jest.fn();
 beforeEach(() => {
@@ -53,14 +56,18 @@ it("hides the form while verification is pending", () => {
   expect(replace).not.toHaveBeenCalled();
 });
 
-it("redirects invalid or expired invitations without showing the form", () => {
-  expect(renderInvitation({ isError: true, error: new InvalidInvitationError() })).not.toContain("<form");
-  expect(replace).toHaveBeenCalledWith("/login");
+it("shows the invalid-invitation screen for an invalid or expired link, without the form", () => {
+  const html = renderInvitation({ isError: true, error: new InvalidInvitationError() });
+  expect(html).not.toContain("<form");
+  expect(html).toContain("This invitation link can&#x27;t be used");
+  expect(html).toContain('href="/login"');
+  expect(replace).not.toHaveBeenCalled();
 });
 
 it.each([{ data: { valid: false } }, {}])("rejects unverified successful responses: %s", (data) => {
-  expect(renderInvitation({ isSuccess: true, data })).not.toContain("<form");
-  expect(replace).toHaveBeenCalledWith("/login");
+  const html = renderInvitation({ isSuccess: true, data });
+  expect(html).not.toContain("<form");
+  expect(html).toContain("This invitation link can&#x27;t be used");
 });
 
 it("shows a retry screen on a temporary failure, even with cached invitation data", () => {
