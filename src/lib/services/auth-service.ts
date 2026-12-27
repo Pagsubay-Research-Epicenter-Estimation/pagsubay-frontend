@@ -10,6 +10,7 @@ import type {
   RequestSignUpPayload,
 } from "@/lib/types/auth";
 import { apiFetch } from "@/lib/request";
+import { RateLimitedError } from "@/lib/uploads/document-uploads";
 
 type ApiError = {
   message?: string | string[];
@@ -64,30 +65,66 @@ export const validateSignUp = async (
   return (await response.json()) as ValidateSignupResponse;
 };
 
-export const uploadVerificationDocument = async (
+/**
+ * The backend's messages for a sign-up link that has expired or been used.
+ * It sends no error code for these, so the text is matched.
+ */
+const EXPIRED_INVITATION =
+  /invalid or expired (signup token|link)|link has (already been used|expired)/i;
+
+/** An expired-invitation error for an expired link's 400, otherwise null. */
+function invitationErrorFor(status: number, error: ApiError | null) {
+  if (status !== 400) return null;
+  const message = parseErrorMessage(error, "");
+  return EXPIRED_INVITATION.test(message) ? new InvalidInvitationError(message) : null;
+}
+
+/**
+ * Uploads one supporting document. It uses XMLHttpRequest because fetch can't
+ * report upload progress. The endpoint needs no session, so apiFetch's
+ * session refresh doesn't apply.
+ */
+export const uploadVerificationDocument = (
   token: string,
   file: File,
-): Promise<VerificationDocument> => {
-  const formData = new FormData();
-  formData.append("token", token);
-  formData.append("file", file);
+  onProgress?: (fraction: number) => void,
+): Promise<VerificationDocument> =>
+  new Promise((resolve, reject) => {
+    const formData = new FormData();
+    formData.append("token", token);
+    formData.append("file", file);
 
-  const response = await apiFetch(
-    `${API_BASE_URL}/verification/signup/documents/upload`,
-    {
-      method: "POST",
-      credentials: "include",
-      body: formData,
-    },
-  );
+    const request = new XMLHttpRequest();
+    request.open("POST", `${API_BASE_URL}/verification/signup/documents/upload`);
+    request.withCredentials = true;
+    request.responseType = "json";
 
-  await throwIfFailed(response, "Couldn't upload the document. Please try again.");
-  const result = (await response.json()) as {
-    data: VerificationDocument;
-  };
+    request.upload.onprogress = (event) => {
+      if (event.lengthComputable && event.total > 0) onProgress?.(event.loaded / event.total);
+    };
+    request.onerror = () =>
+      reject(new Error("Couldn't reach the server. Check your connection, then try again."));
+    request.ontimeout = request.onerror;
+    request.onabort = () => reject(new Error("The upload was cancelled."));
+    request.onload = () => {
+      const body = request.response as ({ data?: VerificationDocument } & ApiError) | null;
+      if (request.status >= 200 && request.status < 300 && body?.data) {
+        onProgress?.(1);
+        resolve(body.data);
+        return;
+      }
+      if (request.status === 429) {
+        reject(new RateLimitedError());
+        return;
+      }
+      reject(
+        invitationErrorFor(request.status, body) ??
+          new Error(parseErrorMessage(body, "Couldn't upload the document. Please try again.")),
+      );
+    };
 
-  return result.data;
-};
+    request.send(formData);
+  });
 
 export const completeSignUp = async (payload: CompleteSignupPayload) => {
   const response = await apiFetch(`${API_BASE_URL}/auth/signup/complete`, {
@@ -99,7 +136,13 @@ export const completeSignUp = async (payload: CompleteSignupPayload) => {
     body: JSON.stringify(payload),
   });
 
-  await throwIfFailed(response, "Couldn't finish signing up. Please try again.");
+  if (!response.ok) {
+    const error = await readError(response);
+    throw (
+      invitationErrorFor(response.status, error) ??
+      new Error(parseErrorMessage(error, "Couldn't finish signing up. Please try again."))
+    );
+  }
   return response.json();
 };
 
