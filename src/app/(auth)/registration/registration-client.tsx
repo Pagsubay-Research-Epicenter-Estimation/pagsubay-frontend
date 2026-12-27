@@ -332,7 +332,9 @@ export default function RegistrationClient({
               aria-labelledby={filesLabelId}
               aria-describedby={errors.files ? errorIdFor(fieldId("files")) : undefined}
               aria-invalid={Boolean(errors.files)}
-              onFilesSelected={(selectedFiles) => {
+              files={files}
+              statuses={uploads.statuses}
+              onFilesChange={(selectedFiles) => {
                 setFiles(selectedFiles);
                 uploads.keepOnly(selectedFiles);
               }}
