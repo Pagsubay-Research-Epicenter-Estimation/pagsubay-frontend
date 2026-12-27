@@ -9,6 +9,9 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { toast } from "sonner";
+import { FieldError, FormAlert, errorIdFor } from "@/components/shared/formControls";
+import { emailChecker } from "@/lib/zod/emailChecker";
+import { cn } from "@/lib/utils";
 import {
   ManagementDialog,
   Spinner,
@@ -27,6 +30,19 @@ type InviteUserModalProps = {
 
 type Role = "USER" | "ADMIN";
 
+type InviteErrors = { email?: string; role?: string };
+
+const invalidBorder = "aria-invalid:border-pagsubay-red-600 aria-invalid:focus-visible:ring-pagsubay-red-600/20";
+
+/** The problems with the dialog's fields, empty when it can be sent. */
+function validate(email: string, role: Role | ""): InviteErrors {
+  const errors: InviteErrors = {};
+  if (!email) errors.email = "Email is required";
+  else if (!emailChecker.safeParse(email).success) errors.email = "Enter a valid email address";
+  if (!role) errors.role = "Select a role";
+  return errors;
+}
+
 const ROLES: { label: string; value: Role }[] = [
   { label: "User", value: "USER" },
   { label: "Admin", value: "ADMIN" },
@@ -37,6 +53,9 @@ export default function InviteUserModal({ onClose }: InviteUserModalProps) {
   const [role, setRole] = useState<Role | "">("");
   const { mutateAsync: requestSignUp, isPending: isLoading } = useRequestSignUp();
   const [showConfirmation, setShowConfirmation] = useState(false);
+  const [errors, setErrors] = useState<InviteErrors>({});
+  // A refused invitation, shown in the dialog so it can be sent again.
+  const [sendError, setSendError] = useState<string | null>(null);
   const emailId = useId();
   const roleId = useId();
   const noteId = useId();
@@ -51,19 +70,32 @@ export default function InviteUserModal({ onClose }: InviteUserModalProps) {
     };
   }, []);
 
-  const isValid = email.trim() !== "" && role !== "";
+  // isPending lands a render late: this stops a quick double press sending twice.
+  const sendingRef = useRef(false);
 
   const handleSend = async () => {
-    if (!isValid || isLoading) return;
+    if (isLoading || sendingRef.current) return;
     const invitedEmail = email.trim();
+    const nextErrors = validate(invitedEmail, role);
+    setErrors(nextErrors);
+    setSendError(null);
+    if (nextErrors.email || nextErrors.role || !role) {
+      document.getElementById(nextErrors.email ? emailId : roleId)?.focus();
+      return;
+    }
+    sendingRef.current = true;
     try {
       await requestSignUp({ email: invitedEmail, role });
       if (isOpenRef.current) setShowConfirmation(true); // show success modal
       else toast.success(`Invitation sent to ${invitedEmail}.`);
     } catch (error) {
       const message =
-        error instanceof Error ? error.message : "Failed to send invite.";
-      toast.error(message);
+        error instanceof Error ? error.message : "Couldn't send the invitation. Please try again.";
+      // Closed while sending, the dialog can only report it with a toast.
+      if (isOpenRef.current) setSendError(message);
+      else toast.error(message);
+    } finally {
+      sendingRef.current = false;
     }
   };
 
@@ -91,7 +123,7 @@ export default function InviteUserModal({ onClose }: InviteUserModalProps) {
             type="submit"
             form={formId}
             aria-describedby={noteId}
-            disabled={!isValid || isLoading}
+            disabled={isLoading}
             className={primaryButton}
           >
             {isLoading ? <Spinner /> : null}
@@ -121,10 +153,16 @@ export default function InviteUserModal({ onClose }: InviteUserModalProps) {
             spellCheck={false}
             placeholder="name@example.com"
             value={email}
-            onChange={(e) => setEmail(e.target.value)}
+            onChange={(e) => {
+              setEmail(e.target.value);
+              if (errors.email) setErrors({ ...errors, email: undefined });
+            }}
             disabled={isLoading}
-            className={textInput}
+            aria-invalid={errors.email ? true : undefined}
+            aria-describedby={errors.email ? errorIdFor(emailId) : undefined}
+            className={cn(textInput, invalidBorder)}
           />
+          {errors.email ? <FieldError id={errorIdFor(emailId)}>{errors.email}</FieldError> : null}
         </div>
 
         <div className="flex flex-col gap-1.5">
@@ -133,10 +171,18 @@ export default function InviteUserModal({ onClose }: InviteUserModalProps) {
           </label>
           <Select
             value={role}
-            onValueChange={(value) => setRole(value as Role)}
+            onValueChange={(value) => {
+              setRole(value as Role);
+              if (errors.role) setErrors({ ...errors, role: undefined });
+            }}
             disabled={isLoading}
           >
-            <SelectTrigger id={roleId} className={selectTrigger}>
+            <SelectTrigger
+              id={roleId}
+              aria-invalid={errors.role ? true : undefined}
+              aria-describedby={errors.role ? errorIdFor(roleId) : undefined}
+              className={cn(selectTrigger, invalidBorder)}
+            >
               <SelectValue placeholder="Select a role" />
             </SelectTrigger>
             <SelectContent>
@@ -147,6 +193,7 @@ export default function InviteUserModal({ onClose }: InviteUserModalProps) {
               ))}
             </SelectContent>
           </Select>
+          {errors.role ? <FieldError id={errorIdFor(roleId)}>{errors.role}</FieldError> : null}
         </div>
 
         <p id={noteId} className="text-xs leading-relaxed text-pagsubay-slate-600">
@@ -155,6 +202,8 @@ export default function InviteUserModal({ onClose }: InviteUserModalProps) {
           link which allows them to register and apply as a user for this
           system.
         </p>
+
+        {sendError ? <FormAlert>{sendError}</FormAlert> : null}
       </form>
     </ManagementDialog>
   );
