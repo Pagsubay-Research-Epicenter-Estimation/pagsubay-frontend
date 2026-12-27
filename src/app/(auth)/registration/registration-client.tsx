@@ -3,8 +3,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import Link from "next/link";
 import { Check, CircleCheck, LoaderCircle, TriangleAlert } from "lucide-react";
-import { emailChecker, requiredString } from "@/lib/zod/emailChecker";
-import { PASSWORD_RULES, strongPasswordChecker } from "@/lib/zod/password-rules";
+import { PASSWORD_RULES } from "@/lib/zod/password-rules";
 import AuthLayout from "@/components/shared/authLayout";
 import Dropbox from "@/components/shared/dropbox";
 import {
@@ -21,29 +20,11 @@ import { useDocumentUploads } from "@/lib/mutations/use-document-uploads";
 import { InvalidInvitationError } from "@/lib/auth/invitation-error";
 import type { RegistrationPhase } from "@/lib/uploads/document-uploads";
 import { cn } from "@/lib/utils";
-
-type RegistrationErrors = {
-  email?: string;
-  password?: string;
-  firstName?: string;
-  lastName?: string;
-  jobTitle?: string;
-  organization?: string;
-  confirmPassword?: string;
-  files?: string;
-};
-
-/** The fields in the order they appear, for focusing the first one in error. */
-const FIELD_ORDER = [
-  "email",
-  "firstName",
-  "lastName",
-  "jobTitle",
-  "organization",
-  "password",
-  "confirmPassword",
-  "files",
-] as const satisfies readonly (keyof RegistrationErrors)[];
+import {
+  FIELD_ORDER,
+  validateRegistration,
+  type RegistrationErrors,
+} from "./validate-registration";
 
 /** What the form accepts: images of IDs as well as PDFs. */
 export const ACCEPTED_FILES = ".pdf,.jpg,.jpeg,.png";
@@ -173,41 +154,16 @@ export default function RegistrationClient({
     if (submittingRef.current || isSubmitting || invalidInvitation || !invitation.isSuccess || invitation.isError) return;
     setFormError(null);
 
-    const nextErrors: RegistrationErrors = {};
-
-    const requiredFields = [
-      { key: "firstName", label: "First name", value: firstName },
-      { key: "lastName", label: "Last name", value: lastName },
-      { key: "jobTitle", label: "Job title", value: jobTitle },
-      { key: "organization", label: "Organization", value: organization },
-    ] as const;
-
-    requiredFields.forEach(({ key, label, value }) => {
-      const result = requiredString(label).safeParse(value.trim());
-      if (!result.success) {
-        nextErrors[key] = result.error.issues[0]?.message;
-      }
+    const nextErrors = validateRegistration({
+      email,
+      firstName,
+      lastName,
+      jobTitle,
+      organization,
+      password,
+      confirmPassword,
+      files,
     });
-
-    const emailResult = emailChecker.safeParse(email);
-    if (!emailResult.success) {
-      nextErrors.email = emailResult.error.issues[0]?.message;
-    }
-
-    const passwordResult = strongPasswordChecker.safeParse(password);
-    if (!passwordResult.success) {
-      nextErrors.password = passwordResult.error.issues[0]?.message;
-    }
-
-    if (!confirmPassword) {
-      nextErrors.confirmPassword = "Confirm your password";
-    } else if (password !== confirmPassword) {
-      nextErrors.confirmPassword = "Passwords do not match";
-    }
-
-    if (files.length === 0) {
-      nextErrors.files = "Add at least one supporting document.";
-    }
 
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) {

@@ -45,7 +45,7 @@ const MIME_TYPES: Record<string, string[]> = {
  * Whether a file matches an input's accept list, which drops skip. For the
  * extensions above, a file that reports a type must report a matching one.
  */
-function acceptsFile(file: File, accept: string) {
+export function acceptsFile(file: File, accept: string) {
   const rules = accept
     .split(",")
     .map((rule) => rule.trim().toLowerCase())
